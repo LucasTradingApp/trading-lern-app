@@ -1,0 +1,270 @@
+{
+  "id": "m01-l07",
+  "title": "Heute oder später? Zinseszins",
+  "summary": "Weil angelegtes Geld Zinsen und Zinseszinsen verdient, wächst ein heutiger Betrag nach der Formel FV = PV × (1 + r)ⁿ umso stärker, je länger die Laufzeit und je höher der Zinssatz ist.",
+  "cards": [
+    {
+      "id": "m01-l07-01",
+      "type": "info",
+      "title": "Zeit verändert den Wert von Geld",
+      "text": "Der [[Zeitwert des Geldes|time-value-of-money]] (Time Value of Money, TVM) beruht darauf, dass man auf angelegtes Geld **Zinsen** verdienen kann.\n\nAuf den angelegten Betrag ([[Present Value|present-value]]) fallen mit der Zeit Zinsen an. So fügt die Zeit deinem Ersparten Wert hinzu ([[Future Value|future-value]]).",
+      "source": {
+        "chapter": "7 Time Value of Money I: Single Payment Value",
+        "section": "7.1 Now versus Later Concepts",
+        "bookPage": 192,
+        "pdfPage": 207
+      }
+    },
+    {
+      "id": "m01-l07-02",
+      "type": "info",
+      "title": "Länger und höher = mehr",
+      "text": "Je **länger** dein Geld angelegt ist, desto mehr Zinsen sammeln sich an.\n\nUnd je **höher** der Zinssatz deines Kontos oder deiner Anlage, desto stärker wächst dein Geld ebenfalls.",
+      "source": {
+        "chapter": "7 Time Value of Money I: Single Payment Value",
+        "section": "7.1 Now versus Later Concepts",
+        "bookPage": 192,
+        "pdfPage": 207
+      }
+    },
+    {
+      "id": "m01-l07-03",
+      "type": "info",
+      "title": "Die Einmalzahlung (Lump Sum)",
+      "text": "Die einfachste Finanztransaktion ist ein einmaliger Geldbetrag – eine Einnahme oder eine Ausgabe. Man nennt sie [[Lump Sum|lump-sum]].\n\nKomplexere Zahlungsströme lassen sich immer in eine Reihe von Lump Sums zerlegen. Deshalb ist die Lump Sum die **Basis** für alle anderen Zahlungsströme.",
+      "source": {
+        "chapter": "7 Time Value of Money I: Single Payment Value",
+        "section": "7.1 Now versus Later Concepts",
+        "bookPage": 192,
+        "pdfPage": 207
+      }
+    },
+    {
+      "id": "m01-l07-04",
+      "type": "tf",
+      "statement": "Laut Buch lässt sich jeder Zahlungsstrom in eine Reihe von Einmalzahlungen (Lump Sums) zerlegen.",
+      "answer": true,
+      "explanation": "Richtig. Darum ist die Rechnung mit Lump Sums die Grundlage für alle komplizierteren Zahlungsströme.",
+      "source": {
+        "chapter": "7 Time Value of Money I: Single Payment Value",
+        "section": "7.1 Now versus Later Concepts",
+        "bookPage": 192,
+        "pdfPage": 207
+      }
+    },
+    {
+      "id": "m01-l07-05",
+      "type": "info",
+      "title": "Was ist der Future Value?",
+      "text": "Weil man Geld verzinst anlegen kann, kann sein Wert mit der Zeit wachsen.\n\nDieses Konzept heißt [[Future Value|future-value]] (FV), also Zukunftswert: Ein bestimmter Geldbetrag heute kann **morgen mehr wert** sein.",
+      "source": {
+        "chapter": "7 Time Value of Money I: Single Payment Value",
+        "section": "7.2 Time Value of Money (TVM) Basics",
+        "bookPage": 193,
+        "pdfPage": 208
+      }
+    },
+    {
+      "id": "m01-l07-06",
+      "type": "info",
+      "title": "Eine Periode: das Grundbeispiel",
+      "text": "Dein Freund legt 1.000 $ zu 4 % pro Jahr an. Den Anfangsbetrag nennt man [[Principal|principal]].\n\nZinsen: 1.000 $ × 4 % = 40 $. Nach einem Jahr hat er 1.000 $ + 40 $ = **1.040 $**. Bei 4 % sind 1.040 $ in einem Jahr also gleich viel wert wie 1.000 $ heute.",
+      "source": {
+        "chapter": "7 Time Value of Money I: Single Payment Value",
+        "section": "7.2 Time Value of Money (TVM) Basics",
+        "bookPage": 193,
+        "pdfPage": 208
+      }
+    },
+    {
+      "id": "m01-l07-07",
+      "type": "calc",
+      "question": "Du legst 2.500 $ für ein Jahr zu 3 % Zinsen an. Wie viel hast du am Ende des Jahres?",
+      "answer": 2575.0,
+      "tolerance": 0.5,
+      "unit": "$",
+      "explanation": "Rechenweg: 2.500 × 0,03 = 75 $ Zinsen; 2.500 + 75 = 2.575 $ (oder 2.500 × 1,03).",
+      "source": {
+        "chapter": "7 Time Value of Money I: Single Payment Value",
+        "section": "7.2 Time Value of Money (TVM) Basics",
+        "bookPage": 193,
+        "pdfPage": 208
+      }
+    },
+    {
+      "id": "m01-l07-08",
+      "type": "info",
+      "title": "Zinsen auf Zinsen",
+      "text": "Lässt dein Freund die 1.040 $ ein zweites Jahr liegen, verdienen sowohl die 1.000 $ als auch die 40 $ Zinsen je 4 %: Im zweiten Jahr gibt es 41,60 $.\n\nDie zusätzlichen 1,60 $ sind Zinsen auf die Zinsen des ersten Jahres – das ist der [[Zinseszins|compound-interest]]. Endstand: **1.081,60 $**.",
+      "source": {
+        "chapter": "7 Time Value of Money I: Single Payment Value",
+        "section": "7.2 Time Value of Money (TVM) Basics",
+        "bookPage": 194,
+        "pdfPage": 209
+      }
+    },
+    {
+      "id": "m01-l07-09",
+      "type": "mc",
+      "question": "Was bezeichnet das Buch als Zinseszins (Compound Interest)?",
+      "options": [
+        "Zinsen, die nur auf den ursprünglichen Betrag gezahlt werden",
+        "Eine Gebühr für vorzeitiges Abheben",
+        "Den Anstieg der Preise über die Zeit",
+        "Zinsen, die auf bereits verdiente Zinsen anfallen"
+      ],
+      "answer": 3,
+      "explanation": "Zinseszins ist „Zinsen auf Zinsen“, z. B. die 1,60 $ im zweiten Jahr auf die 40 $ Zinsen des ersten Jahres.",
+      "source": {
+        "chapter": "7 Time Value of Money I: Single Payment Value",
+        "section": "7.2 Time Value of Money (TVM) Basics",
+        "bookPage": 194,
+        "pdfPage": 209
+      }
+    },
+    {
+      "id": "m01-l07-10",
+      "type": "info",
+      "title": "Die Future-Value-Formel",
+      "text": "Um einen Zukunftswert zu bestimmen, multipliziert man den Anfangsbetrag für **jedes Jahr** mit (1 + Zinssatz).\n\nKurz: **FV = PV × (1 + r)ⁿ**\n\nPV = heutiger Betrag, r = Zinssatz pro Jahr, n = Anzahl der Jahre.",
+      "source": {
+        "chapter": "7 Time Value of Money I: Single Payment Value",
+        "section": "7.2 Time Value of Money (TVM) Basics",
+        "bookPage": 194,
+        "pdfPage": 209
+      }
+    },
+    {
+      "id": "m01-l07-11",
+      "type": "info",
+      "title": "Warum 50 Jahre so viel bringen",
+      "text": "1.000 $ zu 4 % wachsen nach der Formel auf etwa 1.124,86 $ nach 3 Jahren, 1.480,24 $ nach 10 Jahren und 7.106,68 $ nach 50 Jahren.\n\nDer Grund: Jedes Jahr verdienen auch die früheren Zinsen Zinsen. Das Geld wächst in **immer größeren Schritten**.",
+      "source": {
+        "chapter": "7 Time Value of Money I: Single Payment Value",
+        "section": "7.2 Time Value of Money (TVM) Basics",
+        "bookPage": 194,
+        "pdfPage": 209
+      }
+    },
+    {
+      "id": "m01-l07-12",
+      "type": "calc",
+      "question": "Du legst 2.000 $ zu 5 % pro Jahr für 3 Jahre an, ohne etwas abzuheben. Wie hoch ist der Future Value? (auf Cent runden)",
+      "answer": 2315.25,
+      "tolerance": 0.5,
+      "unit": "$",
+      "explanation": "Rechenweg: FV = 2.000 × 1,05³ = 2.000 × 1,157625 = 2.315,25 $",
+      "source": {
+        "chapter": "7 Time Value of Money I: Single Payment Value",
+        "section": "7.2 Time Value of Money (TVM) Basics",
+        "bookPage": 194,
+        "pdfPage": 209
+      }
+    },
+    {
+      "id": "m01-l07-13",
+      "type": "info",
+      "title": "Drei Zutaten für den Future Value",
+      "text": "Für jeden FV brauchst du: (1) den Anfangsbetrag bzw. Present Value (PV), (2) den Zinssatz r, meist pro Jahr, (3) die Anzahl der Perioden n.\n\nDer Ausdruck (1 + r)ⁿ heißt [[Future Value Interest Factor|future-value-interest-factor]] (FVIF). Er steigt, wenn n oder r steigen.",
+      "source": {
+        "chapter": "7 Time Value of Money I: Single Payment Value",
+        "section": "7.2 Time Value of Money (TVM) Basics",
+        "bookPage": 195,
+        "pdfPage": 210
+      }
+    },
+    {
+      "id": "m01-l07-14",
+      "type": "match",
+      "question": "Ordne die Größen der Formel FV = PV × (1 + r)ⁿ zu.",
+      "pairs": [
+        {
+          "left": "PV",
+          "right": "Anfangsbetrag heute"
+        },
+        {
+          "left": "r",
+          "right": "Zinssatz pro Periode"
+        },
+        {
+          "left": "n",
+          "right": "Anzahl der Perioden"
+        },
+        {
+          "left": "FV",
+          "right": "Wert am Ende der Laufzeit"
+        }
+      ],
+      "explanation": "Mit PV, r und n lässt sich der Future Value immer berechnen.",
+      "source": {
+        "chapter": "7 Time Value of Money I: Single Payment Value",
+        "section": "7.2 Time Value of Money (TVM) Basics",
+        "bookPage": 195,
+        "pdfPage": 210
+      }
+    },
+    {
+      "id": "m01-l07-15",
+      "type": "info",
+      "title": "Beispiel: das Traumhaus",
+      "text": "Ein Haus kostet heute 400.000 $. Du kannst es frühestens in 6 Jahren kaufen, und Hauspreise steigen um 4 % pro Jahr.\n\nFV = 400.000 × 1,04⁶ ≈ **506.127,60 $**. So viel wird ein vergleichbares Haus dann kosten. Die Formel funktioniert also auch für Preissteigerungen.",
+      "source": {
+        "chapter": "7 Time Value of Money I: Single Payment Value",
+        "section": "7.2 Time Value of Money (TVM) Basics",
+        "bookPage": 195,
+        "pdfPage": 210
+      }
+    },
+    {
+      "id": "m01-l07-16",
+      "type": "info",
+      "title": "Wie die Zeit wirkt",
+      "text": "Melvin legt 100 $ zu 5 % an. Ohne weitere Einzahlungen hat er nach der Formel:\n\nJahr 1: 105,00 $ · Jahr 2: 110,25 $ · Jahr 3: 115,76 $ · Jahr 4: 121,55 $ · Jahr 5: 127,63 $\n\nSolange der Zins positiv ist, gilt: Je länger die Zeit, desto größer der Future Value.",
+      "source": {
+        "chapter": "7 Time Value of Money I: Single Payment Value",
+        "section": "7.2 Time Value of Money (TVM) Basics",
+        "bookPage": 195,
+        "pdfPage": 210
+      }
+    },
+    {
+      "id": "m01-l07-17",
+      "type": "info",
+      "title": "Wie der Zinssatz wirkt",
+      "text": "Melvin legt seine 100 $ für 5 Jahre an und vergleicht Zinssätze. Nach der Formel ergibt sich:\n\n6 %: 133,82 $ · 7 %: 140,26 $ · 10 %: 161,05 $ · 12 %: 176,23 $\n\nJe höher der Zinssatz, desto höher der Future Value.",
+      "source": {
+        "chapter": "7 Time Value of Money I: Single Payment Value",
+        "section": "7.2 Time Value of Money (TVM) Basics",
+        "bookPage": 196,
+        "pdfPage": 211
+      }
+    },
+    {
+      "id": "m01-l07-18",
+      "type": "calc",
+      "question": "Du legst 500 $ für 2 Jahre zu 6 % pro Jahr an. Wie hoch ist der Future Value? (auf Cent runden)",
+      "answer": 561.8,
+      "tolerance": 0.5,
+      "unit": "$",
+      "explanation": "Rechenweg: FV = 500 × 1,06² = 500 × 1,1236 = 561,80 $",
+      "source": {
+        "chapter": "7 Time Value of Money I: Single Payment Value",
+        "section": "7.2 Time Value of Money (TVM) Basics",
+        "bookPage": 196,
+        "pdfPage": 211
+      }
+    },
+    {
+      "id": "m01-l07-19",
+      "type": "info",
+      "title": "Höhere Rendite, höheres Risiko",
+      "text": "Anlagen garantieren meist keinen bestimmten Zinssatz. Fast alle Anlagen außer Treasury-Anlagen wie Treasury Bonds tragen ein finanzielles Risiko.\n\nJe höher die Rendite, desto wahrscheinlicher ist auch das Risiko höher. Die FV-Rechnung ändert das nicht – bedenken sollte man es trotzdem.",
+      "source": {
+        "chapter": "7 Time Value of Money I: Single Payment Value",
+        "section": "7.2 Time Value of Money (TVM) Basics",
+        "bookPage": 196,
+        "pdfPage": 211
+      }
+    }
+  ]
+}

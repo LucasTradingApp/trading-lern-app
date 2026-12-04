@@ -1,0 +1,275 @@
+{
+  "id": "m01-l02",
+  "title": "Finanzinstrumente",
+  "summary": "Finanzinstrumente lassen sich nach ihrer Laufzeit in Geldmarktpapiere wie T-Bills und Commercial Paper sowie Kapitalmarktpapiere wie Bonds und Aktien einteilen.",
+  "cards": [
+    {
+      "id": "m01-l02-01",
+      "type": "info",
+      "title": "Der Geldmarkt",
+      "text": "Der [[Geldmarkt|money-market]] ist der Markt für kurzfristige, risikoarme und hochliquide Wertpapiere.\n\n- **Kurzfristig**: Laufzeit unter einem Jahr, manchmal nur über Nacht.\n- **Risikoarm**: Ein Zahlungsausfall des Emittenten ist sehr unwahrscheinlich – selten, aber nicht unmöglich.\n- **Hochliquide**: Die Papiere lassen sich am Sekundärmarkt schnell und nahe am aktuellen Marktwert verkaufen.",
+      "source": {
+        "chapter": "1 Introduction to Finance",
+        "section": "1.7 Financial Instruments",
+        "bookPage": 25,
+        "pdfPage": 40
+      }
+    },
+    {
+      "id": "m01-l02-02",
+      "type": "info",
+      "title": "Gleichartige Papiere",
+      "text": "Geldmarktpapiere sind homogen: Innerhalb einer Emission ist jedes Papier gleich. Kauft man z. B. 13-Wochen-T-Bills aus der ersten Januarwoche, ist jedes Bill identisch mit jedem anderen dieser Ausgabe.\n\nAnders bei Sachwerten wie Auto oder Haus: Dort hat jedes Stück eigene Merkmale und eine eigene Qualität.",
+      "source": {
+        "chapter": "1 Introduction to Finance",
+        "section": "1.7 Financial Instruments",
+        "bookPage": 26,
+        "pdfPage": 41
+      }
+    },
+    {
+      "id": "m01-l02-03",
+      "type": "tf",
+      "statement": "Geldmarktpapiere haben typischerweise Laufzeiten von mehr als einem Jahr.",
+      "answer": false,
+      "explanation": "Falsch. Geldmarktpapiere sind kurzfristig – ihre Laufzeit liegt unter einem Jahr, manchmal nur über Nacht.",
+      "source": {
+        "chapter": "1 Introduction to Finance",
+        "section": "1.7 Financial Instruments",
+        "bookPage": 25,
+        "pdfPage": 40
+      }
+    },
+    {
+      "id": "m01-l02-04",
+      "type": "info",
+      "title": "Wer am Geldmarkt handelt",
+      "text": "Am Geldmarkt geben Finanzinstitute, Unternehmen und Staaten Papiere aus, wenn sie kurzfristig Geld leihen oder anlegen wollen. Die meisten Geschäfte sind sehr groß, typischerweise über 100.000 $.\n\nDas Beispielunternehmen des Buchs war für den direkten Handel viel zu klein – seine Kreditzinsen wurden aber trotzdem von Veränderungen am Geldmarkt beeinflusst. T-Bills gibt es schon ab 10.000 $.",
+      "source": {
+        "chapter": "1 Introduction to Finance",
+        "section": "1.7 Financial Instruments",
+        "bookPage": 26,
+        "pdfPage": 41
+      }
+    },
+    {
+      "id": "m01-l02-05",
+      "type": "info",
+      "title": "Treasury Bills (T-Bills)",
+      "text": "[[T-Bills|treasury-bill]] sind kurzfristige Schuldtitel der US-Bundesregierung, die wöchentlich versteigert werden. Sie haben sehr kurze Laufzeiten, einen breiten Sekundärmarkt und gelten als frei von Ausfallrisiko.\n\nZudem sind sie von bundesstaatlichen und lokalen Einkommensteuern befreit. Deshalb tragen sie einige der niedrigsten effektiven Zinsen aller öffentlich gehandelten Schuldpapiere.",
+      "source": {
+        "chapter": "1 Introduction to Finance",
+        "section": "1.7 Financial Instruments",
+        "bookPage": 26,
+        "pdfPage": 41
+      }
+    },
+    {
+      "id": "m01-l02-06",
+      "type": "tf",
+      "statement": "T-Bills gelten als frei von Ausfallrisiko und haben einen breiten Sekundärmarkt.",
+      "answer": true,
+      "explanation": "Richtig. Deshalb gehören ihre Zinsen zu den niedrigsten bei öffentlich gehandelten Schuldpapieren.",
+      "source": {
+        "chapter": "1 Introduction to Finance",
+        "section": "1.7 Financial Instruments",
+        "bookPage": 26,
+        "pdfPage": 41
+      }
+    },
+    {
+      "id": "m01-l02-07",
+      "type": "info",
+      "title": "Commercial Paper",
+      "text": "[[Commercial Paper|commercial-paper]] (CP) ist ein kurzfristiges, unbesichertes Schuldpapier von Unternehmen und Finanzinstituten, Laufzeit 1 bis 270 Tage. Nur Firmen mit sehr gutem Rating können es ausgeben.\n\nCP hat meist einen Mindestnennwert von 100.000 $ und wird mit Abschlag verkauft; zurückgezahlt wird der Nennwert. Einen robusten Sekundärmarkt gibt es nicht – Käufer halten es meist bis zur Fälligkeit.",
+      "source": {
+        "chapter": "1 Introduction to Finance",
+        "section": "1.7 Financial Instruments",
+        "bookPage": 26,
+        "pdfPage": 41
+      }
+    },
+    {
+      "id": "m01-l02-08",
+      "type": "info",
+      "title": "Negotiable Certificates of Deposit",
+      "text": "[[NCDs|negotiable-certificate-of-deposit]] sind sehr große Festgeldanlagen bei Finanzinstituten – ab 100.000 $, typisch sind 1.000.000 $ bei 2 Wochen bis 6 Monaten Laufzeit.\n\nAnders als ein normales Festgeld (CD) ist das Kapital nicht durch die Einlagensicherung geschützt. Dafür kann man NCDs vor Fälligkeit an einem breiten Sekundärmarkt verkaufen, statt eine Strafgebühr zu zahlen.",
+      "source": {
+        "chapter": "1 Introduction to Finance",
+        "section": "1.7 Financial Instruments",
+        "bookPage": 26,
+        "pdfPage": 41
+      }
+    },
+    {
+      "id": "m01-l02-09",
+      "type": "info",
+      "title": "Federal Funds",
+      "text": "Am Markt für [[Federal Funds|federal-funds]] leihen sich Banken untereinander sofort verfügbares Geld – traditionell über Nacht.\n\nDen Zins handeln die Teilnehmer aus. Die US-Notenbank (Federal Reserve) setzt aber faktisch die Zielspanne, indem sie das verfügbare Geldangebot steuert. Viele Kredit- und Anlagezinsen der Wirtschaft hängen direkt vom Federal Funds Rate ab.",
+      "source": {
+        "chapter": "1 Introduction to Finance",
+        "section": "1.7 Financial Instruments",
+        "bookPage": 27,
+        "pdfPage": 42
+      }
+    },
+    {
+      "id": "m01-l02-10",
+      "type": "match",
+      "question": "Ordne die Geldmarktpapiere zu.",
+      "pairs": [
+        {
+          "left": "T-Bill",
+          "right": "Kurzfristiger Schuldtitel der US-Regierung, wöchentlich versteigert"
+        },
+        {
+          "left": "Commercial Paper",
+          "right": "Unbesichertes Unternehmenspapier mit 1 bis 270 Tagen Laufzeit"
+        },
+        {
+          "left": "NCD",
+          "right": "Sehr großes, handelbares Festgeld ohne Einlagensicherung"
+        },
+        {
+          "left": "Federal Funds",
+          "right": "Übernacht-Kredite zwischen Banken"
+        }
+      ],
+      "explanation": "Alle vier gehören zum Geldmarkt, unterscheiden sich aber bei Emittent, Laufzeit und Handelbarkeit.",
+      "source": {
+        "chapter": "1 Introduction to Finance",
+        "section": "1.7 Financial Instruments",
+        "bookPage": 26,
+        "pdfPage": 41
+      }
+    },
+    {
+      "id": "m01-l02-11",
+      "type": "info",
+      "title": "Der Kapitalmarkt",
+      "text": "Der [[Kapitalmarkt|capital-market]] ist der Markt für längerfristige Finanzinstrumente. Gegenüber dem Geldmarkt sind die Laufzeiten länger, das Ausfallrisiko schwankt stärker (von niedrig bis hoch), und Liquidität sowie Gleichartigkeit der Papiere sind weniger sicher.\n\nGrob unterscheidet man Schuldpapiere, die an Bondmärkten gehandelt werden, und Aktien, die an Aktienmärkten gehandelt werden.",
+      "source": {
+        "chapter": "1 Introduction to Finance",
+        "section": "1.7 Financial Instruments",
+        "bookPage": 27,
+        "pdfPage": 42
+      }
+    },
+    {
+      "id": "m01-l02-12",
+      "type": "info",
+      "title": "Treasury Notes und Treasury Bonds",
+      "text": "Mit [[Treasury Notes|treasury-note]] (2 bis 10 Jahre Laufzeit) und [[Treasury Bonds|treasury-bond]] (20 oder 30 Jahre) finanziert sich die US-Regierung langfristig.\n\nBeide zahlen halbjährlich Kupon-Zinsen und am Ende den Nennwert zurück. Die Zahlungen sind bei Ausgabe fest – der Preis am Sekundärmarkt ändert sich aber, wenn sich die Zinsen ändern.",
+      "source": {
+        "chapter": "1 Introduction to Finance",
+        "section": "1.7 Financial Instruments",
+        "bookPage": 27,
+        "pdfPage": 42
+      }
+    },
+    {
+      "id": "m01-l02-13",
+      "type": "mc",
+      "question": "Welche Laufzeit haben Treasury Notes laut Buch?",
+      "options": [
+        "Unter einem Jahr",
+        "2 bis 10 Jahre",
+        "20 oder 30 Jahre",
+        "1 bis 270 Tage"
+      ],
+      "answer": 1,
+      "explanation": "Treasury Notes laufen 2 bis 10 Jahre. Unter einem Jahr sind T-Bills, 20 oder 30 Jahre Treasury Bonds, 1 bis 270 Tage Commercial Paper.",
+      "source": {
+        "chapter": "1 Introduction to Finance",
+        "section": "1.7 Financial Instruments",
+        "bookPage": 27,
+        "pdfPage": 42
+      }
+    },
+    {
+      "id": "m01-l02-14",
+      "type": "info",
+      "title": "Municipal Bonds und Unternehmensanleihen",
+      "text": "Bundesstaaten und Gemeinden geben [[Municipal Bonds|municipal-bond]] („Munis“) aus. Sie haben ein Rating nach ihrem Ausfallrisiko; ihre Zinsen sind immer von der US-Bundessteuer befreit.\n\nAuch Unternehmen leihen sich langfristig Geld über [[Bonds|bond]]. Der Anleihevertrag heißt [[Indenture|indenture]]. Weil die Verträge nicht einheitlich sind, braucht der Handel mit gebrauchten Bonds meist einen Broker, Dealer oder eine Investmentgesellschaft.",
+      "source": {
+        "chapter": "1 Introduction to Finance",
+        "section": "1.7 Financial Instruments",
+        "bookPage": 27,
+        "pdfPage": 42
+      }
+    },
+    {
+      "id": "m01-l02-15",
+      "type": "info",
+      "title": "Aktien: Eigentum mit unsicheren Zahlungen",
+      "text": "[[Aktien|stock]] verkörpern Eigentum an einem Unternehmen. Sie sind schwerer zu bewerten als Bonds: Bei Bonds legt ein Vertrag alle Zahlungen fest.\n\nBei Aktien garantiert kein Vertrag die Höhe der Dividenden, den Zeitpunkt oder den späteren Verkaufspreis. Deshalb sind die Zahlungsströme aus Aktien unsicherer und riskanter als die aus Bonds.",
+      "source": {
+        "chapter": "1 Introduction to Finance",
+        "section": "1.7 Financial Instruments",
+        "bookPage": 27,
+        "pdfPage": 42
+      }
+    },
+    {
+      "id": "m01-l02-16",
+      "type": "mc",
+      "question": "Warum sind die Zahlungsströme aus Aktien laut Buch riskanter als die aus Bonds?",
+      "options": [
+        "Weil Aktien nur außerbörslich gehandelt werden können",
+        "Weil Aktien immer eine höhere Dividende zahlen müssen",
+        "Weil kein Vertrag Dividendenhöhe, Zeitpunkt oder Verkaufspreis garantiert",
+        "Weil Aktien eine feste Laufzeit von 30 Jahren haben"
+      ],
+      "answer": 2,
+      "explanation": "Bei Bonds legt ein Vertrag alle Zahlungen fest, bei Aktien nicht – daher sind ihre Zahlungsströme unsicherer.",
+      "source": {
+        "chapter": "1 Introduction to Finance",
+        "section": "1.7 Financial Instruments",
+        "bookPage": 27,
+        "pdfPage": 42
+      }
+    },
+    {
+      "id": "m01-l02-17",
+      "type": "info",
+      "title": "Wo Aktien gehandelt werden",
+      "text": "Das Eigentum an Unternehmen lässt sich leicht übertragen, wenn ihre Aktien an einer organisierten Börse oder am [[OTC-Markt|otc-market]] gehandelt werden.\n\nDer meiste Handel betrifft bereits ausgegebene Aktien. Die zwei größten Börsen der Welt sind die New York Stock Exchange (NYSE) und die NASDAQ – beide in den USA.",
+      "source": {
+        "chapter": "1 Introduction to Finance",
+        "section": "1.7 Financial Instruments",
+        "bookPage": 28,
+        "pdfPage": 43
+      }
+    },
+    {
+      "id": "m01-l02-18",
+      "type": "match",
+      "question": "Ordne die Kapitalmarktinstrumente zu.",
+      "pairs": [
+        {
+          "left": "Treasury Bond",
+          "right": "US-Staatsanleihe mit 20 oder 30 Jahren Laufzeit"
+        },
+        {
+          "left": "Municipal Bond",
+          "right": "Anleihe von Bundesstaat oder Gemeinde, Zinsen bundessteuerfrei"
+        },
+        {
+          "left": "Indenture",
+          "right": "Vertrag eines Bonds mit allen Zahlungsregeln"
+        },
+        {
+          "left": "Aktie",
+          "right": "Eigentumsanteil ohne vertraglich garantierte Zahlungen"
+        }
+      ],
+      "explanation": "Bonds sind Schuldpapiere mit vertraglich festgelegten Zahlungen; Aktien verkörpern Eigentum.",
+      "source": {
+        "chapter": "1 Introduction to Finance",
+        "section": "1.7 Financial Instruments",
+        "bookPage": 27,
+        "pdfPage": 42
+      }
+    }
+  ]
+}

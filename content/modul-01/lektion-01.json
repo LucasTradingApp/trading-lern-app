@@ -1,0 +1,287 @@
+{
+  "id": "m01-l01",
+  "title": "Was ist Finanzwesen? Märkte und Teilnehmer",
+  "summary": "Finanzwesen dreht sich um Geld, Risiko und Rendite, und an den Finanzmärkten sorgen Broker, Dealer und Finanzintermediäre dafür, dass neue und gebrauchte Wertpapiere effizient gehandelt werden.",
+  "cards": [
+    {
+      "id": "m01-l01-01",
+      "type": "info",
+      "title": "Was ist Finanzwesen?",
+      "text": "[[Finance|finance]] (Finanzwesen) ist die Lehre davon, wie Geld verwaltet, bewegt und beschafft wird. Im Kern geht es darum, woher Geld kommt, wofür es verwendet wird – und um den Abtausch zwischen Risiko und Ertrag.\n\nDas Buch teilt das Gebiet in drei Bereiche: Unternehmensfinanzierung (Business Finance), **Investments** sowie Finanzmärkte und -institutionen.",
+      "source": {
+        "chapter": "1 Introduction to Finance",
+        "section": "1.1 What Is Finance?",
+        "bookPage": 8,
+        "pdfPage": 23
+      }
+    },
+    {
+      "id": "m01-l01-02",
+      "type": "info",
+      "title": "Investments: Womit man Vermögen aufbaut",
+      "text": "[[Investments|investments]] sind Produkte und Prozesse, mit denen Vermögen geschaffen und vermehrt wird.\n\nDazu gehören [[Aktien|stock]], [[Bonds|bond]] und Derivate wie Futures und Optionen, außerdem Investmentfonds (Mutual Funds) und ETFs. Auch reale Vermögenswerte wie Gold, Immobilien und Rohstoffe zählen dazu.",
+      "source": {
+        "chapter": "1 Introduction to Finance",
+        "section": "1.1 What Is Finance?",
+        "bookPage": 9,
+        "pdfPage": 24
+      }
+    },
+    {
+      "id": "m01-l01-03",
+      "type": "info",
+      "title": "Aufsicht und Anlegerschutz",
+      "text": "Kauft man eine Aktie oder einen Fonds, wickelt das meist ein staatlich beaufsichtigtes Finanzinstitut ab. In den USA entstand die [[SEC|sec]] nach dem Börsencrash von 1929.\n\nDie [[FINRA|finra]] schreibt die Regeln für registrierte Broker und setzt sie durch. Die [[SIPC|sipc]] schützt Kunden einer insolventen Brokerfirma mit bis zu 500.000 $ für Bargeld und Wertpapiere.",
+      "source": {
+        "chapter": "1 Introduction to Finance",
+        "section": "1.1 What Is Finance?",
+        "bookPage": 10,
+        "pdfPage": 25
+      }
+    },
+    {
+      "id": "m01-l01-04",
+      "type": "tf",
+      "statement": "Die SIPC schützt Kunden einer Brokerfirma, die Insolvenz anmeldet, mit bis zu 500.000 $ für Bargeld und Wertpapiere.",
+      "answer": true,
+      "explanation": "Richtig. Die SIPC ist eine Art Versicherung für Kunden insolventer Brokerfirmen, mit bis zu 500.000 $ Deckung.",
+      "source": {
+        "chapter": "1 Introduction to Finance",
+        "section": "1.1 What Is Finance?",
+        "bookPage": 10,
+        "pdfPage": 25
+      }
+    },
+    {
+      "id": "m01-l01-05",
+      "type": "info",
+      "title": "Risiko und erwartete Rendite",
+      "text": "Ein Grundsatz der Finanzlehre: Mehr [[Risiko|risk]] führt zu einer höheren **erwarteten** Rendite. Historisch haben riskantere Anlagen über die Zeit tatsächlich meist mehr gebracht.\n\nDas gilt aber nicht immer und nicht unter allen Bedingungen – sonst wäre es ja kein Risiko. Im Kern bedeutet Risiko schlicht: Unsicherheit.",
+      "source": {
+        "chapter": "1 Introduction to Finance",
+        "section": "1.1 What Is Finance?",
+        "bookPage": 12,
+        "pdfPage": 27
+      }
+    },
+    {
+      "id": "m01-l01-06",
+      "type": "info",
+      "title": "Was ist Rendite?",
+      "text": "[[Rendite|return]] ist der Ausgleich dafür, dass man Geld investiert und auf den Nutzen wartet – etwa Zinsen aus einem Bond oder eine Dividende aus einer Aktie.\n\nMenschen sind meist [[risikoscheu|risk-averse]]: Für mehr Risiko verlangen sie mehr erwartete Rendite. Aktien und Bonds sind riskanter als ein Sparkonto, deshalb erwarten Anleger von ihnen im Schnitt mehr.",
+      "source": {
+        "chapter": "1 Introduction to Finance",
+        "section": "1.1 What Is Finance?",
+        "bookPage": 12,
+        "pdfPage": 27
+      }
+    },
+    {
+      "id": "m01-l01-07",
+      "type": "mc",
+      "question": "Warum erwarten Anleger von Aktien und Bonds im Durchschnitt mehr Rendite als von einem Sparkonto?",
+      "options": [
+        "Weil Aktien und Bonds staatlich garantiert sind",
+        "Weil Aktien und Bonds ein höheres Risiko haben und Anleger risikoscheu sind",
+        "Weil Sparkonten gar keine Zinsen zahlen",
+        "Weil Aktien und Bonds immer mehr Rendite bringen"
+      ],
+      "answer": 1,
+      "explanation": "Anleger sind risikoscheu: Sie nehmen höheres Risiko nur in Kauf, wenn sie dafür eine höhere Rendite erwarten. Eine Garantie für mehr Rendite gibt es nicht.",
+      "source": {
+        "chapter": "1 Introduction to Finance",
+        "section": "1.1 What Is Finance?",
+        "bookPage": 13,
+        "pdfPage": 28
+      }
+    },
+    {
+      "id": "m01-l01-08",
+      "type": "info",
+      "title": "Risikoarten: Ausfall, Inflation, Politik",
+      "text": "Die Unsicherheit einer Anlage hat mehrere Teile:\n\n- [[Ausfallrisiko|default-risk]]: Der Emittent zahlt nicht, z. B. fällige Bond-Zinsen.\n- [[Inflationsrisiko|inflation-risk]]: Steigende Preise senken die Kaufkraft der Rückflüsse.\n- [[Politisches Risiko|political-risk]]: Regierungen ändern die Regeln, etwa bei Steuern, Bebauungsplänen oder bis hin zur Verstaatlichung.",
+      "source": {
+        "chapter": "1 Introduction to Finance",
+        "section": "1.1 What Is Finance?",
+        "bookPage": 13,
+        "pdfPage": 28
+      }
+    },
+    {
+      "id": "m01-l01-09",
+      "type": "info",
+      "title": "Diversifizierbares und nicht diversifizierbares Risiko",
+      "text": "[[Diversifizierbares Risiko|diversifiable-risk]] (unsystematisch) trägt, wer nur einzelne Wertpapiere oder kleine Portfolios hält. Ein breiteres Portfolio könnte es beseitigen – man trägt also Risiko ohne zusätzlichen Ausgleich.\n\n[[Nicht diversifizierbares Risiko|non-diversifiable-risk]] (systematisch) bleibt auch nach der Streuung übrig. Gemessen wird es mit der Kennzahl [[Beta|beta]].",
+      "source": {
+        "chapter": "1 Introduction to Finance",
+        "section": "1.1 What Is Finance?",
+        "bookPage": 13,
+        "pdfPage": 28
+      }
+    },
+    {
+      "id": "m01-l01-10",
+      "type": "match",
+      "question": "Ordne jede Risikoart ihrer Beschreibung zu.",
+      "pairs": [
+        {
+          "left": "Ausfallrisiko",
+          "right": "Der Emittent leistet eine fällige Zahlung nicht"
+        },
+        {
+          "left": "Inflationsrisiko",
+          "right": "Steigende Preise verringern die Kaufkraft der Erträge"
+        },
+        {
+          "left": "Diversifizierbares Risiko",
+          "right": "Lässt sich durch ein breiteres Portfolio beseitigen"
+        },
+        {
+          "left": "Nicht diversifizierbares Risiko",
+          "right": "Bleibt nach der Streuung übrig und wird mit Beta gemessen"
+        }
+      ],
+      "explanation": "Alle vier Risikoarten sind Teile der Gesamtunsicherheit von Renditen.",
+      "source": {
+        "chapter": "1 Introduction to Finance",
+        "section": "1.1 What Is Finance?",
+        "bookPage": 13,
+        "pdfPage": 28
+      }
+    },
+    {
+      "id": "m01-l01-11",
+      "type": "info",
+      "title": "Primärmarkt und Sekundärmarkt",
+      "text": "Am [[Primärmarkt|primary-market]] werden „neue“ Wertpapiere verkauft, am [[Sekundärmarkt|secondary-market]] „gebrauchte“. Das Buch vergleicht es mit Neuwagen und Gebrauchtwagen.\n\nDer meiste tägliche Aktienhandel ist Sekundärmarkt: Private und institutionelle Anleger handeln untereinander Aktien von börsennotierten Unternehmen.",
+      "source": {
+        "chapter": "1 Introduction to Finance",
+        "section": "1.5 Markets and Participants",
+        "bookPage": 21,
+        "pdfPage": 36
+      }
+    },
+    {
+      "id": "m01-l01-12",
+      "type": "info",
+      "title": "Was der Börsenhandel dem Unternehmen bringt",
+      "text": "Wird eine bereits ausgegebene Aktie gehandelt, fließt **kein Geld direkt** an das Unternehmen.\n\nWertvoll ist trotzdem die Information: Jeder Kauf und Verkauf ist eine öffentliche Echtzeit-Aussage der Anleger darüber, was sie das Unternehmen wert finden – ein Spiegel ihrer Zufriedenheit und Erwartungen.",
+      "source": {
+        "chapter": "1 Introduction to Finance",
+        "section": "1.5 Markets and Participants",
+        "bookPage": 21,
+        "pdfPage": 36
+      }
+    },
+    {
+      "id": "m01-l01-13",
+      "type": "info",
+      "title": "IPO und SEO",
+      "text": "Neue Aktien kommen auf zwei Wegen an den Markt: Beim [[IPO|ipo]] (Initial Public Offering) geht ein Unternehmen erstmals an die Börse. Beim [[SEO|seo]] (Seasoned Equity Offering) gibt ein bereits etabliertes Unternehmen neue Aktien aus.\n\nNur dieser erste Verkauf ist Primärmarkt – hier fließt Geld ans Unternehmen. Jeder Weiterverkauf ist Sekundärmarkt.",
+      "source": {
+        "chapter": "1 Introduction to Finance",
+        "section": "1.5 Markets and Participants",
+        "bookPage": 21,
+        "pdfPage": 36
+      }
+    },
+    {
+      "id": "m01-l01-14",
+      "type": "tf",
+      "statement": "Wenn du an der Börse eine Aktie kaufst, die schon länger gehandelt wird, fließt dein Geld direkt an das Unternehmen.",
+      "answer": false,
+      "explanation": "Falsch. Das ist ein Sekundärmarktgeschäft zwischen Anlegern; das Unternehmen erhält dabei keinen direkten Zahlungsstrom. Geld fließt nur beim Erstverkauf (IPO/SEO) ans Unternehmen.",
+      "source": {
+        "chapter": "1 Introduction to Finance",
+        "section": "1.5 Markets and Participants",
+        "bookPage": 21,
+        "pdfPage": 36
+      }
+    },
+    {
+      "id": "m01-l01-15",
+      "type": "info",
+      "title": "Dealer: Handel aus dem eigenen Bestand",
+      "text": "Ein [[Dealer|dealer]] besitzt die Wertpapiere, die er kauft und verkauft – er handelt aus dem eigenen Portfolio. Dealer „stellen Märkte“: Sie sind jederzeit bereit, zum aktuellen Geldkurs (**Bid**) zu kaufen und zum Briefkurs (**Ask**) zu verkaufen.\n\nIhr Geld verdienen sie mit dem Handelsvolumen und dem [[Spread|spread]] zwischen beiden Kursen. So erhöhen sie die Liquidität des Marktes.",
+      "source": {
+        "chapter": "1 Introduction to Finance",
+        "section": "1.5 Markets and Participants",
+        "bookPage": 22,
+        "pdfPage": 37
+      }
+    },
+    {
+      "id": "m01-l01-16",
+      "type": "mc",
+      "question": "Womit verdient ein Dealer laut Buch vor allem sein Geld?",
+      "options": [
+        "Mit der Kursentwicklung der Wertpapiere, die er hält",
+        "Mit Kommissionen für die Vermittlung zwischen Käufer und Verkäufer",
+        "Mit Einlagen von Sparern, die er als Kredite vergibt",
+        "Mit dem Handelsvolumen und dem Spread zwischen Bid und Ask"
+      ],
+      "answer": 3,
+      "explanation": "Dealer setzen nicht auf die Kursentwicklung, sondern verdienen am Volumen und an der Differenz zwischen Ankaufs- (Bid) und Verkaufskurs (Ask). Kommissionen sind typisch für Broker.",
+      "source": {
+        "chapter": "1 Introduction to Finance",
+        "section": "1.5 Markets and Participants",
+        "bookPage": 22,
+        "pdfPage": 37
+      }
+    },
+    {
+      "id": "m01-l01-17",
+      "type": "info",
+      "title": "Broker: Vermittler zwischen Käufer und Verkäufer",
+      "text": "Ein [[Broker|broker]] bringt Käufer und Verkäufer zusammen und erhält traditionell eine Kommission. Anders als ein Dealer handelt er nicht aus eigenem Bestand. Anleger brauchen Broker, weil Börsen nur Aufträge von Mitgliedern annehmen.\n\n[[Discount-Broker|discount-broker]] führen nur Aufträge aus, günstig und ohne Beratung. [[Full-Service-Broker|full-service-broker]] bieten zusätzlich Beratung, Ruhestandsplanung und Depotverwaltung – gegen höhere Gebühren.",
+      "source": {
+        "chapter": "1 Introduction to Finance",
+        "section": "1.5 Markets and Participants",
+        "bookPage": 22,
+        "pdfPage": 37
+      }
+    },
+    {
+      "id": "m01-l01-18",
+      "type": "info",
+      "title": "Finanzintermediäre",
+      "text": "Ein [[Finanzintermediär|financial-intermediary]] – etwa eine Geschäftsbank oder eine Fondsgesellschaft – nimmt Geld von Anlegern an und kann daraus ein ganz anderes Produkt schaffen. Die Bank nimmt Einlagen an und vergibt Kredite; die Fondsgesellschaft bündelt Anlegergeld zu Aktien- und Bond-Portfolios.\n\nVorteile: geringere Transaktionskosten, Schutz vor Missbrauch und Betrug, Größenvorteile und Fachwissen.",
+      "source": {
+        "chapter": "1 Introduction to Finance",
+        "section": "1.5 Markets and Participants",
+        "bookPage": 22,
+        "pdfPage": 37
+      }
+    },
+    {
+      "id": "m01-l01-19",
+      "type": "match",
+      "question": "Ordne die Marktteilnehmer ihrer Rolle zu.",
+      "pairs": [
+        {
+          "left": "Dealer",
+          "right": "Handelt aus dem eigenen Bestand zu Bid- und Ask-Kursen"
+        },
+        {
+          "left": "Broker",
+          "right": "Bringt Käufer und Verkäufer zusammen und erhält eine Kommission"
+        },
+        {
+          "left": "Finanzintermediär",
+          "right": "Nimmt Geld an und schafft daraus ein neues Finanzprodukt"
+        },
+        {
+          "left": "Full-Service-Broker",
+          "right": "Führt Aufträge aus und bietet zusätzlich Beratung"
+        }
+      ],
+      "explanation": "Broker vermitteln, Dealer handeln selbst, Finanzintermediäre verwandeln Geld von Anlegern in andere Produkte.",
+      "source": {
+        "chapter": "1 Introduction to Finance",
+        "section": "1.5 Markets and Participants",
+        "bookPage": 22,
+        "pdfPage": 37
+      }
+    }
+  ]
+}

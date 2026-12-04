@@ -1,0 +1,1641 @@
+[
+  {
+    "id": "stock",
+    "term": "Aktie (Stock)",
+    "definition": "Anteil an einem Unternehmen, der Eigentum verkörpert und dessen Zahlungsströme – anders als bei Bonds – durch keinen Vertrag festgelegt sind.",
+    "source": {
+      "chapter": "1 Introduction to Finance",
+      "section": "1.7 Financial Instruments",
+      "bookPage": 27,
+      "pdfPage": 42
+    }
+  },
+  {
+    "id": "arithmetic-average-return",
+    "term": "Arithmetisches Mittel (Rendite)",
+    "definition": "Summe der Jahresrenditen geteilt durch die Zahl der Jahre; zeigt die Rendite eines typischen Jahres.",
+    "source": {
+      "chapter": "15 How to Think about Investing",
+      "section": "15.1 Risk and Return to an Individual Asset",
+      "bookPage": 453,
+      "pdfPage": 468
+    }
+  },
+  {
+    "id": "asset-allocation",
+    "term": "Asset Allocation",
+    "definition": "Aufteilung des Vermögens auf Anlageklassen wie Aktien und Anleihen.",
+    "source": {
+      "chapter": "12 Historical Performance of US Markets",
+      "section": "12.4 Historical Picture of Returns to Stocks",
+      "bookPage": 370,
+      "pdfPage": 385
+    }
+  },
+  {
+    "id": "default-risk",
+    "term": "Ausfallrisiko (Default Risk)",
+    "definition": "Die Gefahr, dass der Emittent eines Wertpapiers eine fällige Zahlung nicht leistet.",
+    "source": {
+      "chapter": "1 Introduction to Finance",
+      "section": "1.1 What Is Finance?",
+      "bookPage": 13,
+      "pdfPage": 28
+    }
+  },
+  {
+    "id": "beta",
+    "term": "Beta",
+    "definition": "Statistische Kennzahl, mit der das nicht diversifizierbare (systematische) Risiko gemessen wird.",
+    "source": {
+      "chapter": "1 Introduction to Finance",
+      "section": "1.1 What Is Finance?",
+      "bookPage": 13,
+      "pdfPage": 28
+    }
+  },
+  {
+    "id": "bond",
+    "term": "Bond (Anleihe)",
+    "definition": "Langfristiges Schuldpapier, dessen Vertrag Anzahl, Zeitpunkt und Höhe aller Zahlungen an die Käufer festlegt.",
+    "source": {
+      "chapter": "1 Introduction to Finance",
+      "section": "1.7 Financial Instruments",
+      "bookPage": 27,
+      "pdfPage": 42
+    }
+  },
+  {
+    "id": "bond-laddering",
+    "term": "Bond Laddering (Anleihe-Leiter)",
+    "definition": "Eine Strategie, bei der man sein Geld auf Anleihen verteilt, die in regelmäßigen Abständen fällig werden.",
+    "source": {
+      "chapter": "10 Bonds and Bond Valuation",
+      "section": "10.4 Risks of Interest Rates and Default",
+      "bookPage": 305,
+      "pdfPage": 320
+    }
+  },
+  {
+    "id": "book-value-per-share",
+    "term": "Book Value per Share (Buchwert je Aktie)",
+    "definition": "Das Eigenkapital abzüglich des Vorzugskapitals, verteilt auf die ausstehenden Aktien.",
+    "source": {
+      "chapter": "6 Measures of Financial Health",
+      "section": "6.5 Market Value Ratios",
+      "bookPage": 181,
+      "pdfPage": 196
+    }
+  },
+  {
+    "id": "broker",
+    "term": "Broker",
+    "definition": "Vermittler, der Käufer und Verkäufer zusammenbringt und dafür traditionell eine Kommission erhält, ohne aus eigenem Bestand zu handeln.",
+    "source": {
+      "chapter": "1 Introduction to Finance",
+      "section": "1.5 Markets and Participants",
+      "bookPage": 22,
+      "pdfPage": 37
+    }
+  },
+  {
+    "id": "book-value",
+    "term": "Buchwert (Book Value)",
+    "definition": "Wert, den Buchhalter in Abschlüssen zeigen und der abbildet, was bereits geschehen ist.",
+    "source": {
+      "chapter": "1 Introduction to Finance",
+      "section": "1.8 Concepts of Time and Value",
+      "bookPage": 30,
+      "pdfPage": 45
+    }
+  },
+  {
+    "id": "call-risk",
+    "term": "Call Risk (Kündigungsrisiko)",
+    "definition": "Das Risiko, dass der Emittent eine Anleihe mit Kündigungsoption vor ihrer Fälligkeit zurückzahlt.",
+    "source": {
+      "chapter": "10 Bonds and Bond Valuation",
+      "section": "10.4 Risks of Interest Rates and Default",
+      "bookPage": 302,
+      "pdfPage": 317
+    }
+  },
+  {
+    "id": "capital-gain",
+    "term": "Capital Gain (Kursgewinn)",
+    "definition": "Ein Gewinn, der entsteht, wenn ein Wertpapier zu einem höheren Preis verkauft wird, etwa eine Anleihe über ihrem Nennwert.",
+    "source": {
+      "chapter": "10 Bonds and Bond Valuation",
+      "section": "10.4 Risks of Interest Rates and Default",
+      "bookPage": 305,
+      "pdfPage": 320
+    }
+  },
+  {
+    "id": "capm",
+    "term": "CAPM (Capital Asset Pricing Model)",
+    "definition": "Modell, nach dem die erwartete Rendite einer Aktie dem risikofreien Zins plus Beta mal Marktrisikoprämie entspricht.",
+    "source": {
+      "chapter": "15 How to Think about Investing",
+      "section": "15.3 The Capital Asset Pricing Model (CAPM)",
+      "bookPage": 464,
+      "pdfPage": 479
+    }
+  },
+  {
+    "id": "commercial-paper",
+    "term": "Commercial Paper (CP)",
+    "definition": "Kurzfristiges, unbesichertes Schuldpapier von Unternehmen und Finanzinstituten mit einer Laufzeit von 1 bis 270 Tagen.",
+    "source": {
+      "chapter": "1 Introduction to Finance",
+      "section": "1.7 Financial Instruments",
+      "bookPage": 26,
+      "pdfPage": 41
+    }
+  },
+  {
+    "id": "compound-interest",
+    "term": "Compound Interest (Zinseszins)",
+    "definition": "Zinsen, die auf bereits in früheren Perioden verdiente Zinsen anfallen.",
+    "source": {
+      "chapter": "7 Time Value of Money I: Single Payment Value",
+      "section": "7.2 Time Value of Money (TVM) Basics",
+      "bookPage": 194,
+      "pdfPage": 209
+    }
+  },
+  {
+    "id": "consumer-price-index",
+    "term": "Consumer Price Index (CPI, Verbraucherpreisindex)",
+    "definition": "Ein Maß dafür, wie sich die Preise eines Warenkorbs aus Gütern und Dienstleistungen in den USA verändert haben.",
+    "source": {
+      "chapter": "12 Historical Performance of US Markets",
+      "section": "12.2 Historical Picture of Inflation",
+      "bookPage": 363,
+      "pdfPage": 378
+    }
+  },
+  {
+    "id": "corporate-bond",
+    "term": "Corporate Bond (Unternehmensanleihe)",
+    "definition": "Eine von einem Unternehmen ausgegebene Anleihe, die riskanter ist als eine Staatsanleihe.",
+    "source": {
+      "chapter": "10 Bonds and Bond Valuation",
+      "section": "10.1 Characteristics of Bonds",
+      "bookPage": 286,
+      "pdfPage": 301
+    }
+  },
+  {
+    "id": "coupon-payment",
+    "term": "Coupon Payment (Kuponzahlung)",
+    "definition": "Die regelmäßige Zinszahlung eines Bonds, berechnet als Nennwert mal Coupon Rate.",
+    "source": {
+      "chapter": "10 Bonds and Bond Valuation",
+      "section": "10.1 Characteristics of Bonds",
+      "bookPage": 284,
+      "pdfPage": 299
+    }
+  },
+  {
+    "id": "coupon-rate",
+    "term": "Coupon Rate (Kuponzins)",
+    "definition": "Der jährlich angegebene Zinssatz, mit dem die Zinszahlungen eines Bonds berechnet werden.",
+    "source": {
+      "chapter": "10 Bonds and Bond Valuation",
+      "section": "10.1 Characteristics of Bonds",
+      "bookPage": 284,
+      "pdfPage": 299
+    }
+  },
+  {
+    "id": "cumulative-preferred-stock",
+    "term": "Cumulative Preferred Stock (kumulative Vorzugsaktie)",
+    "definition": "Eine Vorzugsaktie, bei der ausgefallene Dividenden zur Schuld des Unternehmens werden und später nachgezahlt werden müssen.",
+    "source": {
+      "chapter": "11 Stocks and Stock Valuation",
+      "section": "11.4 Preferred Stock",
+      "bookPage": 343,
+      "pdfPage": 358
+    }
+  },
+  {
+    "id": "currency-appreciation",
+    "term": "Currency Appreciation (Aufwertung)",
+    "definition": "Eine Währung wertet auf, wenn es mehr kostet als vorher, sie zu kaufen.",
+    "source": {
+      "chapter": "3 Economic Foundations: Money and Rates",
+      "section": "3.5 Foreign Exchange Rates",
+      "bookPage": 89,
+      "pdfPage": 104
+    }
+  },
+  {
+    "id": "currency-depreciation",
+    "term": "Currency Depreciation (Abwertung)",
+    "definition": "Eine Währung wertet ab, wenn man weniger von einer anderen Währung braucht, um sie zu kaufen.",
+    "source": {
+      "chapter": "3 Economic Foundations: Money and Rates",
+      "section": "3.5 Foreign Exchange Rates",
+      "bookPage": 90,
+      "pdfPage": 105
+    }
+  },
+  {
+    "id": "dealer",
+    "term": "Dealer",
+    "definition": "Marktteilnehmer, der Wertpapiere aus dem eigenen Bestand kauft und verkauft und dabei bereitsteht, zum aktuellen Bid- und Ask-Kurs zu handeln.",
+    "source": {
+      "chapter": "1 Introduction to Finance",
+      "section": "1.5 Markets and Participants",
+      "bookPage": 22,
+      "pdfPage": 37
+    }
+  },
+  {
+    "id": "debenture",
+    "term": "Debenture",
+    "definition": "Häufige Form der unbesicherten Unternehmensanleihe, deren Risiko vom ganzen Unternehmen abhängt.",
+    "source": {
+      "chapter": "12 Historical Performance of US Markets",
+      "section": "12.1 Overview of US Financial Markets",
+      "bookPage": 358,
+      "pdfPage": 373
+    }
+  },
+  {
+    "id": "deflation",
+    "term": "Deflation",
+    "definition": "Fallende Preise, die mit Rezessionen oder Depressionen verbunden sind und als noch ernsteres Problem als Inflation gelten.",
+    "source": {
+      "chapter": "12 Historical Performance of US Markets",
+      "section": "12.2 Historical Picture of Inflation",
+      "bookPage": 362,
+      "pdfPage": 377
+    }
+  },
+  {
+    "id": "discount-bond",
+    "term": "Discount Bond",
+    "definition": "Eine Anleihe, deren Kuponzins unter der YTM liegt und die deshalb unter ihrem Nennwert gehandelt wird.",
+    "source": {
+      "chapter": "10 Bonds and Bond Valuation",
+      "section": "10.2 Bond Valuation",
+      "bookPage": 296,
+      "pdfPage": 311
+    }
+  },
+  {
+    "id": "discount-broker",
+    "term": "Discount-Broker",
+    "definition": "Broker, der Aufträge für Kunden zu keinen oder sehr niedrigen Kommissionen ausführt, aber keine Anlageberatung bietet.",
+    "source": {
+      "chapter": "1 Introduction to Finance",
+      "section": "1.5 Markets and Participants",
+      "bookPage": 22,
+      "pdfPage": 37
+    }
+  },
+  {
+    "id": "diversification",
+    "term": "Diversification (Diversifikation)",
+    "definition": "Verteilen des Geldes auf viele verschiedene Anlagen, um das Risiko zu senken.",
+    "source": {
+      "chapter": "15 How to Think about Investing",
+      "section": "15.2 Risk and Return to Multiple Assets",
+      "bookPage": 458,
+      "pdfPage": 473
+    }
+  },
+  {
+    "id": "diversifiable-risk",
+    "term": "Diversifizierbares Risiko (unsystematisches Risiko)",
+    "definition": "Risiko aus dem Halten einzelner Wertpapiere oder kleiner Portfolios, das ein breiteres Portfolio beseitigen könnte.",
+    "source": {
+      "chapter": "1 Introduction to Finance",
+      "section": "1.1 What Is Finance?",
+      "bookPage": 13,
+      "pdfPage": 28
+    }
+  },
+  {
+    "id": "dividend-yield",
+    "term": "Dividend Yield (Dividendenrendite)",
+    "definition": "Die Dividende je Aktie geteilt durch den Aktienkurs.",
+    "source": {
+      "chapter": "11 Stocks and Stock Valuation",
+      "section": "11.1 Multiple Approaches to Stock Valuation",
+      "bookPage": 323,
+      "pdfPage": 338
+    }
+  },
+  {
+    "id": "dow-jones-industrial-average",
+    "term": "Dow Jones Industrial Average (Dow 30)",
+    "definition": "Aktienindex aus 30 Unternehmen, der seit 1896 zeigt, ob und wie stark der Aktienmarkt gestiegen oder gefallen ist.",
+    "source": {
+      "chapter": "1 Introduction to Finance",
+      "section": "1.8 Concepts of Time and Value",
+      "bookPage": 28,
+      "pdfPage": 43
+    }
+  },
+  {
+    "id": "duration-risk",
+    "term": "Duration Risk",
+    "definition": "Das Risiko, das sich aus der Empfindlichkeit eines Anleihekurses gegenüber einer Zinsänderung um 1 % ergibt.",
+    "source": {
+      "chapter": "10 Bonds and Bond Valuation",
+      "section": "10.4 Risks of Interest Rates and Default",
+      "bookPage": 301,
+      "pdfPage": 316
+    }
+  },
+  {
+    "id": "effective-annual-rate",
+    "term": "EAR (Effective Annual Rate)",
+    "definition": "Auf ein Jahr umgerechnete Rendite, berechnet als (1 + Haltedauer-Rendite) hoch m minus 1.",
+    "source": {
+      "chapter": "15 How to Think about Investing",
+      "section": "15.1 Risk and Return to an Individual Asset",
+      "bookPage": 451,
+      "pdfPage": 466
+    }
+  },
+  {
+    "id": "earnings-per-share",
+    "term": "Earnings per Share (EPS, Gewinn je Aktie)",
+    "definition": "Der Anteil am Gewinn eines Unternehmens, der auf jede ausstehende Stammaktie entfällt.",
+    "source": {
+      "chapter": "6 Measures of Financial Health",
+      "section": "6.5 Market Value Ratios",
+      "bookPage": 176,
+      "pdfPage": 191
+    }
+  },
+  {
+    "id": "economic-exposure",
+    "term": "Economic Exposure",
+    "definition": "Das Risiko, dass Wechselkursänderungen die Zahl der Kunden und die Umsätze eines Unternehmens beeinflussen.",
+    "source": {
+      "chapter": "3 Economic Foundations: Money and Rates",
+      "section": "3.5 Foreign Exchange Rates",
+      "bookPage": 90,
+      "pdfPage": 105
+    }
+  },
+  {
+    "id": "efficient-market-hypothesis",
+    "term": "Efficient Market Hypothesis (Effizienzmarkthypothese)",
+    "definition": "Die Theorie mit den drei Formen der Markteffizienz aus Informationssicht: schwach, halbstark und stark.",
+    "source": {
+      "chapter": "11 Stocks and Stock Valuation",
+      "section": "11.5 Efficient Markets",
+      "bookPage": 346,
+      "pdfPage": 361
+    }
+  },
+  {
+    "id": "efficient-markets",
+    "term": "Efficient Markets (effiziente Märkte)",
+    "definition": "Märkte, in denen die Kosten minimal sind und die Preise aktuell, fair und alle verfügbaren relevanten Informationen widerspiegeln.",
+    "source": {
+      "chapter": "11 Stocks and Stock Valuation",
+      "section": "11.5 Efficient Markets",
+      "bookPage": 345,
+      "pdfPage": 360
+    }
+  },
+  {
+    "id": "etf",
+    "term": "ETF (Exchange-Traded Fund)",
+    "definition": "Ein Korb von Wertpapieren, der wie eine Aktie an der Börse gehandelt werden kann.",
+    "source": {
+      "chapter": "12 Historical Performance of US Markets",
+      "section": "12.1 Overview of US Financial Markets",
+      "bookPage": 356,
+      "pdfPage": 371
+    }
+  },
+  {
+    "id": "exchange-rate",
+    "term": "Exchange Rate (Wechselkurs)",
+    "definition": "Der Preis einer Währung, also der Kurs, zu dem man eine Währung gegen eine andere tauschen kann.",
+    "source": {
+      "chapter": "3 Economic Foundations: Money and Rates",
+      "section": "3.5 Foreign Exchange Rates",
+      "bookPage": 89,
+      "pdfPage": 104
+    }
+  },
+  {
+    "id": "exchange-rate-risk",
+    "term": "Exchange Rate Risk (Wechselkursrisiko)",
+    "definition": "Das Risiko international tätiger Unternehmen, durch Änderungen von Wechselkursen getroffen zu werden.",
+    "source": {
+      "chapter": "3 Economic Foundations: Money and Rates",
+      "section": "3.5 Foreign Exchange Rates",
+      "bookPage": 90,
+      "pdfPage": 105
+    }
+  },
+  {
+    "id": "expected-inflation",
+    "term": "Expected Inflation (erwartete Inflation)",
+    "definition": "Die vorhergesagte Inflationsrate, die in die Zinsen von Krediten und Anleihen eingerechnet wird.",
+    "source": {
+      "chapter": "12 Historical Performance of US Markets",
+      "section": "12.2 Historical Picture of Inflation",
+      "bookPage": 362,
+      "pdfPage": 377
+    }
+  },
+  {
+    "id": "federal-funds",
+    "term": "Federal Funds",
+    "definition": "Sofort verfügbares Geld, das sich Banken traditionell über Nacht untereinander leihen; die US-Notenbank steuert die Zielspanne dieses Zinses.",
+    "source": {
+      "chapter": "1 Introduction to Finance",
+      "section": "1.7 Financial Instruments",
+      "bookPage": 27,
+      "pdfPage": 42
+    }
+  },
+  {
+    "id": "finance",
+    "term": "Finance (Finanzwesen)",
+    "definition": "Die Lehre davon, wie Geld verwaltet, bewegt und beschafft wird.",
+    "source": {
+      "chapter": "1 Introduction to Finance",
+      "section": "1.1 What Is Finance?",
+      "bookPage": 8,
+      "pdfPage": 23
+    }
+  },
+  {
+    "id": "financial-intermediary",
+    "term": "Finanzintermediär",
+    "definition": "Institution wie eine Geschäftsbank oder Fondsgesellschaft, die Geld von Anlegern annimmt und daraus ein anderes Finanzprodukt schaffen kann.",
+    "source": {
+      "chapter": "1 Introduction to Finance",
+      "section": "1.5 Markets and Participants",
+      "bookPage": 22,
+      "pdfPage": 37
+    }
+  },
+  {
+    "id": "finra",
+    "term": "FINRA (Financial Industry Regulatory Authority)",
+    "definition": "Unabhängige, nichtstaatliche US-Organisation, die die Regeln für registrierte Broker und Broker-Dealer schreibt und durchsetzt.",
+    "source": {
+      "chapter": "1 Introduction to Finance",
+      "section": "1.1 What Is Finance?",
+      "bookPage": 10,
+      "pdfPage": 25
+    }
+  },
+  {
+    "id": "firm-specific-risk",
+    "term": "Firm-Specific Risk (unsystematisches Risiko)",
+    "definition": "Risiko, das aus Ereignissen bei einem einzelnen Unternehmen entsteht und sich durch Diversifikation verringern lässt.",
+    "source": {
+      "chapter": "15 How to Think about Investing",
+      "section": "15.2 Risk and Return to Multiple Assets",
+      "bookPage": 460,
+      "pdfPage": 475
+    }
+  },
+  {
+    "id": "fixed-income-security",
+    "term": "Fixed-Income Security (festverzinsliches Wertpapier)",
+    "definition": "Ein Wertpapier wie ein Bond, das seinem Besitzer einen festgelegten Geldzufluss bringt.",
+    "source": {
+      "chapter": "10 Bonds and Bond Valuation",
+      "section": "10.1 Characteristics of Bonds",
+      "bookPage": 284,
+      "pdfPage": 299
+    }
+  },
+  {
+    "id": "flat-yield-curve",
+    "term": "Flat Yield Curve (flache Zinskurve)",
+    "definition": "Eine Yield Curve, bei der sich kurz- und langfristige Renditen kaum unterscheiden.",
+    "source": {
+      "chapter": "10 Bonds and Bond Valuation",
+      "section": "10.3 Using the Yield Curve",
+      "bookPage": 300,
+      "pdfPage": 315
+    }
+  },
+  {
+    "id": "floating-rate-note",
+    "term": "Floating-Rate Note (Floater)",
+    "definition": "Eine Anleihe mit variablem Zinssatz, der meist an einen Referenzzins gekoppelt ist.",
+    "source": {
+      "chapter": "10 Bonds and Bond Valuation",
+      "section": "10.1 Characteristics of Bonds",
+      "bookPage": 288,
+      "pdfPage": 303
+    }
+  },
+  {
+    "id": "forward-pe",
+    "term": "Forward P/E (Leading P/E)",
+    "definition": "Eine P/E Ratio, die mit geschätzten künftigen Gewinnen statt mit vergangenen Gewinnen berechnet wird.",
+    "source": {
+      "chapter": "11 Stocks and Stock Valuation",
+      "section": "11.1 Multiple Approaches to Stock Valuation",
+      "bookPage": 321,
+      "pdfPage": 336
+    }
+  },
+  {
+    "id": "full-service-broker",
+    "term": "Full-Service-Broker",
+    "definition": "Broker, der neben der Auftragsausführung auch Beratung, Ruhestandsplanung und Depotverwaltung anbietet und dafür höhere Gebühren verlangt.",
+    "source": {
+      "chapter": "1 Introduction to Finance",
+      "section": "1.5 Markets and Participants",
+      "bookPage": 22,
+      "pdfPage": 37
+    }
+  },
+  {
+    "id": "future-value",
+    "term": "Future Value (FV, Zukunftswert)",
+    "definition": "Der Wert, den ein heutiger Geldbetrag durch Zinsen zu einem späteren Zeitpunkt hat.",
+    "source": {
+      "chapter": "7 Time Value of Money I: Single Payment Value",
+      "section": "7.2 Time Value of Money (TVM) Basics",
+      "bookPage": 193,
+      "pdfPage": 208
+    }
+  },
+  {
+    "id": "future-value-interest-factor",
+    "term": "Future Value Interest Factor (FVIF)",
+    "definition": "Der Faktor (1 + r)ⁿ, mit dem man den Anfangsbetrag multipliziert, um den Future Value zu erhalten.",
+    "source": {
+      "chapter": "7 Time Value of Money I: Single Payment Value",
+      "section": "7.2 Time Value of Money (TVM) Basics",
+      "bookPage": 195,
+      "pdfPage": 210
+    }
+  },
+  {
+    "id": "money-market",
+    "term": "Geldmarkt (Money Market)",
+    "definition": "Der Markt für kurzfristige, risikoarme und hochliquide Wertpapiere mit Laufzeiten unter einem Jahr.",
+    "source": {
+      "chapter": "1 Introduction to Finance",
+      "section": "1.7 Financial Instruments",
+      "bookPage": 25,
+      "pdfPage": 40
+    }
+  },
+  {
+    "id": "geometric-average-return",
+    "term": "Geometrisches Mittel (Rendite)",
+    "definition": "Durchschnittliche jährliche Rendite mit Zinseszins, die zeigt, was eine Anlage tatsächlich pro Jahr erwirtschaftet hat.",
+    "source": {
+      "chapter": "15 How to Think about Investing",
+      "section": "15.1 Risk and Return to an Individual Asset",
+      "bookPage": 452,
+      "pdfPage": 467
+    }
+  },
+  {
+    "id": "equilibrium-interest-rate",
+    "term": "Gleichgewichtszins",
+    "definition": "Der Zins im Schnittpunkt von Angebots- und Nachfragekurve, bei dem angebotene und nachgefragte Menge leihbarer Mittel genau gleich sind.",
+    "source": {
+      "chapter": "3 Economic Foundations: Money and Rates",
+      "section": "3.4 Interest Rates",
+      "bookPage": 86,
+      "pdfPage": 101
+    }
+  },
+  {
+    "id": "indenture",
+    "term": "Indenture",
+    "definition": "Der Vertrag eines Bonds, der Reihenfolge, Zeitpunkt und Höhe der Zahlungen sowie das Vorgehen bei Versäumnissen regelt.",
+    "source": {
+      "chapter": "1 Introduction to Finance",
+      "section": "1.7 Financial Instruments",
+      "bookPage": 27,
+      "pdfPage": 42
+    }
+  },
+  {
+    "id": "inflation",
+    "term": "Inflation",
+    "definition": "Ein Anstieg der Preise, durch den man mit demselben Geld heute weniger kaufen kann als gestern.",
+    "source": {
+      "chapter": "12 Historical Performance of US Markets",
+      "section": "12.2 Historical Picture of Inflation",
+      "bookPage": 362,
+      "pdfPage": 377
+    }
+  },
+  {
+    "id": "inflation-risk",
+    "term": "Inflationsrisiko",
+    "definition": "Die Gefahr, dass steigende Preise die Kaufkraft der Rückflüsse aus einer Anlage verringern.",
+    "source": {
+      "chapter": "1 Introduction to Finance",
+      "section": "1.1 What Is Finance?",
+      "bookPage": 13,
+      "pdfPage": 28
+    }
+  },
+  {
+    "id": "informational-efficiency",
+    "term": "Informational Efficiency (informationelle Effizienz)",
+    "definition": "Wie schnell umfassende Informationen in den verfügbaren Handelspreisen enthalten sind.",
+    "source": {
+      "chapter": "11 Stocks and Stock Valuation",
+      "section": "11.5 Efficient Markets",
+      "bookPage": 346,
+      "pdfPage": 361
+    }
+  },
+  {
+    "id": "interest-rate-risk",
+    "term": "Interest Rate Risk (Zinsänderungsrisiko)",
+    "definition": "Das Risiko, dass Anleihekurse fallen, weil die Zinsen steigen; auch Marktrisiko genannt.",
+    "source": {
+      "chapter": "10 Bonds and Bond Valuation",
+      "section": "10.4 Risks of Interest Rates and Default",
+      "bookPage": 302,
+      "pdfPage": 317
+    }
+  },
+  {
+    "id": "inverted-yield-curve",
+    "term": "Inverted Yield Curve (inverse Zinskurve)",
+    "definition": "Eine fallende Yield Curve, bei der langfristige Renditen niedriger sind als kurzfristige.",
+    "source": {
+      "chapter": "10 Bonds and Bond Valuation",
+      "section": "10.3 Using the Yield Curve",
+      "bookPage": 299,
+      "pdfPage": 314
+    }
+  },
+  {
+    "id": "investment-grade",
+    "term": "Investment Grade",
+    "definition": "Anleihen mit einem Rating von BBB (Moody's: Baa) oder besser, die als stark und stabil gelten.",
+    "source": {
+      "chapter": "10 Bonds and Bond Valuation",
+      "section": "10.4 Risks of Interest Rates and Default",
+      "bookPage": 302,
+      "pdfPage": 317
+    }
+  },
+  {
+    "id": "investments",
+    "term": "Investments",
+    "definition": "Produkte und Prozesse, mit denen Vermögen geschaffen und vermehrt wird.",
+    "source": {
+      "chapter": "1 Introduction to Finance",
+      "section": "1.1 What Is Finance?",
+      "bookPage": 9,
+      "pdfPage": 24
+    }
+  },
+  {
+    "id": "ipo",
+    "term": "IPO (Initial Public Offering)",
+    "definition": "Ausgabe neuer Aktien durch ein Unternehmen, das zum allerersten Mal an die Börse geht.",
+    "source": {
+      "chapter": "1 Introduction to Finance",
+      "section": "1.5 Markets and Participants",
+      "bookPage": 21,
+      "pdfPage": 36
+    }
+  },
+  {
+    "id": "jensens-alpha",
+    "term": "Jensen's Alpha",
+    "definition": "Tatsächliche Rendite eines Portfolios minus der Rendite, die das CAPM für sein Risiko erwarten lässt.",
+    "source": {
+      "chapter": "15 How to Think about Investing",
+      "section": "15.4 Applications in Performance Measurement",
+      "bookPage": 466,
+      "pdfPage": 481
+    }
+  },
+  {
+    "id": "junk-bond",
+    "term": "Junk Bond",
+    "definition": "Eine Unternehmensanleihe ohne Investment Grade, die am meisten zahlt und das höchste Risiko trägt.",
+    "source": {
+      "chapter": "10 Bonds and Bond Valuation",
+      "section": "10.1 Characteristics of Bonds",
+      "bookPage": 286,
+      "pdfPage": 301
+    }
+  },
+  {
+    "id": "principal",
+    "term": "Kapital (Principal)",
+    "definition": "Der ursprünglich angelegte Betrag, dessen Sicherheit besonders bei kurzfristigen Zielen wichtig ist.",
+    "source": {
+      "chapter": "1 Introduction to Finance",
+      "section": "1.8 Concepts of Time and Value",
+      "bookPage": 29,
+      "pdfPage": 44
+    }
+  },
+  {
+    "id": "capital-market",
+    "term": "Kapitalmarkt (Capital Market)",
+    "definition": "Der Markt für längerfristige Finanzinstrumente, vor allem Bonds und Aktien.",
+    "source": {
+      "chapter": "1 Introduction to Finance",
+      "section": "1.7 Financial Instruments",
+      "bookPage": 27,
+      "pdfPage": 42
+    }
+  },
+  {
+    "id": "correlation",
+    "term": "Korrelation",
+    "definition": "Maß dafür, wie stark sich zwei Werte gemeinsam bewegen, von +1 (perfekt gleichläufig) bis −1 (genau entgegengesetzt).",
+    "source": {
+      "chapter": "15 How to Think about Investing",
+      "section": "15.2 Risk and Return to Multiple Assets",
+      "bookPage": 459,
+      "pdfPage": 474
+    }
+  },
+  {
+    "id": "credit-risk",
+    "term": "Kreditrisiko (Credit Risk)",
+    "definition": "Die Gefahr, dass ein Kreditgeber nicht das gesamte geschuldete Geld zum vereinbarten Zeitpunkt zurückerhält.",
+    "source": {
+      "chapter": "3 Economic Foundations: Money and Rates",
+      "section": "3.4 Interest Rates",
+      "bookPage": 88,
+      "pdfPage": 103
+    }
+  },
+  {
+    "id": "coupon",
+    "term": "Kupon (Coupon)",
+    "definition": "Regelmäßige Zinszahlung einer Anleihe an den Anleger, bei US-Staatsanleihen halbjährlich.",
+    "source": {
+      "chapter": "12 Historical Performance of US Markets",
+      "section": "12.1 Overview of US Financial Markets",
+      "bookPage": 356,
+      "pdfPage": 371
+    }
+  },
+  {
+    "id": "limit-order",
+    "term": "Limit Order",
+    "definition": "Auftrag, bei dem der Anleger den Preis festlegt, zu dem er kaufen oder verkaufen will.",
+    "source": {
+      "chapter": "12 Historical Performance of US Markets",
+      "section": "12.1 Overview of US Financial Markets",
+      "bookPage": 362,
+      "pdfPage": 377
+    }
+  },
+  {
+    "id": "liquidity-risk",
+    "term": "Liquidity Risk (Liquiditätsrisiko)",
+    "definition": "Das Risiko, dass sich eine Anleihe nur schwer verkaufen lässt, was meist mit einer höheren Rendite ausgeglichen wird.",
+    "source": {
+      "chapter": "10 Bonds and Bond Valuation",
+      "section": "10.4 Risks of Interest Rates and Default",
+      "bookPage": 301,
+      "pdfPage": 316
+    }
+  },
+  {
+    "id": "liquidity",
+    "term": "Liquidität",
+    "definition": "Eigenschaft eines Wertpapiers, sich leicht handeln zu lassen, ohne dabei an Wert zu verlieren.",
+    "source": {
+      "chapter": "12 Historical Performance of US Markets",
+      "section": "12.1 Overview of US Financial Markets",
+      "bookPage": 354,
+      "pdfPage": 369
+    }
+  },
+  {
+    "id": "lump-sum",
+    "term": "Lump Sum (Einmalzahlung)",
+    "definition": "Ein einmaliger Geldbetrag, der zu einem einzigen Zeitpunkt ein- oder ausgezahlt wird.",
+    "source": {
+      "chapter": "7 Time Value of Money I: Single Payment Value",
+      "section": "7.1 Now versus Later Concepts",
+      "bookPage": 192,
+      "pdfPage": 207
+    }
+  },
+  {
+    "id": "market-capitalization",
+    "term": "Market Capitalization (Marktkapitalisierung)",
+    "definition": "Der aktuelle Preis aller ausstehenden Stammaktien eines Unternehmens, also sein Wert aus Sicht des Marktes.",
+    "source": {
+      "chapter": "11 Stocks and Stock Valuation",
+      "section": "11.1 Multiple Approaches to Stock Valuation",
+      "bookPage": 322,
+      "pdfPage": 337
+    }
+  },
+  {
+    "id": "market-order",
+    "term": "Market Order",
+    "definition": "Auftrag, der sofort zum aktuellen Kurs ausgeführt wird.",
+    "source": {
+      "chapter": "12 Historical Performance of US Markets",
+      "section": "12.1 Overview of US Financial Markets",
+      "bookPage": 362,
+      "pdfPage": 377
+    }
+  },
+  {
+    "id": "market-value-ratios",
+    "term": "Market Value Ratios (Marktwert-Kennzahlen)",
+    "definition": "Kennzahlen, mit denen der Marktpreis eines Unternehmens eingeschätzt wird, etwa Gewinn je Aktie, P/E Ratio und Buchwert je Aktie.",
+    "source": {
+      "chapter": "6 Measures of Financial Health",
+      "section": "6.5 Market Value Ratios",
+      "bookPage": 176,
+      "pdfPage": 191
+    }
+  },
+  {
+    "id": "loanable-funds-market",
+    "term": "Markt für leihbare Mittel (Market for Loanable Funds)",
+    "definition": "Markt, auf dem Kreditgeber mit Budgetüberschuss Geld an Kreditnehmer mit Budgetdefizit gegen Zins „vermieten“.",
+    "source": {
+      "chapter": "3 Economic Foundations: Money and Rates",
+      "section": "3.4 Interest Rates",
+      "bookPage": 86,
+      "pdfPage": 101
+    }
+  },
+  {
+    "id": "market-value",
+    "term": "Marktwert (Market Value)",
+    "definition": "Aus erwarteten künftigen, auf heute abgezinsten Zahlungsströmen berechneter Wert – der Preis, den man tatsächlich zahlen muss.",
+    "source": {
+      "chapter": "1 Introduction to Finance",
+      "section": "1.8 Concepts of Time and Value",
+      "bookPage": 30,
+      "pdfPage": 45
+    }
+  },
+  {
+    "id": "maturity-date",
+    "term": "Maturity Date (Fälligkeitsdatum)",
+    "definition": "Der Tag, an dem die Laufzeit eines Bonds endet und der letzte Coupon sowie der Nennwert gezahlt werden.",
+    "source": {
+      "chapter": "10 Bonds and Bond Valuation",
+      "section": "10.1 Characteristics of Bonds",
+      "bookPage": 285,
+      "pdfPage": 300
+    }
+  },
+  {
+    "id": "municipal-bond",
+    "term": "Municipal Bond (Muni)",
+    "definition": "Anleihe von Bundesstaaten, Gemeinden oder Steuerbezirken, deren Zinsen immer von der US-Bundessteuer befreit sind.",
+    "source": {
+      "chapter": "1 Introduction to Finance",
+      "section": "1.7 Financial Instruments",
+      "bookPage": 27,
+      "pdfPage": 42
+    }
+  },
+  {
+    "id": "negotiable-certificate-of-deposit",
+    "term": "NCD (Negotiable Certificate of Deposit)",
+    "definition": "Sehr großes, nicht einlagengesichertes Festgeld eines Finanzinstituts, das vor Fälligkeit am Sekundärmarkt gehandelt werden kann.",
+    "source": {
+      "chapter": "1 Introduction to Finance",
+      "section": "1.7 Financial Instruments",
+      "bookPage": 26,
+      "pdfPage": 41
+    }
+  },
+  {
+    "id": "non-diversifiable-risk",
+    "term": "Nicht diversifizierbares Risiko (systematisches Risiko)",
+    "definition": "Das Risiko, das nach der Streuung eines Portfolios übrig bleibt und mit Beta gemessen wird.",
+    "source": {
+      "chapter": "1 Introduction to Finance",
+      "section": "1.1 What Is Finance?",
+      "bookPage": 13,
+      "pdfPage": 28
+    }
+  },
+  {
+    "id": "nominal-interest-rate",
+    "term": "Nominalzins",
+    "definition": "Der genannte bzw. angebotene Zinssatz, z. B. 6 % auf einem Sparkonto.",
+    "source": {
+      "chapter": "3 Economic Foundations: Money and Rates",
+      "section": "3.4 Interest Rates",
+      "bookPage": 87,
+      "pdfPage": 102
+    }
+  },
+  {
+    "id": "normal-yield-curve",
+    "term": "Normal Yield Curve (normale Zinskurve)",
+    "definition": "Eine ansteigende Yield Curve, bei der die Rendite mit längerer Laufzeit zunimmt.",
+    "source": {
+      "chapter": "10 Bonds and Bond Valuation",
+      "section": "10.3 Using the Yield Curve",
+      "bookPage": 297,
+      "pdfPage": 312
+    }
+  },
+  {
+    "id": "normal-distribution",
+    "term": "Normalverteilung",
+    "definition": "Glockenförmige Verteilung, der die jährlichen Aktienrenditen ungefähr folgen.",
+    "source": {
+      "chapter": "12 Historical Performance of US Markets",
+      "section": "12.4 Historical Picture of Returns to Stocks",
+      "bookPage": 370,
+      "pdfPage": 385
+    }
+  },
+  {
+    "id": "operational-efficiency",
+    "term": "Operational Efficiency (operative Effizienz)",
+    "definition": "Die Geschwindigkeit und Genauigkeit, mit der eine Kauf- oder Verkaufsorder zum besten verfügbaren Preis ausgeführt wird.",
+    "source": {
+      "chapter": "11 Stocks and Stock Valuation",
+      "section": "11.5 Efficient Markets",
+      "bookPage": 345,
+      "pdfPage": 360
+    }
+  },
+  {
+    "id": "otc-market",
+    "term": "OTC-Markt (Over-the-Counter)",
+    "definition": "Außerbörslicher Markt, an dem neben den organisierten Börsen Aktien gehandelt werden.",
+    "source": {
+      "chapter": "1 Introduction to Finance",
+      "section": "1.7 Financial Instruments",
+      "bookPage": 28,
+      "pdfPage": 43
+    }
+  },
+  {
+    "id": "pb-ratio",
+    "term": "P/B Ratio (Price-to-Book, Kurs-Buchwert-Verhältnis)",
+    "definition": "Der Aktienkurs geteilt durch den Buchwert je Aktie, auch Market-to-Book (M/B) Ratio genannt.",
+    "source": {
+      "chapter": "11 Stocks and Stock Valuation",
+      "section": "11.1 Multiple Approaches to Stock Valuation",
+      "bookPage": 322,
+      "pdfPage": 337
+    }
+  },
+  {
+    "id": "pcf-ratio",
+    "term": "P/CF Ratio (Price-to-Cash-Flow)",
+    "definition": "Der Aktienkurs geteilt durch den operativen Cashflow je Aktie.",
+    "source": {
+      "chapter": "11 Stocks and Stock Valuation",
+      "section": "11.1 Multiple Approaches to Stock Valuation",
+      "bookPage": 323,
+      "pdfPage": 338
+    }
+  },
+  {
+    "id": "pe-ratio",
+    "term": "P/E Ratio (Price/Earnings, Kurs-Gewinn-Verhältnis)",
+    "definition": "Der aktuelle Aktienkurs geteilt durch den Gewinn je Aktie; er zeigt, wie viel Anleger für 1 $ Gewinn zahlen.",
+    "source": {
+      "chapter": "11 Stocks and Stock Valuation",
+      "section": "11.1 Multiple Approaches to Stock Valuation",
+      "bookPage": 321,
+      "pdfPage": 336
+    }
+  },
+  {
+    "id": "ps-ratio",
+    "term": "P/S Ratio (Price-to-Sales, Kurs-Umsatz-Verhältnis)",
+    "definition": "Der Aktienkurs geteilt durch den Umsatz je Aktie.",
+    "source": {
+      "chapter": "11 Stocks and Stock Valuation",
+      "section": "11.1 Multiple Approaches to Stock Valuation",
+      "bookPage": 323,
+      "pdfPage": 338
+    }
+  },
+  {
+    "id": "par-value",
+    "term": "Par Value (Nennwert, Face Value)",
+    "definition": "Der Betrag, den der Emittent am Ende der Laufzeit eines Bonds zurückzahlt.",
+    "source": {
+      "chapter": "10 Bonds and Bond Valuation",
+      "section": "10.1 Characteristics of Bonds",
+      "bookPage": 284,
+      "pdfPage": 299
+    }
+  },
+  {
+    "id": "par-value-bond",
+    "term": "Par Value Bond",
+    "definition": "Eine Anleihe, deren Kuponzins der YTM entspricht und die deshalb genau zu ihrem Nennwert gehandelt wird.",
+    "source": {
+      "chapter": "10 Bonds and Bond Valuation",
+      "section": "10.2 Bond Valuation",
+      "bookPage": 296,
+      "pdfPage": 311
+    }
+  },
+  {
+    "id": "perpetuity",
+    "term": "Perpetuity (ewige Rente)",
+    "definition": "Bei Geldanlagen eine Rente ohne Enddatum.",
+    "source": {
+      "chapter": "11 Stocks and Stock Valuation",
+      "section": "11.4 Preferred Stock",
+      "bookPage": 344,
+      "pdfPage": 359
+    }
+  },
+  {
+    "id": "political-risk",
+    "term": "Politisches Risiko",
+    "definition": "Die Gefahr, dass Regierungen „die Regeln ändern“ und dadurch die Zahlungsströme eines Unternehmens stören.",
+    "source": {
+      "chapter": "1 Introduction to Finance",
+      "section": "1.1 What Is Finance?",
+      "bookPage": 13,
+      "pdfPage": 28
+    }
+  },
+  {
+    "id": "portfolio",
+    "term": "Portfolio",
+    "definition": "Sammlung von Wertpapieren, etwa Aktien mehrerer Unternehmen, die ein Anleger hält.",
+    "source": {
+      "chapter": "15 How to Think about Investing",
+      "section": "15.2 Risk and Return to Multiple Assets",
+      "bookPage": 458,
+      "pdfPage": 473
+    }
+  },
+  {
+    "id": "preferred-stock",
+    "term": "Preferred Stock (Vorzugsaktie)",
+    "definition": "Eine Aktie mit Anspruch auf eine feste Dividende, die vor den Dividenden der Stammaktionäre gezahlt wird.",
+    "source": {
+      "chapter": "11 Stocks and Stock Valuation",
+      "section": "11.4 Preferred Stock",
+      "bookPage": 343,
+      "pdfPage": 358
+    }
+  },
+  {
+    "id": "premium-bond",
+    "term": "Premium Bond",
+    "definition": "Eine Anleihe, deren Kuponzins über der YTM liegt und die deshalb über ihrem Nennwert gehandelt wird.",
+    "source": {
+      "chapter": "10 Bonds and Bond Valuation",
+      "section": "10.2 Bond Valuation",
+      "bookPage": 296,
+      "pdfPage": 311
+    }
+  },
+  {
+    "id": "present-value",
+    "term": "Present Value (PV, Barwert)",
+    "definition": "Der heutige Wert bzw. der Betrag, der heute angelegt wird.",
+    "source": {
+      "chapter": "7 Time Value of Money I: Single Payment Value",
+      "section": "7.2 Time Value of Money (TVM) Basics",
+      "bookPage": 195,
+      "pdfPage": 210
+    }
+  },
+  {
+    "id": "prime-rate",
+    "term": "Prime Rate",
+    "definition": "Der Zins, den Banken ihren besten Kunden berechnen – großen, finanziell sehr starken Unternehmen mit sehr geringem Ausfallrisiko.",
+    "source": {
+      "chapter": "3 Economic Foundations: Money and Rates",
+      "section": "3.4 Interest Rates",
+      "bookPage": 88,
+      "pdfPage": 103
+    }
+  },
+  {
+    "id": "primary-market",
+    "term": "Primärmarkt",
+    "definition": "Der Markt für „neue“, erstmals ausgegebene Wertpapiere, bei denen das Geld direkt an den Emittenten fließt.",
+    "source": {
+      "chapter": "1 Introduction to Finance",
+      "section": "1.5 Markets and Participants",
+      "bookPage": 21,
+      "pdfPage": 36
+    }
+  },
+  {
+    "id": "purchasing-power",
+    "term": "Purchasing Power (Kaufkraft)",
+    "definition": "Die Menge an Gütern und Dienstleistungen, die man sich mit seinem Geld leisten kann.",
+    "source": {
+      "chapter": "12 Historical Performance of US Markets",
+      "section": "12.2 Historical Picture of Inflation",
+      "bookPage": 362,
+      "pdfPage": 377
+    }
+  },
+  {
+    "id": "credit-rating",
+    "term": "Rating (Kreditrating)",
+    "definition": "Bewertung der Kreditwürdigkeit eines Anleiheherausgebers durch Agenturen wie Moody's, S&P oder Fitch.",
+    "source": {
+      "chapter": "12 Historical Performance of US Markets",
+      "section": "12.1 Overview of US Financial Markets",
+      "bookPage": 358,
+      "pdfPage": 373
+    }
+  },
+  {
+    "id": "rating-agency",
+    "term": "Rating Agency (Rating-Agentur)",
+    "definition": "Ein Dienst, der Anleihen und ihre Emittenten bewertet und ihnen Noten für das Ausfallrisiko gibt, z. B. Fitch, Moody's oder S&P.",
+    "source": {
+      "chapter": "10 Bonds and Bond Valuation",
+      "section": "10.4 Risks of Interest Rates and Default",
+      "bookPage": 302,
+      "pdfPage": 317
+    }
+  },
+  {
+    "id": "realized-return",
+    "term": "Realisierte Rendite",
+    "definition": "Gesamter Ertrag, den eine Anlage in einem bestimmten Zeitraum tatsächlich gebracht hat.",
+    "source": {
+      "chapter": "15 How to Think about Investing",
+      "section": "15.1 Risk and Return to an Individual Asset",
+      "bookPage": 450,
+      "pdfPage": 465
+    }
+  },
+  {
+    "id": "real-interest-rate",
+    "term": "Realzins",
+    "definition": "Die Belohnung für aufgeschobenen Konsum, berechnet als Nominalzins minus Inflationsrate.",
+    "source": {
+      "chapter": "3 Economic Foundations: Money and Rates",
+      "section": "3.4 Interest Rates",
+      "bookPage": 87,
+      "pdfPage": 102
+    }
+  },
+  {
+    "id": "reinvestment-risk",
+    "term": "Reinvestment Risk (Wiederanlagerisiko)",
+    "definition": "Das Risiko, das zurückgezahlte Geld aus gekündigten Anleihen nur in schlechter verzinste Anlagen investieren zu können.",
+    "source": {
+      "chapter": "10 Bonds and Bond Valuation",
+      "section": "10.4 Risks of Interest Rates and Default",
+      "bookPage": 302,
+      "pdfPage": 317
+    }
+  },
+  {
+    "id": "return",
+    "term": "Rendite (Return)",
+    "definition": "Der Ausgleich dafür, dass man Geld investiert und auf den Nutzen wartet, z. B. Zinsen aus einem Bond oder eine Dividende aus einer Aktie.",
+    "source": {
+      "chapter": "1 Introduction to Finance",
+      "section": "1.1 What Is Finance?",
+      "bookPage": 12,
+      "pdfPage": 27
+    }
+  },
+  {
+    "id": "risk",
+    "term": "Risiko",
+    "definition": "Im Kern Unsicherheit – nach der Finanzlehre geht mehr Risiko mit einer höheren erwarteten Rendite einher.",
+    "source": {
+      "chapter": "1 Introduction to Finance",
+      "section": "1.1 What Is Finance?",
+      "bookPage": 12,
+      "pdfPage": 27
+    }
+  },
+  {
+    "id": "risk-free-rate",
+    "term": "Risikofreier Zins (Risk-Free Rate)",
+    "definition": "Der Zins, den die US-Regierung für eine Kreditaufnahme über drei Monate zahlt, weil ihr Ausfall extrem unwahrscheinlich ist.",
+    "source": {
+      "chapter": "3 Economic Foundations: Money and Rates",
+      "section": "3.4 Interest Rates",
+      "bookPage": 87,
+      "pdfPage": 102
+    }
+  },
+  {
+    "id": "risk-premium",
+    "term": "Risikoprämie (Risk Premium)",
+    "definition": "Der Zinsaufschlag, den Kreditgeber von riskanteren Kreditnehmern als Ausgleich für das höhere Risiko verlangen.",
+    "source": {
+      "chapter": "3 Economic Foundations: Money and Rates",
+      "section": "3.4 Interest Rates",
+      "bookPage": 88,
+      "pdfPage": 103
+    }
+  },
+  {
+    "id": "risk-averse",
+    "term": "Risikoscheu (risk averse)",
+    "definition": "Eigenschaft von Anlegern, größere Risiken nur bei Aussicht auf eine höhere Rendite einzugehen.",
+    "source": {
+      "chapter": "1 Introduction to Finance",
+      "section": "1.1 What Is Finance?",
+      "bookPage": 13,
+      "pdfPage": 28
+    }
+  },
+  {
+    "id": "risk-free-yield-curve",
+    "term": "Risk-free Yield Curve (risikofreie Zinskurve)",
+    "definition": "Die Yield Curve für Staatsanleihen, die als sicher gelten, weil bei ihnen kein Zahlungsausfall erwartet wird.",
+    "source": {
+      "chapter": "10 Bonds and Bond Valuation",
+      "section": "10.3 Using the Yield Curve",
+      "bookPage": 297,
+      "pdfPage": 312
+    }
+  },
+  {
+    "id": "sp-500",
+    "term": "S&P 500",
+    "definition": "Aktienindex aus großen US-Unternehmen, der als gutes Abbild des breiten US-Aktienmarkts gilt.",
+    "source": {
+      "chapter": "12 Historical Performance of US Markets",
+      "section": "12.4 Historical Picture of Returns to Stocks",
+      "bookPage": 370,
+      "pdfPage": 385
+    }
+  },
+  {
+    "id": "sec",
+    "term": "SEC (Securities and Exchange Commission)",
+    "definition": "US-Aufsichtsbehörde für den Finanzmarkt, gegründet mit dem Securities Act von 1933 und dem Securities Exchange Act von 1934.",
+    "source": {
+      "chapter": "1 Introduction to Finance",
+      "section": "1.1 What Is Finance?",
+      "bookPage": 10,
+      "pdfPage": 25
+    }
+  },
+  {
+    "id": "secondary-market",
+    "term": "Sekundärmarkt",
+    "definition": "Der Markt für „gebrauchte“, also bereits ausgegebene Wertpapiere, die zwischen Anlegern gehandelt werden.",
+    "source": {
+      "chapter": "1 Introduction to Finance",
+      "section": "1.5 Markets and Participants",
+      "bookPage": 21,
+      "pdfPage": 36
+    }
+  },
+  {
+    "id": "seo",
+    "term": "SEO (Seasoned Equity Offering)",
+    "definition": "Ausgabe neuer Aktien durch ein bereits etabliertes, börsennotiertes Unternehmen.",
+    "source": {
+      "chapter": "1 Introduction to Finance",
+      "section": "1.5 Markets and Participants",
+      "bookPage": 21,
+      "pdfPage": 36
+    }
+  },
+  {
+    "id": "sharpe-ratio",
+    "term": "Sharpe Ratio",
+    "definition": "Risikoprämie eines Portfolios geteilt durch die Standardabweichung seiner Renditen, also Belohnung pro Einheit Gesamtrisiko.",
+    "source": {
+      "chapter": "15 How to Think about Investing",
+      "section": "15.4 Applications in Performance Measurement",
+      "bookPage": 465,
+      "pdfPage": 480
+    }
+  },
+  {
+    "id": "collateral",
+    "term": "Sicherheit (Collateral)",
+    "definition": "Ein Vermögenswert, den der Kreditgeber bei Nichtzahlung zurückholen und verkaufen kann, z. B. das Auto bei einem Autokredit.",
+    "source": {
+      "chapter": "3 Economic Foundations: Money and Rates",
+      "section": "3.4 Interest Rates",
+      "bookPage": 88,
+      "pdfPage": 103
+    }
+  },
+  {
+    "id": "sipc",
+    "term": "SIPC (Securities Investor Protection Corporation)",
+    "definition": "Gemeinnützige US-Gesellschaft, die Kunden insolventer Brokerfirmen mit bis zu 500.000 $ für Bargeld und Wertpapiere absichert.",
+    "source": {
+      "chapter": "1 Introduction to Finance",
+      "section": "1.1 What Is Finance?",
+      "bookPage": 10,
+      "pdfPage": 25
+    }
+  },
+  {
+    "id": "small-cap",
+    "term": "Small Cap",
+    "definition": "Aktie eines Unternehmens mit kleiner Marktkapitalisierung.",
+    "source": {
+      "chapter": "12 Historical Performance of US Markets",
+      "section": "12.4 Historical Picture of Returns to Stocks",
+      "bookPage": 371,
+      "pdfPage": 386
+    }
+  },
+  {
+    "id": "sovereign-bond",
+    "term": "Sovereign Bond (Staatsanleihe)",
+    "definition": "Eine Anleihe, die von einem Staat bzw. einer Regierung ausgegeben wird.",
+    "source": {
+      "chapter": "10 Bonds and Bond Valuation",
+      "section": "10.1 Characteristics of Bonds",
+      "bookPage": 287,
+      "pdfPage": 302
+    }
+  },
+  {
+    "id": "spot-exchange-rate",
+    "term": "Spot Exchange Rate (Spot-Kurs)",
+    "definition": "Der Wechselkurs, den man zahlt, wenn man eine Währung jetzt sofort kauft.",
+    "source": {
+      "chapter": "3 Economic Foundations: Money and Rates",
+      "section": "3.5 Foreign Exchange Rates",
+      "bookPage": 89,
+      "pdfPage": 104
+    }
+  },
+  {
+    "id": "spread",
+    "term": "Spread",
+    "definition": "Die Differenz zwischen dem Bid-Kurs und dem Ask-Kurs eines Dealers, an der er verdient.",
+    "source": {
+      "chapter": "1 Introduction to Finance",
+      "section": "1.5 Markets and Participants",
+      "bookPage": 22,
+      "pdfPage": 37
+    }
+  },
+  {
+    "id": "standard-deviation",
+    "term": "Standardabweichung",
+    "definition": "Gebräuchlichstes Maß für die Schwankung von Renditen; je größer sie ist, desto höher das Risiko.",
+    "source": {
+      "chapter": "15 How to Think about Investing",
+      "section": "15.1 Risk and Return to an Individual Asset",
+      "bookPage": 455,
+      "pdfPage": 470
+    }
+  },
+  {
+    "id": "systematic-risk",
+    "term": "Systematic Risk (systematisches Risiko)",
+    "definition": "Marktweites Risiko, etwa durch Geldpolitik oder Pandemien, das sich nicht durch Diversifikation beseitigen lässt.",
+    "source": {
+      "chapter": "15 How to Think about Investing",
+      "section": "15.2 Risk and Return to Multiple Assets",
+      "bookPage": 460,
+      "pdfPage": 475
+    }
+  },
+  {
+    "id": "treasury-bill",
+    "term": "T-Bill (Treasury Bill)",
+    "definition": "Kurzfristiger, als ausfallrisikofrei geltender Schuldtitel der US-Bundesregierung, der wöchentlich versteigert wird.",
+    "source": {
+      "chapter": "1 Introduction to Finance",
+      "section": "1.7 Financial Instruments",
+      "bookPage": 26,
+      "pdfPage": 41
+    }
+  },
+  {
+    "id": "term-structure",
+    "term": "Term Structure of Interest Rates (Zinsstruktur)",
+    "definition": "Die erwarteten Renditen verschiedener Anleihen über unterschiedliche Laufzeiten hinweg.",
+    "source": {
+      "chapter": "10 Bonds and Bond Valuation",
+      "section": "10.3 Using the Yield Curve",
+      "bookPage": 297,
+      "pdfPage": 312
+    }
+  },
+  {
+    "id": "time-value-of-money",
+    "term": "Time Value of Money (TVM, Zeitwert des Geldes)",
+    "definition": "Das Prinzip, dass Geld über die Zeit an Wert gewinnen kann, weil man darauf Zinsen verdienen kann.",
+    "source": {
+      "chapter": "7 Time Value of Money I: Single Payment Value",
+      "section": "7.1 Now versus Later Concepts",
+      "bookPage": 192,
+      "pdfPage": 207
+    }
+  },
+  {
+    "id": "tips",
+    "term": "TIPS (Treasury Inflation-Protected Securities)",
+    "definition": "US-Staatsanleihe mit festem Kuponsatz, deren Nennwert sich monatlich an den Verbraucherpreisindex anpasst.",
+    "source": {
+      "chapter": "12 Historical Performance of US Markets",
+      "section": "12.1 Overview of US Financial Markets",
+      "bookPage": 357,
+      "pdfPage": 372
+    }
+  },
+  {
+    "id": "total-return",
+    "term": "Total Return (Gesamtrendite)",
+    "definition": "Gesamter Ertrag einer Anlage in einem Zeitraum, bei Anleihen die Zinszahlungen plus die Kursänderung.",
+    "source": {
+      "chapter": "12 Historical Performance of US Markets",
+      "section": "12.3 Historical Picture of Returns to Bonds",
+      "bookPage": 366,
+      "pdfPage": 381
+    }
+  },
+  {
+    "id": "trailing-pe",
+    "term": "Trailing P/E (P/E ttm)",
+    "definition": "Eine P/E Ratio, die mit den tatsächlichen Gewinnen der letzten 12 Monate berechnet wird.",
+    "source": {
+      "chapter": "11 Stocks and Stock Valuation",
+      "section": "11.1 Multiple Approaches to Stock Valuation",
+      "bookPage": 321,
+      "pdfPage": 336
+    }
+  },
+  {
+    "id": "transaction-exposure",
+    "term": "Transaction Exposure",
+    "definition": "Das Risiko, dass sich der Wert erwarteter Einnahmen oder Ausgaben durch Wechselkursänderungen verändert.",
+    "source": {
+      "chapter": "3 Economic Foundations: Money and Rates",
+      "section": "3.5 Foreign Exchange Rates",
+      "bookPage": 90,
+      "pdfPage": 105
+    }
+  },
+  {
+    "id": "translation-exposure",
+    "term": "Translation Exposure",
+    "definition": "Das Buchhaltungsrisiko, dass sich der in der Bilanz ausgewiesene Wert von Auslandsvermögen durch Wechselkursänderungen verändert.",
+    "source": {
+      "chapter": "3 Economic Foundations: Money and Rates",
+      "section": "3.5 Foreign Exchange Rates",
+      "bookPage": 90,
+      "pdfPage": 105
+    }
+  },
+  {
+    "id": "treasury-bond",
+    "term": "Treasury Bond (T-Bond)",
+    "definition": "US-Staatsanleihe mit 20 oder 30 Jahren Laufzeit, halbjährlichen Kupon-Zinsen und Rückzahlung des Nennwerts am Ende.",
+    "source": {
+      "chapter": "1 Introduction to Finance",
+      "section": "1.7 Financial Instruments",
+      "bookPage": 27,
+      "pdfPage": 42
+    }
+  },
+  {
+    "id": "treasury-note",
+    "term": "Treasury Note (T-Note)",
+    "definition": "US-Staatsanleihe mit 2 bis 10 Jahren Laufzeit, halbjährlichen Kupon-Zinsen und Rückzahlung des Nennwerts am Ende.",
+    "source": {
+      "chapter": "1 Introduction to Finance",
+      "section": "1.7 Financial Instruments",
+      "bookPage": 27,
+      "pdfPage": 42
+    }
+  },
+  {
+    "id": "treasury-stock",
+    "term": "Treasury Stock (eigene Aktien)",
+    "definition": "Vom Unternehmen zurückgekaufte eigene Aktien, die als ausgegeben, aber nicht mehr ausstehend gelten.",
+    "source": {
+      "chapter": "6 Measures of Financial Health",
+      "section": "6.5 Market Value Ratios",
+      "bookPage": 179,
+      "pdfPage": 194
+    }
+  },
+  {
+    "id": "treynor-ratio",
+    "term": "Treynor Ratio",
+    "definition": "Risikoprämie eines Portfolios geteilt durch sein Beta, also Belohnung pro Einheit systematisches Risiko.",
+    "source": {
+      "chapter": "15 How to Think about Investing",
+      "section": "15.4 Applications in Performance Measurement",
+      "bookPage": 465,
+      "pdfPage": 480
+    }
+  },
+  {
+    "id": "volatility",
+    "term": "Volatilität",
+    "definition": "Ausmaß, in dem die Renditen einer Anlage von Jahr zu Jahr schwanken; gilt in der Finanzwelt als Risiko.",
+    "source": {
+      "chapter": "15 How to Think about Investing",
+      "section": "15.1 Risk and Return to an Individual Asset",
+      "bookPage": 455,
+      "pdfPage": 470
+    }
+  },
+  {
+    "id": "weak-form-efficiency",
+    "term": "Weak Form Efficiency (schwache Form der Markteffizienz)",
+    "definition": "Die Form der Markteffizienz, in der die aktuellen Kurse bereits die Kurshistorie und das Handelsvolumen widerspiegeln.",
+    "source": {
+      "chapter": "11 Stocks and Stock Valuation",
+      "section": "11.5 Efficient Markets",
+      "bookPage": 346,
+      "pdfPage": 361
+    }
+  },
+  {
+    "id": "yield-curve",
+    "term": "Yield Curve (Zinskurve)",
+    "definition": "Die Linie, die entsteht, wenn man Renditen (y-Achse) gegen ihre Laufzeiten (x-Achse) aufträgt – die grafische Darstellung der Zinsstruktur.",
+    "source": {
+      "chapter": "10 Bonds and Bond Valuation",
+      "section": "10.3 Using the Yield Curve",
+      "bookPage": 297,
+      "pdfPage": 312
+    }
+  },
+  {
+    "id": "yield-to-maturity",
+    "term": "Yield to Maturity (YTM, Rendite bis Fälligkeit)",
+    "definition": "Die Rendite, die ein Anleger erhält, wenn er einen Bond zum heutigen Kurs kauft und bis zum Laufzeitende hält.",
+    "source": {
+      "chapter": "10 Bonds and Bond Valuation",
+      "section": "10.1 Characteristics of Bonds",
+      "bookPage": 285,
+      "pdfPage": 300
+    }
+  },
+  {
+    "id": "zero-coupon-bond",
+    "term": "Zero-Coupon Bond (Nullkuponanleihe)",
+    "definition": "Ein Bond ohne Coupon-Zahlungen, der weit unter Nennwert ausgegeben wird und am Ende den vollen Nennwert zurückzahlt.",
+    "source": {
+      "chapter": "10 Bonds and Bond Valuation",
+      "section": "10.1 Characteristics of Bonds",
+      "bookPage": 286,
+      "pdfPage": 301
+    }
+  },
+  {
+    "id": "compounding",
+    "term": "Zinseszinseffekt (Compounding)",
+    "definition": "Das Aufzinsen von Renditen über die Zeit, bei dem mehr Zeit zu mehr Compounding und damit höheren künftigen Werten führt.",
+    "source": {
+      "chapter": "1 Introduction to Finance",
+      "section": "1.8 Concepts of Time and Value",
+      "bookPage": 29,
+      "pdfPage": 44
+    }
+  },
+  {
+    "id": "interest-rate",
+    "term": "Zinssatz (Interest Rate)",
+    "definition": "Der Mietpreis des Geldes, der sich aus Angebot und Nachfrage am Markt für leihbare Mittel ergibt.",
+    "source": {
+      "chapter": "3 Economic Foundations: Money and Rates",
+      "section": "3.4 Interest Rates",
+      "bookPage": 86,
+      "pdfPage": 101
+    }
+  },
+  {
+    "id": "economic-value",
+    "term": "Ökonomischer Wert (Economic Value)",
+    "definition": "Der Betrag, den Käufer für ein Produkt, eine Leistung oder ein Erlebnis tatsächlich zu zahlen bereit sind.",
+    "source": {
+      "chapter": "1 Introduction to Finance",
+      "section": "1.8 Concepts of Time and Value",
+      "bookPage": 30,
+      "pdfPage": 45
+    }
+  }
+]

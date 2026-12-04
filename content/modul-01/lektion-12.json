@@ -1,0 +1,268 @@
+{
+  "id": "m01-l12",
+  "title": "Vorzugsaktien und effiziente Märkte",
+  "summary": "Vorzugsaktien zahlen eine feste, bevorrechtigte Dividende und lassen sich wie eine ewige Rente bewerten, während die Theorie effizienter Märkte fragt, wie schnell und fair Börsenpreise alle Informationen widerspiegeln.",
+  "cards": [
+    {
+      "id": "m01-l12-01",
+      "type": "info",
+      "title": "Was ist eine Vorzugsaktie?",
+      "text": "Eine [[Vorzugsaktie|preferred-stock]] (Preferred Stock) ist eine besondere Form von Eigenkapital mit Vorrechten:\n\n• Ihre Dividende wird **vor** der Dividende für Stammaktionäre gezahlt.\n• Bei Insolvenz und Auflösung haben Vorzugsaktionäre **Vorrang** vor Stammaktionären.\n• Meist gibt es jede Periode eine feste Dividende.",
+      "source": {
+        "chapter": "11 Stocks and Stock Valuation",
+        "section": "11.4 Preferred Stock",
+        "bookPage": 343,
+        "pdfPage": 358
+      }
+    },
+    {
+      "id": "m01-l12-02",
+      "type": "info",
+      "title": "Nennwert ohne Fälligkeit",
+      "text": "Vorzugsaktien haben einen Nennwert. Anders als Anleihen haben sie aber **kein Fälligkeitsdatum** – der Nennwert wird also nicht am Ende zurückgezahlt.\n\nDas passiert nur, wenn das Unternehmen seinen Betrieb einstellt oder die Vorzugsaktien zurückzieht.",
+      "source": {
+        "chapter": "11 Stocks and Stock Valuation",
+        "section": "11.4 Preferred Stock",
+        "bookPage": 343,
+        "pdfPage": 358
+      }
+    },
+    {
+      "id": "m01-l12-03",
+      "type": "info",
+      "title": "Kumulativ oder nicht kumulativ",
+      "text": "Viele Vorzugsaktien sind [[kumulativ|cumulative-preferred-stock]]: Fällt eine Dividende aus, wird sie zur Schuld des Unternehmens und muss später nachgezahlt werden.\n\nBei **nicht kumulativen** Vorzugsaktien sind ausgefallene Dividenden für den Aktionär für immer verloren.",
+      "source": {
+        "chapter": "11 Stocks and Stock Valuation",
+        "section": "11.4 Preferred Stock",
+        "bookPage": 343,
+        "pdfPage": 358
+      }
+    },
+    {
+      "id": "m01-l12-04",
+      "type": "tf",
+      "statement": "Bei nicht kumulativen Vorzugsaktien muss das Unternehmen ausgefallene Dividenden später nachzahlen.",
+      "answer": false,
+      "explanation": "Falsch. Das gilt nur für kumulative Vorzugsaktien. Bei nicht kumulativen sind ausgefallene Dividenden verloren.",
+      "source": {
+        "chapter": "11 Stocks and Stock Valuation",
+        "section": "11.4 Preferred Stock",
+        "bookPage": 343,
+        "pdfPage": 358
+      }
+    },
+    {
+      "id": "m01-l12-05",
+      "type": "info",
+      "title": "Fast wie eine Anleihe",
+      "text": "Vorzugsaktien zahlen eine konstante Dividende aus Nennwert × Dividendensatz. Deshalb kann man sie als [[ewige Rente|perpetuity]] (Perpetuity) betrachten.\n\nDieser gleichbleibende Zahlungsstrom lässt sie eher wie Anleihen wirken als wie Aktien. Manche haben zudem ein Umtauschrecht in Stammaktien nach einer festgelegten Zeit.",
+      "source": {
+        "chapter": "11 Stocks and Stock Valuation",
+        "section": "11.4 Preferred Stock",
+        "bookPage": 344,
+        "pdfPage": 359
+      }
+    },
+    {
+      "id": "m01-l12-06",
+      "type": "info",
+      "title": "Den Wert berechnen",
+      "text": "Mit der Formel für den Barwert einer ewigen Rente:\n\n**Preis = jährliche Dividende ÷ Abzinsungssatz**\n\nBeispiel aus dem Buch: Nennwert 1.000 $, Dividendensatz 5 % → Dividende 50 $. Bei 10 % Abzinsungssatz ergibt sich ein fairer Preis von 500 $.",
+      "source": {
+        "chapter": "11 Stocks and Stock Valuation",
+        "section": "11.4 Preferred Stock",
+        "bookPage": 344,
+        "pdfPage": 359
+      }
+    },
+    {
+      "id": "m01-l12-07",
+      "type": "calc",
+      "question": "Eine Vorzugsaktie hat einen Nennwert von 100 $ und einen jährlichen Dividendensatz von 6 %. Der Markt verlangt einen Abzinsungssatz von 8 %. Wie hoch ist der faire Preis?",
+      "answer": 75,
+      "tolerance": 0.01,
+      "unit": "$",
+      "explanation": "Rechenweg: Dividende = 100 $ × 0,06 = 6 $. Preis = 6 $ ÷ 0,08 = 75 $.",
+      "source": {
+        "chapter": "11 Stocks and Stock Valuation",
+        "section": "11.4 Preferred Stock",
+        "bookPage": 344,
+        "pdfPage": 359
+      }
+    },
+    {
+      "id": "m01-l12-08",
+      "type": "info",
+      "title": "Die Rendite berechnen",
+      "text": "Die Formel lässt sich umstellen, um die Rendite zu finden:\n\n**Rendite = jährliche Dividende ÷ aktueller Preis**\n\nBeispiel aus dem Buch: Nennwert 100 $, Dividendensatz 7 % → 7 $ Dividende. Bei einem Kurs von 35 $ beträgt die Rendite 20 %. Für das Unternehmen sind das zugleich die Kosten dieses Kapitals.",
+      "source": {
+        "chapter": "11 Stocks and Stock Valuation",
+        "section": "11.4 Preferred Stock",
+        "bookPage": 344,
+        "pdfPage": 359
+      }
+    },
+    {
+      "id": "m01-l12-09",
+      "type": "calc",
+      "question": "Eine Vorzugsaktie hat 50 $ Nennwert und einen Dividendensatz von 8 %. Sie kostet aktuell 40 $. Wie hoch ist die Rendite in Prozent?",
+      "answer": 10,
+      "tolerance": 0.05,
+      "unit": "%",
+      "explanation": "Rechenweg: Dividende = 50 $ × 0,08 = 4 $. Rendite = 4 $ ÷ 40 $ = 0,10 = 10 %.",
+      "source": {
+        "chapter": "11 Stocks and Stock Valuation",
+        "section": "11.4 Preferred Stock",
+        "bookPage": 344,
+        "pdfPage": 359
+      }
+    },
+    {
+      "id": "m01-l12-10",
+      "type": "info",
+      "title": "Stamm- vs. Vorzugsaktie",
+      "text": "Die wichtigsten Unterschiede laut Buch:\n\n• **Dividende**: bei Stammaktien variabel und nachrangig, bei Vorzugsaktien fest und vorrangig.\n• **Stimmrecht**: Stammaktien ja, Vorzugsaktien nein.\n• **Wachstum**: bei Stammaktien hohes Potenzial, an den Unternehmenserfolg gebunden.\n• **Auflösung**: Stammaktionäre werden zuletzt bedient.",
+      "source": {
+        "chapter": "11 Stocks and Stock Valuation",
+        "section": "11.4 Preferred Stock",
+        "bookPage": 345,
+        "pdfPage": 360
+      }
+    },
+    {
+      "id": "m01-l12-11",
+      "type": "match",
+      "question": "Ordne das Merkmal der richtigen Aktienart zu.",
+      "pairs": [
+        {
+          "left": "Stimmrecht",
+          "right": "Stammaktie"
+        },
+        {
+          "left": "Feste, vorrangige Dividende",
+          "right": "Vorzugsaktie"
+        },
+        {
+          "left": "Bei Auflösung als Letzte bedient",
+          "right": "Stammaktie"
+        },
+        {
+          "left": "Ausgefallene Dividenden werden bei kumulativer Ausgestaltung nachgezahlt",
+          "right": "Vorzugsaktie"
+        }
+      ],
+      "explanation": "Vorzugsaktien bieten Vorrang und feste Dividenden, Stammaktien dafür Stimmrecht und Wachstumspotenzial.",
+      "source": {
+        "chapter": "11 Stocks and Stock Valuation",
+        "section": "11.4 Preferred Stock",
+        "bookPage": 345,
+        "pdfPage": 360
+      }
+    },
+    {
+      "id": "m01-l12-12",
+      "type": "info",
+      "title": "Was sind effiziente Märkte?",
+      "text": "Anleger fragen sich: Bekomme ich den besten verfügbaren Preis? [[Effiziente Märkte|efficient-markets]] sind Märkte, in denen die Kosten minimal und die Preise aktuell und für alle Händler fair sind.\n\nDas Buch unterscheidet zwei Arten: die operative und die informationelle Effizienz.",
+      "source": {
+        "chapter": "11 Stocks and Stock Valuation",
+        "section": "11.5 Efficient Markets",
+        "bookPage": 345,
+        "pdfPage": 360
+      }
+    },
+    {
+      "id": "m01-l12-13",
+      "type": "info",
+      "title": "Operative Effizienz",
+      "text": "[[Operative Effizienz|operational-efficiency]] betrifft die Geschwindigkeit und Genauigkeit, mit der eine Kauf- oder Verkaufsorder zum besten verfügbaren Preis ausgeführt wird.\n\nDer Wettbewerb am Markt hat sie über die Jahre gefördert. Die NYSE nutzte früher das System SuperDOT, das Käufer und Verkäufer in Sekunden zum besten verfügbaren Preis zusammenbrachte.",
+      "source": {
+        "chapter": "11 Stocks and Stock Valuation",
+        "section": "11.5 Efficient Markets",
+        "bookPage": 345,
+        "pdfPage": 360
+      }
+    },
+    {
+      "id": "m01-l12-14",
+      "type": "info",
+      "title": "Belege für operative Effizienz",
+      "text": "SuperDOT wurde 2009 und 2012 durch neuere Systeme ersetzt. Die NASDAQ nutzte das System SOES, das heute weitgehend durch vollelektronischen Handel abgelöst ist.\n\nÖffentlicher Zugang zu den besten Preisen fördert die operative Effizienz. Laut Buch ist die schnelle Zusammenführung zum besten Preis ein starker Beleg, dass Aktienmärkte operativ effizient sind.",
+      "source": {
+        "chapter": "11 Stocks and Stock Valuation",
+        "section": "11.5 Efficient Markets",
+        "bookPage": 346,
+        "pdfPage": 361
+      }
+    },
+    {
+      "id": "m01-l12-15",
+      "type": "info",
+      "title": "Informationelle Effizienz",
+      "text": "[[Informationelle Effizienz|informational-efficiency]] beschreibt, wie schnell alle Informationen in den Handelspreisen stecken.\n\nEin Preis ist effizient, wenn der Markt alle verfügbaren Informationen genutzt hat – Aktien handeln dann immer zu ihrem fairen Wert. Wer nicht die aktuellsten Informationen hat, sieht „veraltete“ Preise und ist im Nachteil.",
+      "source": {
+        "chapter": "11 Stocks and Stock Valuation",
+        "section": "11.5 Efficient Markets",
+        "bookPage": 346,
+        "pdfPage": 361
+      }
+    },
+    {
+      "id": "m01-l12-16",
+      "type": "tf",
+      "statement": "Operative Effizienz beschreibt, wie schnell neue Informationen in den Aktienkursen enthalten sind.",
+      "answer": false,
+      "explanation": "Falsch. Das ist die informationelle Effizienz. Operative Effizienz betrifft Tempo und Genauigkeit der Orderausführung zum besten Preis.",
+      "source": {
+        "chapter": "11 Stocks and Stock Valuation",
+        "section": "11.5 Efficient Markets",
+        "bookPage": 346,
+        "pdfPage": 361
+      }
+    },
+    {
+      "id": "m01-l12-17",
+      "type": "info",
+      "title": "Die Effizienzmarkthypothese",
+      "text": "Finanzökonomen unterscheiden drei Formen informationeller Effizienz: die **schwache**, die **halbstarke** und die **starke** Form. Zusammen bilden sie die [[Effizienzmarkthypothese|efficient-market-hypothesis]].\n\nIhre Anhänger halten es in unterschiedlichem Maß für sinnlos, nach unterbewerteten Aktien zu suchen oder Markttrends vorherzusagen.",
+      "source": {
+        "chapter": "11 Stocks and Stock Valuation",
+        "section": "11.5 Efficient Markets",
+        "bookPage": 346,
+        "pdfPage": 361
+      }
+    },
+    {
+      "id": "m01-l12-18",
+      "type": "info",
+      "title": "Die schwache Form",
+      "text": "In der [[schwachen Form|weak-form-efficiency]] spiegeln die aktuellen Kurse bereits die Kurshistorie und das Handelsvolumen wider.\n\nDann ist es nutzlos, alte Kurse in Charts zu analysieren, um falsch bewertete Aktien zu finden und den Markt regelmäßig zu schlagen. Technische Analyse kann den Markt dann nicht schlagen.",
+      "source": {
+        "chapter": "11 Stocks and Stock Valuation",
+        "section": "11.5 Efficient Markets",
+        "bookPage": 346,
+        "pdfPage": 361
+      }
+    },
+    {
+      "id": "m01-l12-19",
+      "type": "mc",
+      "question": "Was folgt laut Buch, wenn ein Markt in der schwachen Form effizient ist?",
+      "options": [
+        "Nur Insider können den Markt schlagen",
+        "Die Kurse spiegeln keine vergangenen Daten wider",
+        "Technische Analyse kann den Markt nicht schlagen",
+        "Handelskosten sind besonders hoch"
+      ],
+      "answer": 2,
+      "explanation": "In der schwachen Form stecken Kurshistorie und Handelsvolumen schon im Preis – Chartanalyse bringt dann keinen dauerhaften Vorteil.",
+      "source": {
+        "chapter": "11 Stocks and Stock Valuation",
+        "section": "11.5 Efficient Markets",
+        "bookPage": 346,
+        "pdfPage": 361
+      }
+    }
+  ]
+}

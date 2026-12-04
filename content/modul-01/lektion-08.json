@@ -1,0 +1,286 @@
+{
+  "id": "m01-l08",
+  "title": "Was ist eine Anleihe?",
+  "summary": "Eine Anleihe ist ein Kredit an Staat oder Unternehmen, der Coupons und die Rückzahlung des Nennwerts verspricht und dessen Kurs sich entgegengesetzt zu den Zinsen bewegt.",
+  "cards": [
+    {
+      "id": "m01-l08-01",
+      "type": "info",
+      "title": "Eine Anleihe ist ein Kredit",
+      "text": "Wer einen [[Bond|bond]] (eine Anleihe) kauft, kauft einen künftigen Zahlungsstrom, den der Herausgeber (Emittent) vertraglich verspricht. Du bist der **Kreditgeber**, der Emittent der **Kreditnehmer**.\n\nWeil Bonds einen festgelegten Geldzufluss bringen, heißen sie auch [[Fixed-Income Securities|fixed-income-security]] (festverzinsliche Wertpapiere).",
+      "source": {
+        "chapter": "10 Bonds and Bond Valuation",
+        "section": "10.1 Characteristics of Bonds",
+        "bookPage": 284,
+        "pdfPage": 299
+      }
+    },
+    {
+      "id": "m01-l08-02",
+      "type": "info",
+      "title": "Par Value: der Nennwert",
+      "text": "Jeder Bond nennt seinen [[Par Value|par-value]] (auch Face Value, Nennwert). Das ist der Betrag, den der Emittent am Ende der Laufzeit zurückzahlt.\n\nBeispiel aus dem Buch: ein 1.000-$-Bond von Apple mit 5 % Zinsen, jährlich gezahlt, 20 Jahre Laufzeit. Der Par Value beträgt hier 1.000 $.",
+      "source": {
+        "chapter": "10 Bonds and Bond Valuation",
+        "section": "10.1 Characteristics of Bonds",
+        "bookPage": 284,
+        "pdfPage": 299
+      }
+    },
+    {
+      "id": "m01-l08-03",
+      "type": "info",
+      "title": "Coupon Rate und Coupon Payment",
+      "text": "Die [[Coupon Rate|coupon-rate]] ist der Zinssatz des Bonds – immer **pro Jahr** angegeben. Die regelmäßige Zinszahlung heißt [[Coupon Payment|coupon-payment]]: Nennwert × Coupon Rate, im Beispiel 1.000 $ × 5 % = 50 $.\n\nBei halbjährlichen oder vierteljährlichen Zahlungen teilt man die Coupon Rate durch **2** bzw. **4**.",
+      "source": {
+        "chapter": "10 Bonds and Bond Valuation",
+        "section": "10.1 Characteristics of Bonds",
+        "bookPage": 285,
+        "pdfPage": 300
+      }
+    },
+    {
+      "id": "m01-l08-04",
+      "type": "calc",
+      "question": "Ein Bond hat einen Nennwert von 1.000 $ und eine Coupon Rate von 8 %. Die Coupons werden halbjährlich gezahlt. Wie hoch ist eine einzelne Coupon-Zahlung?",
+      "answer": 40.0,
+      "tolerance": 0.01,
+      "unit": "$",
+      "explanation": "Rechenweg: 8 % ÷ 2 = 4 % pro Halbjahr; 1.000 × 0,04 = 40 $.",
+      "source": {
+        "chapter": "10 Bonds and Bond Valuation",
+        "section": "10.1 Characteristics of Bonds",
+        "bookPage": 285,
+        "pdfPage": 300
+      }
+    },
+    {
+      "id": "m01-l08-05",
+      "type": "info",
+      "title": "Maturity Date: das Laufzeitende",
+      "text": "Das [[Maturity Date|maturity-date]] ist das Fälligkeitsdatum – der Zeitpunkt, an dem die Laufzeit des Bonds endet.\n\nAn diesem Tag zahlt der Emittent den letzten Coupon und den Nennwert zurück. Im Beispiel ist das am Ende der 20 Jahre.",
+      "source": {
+        "chapter": "10 Bonds and Bond Valuation",
+        "section": "10.1 Characteristics of Bonds",
+        "bookPage": 285,
+        "pdfPage": 300
+      }
+    },
+    {
+      "id": "m01-l08-06",
+      "type": "info",
+      "title": "Yield to Maturity (YTM)",
+      "text": "Die [[Yield to Maturity|yield-to-maturity]] (YTM) ist die Rendite, die du erhältst, wenn du den Bond zum heutigen Kurs kaufst und bis zum Laufzeitende hältst.\n\nSie dient zugleich als Abzinsungssatz, um die künftigen Zahlungen des Bonds in heutige Werte umzurechnen.",
+      "source": {
+        "chapter": "10 Bonds and Bond Valuation",
+        "section": "10.1 Characteristics of Bonds",
+        "bookPage": 285,
+        "pdfPage": 300
+      }
+    },
+    {
+      "id": "m01-l08-07",
+      "type": "info",
+      "title": "Kurse in Prozent vom Nennwert",
+      "text": "Bondkurse werden in Prozent vom Nennwert angegeben, bezogen auf 100 $.\n\nBeispiel aus einer Kursliste: Ein Bond notiert bei 112,905. Er kostet also 112,905 $ je 100 $ Nennwert – bei 1.000 $ Nennwert sind das **1.129,05 $**.",
+      "source": {
+        "chapter": "10 Bonds and Bond Valuation",
+        "section": "10.1 Characteristics of Bonds",
+        "bookPage": 285,
+        "pdfPage": 300
+      }
+    },
+    {
+      "id": "m01-l08-08",
+      "type": "calc",
+      "question": "Ein Bond mit 1.000 $ Nennwert notiert bei 98,818 %. Wie viel kostet er in Dollar?",
+      "answer": 988.18,
+      "tolerance": 0.01,
+      "unit": "$",
+      "explanation": "Rechenweg: 1.000 × 0,98818 = 988,18 $",
+      "source": {
+        "chapter": "10 Bonds and Bond Valuation",
+        "section": "10.1 Characteristics of Bonds",
+        "bookPage": 285,
+        "pdfPage": 300
+      }
+    },
+    {
+      "id": "m01-l08-09",
+      "type": "info",
+      "title": "Staats- und Kommunalanleihen",
+      "text": "Am sichersten sind kurzfristige **Treasury Bills** (T-Bills) der US-Regierung – dafür zahlen sie am wenigsten Zinsen. **Treasury Notes** laufen 1 bis 10 Jahre, **Treasury Bonds** 10 bis 30 Jahre.\n\n[[Municipal Bonds|municipal-bond]] („Munis“) geben Städte und Bundesstaaten aus. Sie bringen etwas mehr als T-Bills und sind etwas riskanter.",
+      "source": {
+        "chapter": "10 Bonds and Bond Valuation",
+        "section": "10.1 Characteristics of Bonds",
+        "bookPage": 286,
+        "pdfPage": 301
+      }
+    },
+    {
+      "id": "m01-l08-10",
+      "type": "match",
+      "question": "Ordne die Anleihen zu.",
+      "pairs": [
+        {
+          "left": "Treasury Bill",
+          "right": "kurzfristig, am sichersten, niedrigste Zinsen"
+        },
+        {
+          "left": "Treasury Note",
+          "right": "Laufzeit 1 bis 10 Jahre"
+        },
+        {
+          "left": "Treasury Bond",
+          "right": "Laufzeit 10 bis 30 Jahre"
+        },
+        {
+          "left": "Municipal Bond",
+          "right": "von Städten, Bundesstaaten oder Gemeinden"
+        }
+      ],
+      "explanation": "T-Bills, T-Notes und T-Bonds sind US-Staatsanleihen mit unterschiedlicher Laufzeit; Munis kommen von Kommunen und Bundesstaaten.",
+      "source": {
+        "chapter": "10 Bonds and Bond Valuation",
+        "section": "10.1 Characteristics of Bonds",
+        "bookPage": 286,
+        "pdfPage": 301
+      }
+    },
+    {
+      "id": "m01-l08-11",
+      "type": "info",
+      "title": "Unternehmensanleihen",
+      "text": "[[Corporate Bonds|corporate-bond]] geben Unternehmen aus. Sie sind riskanter als Staatsanleihen, weil Firmen keine Steuern erheben können, um ihre Anleihen zu bezahlen.\n\nRisiko und Rendite hängen von der Kreditwürdigkeit der Firma ab. Die riskantesten und am besten zahlenden heißen [[Junk Bonds|junk-bond]].",
+      "source": {
+        "chapter": "10 Bonds and Bond Valuation",
+        "section": "10.1 Characteristics of Bonds",
+        "bookPage": 286,
+        "pdfPage": 301
+      }
+    },
+    {
+      "id": "m01-l08-12",
+      "type": "info",
+      "title": "Zero-Coupon und Convertible Bonds",
+      "text": "[[Zero-Coupon Bonds|zero-coupon-bond]] zahlen keine Coupons. Sie werden weit unter Nennwert verkauft und zahlen am Ende den vollen Nennwert – die Differenz ist dein Ertrag.\n\n**Convertible Bonds** (Wandelanleihen) können zu bestimmten Zeiten in eine festgelegte Zahl von Aktien umgetauscht werden, meist nach Wahl des Besitzers.",
+      "source": {
+        "chapter": "10 Bonds and Bond Valuation",
+        "section": "10.1 Characteristics of Bonds",
+        "bookPage": 286,
+        "pdfPage": 301
+      }
+    },
+    {
+      "id": "m01-l08-13",
+      "type": "mc",
+      "question": "Warum sind Unternehmensanleihen laut Buch riskanter als Staatsanleihen?",
+      "options": [
+        "Weil sie immer eine kürzere Laufzeit haben",
+        "Weil Unternehmen keine Steuern erheben können, um sie zu bezahlen",
+        "Weil sie nie Coupons zahlen",
+        "Weil sie nicht verkauft werden können"
+      ],
+      "answer": 1,
+      "explanation": "Ein Staat kann Steuern erheben, ein Unternehmen nicht. Die Rückzahlung hängt von seiner Kreditwürdigkeit ab.",
+      "source": {
+        "chapter": "10 Bonds and Bond Valuation",
+        "section": "10.1 Characteristics of Bonds",
+        "bookPage": 286,
+        "pdfPage": 301
+      }
+    },
+    {
+      "id": "m01-l08-14",
+      "type": "info",
+      "title": "Anleihemarkt vs. Aktienmarkt",
+      "text": "Der weltweite Anleihemarkt ist deutlich größer als der Aktienmarkt. Fair ist der Vergleich aber nicht ganz, denn er enthält Staatsanleihen ([[Sovereign Bonds|sovereign-bond]]).\n\nAktienmärkte holen auf: Aktien haben über lange Zeiträume meist mehr Rendite gebracht als Anleihen – trotz höheren Risikos.",
+      "source": {
+        "chapter": "10 Bonds and Bond Valuation",
+        "section": "10.1 Characteristics of Bonds",
+        "bookPage": 287,
+        "pdfPage": 302
+      }
+    },
+    {
+      "id": "m01-l08-15",
+      "type": "info",
+      "title": "Zwei Arten von Zahlungen",
+      "text": "Ein Bond bringt dir zwei Arten von Geldzufluss: die regelmäßigen **Coupon-Zahlungen** (Zinseinkommen) und die Rückzahlung des **Nennwerts** am Laufzeitende.\n\nBeides steht vertraglich fest. Zur Bewertung eines Bonds rechnet man beide Teile getrennt in heutige Werte um und addiert sie.",
+      "source": {
+        "chapter": "10 Bonds and Bond Valuation",
+        "section": "10.1 Characteristics of Bonds",
+        "bookPage": 287,
+        "pdfPage": 302
+      }
+    },
+    {
+      "id": "m01-l08-16",
+      "type": "info",
+      "title": "Die Wippe: Kurs und Zins",
+      "text": "Anleihekurs und Zinsen bewegen sich **entgegengesetzt** – wie auf einer Wippe.\n\nSteigen die Zinsen, sinkt der Wert von Bonds, die zu niedrigeren Zinsen ausgegeben wurden. Fallen die Zinsen, steigt der Wert festverzinslicher Bonds.",
+      "source": {
+        "chapter": "10 Bonds and Bond Valuation",
+        "section": "10.1 Characteristics of Bonds",
+        "bookPage": 287,
+        "pdfPage": 302
+      }
+    },
+    {
+      "id": "m01-l08-17",
+      "type": "tf",
+      "statement": "Steigen die Zinsen, gewinnen bereits ausgegebene festverzinsliche Anleihen an Wert.",
+      "answer": false,
+      "explanation": "Falsch. Anleihekurs und Zins verhalten sich umgekehrt: Steigende Zinsen lassen die Kurse bestehender Festzins-Bonds fallen.",
+      "source": {
+        "chapter": "10 Bonds and Bond Valuation",
+        "section": "10.1 Characteristics of Bonds",
+        "bookPage": 287,
+        "pdfPage": 302
+      }
+    },
+    {
+      "id": "m01-l08-18",
+      "type": "info",
+      "title": "Floater: variabler Zins",
+      "text": "Eine Ausnahme sind [[Floating-Rate Notes|floating-rate-note]] („Floater“). Ihr Zinssatz ist variabel und meist an einen Referenzzins gekoppelt, z. B. den Zins auf US Treasury Notes oder die Federal Funds Rate.\n\nSignalisiert die Wirtschaft Inflation und steigende Zinsen, verlieren Festzins-Bonds an Wert – Floater nicht.",
+      "source": {
+        "chapter": "10 Bonds and Bond Valuation",
+        "section": "10.1 Characteristics of Bonds",
+        "bookPage": 288,
+        "pdfPage": 303
+      }
+    },
+    {
+      "id": "m01-l08-19",
+      "type": "info",
+      "title": "Kleiner Coupon, große Schwankung",
+      "text": "Bonds mit sehr niedriger Coupon Rate heißen **Deep Discount Bonds**. Den größten Abschlag hat der Zero-Coupon Bond mit einem Coupon von null.\n\nFaustregel des Buchs: Je **kleiner** die Coupon Rate, desto **stärker** ändert sich der Kurs, wenn sich die Zinsen bewegen.",
+      "source": {
+        "chapter": "10 Bonds and Bond Valuation",
+        "section": "10.1 Characteristics of Bonds",
+        "bookPage": 288,
+        "pdfPage": 303
+      }
+    },
+    {
+      "id": "m01-l08-20",
+      "type": "mc",
+      "question": "Welcher Bond reagiert laut Buch am stärksten auf Zinsänderungen?",
+      "options": [
+        "Ein Bond mit hoher Coupon Rate",
+        "Ein Floating-Rate Note",
+        "Ein Zero-Coupon Bond",
+        "Ein Bond mit mittlerer Coupon Rate"
+      ],
+      "answer": 2,
+      "explanation": "Je kleiner die Coupon Rate, desto größer die Kursänderung. Der Zero-Coupon Bond hat eine Coupon Rate von null.",
+      "source": {
+        "chapter": "10 Bonds and Bond Valuation",
+        "section": "10.1 Characteristics of Bonds",
+        "bookPage": 288,
+        "pdfPage": 303
+      }
+    }
+  ]
+}

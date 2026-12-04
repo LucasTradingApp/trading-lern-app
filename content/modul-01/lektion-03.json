@@ -1,0 +1,254 @@
+{
+  "id": "m01-l03",
+  "title": "Zeit und Wert",
+  "summary": "Wer früh und lange anlegt, profitiert stark vom Zinseszinseffekt, und beim Wert unterscheidet man Buchwert, Marktwert und ökonomischen Wert.",
+  "cards": [
+    {
+      "id": "m01-l03-01",
+      "type": "info",
+      "title": "Sofort investieren oder warten?",
+      "text": "Unternehmen entscheiden laufend, wann und wie viel Geld sie leihen oder investieren.\n\nManchmal ist es am besten, so früh wie möglich zu investieren, um Chancen zu nutzen. Manchmal ist es besser, neue Investitionen aufzuschieben, um den Eigentümern Dividenden auszuzahlen.",
+      "source": {
+        "chapter": "1 Introduction to Finance",
+        "section": "1.8 Concepts of Time and Value",
+        "bookPage": 28,
+        "pdfPage": 43
+      }
+    },
+    {
+      "id": "m01-l03-02",
+      "type": "info",
+      "title": "Der Dow Jones Industrial Average",
+      "text": "Der [[Dow Jones Industrial Average|dow-jones-industrial-average]], auch Dow 30, erschien erstmals am 26. Mai 1896. Er sollte Händlern schnell zeigen, ob der Aktienmarkt an einem Tag gestiegen oder gefallen ist – und um wie viel.\n\nDie 30 enthaltenen Unternehmen haben sich seitdem geändert, doch der Index ist ein durchgehender Maßstab für die Aktienentwicklung über die Zeit.",
+      "source": {
+        "chapter": "1 Introduction to Finance",
+        "section": "1.8 Concepts of Time and Value",
+        "bookPage": 28,
+        "pdfPage": 43
+      }
+    },
+    {
+      "id": "m01-l03-03",
+      "type": "info",
+      "title": "Verzehnfachungen des Dow",
+      "text": "Laut Buch brauchte der Dow von 1906 bis 1972 gut 66 Jahre, um sich von 100 auf 1.000 Punkte zu verzehnfachen.\n\nDie nächste Verzehnfachung von 1.000 auf 10.000 dauerte nur knapp 27 Jahre (1972 bis 1999). Weitere Meilensteine: 20.000 Punkte im Januar 2017, 30.000 Punkte im November 2020.",
+      "source": {
+        "chapter": "1 Introduction to Finance",
+        "section": "1.8 Concepts of Time and Value",
+        "bookPage": 28,
+        "pdfPage": 43
+      }
+    },
+    {
+      "id": "m01-l03-04",
+      "type": "calc",
+      "question": "Der Dow schloss im November 1972 erstmals bei 1.000 Punkten und im November 2020 erstmals bei 30.000 Punkten. Um welchen Faktor ist er in dieser Zeit gestiegen?",
+      "answer": 30,
+      "tolerance": 0.1,
+      "unit": "×",
+      "explanation": "Rechenweg: 30.000 ÷ 1.000 = 30. Der Dow hat sich in dieser Zeit verdreißigfacht.",
+      "source": {
+        "chapter": "1 Introduction to Finance",
+        "section": "1.8 Concepts of Time and Value",
+        "bookPage": 28,
+        "pdfPage": 43
+      }
+    },
+    {
+      "id": "m01-l03-05",
+      "type": "info",
+      "title": "Konsum heute oder später",
+      "text": "Die Wahl zwischen Ausgeben und Sparen ist eine Wahl zwischen Konsum **heute** und Konsum **in der Zukunft**.\n\nBeispiel aus dem Buch: Wer 30 Jahre lang jeden Monat 500 $ anlegt und 10 % pro Jahr verdient, hat insgesamt 180.000 $ eingezahlt – aber ein Portfolio von über 1,13 Millionen $ aufgebaut.",
+      "source": {
+        "chapter": "1 Introduction to Finance",
+        "section": "1.8 Concepts of Time and Value",
+        "bookPage": 29,
+        "pdfPage": 44
+      }
+    },
+    {
+      "id": "m01-l03-06",
+      "type": "calc",
+      "question": "Wie viel Geld zahlt jemand insgesamt ein, der 30 Jahre lang jeden Monat 500 $ anlegt?",
+      "answer": 180000,
+      "tolerance": 0.5,
+      "unit": "$",
+      "explanation": "Rechenweg: 500 $ × 12 Monate × 30 Jahre = 180.000 $. Laut Buch wächst das Portfolio bei 10 % jährlich auf über 1,13 Mio. $.",
+      "source": {
+        "chapter": "1 Introduction to Finance",
+        "section": "1.8 Concepts of Time and Value",
+        "bookPage": 29,
+        "pdfPage": 44
+      }
+    },
+    {
+      "id": "m01-l03-07",
+      "type": "info",
+      "title": "Was Aufschieben riskant macht",
+      "text": "Wer Konsum auf später verschiebt, geht Risiken ein: Gibt es das Gewünschte dann noch? Sind die Preise noch bezahlbar? Kann man die Anschaffung dann noch genießen?\n\nWichtig für die Abwägung sind deshalb die eigenen kurz-, mittel- und langfristigen Ziele.",
+      "source": {
+        "chapter": "1 Introduction to Finance",
+        "section": "1.8 Concepts of Time and Value",
+        "bookPage": 29,
+        "pdfPage": 44
+      }
+    },
+    {
+      "id": "m01-l03-08",
+      "type": "info",
+      "title": "Kurzfristige Ziele",
+      "text": "Beim Sparen für kurzfristige Ziele steht die Sicherheit des eingesetzten [[Kapitals|principal]] im Vordergrund. Der [[Zinseszinseffekt|compounding]] spielt kaum eine Rolle.\n\nKurzfristige Anleger haben meist eine geringe Risikotoleranz und hoffen, die Inflation etwas zu schlagen. Beispiel: ein Sparkonto, auf das man fürs Jahresende Geld zurücklegt.",
+      "source": {
+        "chapter": "1 Introduction to Finance",
+        "section": "1.8 Concepts of Time and Value",
+        "bookPage": 29,
+        "pdfPage": 44
+      }
+    },
+    {
+      "id": "m01-l03-09",
+      "type": "info",
+      "title": "Mittelfristige Ziele",
+      "text": "Mittelfristig spart man etwa für ein neues Auto oder die Anzahlung für ein Haus.\n\nDas Kapital zu erhalten bleibt wichtig, aber es bleibt etwas Zeit, um schlechte Renditen wieder aufzuholen. Mittelfristige Anlagen bringen im Schnitt höhere jährliche Renditen als kurzfristige – haben aber auch mehr Unsicherheit und Risiko.",
+      "source": {
+        "chapter": "1 Introduction to Finance",
+        "section": "1.8 Concepts of Time and Value",
+        "bookPage": 29,
+        "pdfPage": 44
+      }
+    },
+    {
+      "id": "m01-l03-10",
+      "type": "info",
+      "title": "Langfristige Ziele",
+      "text": "Langfristige Anlagen haben zwei Vorteile: genug Zeit, um sich von vorübergehend schlechten Phasen zu erholen, und den Zinseszinseffekt über einen langen Zeitraum.\n\nZugleich haben sie tendenziell ein höheres Risiko und eine höhere erwartete durchschnittliche Jahresrendite.",
+      "source": {
+        "chapter": "1 Introduction to Finance",
+        "section": "1.8 Concepts of Time and Value",
+        "bookPage": 29,
+        "pdfPage": 44
+      }
+    },
+    {
+      "id": "m01-l03-11",
+      "type": "match",
+      "question": "Ordne den Anlagehorizont seinem Merkmal zu.",
+      "pairs": [
+        {
+          "left": "Kurzfristig",
+          "right": "Sicherheit des Kapitals steht im Vordergrund, Zinseszins kaum relevant"
+        },
+        {
+          "left": "Mittelfristig",
+          "right": "Etwas Zeit zum Aufholen, z. B. Sparen für ein Auto"
+        },
+        {
+          "left": "Langfristig",
+          "right": "Genug Zeit zur Erholung und Zinseszins über viele Jahre"
+        }
+      ],
+      "explanation": "Je länger der Horizont, desto mehr Zeit zum Aufholen – und desto höher tendenziell Risiko und erwartete Rendite.",
+      "source": {
+        "chapter": "1 Introduction to Finance",
+        "section": "1.8 Concepts of Time and Value",
+        "bookPage": 29,
+        "pdfPage": 44
+      }
+    },
+    {
+      "id": "m01-l03-12",
+      "type": "info",
+      "title": "Szenario 1: Regelmäßig ab 26",
+      "text": "Das Buch rechnet vier Szenarien mit 10 % durchschnittlicher Jahresrendite.\n\nSzenario 1: Du legst von 26 bis 60 Jahren jedes Jahr 5.000 $ an – insgesamt 175.000 $. Mit 60 hast du voraussichtlich 1.490.634 $, also rund das 8,5-Fache deiner Einzahlungen.",
+      "source": {
+        "chapter": "1 Introduction to Finance",
+        "section": "1.8 Concepts of Time and Value",
+        "bookPage": 29,
+        "pdfPage": 44
+      }
+    },
+    {
+      "id": "m01-l03-13",
+      "type": "calc",
+      "question": "In Szenario 1 werden insgesamt 175.000 $ eingezahlt, mit 60 Jahren beträgt der Wert 1.490.634 $. Das Wievielfache der Einzahlungen ist das? (eine Nachkommastelle)",
+      "answer": 8.5,
+      "tolerance": 0.05,
+      "unit": "×",
+      "explanation": "Rechenweg: 1.490.634 $ ÷ 175.000 $ ≈ 8,52 – also rund das 8,5-Fache.",
+      "source": {
+        "chapter": "1 Introduction to Finance",
+        "section": "1.8 Concepts of Time and Value",
+        "bookPage": 29,
+        "pdfPage": 44
+      }
+    },
+    {
+      "id": "m01-l03-14",
+      "type": "info",
+      "title": "Früher Start schlägt hohe Summen",
+      "text": "Szenario 2: Die Mitbewohnerin legt nur von 19 bis 25 Jahren je 5.000 $ an – insgesamt 35.000 $. Mit 60 hat sie trotzdem 1.466.369 $, fast so viel wie in Szenario 1.\n\nIn Szenario 3 (Alter 14–18) und 4 (Alter 9–13) werden nur 25.000 $ eingezahlt. Ergebnis: 1.838.858 $ bzw. 2.961.500 $. Mehr Zeit bedeutet mehr Zinseszins.",
+      "source": {
+        "chapter": "1 Introduction to Finance",
+        "section": "1.8 Concepts of Time and Value",
+        "bookPage": 30,
+        "pdfPage": 45
+      }
+    },
+    {
+      "id": "m01-l03-15",
+      "type": "mc",
+      "question": "Warum endet Szenario 4 (nur 25.000 $ Einzahlung, Alter 9 bis 13) mit dem höchsten Wert?",
+      "options": [
+        "Weil in Szenario 4 eine höhere Jahresrendite angenommen wird",
+        "Weil das Geld am längsten Zeit hat, durch den Zinseszinseffekt zu wachsen",
+        "Weil in Szenario 4 am meisten Geld eingezahlt wird",
+        "Weil Kinder keine Steuern zahlen"
+      ],
+      "answer": 1,
+      "explanation": "Alle Szenarien rechnen mit 10 %. Der gemeinsame Faktor laut Buch: Mehr Zeit führt zu mehr Zinseszins und damit zu höheren Endwerten.",
+      "source": {
+        "chapter": "1 Introduction to Finance",
+        "section": "1.8 Concepts of Time and Value",
+        "bookPage": 29,
+        "pdfPage": 44
+      }
+    },
+    {
+      "id": "m01-l03-16",
+      "type": "info",
+      "title": "Buchwert und Marktwert",
+      "text": "Buchhalter zeigen Werte in Abschlüssen als [[Buchwerte|book-value]]: Sie bilden ab, was bereits geschehen ist.\n\nFinanzleute sprechen lieber von [[Marktwerten|market-value]]. Diese werden aus den erwarteten künftigen Zahlungsströmen berechnet, abgezinst auf heute. Marktwerte sind die Preise, die Käufer für ein Produkt bezahlen.",
+      "source": {
+        "chapter": "1 Introduction to Finance",
+        "section": "1.8 Concepts of Time and Value",
+        "bookPage": 30,
+        "pdfPage": 45
+      }
+    },
+    {
+      "id": "m01-l03-17",
+      "type": "info",
+      "title": "Ökonomischer Wert",
+      "text": "Der [[ökonomische Wert|economic-value]] ist das, was Käufer tatsächlich zu zahlen **bereit** wären. Ein Kinoticket kostet z. B. 10 $, manche würden für das Erlebnis aber weit mehr zahlen.\n\nMerksatz aus dem Buch: Der Marktwert ist, was du zahlen **musst**; der ökonomische Wert ist, was du zu zahlen **bereit** bist. Er ist in der Regel mindestens so hoch wie der Marktwert.",
+      "source": {
+        "chapter": "1 Introduction to Finance",
+        "section": "1.8 Concepts of Time and Value",
+        "bookPage": 30,
+        "pdfPage": 45
+      }
+    },
+    {
+      "id": "m01-l03-18",
+      "type": "tf",
+      "statement": "Der ökonomische Wert eines Guts ist in der Regel mindestens so hoch wie sein Marktwert.",
+      "answer": true,
+      "explanation": "Richtig. Marktwert ist, was man zahlen muss; ökonomischer Wert ist, was man zu zahlen bereit ist – und der ist im Allgemeinen mindestens so hoch.",
+      "source": {
+        "chapter": "1 Introduction to Finance",
+        "section": "1.8 Concepts of Time and Value",
+        "bookPage": 30,
+        "pdfPage": 45
+      }
+    }
+  ]
+}

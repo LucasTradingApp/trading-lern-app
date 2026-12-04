@@ -1,0 +1,267 @@
+{
+  "id": "m01-l09",
+  "title": "Rendite und Zinsstrukturkurve",
+  "summary": "Der Kuponzins und die Rendite bestimmen, ob eine Anleihe über oder unter ihrem Nennwert gehandelt wird, und die Yield Curve zeigt die Renditen über verschiedene Laufzeiten als wichtigen Konjunkturindikator.",
+  "cards": [
+    {
+      "id": "m01-l09-01",
+      "type": "info",
+      "title": "Der Kuponzins",
+      "text": "Der [[Kuponzins|coupon-rate]] legt fest, wie hoch die Zinszahlungen (Kupons) einer Anleihe sind. Er wird immer als Jahreszins angegeben, auch wenn öfter gezahlt wird.\n\nBei halbjährlichen Anleihen – der häufigsten Art bei Unternehmen und Staaten – gilt: **Nennwert × Kuponzins ÷ 2** pro Zahlung.",
+      "source": {
+        "chapter": "10 Bonds and Bond Valuation",
+        "section": "10.2 Bond Valuation",
+        "bookPage": 296,
+        "pdfPage": 311
+      }
+    },
+    {
+      "id": "m01-l09-02",
+      "type": "calc",
+      "question": "Eine Anleihe hat einen Nennwert von 1.000 $ und einen Kuponzins von 3 % pro Jahr. Die Kupons werden halbjährlich gezahlt. Wie hoch ist eine einzelne Kuponzahlung?",
+      "answer": 15,
+      "tolerance": 0.01,
+      "unit": "$",
+      "explanation": "Rechenweg: 1.000 $ × 0,03 ÷ 2 = 15 $ pro Halbjahr.",
+      "source": {
+        "chapter": "10 Bonds and Bond Valuation",
+        "section": "10.2 Bond Valuation",
+        "bookPage": 296,
+        "pdfPage": 311
+      }
+    },
+    {
+      "id": "m01-l09-03",
+      "type": "info",
+      "title": "Premium, Discount, Par",
+      "text": "Der Kurs einer Anleihe hängt vom Kuponzins und der Rendite bis Fälligkeit (Yield to Maturity, YTM) ab:\n\n• Kuponzins **über** YTM → Kurs über Nennwert: [[Premium Bond|premium-bond]].\n• Kuponzins **unter** YTM → Kurs unter Nennwert: [[Discount Bond|discount-bond]].\n• Kuponzins **gleich** YTM → Kurs zum Nennwert: [[Par Value Bond|par-value-bond]].",
+      "source": {
+        "chapter": "10 Bonds and Bond Valuation",
+        "section": "10.2 Bond Valuation",
+        "bookPage": 296,
+        "pdfPage": 311
+      }
+    },
+    {
+      "id": "m01-l09-04",
+      "type": "match",
+      "question": "Ordne die Situation dem Anleihetyp zu.",
+      "pairs": [
+        {
+          "left": "Kuponzins liegt über der YTM",
+          "right": "Premium Bond – Kurs über Nennwert"
+        },
+        {
+          "left": "Kuponzins liegt unter der YTM",
+          "right": "Discount Bond – Kurs unter Nennwert"
+        },
+        {
+          "left": "Kuponzins entspricht der YTM",
+          "right": "Par Value Bond – Kurs zum Nennwert"
+        }
+      ],
+      "explanation": "Ist der Kupon attraktiver als die geforderte Rendite, steigt der Kurs über den Nennwert – und umgekehrt.",
+      "source": {
+        "chapter": "10 Bonds and Bond Valuation",
+        "section": "10.2 Bond Valuation",
+        "bookPage": 296,
+        "pdfPage": 311
+      }
+    },
+    {
+      "id": "m01-l09-05",
+      "type": "info",
+      "title": "Zinsen und Kurse laufen gegenläufig",
+      "text": "Steigen die Zinsen bzw. die geforderte [[Rendite|yield-to-maturity]], fallen die Anleihekurse – und umgekehrt. Dieses umgekehrte Verhältnis ist laut Buch ein wichtiges Konzept für Anleger.\n\nWeil Zinsen schwanken und sich über die Zeit stark verändern können, sollte man verstehen, wie sich das auf den Wert von Anleihen auswirkt.",
+      "source": {
+        "chapter": "10 Bonds and Bond Valuation",
+        "section": "10.2 Bond Valuation",
+        "bookPage": 296,
+        "pdfPage": 311
+      }
+    },
+    {
+      "id": "m01-l09-06",
+      "type": "info",
+      "title": "Die Zinsstruktur",
+      "text": "Die erwarteten Renditen verschiedener Anleihen über unterschiedliche Laufzeiten nennt man [[Zinsstruktur|term-structure]] (Term Structure of Interest Rates).\n\nTrägt man diese Renditen gegen ihre Laufzeiten in ein Diagramm ein und verbindet die Punkte, entsteht die [[Yield Curve|yield-curve]] – die grafische Darstellung der Zinsstruktur.",
+      "source": {
+        "chapter": "10 Bonds and Bond Valuation",
+        "section": "10.3 Using the Yield Curve",
+        "bookPage": 297,
+        "pdfPage": 312
+      }
+    },
+    {
+      "id": "m01-l09-07",
+      "type": "info",
+      "title": "So ist die Yield Curve aufgebaut",
+      "text": "Auf der **y-Achse** stehen die Renditen, auf der **x-Achse** die Laufzeiten.\n\nFür eine aussagekräftige Kurve berechnet man die Renditen von Staatsanleihen für jede Restlaufzeit – 1 Jahr, 2 Jahre usw. Die Kurve für Staatsanleihen heißt auch [[risikofreie Zinskurve|risk-free-yield-curve]], weil bei ihnen kein Ausfall erwartet wird.",
+      "source": {
+        "chapter": "10 Bonds and Bond Valuation",
+        "section": "10.3 Using the Yield Curve",
+        "bookPage": 297,
+        "pdfPage": 312
+      }
+    },
+    {
+      "id": "m01-l09-08",
+      "type": "info",
+      "title": "Die normale Yield Curve",
+      "text": "Eine [[normale Yield Curve|normal-yield-curve]] steigt an: Je länger die Laufzeit, desto höher die Rendite.\n\nDer Grund: Mit längerer Laufzeit steigt das Risiko für den Anleger. Unternehmen bieten zudem meist höhere Renditen als der Staat, weil ihre Anleihen ausfallen können.",
+      "source": {
+        "chapter": "10 Bonds and Bond Valuation",
+        "section": "10.3 Using the Yield Curve",
+        "bookPage": 297,
+        "pdfPage": 312
+      }
+    },
+    {
+      "id": "m01-l09-09",
+      "type": "mc",
+      "question": "Was zeigt die Yield Curve auf der x-Achse?",
+      "options": [
+        "Die Renditen der Anleihen",
+        "Die Laufzeiten der Anleihen",
+        "Die Kurse der Anleihen",
+        "Die Ratings der Emittenten"
+      ],
+      "answer": 1,
+      "explanation": "Die x-Achse zeigt die Laufzeiten, die y-Achse die Renditen.",
+      "source": {
+        "chapter": "10 Bonds and Bond Valuation",
+        "section": "10.3 Using the Yield Curve",
+        "bookPage": 297,
+        "pdfPage": 312
+      }
+    },
+    {
+      "id": "m01-l09-10",
+      "type": "info",
+      "title": "Level und Slope",
+      "text": "Die Form einer Yield Curve hat zwei Elemente:\n\n• **Level**: die Höhe der Renditen auf der y-Achse.\n• **Slope** (Steigung): der Unterschied zwischen kurz- und langfristigen Renditen.\n\nDie Steigung ergibt sich vor allem aus den Erwartungen der Anleger, wohin sich die Zinsen in der Wirtschaft entwickeln.",
+      "source": {
+        "chapter": "10 Bonds and Bond Valuation",
+        "section": "10.3 Using the Yield Curve",
+        "bookPage": 298,
+        "pdfPage": 313
+      }
+    },
+    {
+      "id": "m01-l09-11",
+      "type": "info",
+      "title": "Was eine steigende Kurve verrät",
+      "text": "Eine normale Kurve zeigt: Anleger verlangen für längere Laufzeiten mehr Rendite als Ausgleich für das Zinsänderungsrisiko.\n\nEine **steil** steigende Kurve gilt als Zeichen, dass Anleger hohe Inflation erwarten. Normale Kurven sieht man meist in Phasen wirtschaftlicher Expansion, wenn Wachstum und Inflation zunehmen.",
+      "source": {
+        "chapter": "10 Bonds and Bond Valuation",
+        "section": "10.3 Using the Yield Curve",
+        "bookPage": 298,
+        "pdfPage": 313
+      }
+    },
+    {
+      "id": "m01-l09-12",
+      "type": "tf",
+      "statement": "Normale (ansteigende) Yield Curves treten laut Buch meist in Phasen wirtschaftlicher Expansion auf.",
+      "answer": true,
+      "explanation": "Richtig. In einer wachsenden Wirtschaft ist es wahrscheinlicher, dass die künftigen Zinsen höher sind als die heutigen.",
+      "source": {
+        "chapter": "10 Bonds and Bond Valuation",
+        "section": "10.3 Using the Yield Curve",
+        "bookPage": 298,
+        "pdfPage": 313
+      }
+    },
+    {
+      "id": "m01-l09-13",
+      "type": "info",
+      "title": "Die inverse Yield Curve",
+      "text": "Bei einer [[inversen Yield Curve|inverted-yield-curve]] sind langfristige Renditen niedriger als kurzfristige – die Kurve fällt.\n\nDas gilt als ungewöhnlich. Historisch ging sie oft einem Rückgang der Wirtschaftsaktivität voraus; in den USA wird sie mit einer bevorstehenden Rezession in Verbindung gebracht. Anleger erwarten dann, dass die Zentralbank die Zinsen senkt.",
+      "source": {
+        "chapter": "10 Bonds and Bond Valuation",
+        "section": "10.3 Using the Yield Curve",
+        "bookPage": 299,
+        "pdfPage": 314
+      }
+    },
+    {
+      "id": "m01-l09-14",
+      "type": "mc",
+      "question": "Welche Form der Yield Curve wurde in den USA mit einer bevorstehenden Rezession in Verbindung gebracht?",
+      "options": [
+        "Normale (steigende) Kurve",
+        "Steil steigende Kurve",
+        "Inverse (fallende) Kurve"
+      ],
+      "answer": 2,
+      "explanation": "Eine inverse Kurve, bei der kurzfristige Renditen über langfristigen liegen, gilt historisch als Vorbote eines wirtschaftlichen Abschwungs.",
+      "source": {
+        "chapter": "10 Bonds and Bond Valuation",
+        "section": "10.3 Using the Yield Curve",
+        "bookPage": 299,
+        "pdfPage": 314
+      }
+    },
+    {
+      "id": "m01-l09-15",
+      "type": "info",
+      "title": "Beispiel: 2018 bis 2020",
+      "text": "Im August 2018 war die US-Yield-Curve normal und stieg an. Im März 2019 kehrte sie sich um: Kurzfristige Anleihen rentierten höher als langfristige. Das weckte Sorgen vor einer Rezession.\n\nDie inverse Form hielt bis ins Jahr 2020 an.",
+      "source": {
+        "chapter": "10 Bonds and Bond Valuation",
+        "section": "10.3 Using the Yield Curve",
+        "bookPage": 299,
+        "pdfPage": 314
+      }
+    },
+    {
+      "id": "m01-l09-16",
+      "type": "info",
+      "title": "COVID-19 und die Rezession",
+      "text": "Am 21. Februar 2020 lagen die Renditen fünfjähriger Papiere sogar unter denen von einjährigen und dreimonatigen.\n\nDiese Inversion signalisierte den Beginn einer Rezession in den USA, verstärkt durch die COVID-19-Pandemie. Sie wurde die kürzeste US-Rezession seit Beginn der Aufzeichnungen.",
+      "source": {
+        "chapter": "10 Bonds and Bond Valuation",
+        "section": "10.3 Using the Yield Curve",
+        "bookPage": 300,
+        "pdfPage": 315
+      }
+    },
+    {
+      "id": "m01-l09-17",
+      "type": "info",
+      "title": "Die flache Yield Curve",
+      "text": "Eine [[flache Yield Curve|flat-yield-curve]] entsteht, wenn sich kurz- und langfristige Renditen kaum unterscheiden.\n\nSie hält meist nicht lange an und zeigt sich oft im Übergang zwischen normaler und inverser Form. Auch sehr niedrige Zinsen oder unkonventionelle Geldpolitik können zu einer flachen Kurve führen.",
+      "source": {
+        "chapter": "10 Bonds and Bond Valuation",
+        "section": "10.3 Using the Yield Curve",
+        "bookPage": 300,
+        "pdfPage": 315
+      }
+    },
+    {
+      "id": "m01-l09-18",
+      "type": "tf",
+      "statement": "Eine flache Yield Curve bleibt laut Buch meist über viele Jahre stabil bestehen.",
+      "answer": false,
+      "explanation": "Falsch. Eine flache Kurve ist meist nicht von Dauer und tritt oft im Übergang zwischen normaler und inverser Form auf.",
+      "source": {
+        "chapter": "10 Bonds and Bond Valuation",
+        "section": "10.3 Using the Yield Curve",
+        "bookPage": 300,
+        "pdfPage": 315
+      }
+    },
+    {
+      "id": "m01-l09-19",
+      "type": "info",
+      "title": "Warum die Yield Curve so wichtig ist",
+      "text": "Markttechniker, Broker und Analysten verfolgen die [[Yield Curve|yield-curve]] sehr genau.\n\nSie gilt als wichtiger Konjunkturindikator und spiegelt die Ideen, Einstellungen und Erwartungen von Privatanlegern und großen institutionellen Anlegern am Anleihemarkt wider.",
+      "source": {
+        "chapter": "10 Bonds and Bond Valuation",
+        "section": "10.3 Using the Yield Curve",
+        "bookPage": 301,
+        "pdfPage": 316
+      }
+    }
+  ]
+}

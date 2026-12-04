@@ -1,0 +1,265 @@
+{
+  "id": "m01-l13",
+  "title": "Überblick über die US-Finanzmärkte",
+  "summary": "Die US-Finanzmärkte bestehen aus dem Geldmarkt für kurzfristige Papiere, den Anleihemärkten mit Staats-, Kommunal- und Unternehmensanleihen samt Ratings sowie dem Aktienmarkt mit Börsen, Börsengängen und Orderarten.",
+  "cards": [
+    {
+      "id": "m01-l13-01",
+      "type": "info",
+      "title": "Der Geldmarkt",
+      "text": "Am [[Geldmarkt|money-market]] werden kurzfristige Wertpapiere gehandelt: Laufzeit unter einem Jahr, sehr geringes Risiko und hohe [[Liquidität|liquidity]] – sie lassen sich also leicht handeln, ohne an Wert zu verlieren.\n\nDie Beträge sind meist groß (10.000 $ bis über 1 Mio. $). Kleinanleger kommen über Geldmarktfonds (MMMFs) oder bestimmte [[ETFs|etf]] an diesen Markt.",
+      "source": {
+        "chapter": "12 Historical Performance of US Markets",
+        "section": "12.1 Overview of US Financial Markets",
+        "bookPage": 354,
+        "pdfPage": 369
+      }
+    },
+    {
+      "id": "m01-l13-02",
+      "type": "info",
+      "title": "T-Bills: kurzfristige Schulden des Staates",
+      "text": "[[T-Bills|treasury-bill]] sind kurzfristige Schuldtitel der US-Bundesregierung mit Laufzeiten von 4 bis 52 Wochen. Sie werden wöchentlich versteigert und haben einen breiten Zweitmarkt.\n\nT-Bills gelten als frei von Ausfallrisiko. Deshalb tragen sie einige der niedrigsten Zinsen aller börsengehandelten Schuldpapiere.",
+      "source": {
+        "chapter": "12 Historical Performance of US Markets",
+        "section": "12.1 Overview of US Financial Markets",
+        "bookPage": 354,
+        "pdfPage": 369
+      }
+    },
+    {
+      "id": "m01-l13-03",
+      "type": "info",
+      "title": "Commercial Paper und NCDs",
+      "text": "[[Commercial Paper|commercial-paper]] sind kurzfristige, unbesicherte Schuldpapiere von Unternehmen und Finanzinstituten, meist mit rund 30 bis höchstens 270 Tagen Laufzeit. Nur Firmen mit gutem Rating können sie ausgeben.\n\n**Negotiable CDs** (NCDs) sind sehr große Einlagenzertifikate von Banken ab 100.000 $. Sie werden erst bei Fälligkeit zurückgezahlt, lassen sich aber vorher am Zweitmarkt verkaufen.",
+      "source": {
+        "chapter": "12 Historical Performance of US Markets",
+        "section": "12.1 Overview of US Financial Markets",
+        "bookPage": 354,
+        "pdfPage": 369
+      }
+    },
+    {
+      "id": "m01-l13-04",
+      "type": "info",
+      "title": "Federal Funds: Kredite über Nacht",
+      "text": "Am Markt für [[Federal Funds|federal-funds]] leihen sich Banken gegenseitig kurzfristig Geld, oft nur über Nacht – etwa wenn ihnen Pflichtreserven fehlen.\n\nDen Zins handeln die Teilnehmer aus. Die US-Notenbank (Fed) steuert aber die Zielspanne dieses Zinses über das Angebot an Geld. Das ist eines ihrer wichtigsten geldpolitischen Werkzeuge.",
+      "source": {
+        "chapter": "12 Historical Performance of US Markets",
+        "section": "12.1 Overview of US Financial Markets",
+        "bookPage": 355,
+        "pdfPage": 370
+      }
+    },
+    {
+      "id": "m01-l13-05",
+      "type": "match",
+      "question": "Ordne die Geldmarktpapiere ihrem Merkmal zu.",
+      "pairs": [
+        {
+          "left": "T-Bill",
+          "right": "Schuldtitel der US-Bundesregierung"
+        },
+        {
+          "left": "Commercial Paper",
+          "right": "unbesichertes Kurzfrist-Papier von Unternehmen"
+        },
+        {
+          "left": "Negotiable CD",
+          "right": "großes, handelbares Einlagenzertifikat einer Bank"
+        },
+        {
+          "left": "Federal Funds",
+          "right": "Übernacht-Kredite zwischen Banken"
+        }
+      ],
+      "explanation": "Alle vier sind Geldmarktinstrumente, unterscheiden sich aber im Herausgeber und in der Laufzeit (Tabelle 12.1 im Buch).",
+      "source": {
+        "chapter": "12 Historical Performance of US Markets",
+        "section": "12.1 Overview of US Financial Markets",
+        "bookPage": 355,
+        "pdfPage": 370
+      }
+    },
+    {
+      "id": "m01-l13-06",
+      "type": "info",
+      "title": "T-Notes: mittlere Laufzeiten",
+      "text": "[[T-Notes|treasury-note]] sind US-Staatsanleihen mit 2, 3, 5, 7 oder 10 Jahren Laufzeit. Anders als T-Bills zahlen sie halbjährlich Zinsen ([[Kupons|coupon]]) und am Ende den Nennwert zurück.\n\nIhre Preise ändern sich am Zweitmarkt, wenn sich die Zinsen ändern. Die 10-jährige T-Note gilt als verlässlicher Indikator für das Vertrauen der Anleger.",
+      "source": {
+        "chapter": "12 Historical Performance of US Markets",
+        "section": "12.1 Overview of US Financial Markets",
+        "bookPage": 356,
+        "pdfPage": 371
+      }
+    },
+    {
+      "id": "m01-l13-07",
+      "type": "info",
+      "title": "T-Bonds und TIPS",
+      "text": "**T-Bonds** laufen 20 oder 30 Jahre, zahlen halbjährlich Zinsen und haben meist höhere Kuponsätze als T-Notes.\n\n[[TIPS|tips]] sind inflationsgeschützte Staatsanleihen. Ihr Kuponsatz ist fest, aber der Nennwert wird monatlich an den Verbraucherpreisindex (CPI) angepasst. Steigt die Inflation, wächst der Nennwert – und damit auch die Zinszahlung.",
+      "source": {
+        "chapter": "12 Historical Performance of US Markets",
+        "section": "12.1 Overview of US Financial Markets",
+        "bookPage": 357,
+        "pdfPage": 372
+      }
+    },
+    {
+      "id": "m01-l13-08",
+      "type": "tf",
+      "statement": "Bei TIPS bleibt der Nennwert immer gleich, nur der Kuponsatz wird an die Inflation angepasst.",
+      "answer": false,
+      "explanation": "Umgekehrt: Der Kuponsatz ist fest, der Nennwert passt sich monatlich an den Verbraucherpreisindex an.",
+      "source": {
+        "chapter": "12 Historical Performance of US Markets",
+        "section": "12.1 Overview of US Financial Markets",
+        "bookPage": 357,
+        "pdfPage": 372
+      }
+    },
+    {
+      "id": "m01-l13-09",
+      "type": "info",
+      "title": "Municipal Bonds",
+      "text": "Bundesstaaten und Gemeinden leihen sich Geld über [[Municipal Bonds|municipal-bond]] (Munis). Sie sind riskanter als Treasuries und erhalten deshalb ein Rating.\n\nIhr Hauptmerkmal: Die Zinsen sind immer von der US-Bundessteuer befreit, teils auch von Landes- und Gemeindesteuern. Das macht sie für Anleger mit hohem Einkommen attraktiv.",
+      "source": {
+        "chapter": "12 Historical Performance of US Markets",
+        "section": "12.1 Overview of US Financial Markets",
+        "bookPage": 357,
+        "pdfPage": 372
+      }
+    },
+    {
+      "id": "m01-l13-10",
+      "type": "info",
+      "title": "Unternehmensanleihen und Ratings",
+      "text": "Unternehmen leihen sich langfristig Geld über Anleihen; der Vertrag heißt [[Indenture|indenture]]. Häufig sind sie unbesichert ([[Debenture|debenture]]).\n\nIhr Risiko schätzen Ratingagenturen wie Moody's, Standard and Poor's und Fitch ein. Je besser das [[Rating|credit-rating]], desto geringer das erwartete Ausfallrisiko und desto günstiger kann sich die Firma Geld leihen.",
+      "source": {
+        "chapter": "12 Historical Performance of US Markets",
+        "section": "12.1 Overview of US Financial Markets",
+        "bookPage": 358,
+        "pdfPage": 373
+      }
+    },
+    {
+      "id": "m01-l13-11",
+      "type": "info",
+      "title": "Investment Grade und Junk",
+      "text": "Die Ratingskala reicht von AAA (Moody's: Aaa) abwärts. AAA, AA und A gelten als Investment Grade mit geringem Risiko, BBB (Baa) als Investment Grade mit mittlerem Risiko.\n\nAb BB (Ba) abwärts spricht man von [[Junk Bonds|junk-bond]] mit hohem Risiko; CCC (Caa) steht für das höchste Risiko.",
+      "source": {
+        "chapter": "12 Historical Performance of US Markets",
+        "section": "12.1 Overview of US Financial Markets",
+        "bookPage": 359,
+        "pdfPage": 374
+      }
+    },
+    {
+      "id": "m01-l13-12",
+      "type": "mc",
+      "question": "Welches S&P-Rating ist laut Buch die unterste Stufe, die noch als Investment Grade gilt?",
+      "options": [
+        "A",
+        "BB",
+        "BBB",
+        "CCC"
+      ],
+      "answer": 2,
+      "explanation": "BBB (bei Moody's Baa) ist Investment Grade mit mittlerem Risiko. Ab BB beginnt der Junk-Bereich.",
+      "source": {
+        "chapter": "12 Historical Performance of US Markets",
+        "section": "12.1 Overview of US Financial Markets",
+        "bookPage": 359,
+        "pdfPage": 374
+      }
+    },
+    {
+      "id": "m01-l13-13",
+      "type": "info",
+      "title": "Vorzugs- und Stammaktien",
+      "text": "Aktien verbriefen Eigentum an einem Unternehmen. Ihre Zahlungen sind unsicherer als bei Anleihen, denn kein Vertrag garantiert Dividenden oder Verkaufspreis.\n\n**Vorzugsaktien** sind ein Zwitter: feste Zahlungen, Vorrang vor Stammaktionären, aber nach den Anleihegläubigern, meist kaum Stimmrecht. **Stammaktionäre** bekommen, was am Ende übrig bleibt, und wählen mit einer Stimme pro Aktie den Vorstand.",
+      "source": {
+        "chapter": "12 Historical Performance of US Markets",
+        "section": "12.1 Overview of US Financial Markets",
+        "bookPage": 359,
+        "pdfPage": 374
+      }
+    },
+    {
+      "id": "m01-l13-14",
+      "type": "info",
+      "title": "Marktkapitalisierung",
+      "text": "Eine beliebte Art, Unternehmen nach Größe zu ordnen, ist die [[Marktkapitalisierung|market-capitalization]] (Market Cap):\n\n**Market Cap = aktueller Aktienkurs × Anzahl der ausgegebenen Aktien**\n\nLaut Weltbank waren alle US-Firmen Ende 2020 zusammen 50,8 Billionen $ wert – über die Hälfte des weltweiten Aktienwerts.",
+      "source": {
+        "chapter": "12 Historical Performance of US Markets",
+        "section": "12.1 Overview of US Financial Markets",
+        "bookPage": 359,
+        "pdfPage": 374
+      }
+    },
+    {
+      "id": "m01-l13-15",
+      "type": "calc",
+      "question": "Eine Aktie kostet 40 $, das Unternehmen hat 5 Mio. Aktien ausgegeben. Wie hoch ist die Marktkapitalisierung in Mio. $?",
+      "answer": 200,
+      "tolerance": 0.5,
+      "unit": "Mio. $",
+      "explanation": "Rechenweg: 40 $ × 5 Mio. Aktien = 200 Mio. $.",
+      "source": {
+        "chapter": "12 Historical Performance of US Markets",
+        "section": "12.1 Overview of US Financial Markets",
+        "bookPage": 359,
+        "pdfPage": 374
+      }
+    },
+    {
+      "id": "m01-l13-16",
+      "type": "info",
+      "title": "Börse oder OTC-Markt?",
+      "text": "Eine **Börse** hat einen zentralen Handelsplatz, Käufer und Verkäufer werden über einen [[Broker|broker]] zusammengebracht, und sie sorgt für ein Grundmaß an Liquidität.\n\nEin [[OTC-Markt|otc-market]] ist ein elektronischer Markt mit direkten Geschäften zwischen Käufern und Verkäufern. Ohne formale Börse kann es schwierig sein, einen Handelspartner zu finden.",
+      "source": {
+        "chapter": "12 Historical Performance of US Markets",
+        "section": "12.1 Overview of US Financial Markets",
+        "bookPage": 359,
+        "pdfPage": 374
+      }
+    },
+    {
+      "id": "m01-l13-17",
+      "type": "info",
+      "title": "Primärmarkt, IPO und SEO",
+      "text": "Am [[Primärmarkt|primary-market]] werden neue Wertpapiere ausgegeben – hier fließt das Geld an die Firma. Der meiste Handel findet aber am [[Sekundärmarkt|secondary-market]] mit bereits ausgegebenen Papieren statt.\n\nBeim [[IPO|ipo]] bietet eine Firma erstmals Aktien öffentlich an; das kostet sie 5 bis 8 % oder mehr des Volumens. Gibt eine börsennotierte Firma weitere Aktien aus, heißt das **SEO**.",
+      "source": {
+        "chapter": "12 Historical Performance of US Markets",
+        "section": "12.1 Overview of US Financial Markets",
+        "bookPage": 360,
+        "pdfPage": 375
+      }
+    },
+    {
+      "id": "m01-l13-18",
+      "type": "info",
+      "title": "Market Order und Limit Order",
+      "text": "Wer Aktien kaufen oder verkaufen will, handelt über einen Broker. Viele Online-Broker führen Aufträge heute günstig oder kostenlos aus.\n\nÜblich sind zwei Orderarten: Eine [[Market Order|market-order]] wird sofort zum aktuellen Kurs ausgeführt. Bei einer [[Limit Order|limit-order]] legst du den Preis fest, zu dem du kaufen oder verkaufen willst.",
+      "source": {
+        "chapter": "12 Historical Performance of US Markets",
+        "section": "12.1 Overview of US Financial Markets",
+        "bookPage": 362,
+        "pdfPage": 377
+      }
+    },
+    {
+      "id": "m01-l13-19",
+      "type": "tf",
+      "statement": "Eine Limit Order wird immer sofort zum aktuellen Kurs ausgeführt.",
+      "answer": false,
+      "explanation": "Das beschreibt die Market Order. Bei der Limit Order bestimmt der Anleger den Preis, zu dem er handeln will.",
+      "source": {
+        "chapter": "12 Historical Performance of US Markets",
+        "section": "12.1 Overview of US Financial Markets",
+        "bookPage": 362,
+        "pdfPage": 377
+      }
+    }
+  ]
+}

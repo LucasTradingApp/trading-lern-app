@@ -1,0 +1,243 @@
+{
+  "id": "m01-l15",
+  "title": "Rendite und Risiko einer einzelnen Anlage",
+  "summary": "Die Rendite einer einzelnen Aktie setzt sich aus Dividenden und Kursänderung zusammen, lässt sich arithmetisch oder geometrisch mitteln, und ihr Risiko wird mit der Standardabweichung der Renditen gemessen.",
+  "cards": [
+    {
+      "id": "m01-l15-01",
+      "type": "info",
+      "title": "Die zwei R: Rendite und Risiko",
+      "text": "Rendite und Risiko gehören in der Finanzwelt zusammen – das eine ohne das andere zu kennen, ist wenig wert.\n\nDie **Rendite** ist der Nutzen oder Gewinn, den ein Anleger von einer Anlage erwartet. Keine Anlage ist aber sicher: Die Unsicherheit darüber, wie hoch die Rendite tatsächlich ausfällt, nennt man **Risiko**.",
+      "source": {
+        "chapter": "15 How to Think about Investing",
+        "section": "15.1 Risk and Return to an Individual Asset",
+        "bookPage": 450,
+        "pdfPage": 465
+      }
+    },
+    {
+      "id": "m01-l15-02",
+      "type": "info",
+      "title": "Realisierte Rendite",
+      "text": "Die [[realisierte Rendite|realized-return]] ist der gesamte Ertrag in einem Zeitraum. Beispiel aus dem Buch: Eine Target-Aktie kostete Anfang 2020 128,74 $ und wurde Ende 2020 für 176,53 $ verkauft.\n\nDer Kursgewinn ([[Capital Gain|capital-gain]]) betrug 47,79 $. Dazu kamen 2,68 $ Dividende. Die gesamte Rendite in Dollar: 47,79 $ + 2,68 $ = 50,47 $.",
+      "source": {
+        "chapter": "15 How to Think about Investing",
+        "section": "15.1 Risk and Return to an Individual Asset",
+        "bookPage": 450,
+        "pdfPage": 465
+      }
+    },
+    {
+      "id": "m01-l15-03",
+      "type": "info",
+      "title": "Rendite in Prozent",
+      "text": "Prozentangaben machen Anlagen unterschiedlicher Größe vergleichbar:\n\n**Gesamtrendite = (Dividende + Kursänderung) ÷ Anfangskurs**\n\nSie setzt sich zusammen aus der [[Dividendenrendite|dividend-yield]] (Dividende ÷ Anfangskurs) und der Kursrendite (Kursänderung ÷ Anfangskurs). Beim Target-Beispiel: 2,08 % + 37,12 % = 39,20 %.",
+      "source": {
+        "chapter": "15 How to Think about Investing",
+        "section": "15.1 Risk and Return to an Individual Asset",
+        "bookPage": 450,
+        "pdfPage": 465
+      }
+    },
+    {
+      "id": "m01-l15-04",
+      "type": "calc",
+      "question": "Du kaufst eine Aktie für 80 $, erhältst 3 $ Dividende und verkaufst sie nach einem Jahr für 78 $. Wie hoch ist deine Gesamtrendite in %?",
+      "answer": 1.25,
+      "tolerance": 0.05,
+      "unit": "%",
+      "explanation": "Rechenweg: (3 $ + (78 $ − 80 $)) ÷ 80 $ = 1 $ ÷ 80 $ = 0,0125 = 1,25 %. Trotz Kursverlust (Capital Loss) ist die Gesamtrendite dank Dividende positiv.",
+      "source": {
+        "chapter": "15 How to Think about Investing",
+        "section": "15.1 Risk and Return to an Individual Asset",
+        "bookPage": 451,
+        "pdfPage": 466
+      }
+    },
+    {
+      "id": "m01-l15-05",
+      "type": "info",
+      "title": "Renditen aufs Jahr umrechnen",
+      "text": "Wer eine Aktie nicht genau ein Jahr hält, rechnet die Rendite der Haltedauer in einen Jahreswert um, den [[effektiven Jahreszins|effective-annual-rate]] (EAR):\n\n**EAR = (1 + Haltedauer-Rendite)^m − 1**\n\nm ist die Zahl der Haltedauern pro Jahr. Bei drei Monaten ist m = 4, bei fünf Jahren m = 1/5.",
+      "source": {
+        "chapter": "15 How to Think about Investing",
+        "section": "15.1 Risk and Return to an Individual Asset",
+        "bookPage": 451,
+        "pdfPage": 466
+      }
+    },
+    {
+      "id": "m01-l15-06",
+      "type": "calc",
+      "question": "Eine Aktie bringt in drei Monaten 5 % Rendite. Wie hoch ist die auf ein Jahr umgerechnete Rendite (EAR) in %?",
+      "answer": 21.55,
+      "tolerance": 0.05,
+      "unit": "%",
+      "explanation": "Rechenweg: Ein Jahr hat vier Dreimonatsperioden, also m = 4. EAR = 1,05⁴ − 1 = 1,2155 − 1 = 21,55 %.",
+      "source": {
+        "chapter": "15 How to Think about Investing",
+        "section": "15.1 Risk and Return to an Individual Asset",
+        "bookPage": 451,
+        "pdfPage": 466
+      }
+    },
+    {
+      "id": "m01-l15-07",
+      "type": "info",
+      "title": "Das geometrische Mittel",
+      "text": "Delta-Aktien stiegen von 2011 bis 2020 von 11,19 $ auf 40,21 $. Umgerechnet sind das 13,65 % pro Jahr mit Zinseszins.\n\nDiese Durchschnittsrendite heißt [[geometrisches Mittel|geometric-average-return]]:\n\n**[(1 + R₁) × (1 + R₂) × … × (1 + Rₙ)]^(1/N) − 1**\n\nTatsächlich schwankten die Jahresrenditen stark – 2013 fast +133 %, in vier Jahren negativ.",
+      "source": {
+        "chapter": "15 How to Think about Investing",
+        "section": "15.1 Risk and Return to an Individual Asset",
+        "bookPage": 452,
+        "pdfPage": 467
+      }
+    },
+    {
+      "id": "m01-l15-08",
+      "type": "info",
+      "title": "Das arithmetische Mittel",
+      "text": "Addiert man die zehn Jahresrenditen von Delta und teilt durch 10, erhält man 22,4 % – das [[arithmetische Mittel|arithmetic-average-return]].\n\nDas geometrische Mittel (13,64 %) ist kleiner. Das gilt immer, außer alle Jahresrenditen sind gleich. Grund ist der Zinseszinseffekt.",
+      "source": {
+        "chapter": "15 How to Think about Investing",
+        "section": "15.1 Risk and Return to an Individual Asset",
+        "bookPage": 453,
+        "pdfPage": 468
+      }
+    },
+    {
+      "id": "m01-l15-09",
+      "type": "info",
+      "title": "+50 % und −50 % ergeben nicht null",
+      "text": "Beispiel: 100 $ steigen im ersten Jahr um 50 % auf 150 $ und fallen im zweiten Jahr um 50 % auf 75 $.\n\nDas arithmetische Mittel ist 0 %, das geometrische aber etwa −13,4 % pro Jahr. Die Reihenfolge spielt keine Rolle: Erst −50 %, dann +50 % führt ebenfalls zu 75 $.",
+      "source": {
+        "chapter": "15 How to Think about Investing",
+        "section": "15.1 Risk and Return to an Individual Asset",
+        "bookPage": 453,
+        "pdfPage": 468
+      }
+    },
+    {
+      "id": "m01-l15-10",
+      "type": "calc",
+      "question": "Eine Aktie bringt im ersten Jahr +20 % und im zweiten Jahr −10 %. Wie hoch ist die geometrische Durchschnittsrendite pro Jahr in %?",
+      "answer": 3.92,
+      "tolerance": 0.05,
+      "unit": "%",
+      "explanation": "Rechenweg: (1,20 × 0,90)^(1/2) − 1 = 1,08^0,5 − 1 = 1,0392 − 1 = 3,92 %. Das arithmetische Mittel wäre (20 % − 10 %) ÷ 2 = 5 %.",
+      "source": {
+        "chapter": "15 How to Think about Investing",
+        "section": "15.1 Risk and Return to an Individual Asset",
+        "bookPage": 453,
+        "pdfPage": 468
+      }
+    },
+    {
+      "id": "m01-l15-11",
+      "type": "info",
+      "title": "Welches Mittel wofür?",
+      "text": "Beide Mittelwerte sind „richtig“, sie beantworten nur unterschiedliche Fragen.\n\nDas **geometrische Mittel** zeigt, was du tatsächlich pro Jahr mit Zinseszins verdient hast – gut, um das Wachstum einer Anlage zu berechnen.\n\nDas **arithmetische Mittel** zeigt, was du in einem typischen Jahr verdient hast – passend, um die Rendite eines einzelnen Jahres abzuschätzen.",
+      "source": {
+        "chapter": "15 How to Think about Investing",
+        "section": "15.1 Risk and Return to an Individual Asset",
+        "bookPage": 455,
+        "pdfPage": 470
+      }
+    },
+    {
+      "id": "m01-l15-12",
+      "type": "mc",
+      "question": "Du willst wissen, auf welchen Betrag eine Anlage über zehn Jahre tatsächlich gewachsen ist. Welche Kennzahl passt laut Buch?",
+      "options": [
+        "Das geometrische Mittel",
+        "Das arithmetische Mittel",
+        "Die Dividendenrendite",
+        "Die Standardabweichung"
+      ],
+      "answer": 0,
+      "explanation": "Das geometrische Mittel gibt die tatsächliche jährliche Rendite mit Zinseszins an und eignet sich deshalb, um das Wachstum über einen Zeitraum zu berechnen.",
+      "source": {
+        "chapter": "15 How to Think about Investing",
+        "section": "15.1 Risk and Return to an Individual Asset",
+        "bookPage": 455,
+        "pdfPage": 470
+      }
+    },
+    {
+      "id": "m01-l15-13",
+      "type": "info",
+      "title": "Volatilität ist Risiko",
+      "text": "Delta brachte im Schnitt 22,4 % pro Jahr – aber in keinem einzigen Jahr genau diesen Wert. 2013 waren es 132,61 %, 2011 dagegen −35,79 %.\n\nDiese Schwankung der Renditen ([[Volatilität|volatility]]) gilt in der Finanzwelt als Risiko. Das gebräuchlichste Maß dafür ist die [[Standardabweichung|standard-deviation]]. Bei Delta lag sie 2011–2020 bei 51,9 %.",
+      "source": {
+        "chapter": "15 How to Think about Investing",
+        "section": "15.1 Risk and Return to an Individual Asset",
+        "bookPage": 455,
+        "pdfPage": 470
+      }
+    },
+    {
+      "id": "m01-l15-14",
+      "type": "info",
+      "title": "Die Zwei-Drittel-Regel",
+      "text": "Sind Renditen normalverteilt, liegt die Jahresrendite in etwa 68 % der Jahre – rund zwei von drei – innerhalb von einer Standardabweichung um das arithmetische Mittel.\n\nBei Delta (Mittel 22,4 %, Standardabweichung 51,9 %) also zwischen −29,5 % und 74,29 %. Je 16 % der Jahre liegen darüber bzw. darunter. Größere Standardabweichung heißt: breitere Spanne, mehr Risiko.",
+      "source": {
+        "chapter": "15 How to Think about Investing",
+        "section": "15.1 Risk and Return to an Individual Asset",
+        "bookPage": 455,
+        "pdfPage": 470
+      }
+    },
+    {
+      "id": "m01-l15-15",
+      "type": "info",
+      "title": "Standardabweichung berechnen",
+      "text": "So rechnet das Buch die Standardabweichung aus Jahresrenditen:\n\n1. Mittelwert der Renditen bilden.\n2. Von jeder Rendite den Mittelwert abziehen und das Ergebnis quadrieren.\n3. Die Quadrate addieren und durch N − 1 teilen.\n4. Die Wurzel ziehen.\n\nFür CVS (2011–2020) ergibt das 21,56 % bei einem Mittel von 11,11 %.",
+      "source": {
+        "chapter": "15 How to Think about Investing",
+        "section": "15.1 Risk and Return to an Individual Asset",
+        "bookPage": 456,
+        "pdfPage": 471
+      }
+    },
+    {
+      "id": "m01-l15-16",
+      "type": "calc",
+      "question": "Eine Aktie bringt in drei Jahren 10 %, 30 % und −10 %. Wie hoch ist die Standardabweichung der Renditen in % (Methode wie im Buch, geteilt durch N − 1)?",
+      "answer": 20,
+      "tolerance": 0.1,
+      "unit": "%",
+      "explanation": "Rechenweg: Mittel = (10 + 30 − 10) ÷ 3 = 10 %. Abweichungen: 0; 0,20; −0,20. Quadrate: 0 + 0,04 + 0,04 = 0,08. 0,08 ÷ 2 = 0,04. Wurzel aus 0,04 = 0,20 = 20 %.",
+      "source": {
+        "chapter": "15 How to Think about Investing",
+        "section": "15.1 Risk and Return to an Individual Asset",
+        "bookPage": 456,
+        "pdfPage": 471
+      }
+    },
+    {
+      "id": "m01-l15-17",
+      "type": "info",
+      "title": "Warum Aktienkurse schwanken",
+      "text": "Der Wert einer Aktie ändert sich, wenn sich die Erwartungen an künftige Einnahmen und Ausgaben der Firma ändern – durch Ereignisse und neue Informationen.\n\nGute Nachrichten, etwa neue Flugrouten bei Delta, lassen den Kurs eher steigen. Schlechte, etwa höhere Löhne und damit höhere Kosten, drücken ihn. Das ist [[firmenspezifisches Risiko|firm-specific-risk]].",
+      "source": {
+        "chapter": "15 How to Think about Investing",
+        "section": "15.1 Risk and Return to an Individual Asset",
+        "bookPage": 457,
+        "pdfPage": 472
+      }
+    },
+    {
+      "id": "m01-l15-18",
+      "type": "tf",
+      "statement": "Laut Buch gilt: Je größer die Standardabweichung der Jahresrenditen einer Aktie, desto unvorhersehbarer ist ihre Rendite in einem einzelnen Jahr.",
+      "answer": true,
+      "explanation": "Eine große Standardabweichung bedeutet, dass die Rendite in einem Jahr wahrscheinlich weit vom Durchschnitt entfernt liegt – so wie bei Delta und Southwest im Vergleich zu CVS.",
+      "source": {
+        "chapter": "15 How to Think about Investing",
+        "section": "15.1 Risk and Return to an Individual Asset",
+        "bookPage": 457,
+        "pdfPage": 472
+      }
+    }
+  ]
+}

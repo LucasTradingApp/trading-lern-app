@@ -1,0 +1,11 @@
+{
+  "modules": [
+    { "id": "modul-01", "nr": 1, "title": "Finanz-Grundlagen", "status": "available" },
+    { "id": "modul-02", "nr": 2, "title": "Börse & Marktpraxis", "status": "soon" },
+    { "id": "modul-03", "nr": 3, "title": "Risiko, Regeln, Betrug", "status": "soon" },
+    { "id": "modul-04", "nr": 4, "title": "Chartanalyse", "status": "soon" },
+    { "id": "modul-05", "nr": 5, "title": "Optionen & Futures", "status": "soon" },
+    { "id": "modul-06", "nr": 6, "title": "Psychologie, Risikomanagement, Steuern", "status": "soon" },
+    { "id": "modul-07", "nr": 7, "title": "Gesamtwiederholung & Abschlusstest", "status": "soon" }
+  ]
+}

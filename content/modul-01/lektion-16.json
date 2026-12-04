@@ -1,0 +1,269 @@
+{
+  "id": "m01-l16",
+  "title": "Diversifikation, Beta und Sharpe Ratio",
+  "summary": "Diversifikation senkt das firmenspezifische Risiko, das systematische Marktrisiko bleibt und wird über Beta und das CAPM vergütet, während Kennzahlen wie Sharpe Ratio, Treynor Ratio und Jensen's Alpha Rendite ins Verhältnis zum Risiko setzen.",
+  "cards": [
+    {
+      "id": "m01-l16-01",
+      "type": "info",
+      "title": "Nicht alle Eier in einen Korb",
+      "text": "Die meisten Anleger besitzen Aktien mehrerer Firmen – ein [[Portfolio|portfolio]]. Wer 50.000 $ komplett in eine Aktie steckt, hängt allein von deren Rendite ab.\n\nVerteilt man das Geld auf zehn Aktien, betreibt man [[Diversifikation|diversification]]. Geht eine Firma pleite, verliert man nur das dort angelegte Geld, nicht alles.",
+      "source": {
+        "chapter": "15 How to Think about Investing",
+        "section": "15.2 Risk and Return to Multiple Assets",
+        "bookPage": 458,
+        "pdfPage": 473
+      }
+    },
+    {
+      "id": "m01-l16-02",
+      "type": "info",
+      "title": "Zwei Aktien statt einer",
+      "text": "Im Buchbeispiel hat Delta allein eine Standardabweichung von 51,90 %. Mischt man je zur Hälfte Delta mit Southwest, ExxonMobil oder CVS, sinkt sie auf 49,11 %, 30,43 % bzw. 35,10 %.\n\nGewinne der einen Aktie gleichen Verluste der anderen teilweise aus. Wie stark, hängt von der [[Korrelation|correlation]] ab: +1 heißt perfekt gleichläufig, −1 genau entgegengesetzt.",
+      "source": {
+        "chapter": "15 How to Think about Investing",
+        "section": "15.2 Risk and Return to Multiple Assets",
+        "bookPage": 459,
+        "pdfPage": 474
+      }
+    },
+    {
+      "id": "m01-l16-03",
+      "type": "info",
+      "title": "Korrelation in Zahlen",
+      "text": "Aktien derselben Branche sind stärker korreliert. 2011–2020 lag die Korrelation von Delta mit Southwest (beide Airlines) bei 0,87, mit CVS bei 0,79, mit ExxonMobil nur bei 0,35.\n\nSteigen die Kerosinpreise, leiden Airlines, während ExxonMobil eher profitiert. Je weniger korreliert die Aktien, desto stärker sinkt das Portfolio-Risiko.",
+      "source": {
+        "chapter": "15 How to Think about Investing",
+        "section": "15.2 Risk and Return to Multiple Assets",
+        "bookPage": 460,
+        "pdfPage": 475
+      }
+    },
+    {
+      "id": "m01-l16-04",
+      "type": "mc",
+      "question": "Du hältst Delta-Aktien. Welcher Partner hätte laut Buch (2011–2020) das Risiko eines 50/50-Portfolios am stärksten gesenkt?",
+      "options": [
+        "Southwest Airlines (Korrelation 0,87)",
+        "CVS (Korrelation 0,79)",
+        "ExxonMobil (Korrelation 0,35)"
+      ],
+      "answer": 2,
+      "explanation": "Je geringer die Korrelation, desto stärker der Diversifikationseffekt. Delta + ExxonMobil hatte mit 30,43 % die niedrigste Standardabweichung.",
+      "source": {
+        "chapter": "15 How to Think about Investing",
+        "section": "15.2 Risk and Return to Multiple Assets",
+        "bookPage": 460,
+        "pdfPage": 475
+      }
+    },
+    {
+      "id": "m01-l16-05",
+      "type": "info",
+      "title": "Unsystematisches Risiko",
+      "text": "Je mehr Aktien im Portfolio, desto weniger zählt die Schwankung einer einzelnen. Risiko aus Ereignissen bei einer bestimmten Firma heißt [[firmenspezifisches|firm-specific-risk]] oder unsystematisches Risiko.\n\nBeispiele: eine Produkthaftungsklage, eine neue Erfindung oder aufgedeckte Unregelmäßigkeiten in der Buchhaltung. Diversifikation schützt davor, dass solche Ereignisse dein Vermögen stark treffen.",
+      "source": {
+        "chapter": "15 How to Think about Investing",
+        "section": "15.2 Risk and Return to Multiple Assets",
+        "bookPage": 460,
+        "pdfPage": 475
+      }
+    },
+    {
+      "id": "m01-l16-06",
+      "type": "info",
+      "title": "Systematisches Risiko",
+      "text": "Unter ein bestimmtes Niveau sinkt das Portfolio-Risiko nicht – egal, wie breit gestreut wird. Dieses bleibende Risiko heißt [[systematisches Risiko|systematic-risk]].\n\nEs entsteht durch Ereignisse, die den ganzen Markt treffen: Zinspolitik der Fed, geopolitische Ereignisse, schwere Stürme oder Pandemien. Aktienanleger können es nicht vermeiden und nicht wegdiversifizieren.",
+      "source": {
+        "chapter": "15 How to Think about Investing",
+        "section": "15.2 Risk and Return to Multiple Assets",
+        "bookPage": 461,
+        "pdfPage": 476
+      }
+    },
+    {
+      "id": "m01-l16-07",
+      "type": "info",
+      "title": "Wie viele Aktien braucht man?",
+      "text": "Die Standardabweichung fällt stark, wenn man von einer auf zwei oder drei Aktien geht. Jede weitere Aktie senkt das Risiko dann immer weniger.\n\nEine feste Zahl gibt es nicht: 15 stark korrelierte Aktien streuen schlechter als 10 schwach korrelierte. Laut Buch reicht für Durchschnittsanleger etwa ein Dutzend Aktien für ein einigermaßen diversifiziertes Portfolio.",
+      "source": {
+        "chapter": "15 How to Think about Investing",
+        "section": "15.2 Risk and Return to Multiple Assets",
+        "bookPage": 461,
+        "pdfPage": 476
+      }
+    },
+    {
+      "id": "m01-l16-08",
+      "type": "match",
+      "question": "Ordne zu.",
+      "pairs": [
+        {
+          "left": "Unsystematisches Risiko",
+          "right": "z. B. Produkthaftungsklage gegen eine Firma"
+        },
+        {
+          "left": "Systematisches Risiko",
+          "right": "z. B. Änderung der Geldpolitik der Fed"
+        },
+        {
+          "left": "Diversifikation",
+          "right": "Geld auf viele verschiedene Aktien verteilen"
+        },
+        {
+          "left": "Korrelationskoeffizient",
+          "right": "misst, wie stark sich zwei Aktien gemeinsam bewegen"
+        }
+      ],
+      "explanation": "Diversifikation senkt nur das unsystematische Risiko – und zwar umso mehr, je geringer die Korrelation der Aktien ist. Das systematische Risiko bleibt.",
+      "source": {
+        "chapter": "15 How to Think about Investing",
+        "section": "15.2 Risk and Return to Multiple Assets",
+        "bookPage": 460,
+        "pdfPage": 475
+      }
+    },
+    {
+      "id": "m01-l16-09",
+      "type": "info",
+      "title": "Die Idee des CAPM",
+      "text": "Das [[CAPM|capm]] (Capital Asset Pricing Model) ist eine Finanztheorie: Wer Aktien mit höherem systematischem Risiko hält, sollte dafür mehr Rendite bekommen.\n\nDas CAPM betrachtet nur das systematische Risiko. Denn firmenspezifisches Risiko lässt sich durch Diversifikation beseitigen – dafür gibt es keine Belohnung.",
+      "source": {
+        "chapter": "15 How to Think about Investing",
+        "section": "15.3 The Capital Asset Pricing Model (CAPM)",
+        "bookPage": 461,
+        "pdfPage": 476
+      }
+    },
+    {
+      "id": "m01-l16-10",
+      "type": "info",
+      "title": "Risikofreier Zins und Risikoprämie",
+      "text": "US-Staatspapiere gelten als praktisch risikofrei; ihr Zins dient als [[risikofreier Zins|risk-free-rate]]. Dreimonatige T-Bills brachten 1928–2020 im Schnitt 3,36 % und waren nie negativ.\n\nDer S&P 500 brachte im selben Zeitraum 11,64 %, hatte aber 25 Verlustjahre. Die Differenz ist die Markt-[[Risikoprämie|risk-premium]]: 11,64 % − 3,36 % = 8,28 %.",
+      "source": {
+        "chapter": "15 How to Think about Investing",
+        "section": "15.3 The Capital Asset Pricing Model (CAPM)",
+        "bookPage": 462,
+        "pdfPage": 477
+      }
+    },
+    {
+      "id": "m01-l16-11",
+      "type": "info",
+      "title": "Beta: Wie stark geht eine Aktie mit dem Markt?",
+      "text": "[[Beta|beta]] misst, wie stark sich eine Aktie mit dem Markt bewegt – also ihr systematisches Risiko.\n\n- **Beta = 1:** bewegt sich im Gleichschritt mit dem Markt.\n- **Beta > 1:** stärkere Ausschläge, riskanter als die Durchschnittsaktie (Beta 2: Markt +10 %, Aktie etwa +20 %).\n- **Beta < 1:** schwächere Ausschläge (Beta 0,5: Markt +10 %, Aktie etwa +5 %).",
+      "source": {
+        "chapter": "15 How to Think about Investing",
+        "section": "15.3 The Capital Asset Pricing Model (CAPM)",
+        "bookPage": 463,
+        "pdfPage": 478
+      }
+    },
+    {
+      "id": "m01-l16-12",
+      "type": "calc",
+      "question": "Eine Aktie hat ein Beta von 1,5. Der Markt steigt um 8 %. Um wie viel % steigt die Aktie laut Beta-Logik des Buchs tendenziell?",
+      "answer": 12,
+      "tolerance": 0.05,
+      "unit": "%",
+      "explanation": "Rechenweg: 1,5 × 8 % = 12 %. Mit Beta über 1 schwankt die Aktie stärker als der Markt.",
+      "source": {
+        "chapter": "15 How to Think about Investing",
+        "section": "15.3 The Capital Asset Pricing Model (CAPM)",
+        "bookPage": 463,
+        "pdfPage": 478
+      }
+    },
+    {
+      "id": "m01-l16-13",
+      "type": "info",
+      "title": "Die CAPM-Formel",
+      "text": "Das CAPM berechnet die erwartete Rendite einer Aktie:\n\n**Erwartete Rendite = Rf + Beta × (Rm − Rf)**\n\nRf ist der risikofreie Zins, Rm die erwartete Marktrendite. Delta hat laut Buch ein Beta von 1,39 (Steigung einer Regressionslinie gegen den S&P 500). Damit: 3,36 % + 1,39 × 8,28 % ≈ 14,87 %.",
+      "source": {
+        "chapter": "15 How to Think about Investing",
+        "section": "15.3 The Capital Asset Pricing Model (CAPM)",
+        "bookPage": 464,
+        "pdfPage": 479
+      }
+    },
+    {
+      "id": "m01-l16-14",
+      "type": "calc",
+      "question": "Der risikofreie Zins beträgt 3 %, die erwartete Marktrendite 10 %, das Beta einer Aktie 1,2. Wie hoch ist ihre erwartete Rendite nach dem CAPM in %?",
+      "answer": 11.4,
+      "tolerance": 0.05,
+      "unit": "%",
+      "explanation": "Rechenweg: 3 % + 1,2 × (10 % − 3 %) = 3 % + 8,4 % = 11,4 %.",
+      "source": {
+        "chapter": "15 How to Think about Investing",
+        "section": "15.3 The Capital Asset Pricing Model (CAPM)",
+        "bookPage": 464,
+        "pdfPage": 479
+      }
+    },
+    {
+      "id": "m01-l16-15",
+      "type": "info",
+      "title": "Die Sharpe Ratio",
+      "text": "Eine hohe Rendite sagt ohne Blick aufs Risiko wenig. Die [[Sharpe Ratio|sharpe-ratio]] setzt beides ins Verhältnis:\n\n**Sharpe Ratio = (Rendite des Portfolios − risikofreier Zins) ÷ Standardabweichung des Portfolios**\n\nBuchbeispiel: 20 % Rendite, 3 % risikofreier Zins, 26 % Standardabweichung → 17 ÷ 26 ≈ 0,65. Sie misst Belohnung pro Einheit Risiko.",
+      "source": {
+        "chapter": "15 How to Think about Investing",
+        "section": "15.4 Applications in Performance Measurement",
+        "bookPage": 465,
+        "pdfPage": 480
+      }
+    },
+    {
+      "id": "m01-l16-16",
+      "type": "calc",
+      "question": "Ein Portfolio bringt 12 % Rendite bei einer Standardabweichung von 20 %. Der risikofreie Zins liegt bei 2 %. Wie hoch ist die Sharpe Ratio?",
+      "answer": 0.5,
+      "tolerance": 0.01,
+      "unit": "",
+      "explanation": "Rechenweg: (12 % − 2 %) ÷ 20 % = 10 ÷ 20 = 0,5.",
+      "source": {
+        "chapter": "15 How to Think about Investing",
+        "section": "15.4 Applications in Performance Measurement",
+        "bookPage": 465,
+        "pdfPage": 480
+      }
+    },
+    {
+      "id": "m01-l16-17",
+      "type": "info",
+      "title": "Treynor Ratio und Jensen's Alpha",
+      "text": "Die [[Treynor Ratio|treynor-ratio]] teilt die Risikoprämie durch das Beta statt durch die Standardabweichung – sie betrachtet nur systematisches Risiko. Sharpe und Treynor sind relative Maße: nur im Vergleich mit anderen aussagekräftig.\n\n[[Jensen's Alpha|jensens-alpha]] ist die tatsächliche Rendite minus der laut CAPM erwarteten. Ein positives Alpha bedeutet: mehr Rendite als für das Risiko zu erwarten war.",
+      "source": {
+        "chapter": "15 How to Think about Investing",
+        "section": "15.4 Applications in Performance Measurement",
+        "bookPage": 466,
+        "pdfPage": 481
+      }
+    },
+    {
+      "id": "m01-l16-18",
+      "type": "tf",
+      "statement": "Ein Jensen's Alpha von null bedeutet, dass das Portfolio genau die Rendite gebracht hat, die für sein Risiko (gemessen am Beta) zu erwarten war.",
+      "answer": true,
+      "explanation": "Genau: Alpha = tatsächliche Rendite minus CAPM-Erwartung. Bei null entspricht die Rendite exakt der Erwartung.",
+      "source": {
+        "chapter": "15 How to Think about Investing",
+        "section": "15.4 Applications in Performance Measurement",
+        "bookPage": 466,
+        "pdfPage": 481
+      }
+    },
+    {
+      "id": "m01-l16-19",
+      "type": "info",
+      "title": "Mehr Rendite heißt nicht besser",
+      "text": "Buchbeispiel: Manager A brachte 14 % (Standardabweichung 8 %, Beta 1,2), Managerin B 16 % (10 %, Beta 1,6). Risikofreier Zins 2 %, Markt 11 %.\n\nSharpe Ratio: A 1,5, B 1,4. Laut CAPM hätte B wegen ihres hohen Betas 16,4 % bringen müssen. Alle drei Kennzahlen sprechen für A: B nahm mehr Risiko, wurde dafür aber nicht ausreichend belohnt.",
+      "source": {
+        "chapter": "15 How to Think about Investing",
+        "section": "15.4 Applications in Performance Measurement",
+        "bookPage": 466,
+        "pdfPage": 481
+      }
+    }
+  ]
+}

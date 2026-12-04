@@ -1,0 +1,87 @@
+{
+  "id": "modul-01",
+  "title": "Finanz-Grundlagen",
+  "description": "",
+  "lessons": [
+    {
+      "id": "m01-l01",
+      "file": "lektion-01.json",
+      "title": "Was ist Finanzwesen? Märkte und Teilnehmer"
+    },
+    {
+      "id": "m01-l02",
+      "file": "lektion-02.json",
+      "title": "Finanzinstrumente"
+    },
+    {
+      "id": "m01-l03",
+      "file": "lektion-03.json",
+      "title": "Zeit und Wert"
+    },
+    {
+      "id": "m01-l04",
+      "file": "lektion-04.json",
+      "title": "Zinsen"
+    },
+    {
+      "id": "m01-l05",
+      "file": "lektion-05.json",
+      "title": "Wechselkurse"
+    },
+    {
+      "id": "m01-l06",
+      "file": "lektion-06.json",
+      "title": "Inflation"
+    },
+    {
+      "id": "m01-l07",
+      "file": "lektion-07.json",
+      "title": "Heute oder später? Zinseszins"
+    },
+    {
+      "id": "m01-l08",
+      "file": "lektion-08.json",
+      "title": "Was ist eine Anleihe?"
+    },
+    {
+      "id": "m01-l09",
+      "file": "lektion-09.json",
+      "title": "Rendite und Zinsstrukturkurve"
+    },
+    {
+      "id": "m01-l10",
+      "file": "lektion-10.json",
+      "title": "Risiken von Anleihen"
+    },
+    {
+      "id": "m01-l11",
+      "file": "lektion-11.json",
+      "title": "Aktien bewerten mit Kennzahlen"
+    },
+    {
+      "id": "m01-l12",
+      "file": "lektion-12.json",
+      "title": "Vorzugsaktien und effiziente Märkte"
+    },
+    {
+      "id": "m01-l13",
+      "file": "lektion-13.json",
+      "title": "Überblick über die US-Finanzmärkte"
+    },
+    {
+      "id": "m01-l14",
+      "file": "lektion-14.json",
+      "title": "Was Anleihen und Aktien historisch gebracht haben"
+    },
+    {
+      "id": "m01-l15",
+      "file": "lektion-15.json",
+      "title": "Rendite und Risiko einer einzelnen Anlage"
+    },
+    {
+      "id": "m01-l16",
+      "file": "lektion-16.json",
+      "title": "Diversifikation, Beta und Sharpe Ratio"
+    }
+  ]
+}

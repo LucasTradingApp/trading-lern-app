@@ -1,0 +1,258 @@
+{
+  "id": "m01-l14",
+  "title": "Was Anleihen und Aktien historisch gebracht haben",
+  "summary": "Historisch haben Aktien deutlich mehr Rendite gebracht als Anleihen, Geldmarktpapiere und die Inflation, dafür aber auch stärker geschwankt und häufiger Verlustjahre gehabt.",
+  "cards": [
+    {
+      "id": "m01-l14-01",
+      "type": "info",
+      "title": "Auch sichere Anleihen schwanken",
+      "text": "US-Staatsanleihen (T-Bonds) gehören zu den sichersten Anlagen und dienen in Finanzmodellen oft als risikolose Anlage.\n\nTrotzdem ändert sich ihr Wert, wenn sich die Zinsen ändern. Die [[Gesamtrendite|total-return]] einer Anleihe besteht aus den Zinszahlungen plus der Kursänderung. Steigen die Zinsen, fallen die Kurse bestehender Anleihen.",
+      "source": {
+        "chapter": "12 Historical Performance of US Markets",
+        "section": "12.3 Historical Picture of Returns to Bonds",
+        "bookPage": 366,
+        "pdfPage": 381
+      }
+    },
+    {
+      "id": "m01-l14-02",
+      "type": "info",
+      "title": "T-Bonds 1980 bis 1999",
+      "text": "Als die hohen Zinsen ab Ende 1981 sanken, stiegen die Anleihekurse: 1982 brachten T-Bonds 32,81 % – das beste Jahr dieser 20 Jahre.\n\n1999 erhöhte die Fed die Zinsen, und T-Bonds verloren 8,25 %. Die Spanne lag also bei über 41 Prozentpunkten. Im Schnitt brachten sie 10,21 % pro Jahr, bei einer Inflation von 4,28 %.",
+      "source": {
+        "chapter": "12 Historical Performance of US Markets",
+        "section": "12.3 Historical Picture of Returns to Bonds",
+        "bookPage": 366,
+        "pdfPage": 381
+      }
+    },
+    {
+      "id": "m01-l14-03",
+      "type": "tf",
+      "statement": "Weil T-Bonds praktisch nicht ausfallen, lagen ihre Jahresrenditen von 1980 bis 1999 immer im positiven Bereich.",
+      "answer": false,
+      "explanation": "Kein T-Bond fiel aus, aber 1999 lag die Rendite bei −8,25 %, weil steigende Zinsen die Kurse drückten.",
+      "source": {
+        "chapter": "12 Historical Performance of US Markets",
+        "section": "12.3 Historical Picture of Returns to Bonds",
+        "bookPage": 366,
+        "pdfPage": 381
+      }
+    },
+    {
+      "id": "m01-l14-04",
+      "type": "info",
+      "title": "T-Bonds 2000 bis 2020",
+      "text": "Mit niedrigerer Inflation und weniger schwankenden Zinsen fielen auch die Anleiherenditen: Von 2000 bis 2020 brachten T-Bonds im Schnitt 5,77 % pro Jahr.\n\nAuch die Spanne war kleiner: Das beste Jahr war 2008 mit 20,10 %, das schlechteste 2009 mit −11,12 %.",
+      "source": {
+        "chapter": "12 Historical Performance of US Markets",
+        "section": "12.3 Historical Picture of Returns to Bonds",
+        "bookPage": 367,
+        "pdfPage": 382
+      }
+    },
+    {
+      "id": "m01-l14-05",
+      "type": "info",
+      "title": "Unternehmensanleihen: Prämie für Ausfallrisiko",
+      "text": "Baa-Anleihen (mittlere Bonität) entwickelten sich ähnlich wie T-Bonds. Weil sie aber ausfallen können, verlangen Anleger eine [[Risikoprämie|risk-premium]].\n\nVon 1980 bis 1999 brachten sie im Schnitt 12,07 % pro Jahr, also 1,86 Prozentpunkte mehr als T-Bonds. Von 2000 bis 2020 lag der Vorsprung bei 2,30 Prozentpunkten pro Jahr.",
+      "source": {
+        "chapter": "12 Historical Performance of US Markets",
+        "section": "12.3 Historical Picture of Returns to Bonds",
+        "bookPage": 367,
+        "pdfPage": 382
+      }
+    },
+    {
+      "id": "m01-l14-06",
+      "type": "info",
+      "title": "Kleine Prämie, große Wirkung",
+      "text": "Diese Prämien summieren sich über die Jahre deutlich:\n\n100 $, die 1980 in ein T-Bond-Portfolio flossen, waren Ende 2020 rund **1.931 $** wert – mehr als die Inflation.\n\nDieselben 100 $ in Baa-Anleihen wuchsen im selben Zeitraum auf rund **4.506 $**.",
+      "source": {
+        "chapter": "12 Historical Performance of US Markets",
+        "section": "12.3 Historical Picture of Returns to Bonds",
+        "bookPage": 367,
+        "pdfPage": 382
+      }
+    },
+    {
+      "id": "m01-l14-07",
+      "type": "mc",
+      "question": "Warum brachten Baa-Unternehmensanleihen von 1980 bis 2020 im Schnitt mehr als T-Bonds?",
+      "options": [
+        "Weil sie höhere Steuervorteile haben",
+        "Weil Anleger für ihr Ausfallrisiko eine Risikoprämie verlangen",
+        "Weil sie von der Fed garantiert werden",
+        "Weil ihre Kurse nicht auf Zinsänderungen reagieren"
+      ],
+      "answer": 1,
+      "explanation": "Baa-Anleihen sind nicht frei von Ausfallrisiko. Als Ausgleich verlangen Anleger eine Prämie gegenüber den risikofreien T-Bonds.",
+      "source": {
+        "chapter": "12 Historical Performance of US Markets",
+        "section": "12.3 Historical Picture of Returns to Bonds",
+        "bookPage": 367,
+        "pdfPage": 382
+      }
+    },
+    {
+      "id": "m01-l14-08",
+      "type": "info",
+      "title": "Dow Jones und S&P 500",
+      "text": "Die meistzitierten Aktienindizes sind der Dow Jones Industrial Average (Dow 30) und der [[S&P 500|sp-500]]. Beide bilden große Unternehmen ab und bewegen sich sehr ähnlich.\n\nEnde 2020 machten die S&P-500-Firmen rund 66 % der Marktkapitalisierung des US-Aktienmarkts aus. Der S&P 500 gilt daher als gutes Abbild des breiten Markts, vor allem großer Firmen.",
+      "source": {
+        "chapter": "12 Historical Performance of US Markets",
+        "section": "12.4 Historical Picture of Returns to Stocks",
+        "bookPage": 370,
+        "pdfPage": 385
+      }
+    },
+    {
+      "id": "m01-l14-09",
+      "type": "info",
+      "title": "Risiko messen mit der Standardabweichung",
+      "text": "Die jährlichen Renditen des S&P 500 seit 1928 verteilen sich ungefähr wie eine Glockenkurve, also eine [[Normalverteilung|normal-distribution]].\n\nDeshalb lässt sich das Risiko mit der [[Standardabweichung|standard-deviation]] messen: Je kleiner sie ist, desto weniger unsicher sind die Renditen – und desto geringer ist das Risiko.",
+      "source": {
+        "chapter": "12 Historical Performance of US Markets",
+        "section": "12.4 Historical Picture of Returns to Stocks",
+        "bookPage": 370,
+        "pdfPage": 385
+      }
+    },
+    {
+      "id": "m01-l14-10",
+      "type": "info",
+      "title": "Die Anlageklassen im Vergleich",
+      "text": "Durchschnittliche Jahresrendite und Standardabweichung 1981–2020:\n\n- Große Aktien: 12,64 % / 16,06 %\n- Baa-Anleihen: 10,34 % / 7,67 %\n- 10-jährige T-Bonds: 8,21 % / 9,92 %\n- T-Bills: 3,94 % / 3,39 %\n- Inflation: 2,93 % / 1,76 %\n\nAktien schlugen also Anleihen, Bills und Inflation – bei höherer Schwankung.",
+      "source": {
+        "chapter": "12 Historical Performance of US Markets",
+        "section": "12.4 Historical Picture of Returns to Stocks",
+        "bookPage": 372,
+        "pdfPage": 387
+      }
+    },
+    {
+      "id": "m01-l14-11",
+      "type": "match",
+      "question": "Ordne jeder Anlageklasse ihre durchschnittliche Jahresrendite 1981–2020 zu.",
+      "pairs": [
+        {
+          "left": "Große Aktien",
+          "right": "12,64 %"
+        },
+        {
+          "left": "Baa-Anleihen",
+          "right": "10,34 %"
+        },
+        {
+          "left": "10-jährige T-Bonds",
+          "right": "8,21 %"
+        },
+        {
+          "left": "T-Bills",
+          "right": "3,94 %"
+        }
+      ],
+      "explanation": "Je mehr Risiko eine Anlageklasse trägt, desto höher war im Schnitt ihre Rendite (Tabelle 12.4).",
+      "source": {
+        "chapter": "12 Historical Performance of US Markets",
+        "section": "12.4 Historical Picture of Returns to Stocks",
+        "bookPage": 372,
+        "pdfPage": 387
+      }
+    },
+    {
+      "id": "m01-l14-12",
+      "type": "info",
+      "title": "Erst die Aufteilung, dann die Auswahl",
+      "text": "Viele Berater betonen deshalb zuerst die [[Asset Allocation|asset-allocation]] – die Aufteilung auf Anlageklassen – und erst danach die Auswahl einzelner Wertpapiere.\n\nEin Beleg: 100 $, Anfang 1928 in große US-Aktien angelegt, waren bis 2020 mehr als 50-mal so viel wert wie derselbe Betrag in langfristigen US-Staatsanleihen.",
+      "source": {
+        "chapter": "12 Historical Performance of US Markets",
+        "section": "12.4 Historical Picture of Returns to Stocks",
+        "bookPage": 371,
+        "pdfPage": 386
+      }
+    },
+    {
+      "id": "m01-l14-13",
+      "type": "info",
+      "title": "Kleine gegen große Firmen",
+      "text": "Aktien kleiner Firmen ([[Small Caps|small-cap]]) brachten historisch im Schnitt mehr Rendite, schwankten aber auch stärker als große Firmen. Die Spanne reichte von +142,9 % (1933) bis −58,0 % (1937).\n\nZuletzt war der Vorsprung klein: 1980–2020 brachten Small Caps 12,13 % pro Jahr, Large Caps 11,82 %.",
+      "source": {
+        "chapter": "12 Historical Performance of US Markets",
+        "section": "12.4 Historical Picture of Returns to Stocks",
+        "bookPage": 371,
+        "pdfPage": 386
+      }
+    },
+    {
+      "id": "m01-l14-14",
+      "type": "mc",
+      "question": "Was zeigt die Kapitalmarktgeschichte laut Buch über Aktien kleiner Unternehmen im Vergleich zu großen?",
+      "options": [
+        "Geringere Rendite bei geringerer Schwankung",
+        "Gleiche Rendite bei gleicher Schwankung",
+        "Höhere Durchschnittsrendite, aber auch stärkere Schwankung"
+      ],
+      "answer": 2,
+      "explanation": "Small Caps brachten im Schnitt mehr, schwankten aber auch stärker – von +142,9 % bis −58,0 % in einzelnen Jahren.",
+      "source": {
+        "chapter": "12 Historical Performance of US Markets",
+        "section": "12.4 Historical Picture of Returns to Stocks",
+        "bookPage": 371,
+        "pdfPage": 386
+      }
+    },
+    {
+      "id": "m01-l14-15",
+      "type": "info",
+      "title": "Lohnt sich Market Timing?",
+      "text": "Das Buch nennt ein Beispiel: 10.000 $ in einem S&P-500-Indexfonds wuchsen von 1980 bis Mitte 2020 auf **697.421 $**.\n\nWer in dieser Zeit nur die 5 besten Börsentage verpasste, kam auf lediglich **432.411 $**. Ein paar wenige starke Tage machen also einen großen Teil der Rendite aus.",
+      "source": {
+        "chapter": "12 Historical Performance of US Markets",
+        "section": "12.4 Historical Picture of Returns to Stocks",
+        "bookPage": 372,
+        "pdfPage": 387
+      }
+    },
+    {
+      "id": "m01-l14-16",
+      "type": "calc",
+      "question": "Wie viele Dollar weniger hatte laut Buchbeispiel ein Anleger am Ende, der die 5 besten Börsentage verpasste (697.421 $ gegenüber 432.411 $)?",
+      "answer": 265010,
+      "tolerance": 1,
+      "unit": "$",
+      "explanation": "Rechenweg: 697.421 $ − 432.411 $ = 265.010 $.",
+      "source": {
+        "chapter": "12 Historical Performance of US Markets",
+        "section": "12.4 Historical Picture of Returns to Stocks",
+        "bookPage": 372,
+        "pdfPage": 387
+      }
+    },
+    {
+      "id": "m01-l14-17",
+      "type": "info",
+      "title": "Internationale Märkte",
+      "text": "US-Aktien gehörten seit 1900 zu den renditestärksten der Welt; über 121 Jahre lag nur Australien vorn.\n\nAndere etablierte Märkte brachten meist nicht mehr, bieten aber Vorteile der [[Diversifikation|diversification]]. Das größte Renditepotenzial – und das größte Verlustrisiko – liegt womöglich in Schwellen- und Entwicklungsländern.",
+      "source": {
+        "chapter": "12 Historical Performance of US Markets",
+        "section": "12.4 Historical Picture of Returns to Stocks",
+        "bookPage": 374,
+        "pdfPage": 389
+      }
+    },
+    {
+      "id": "m01-l14-18",
+      "type": "info",
+      "title": "Mehr Rendite, mehr Risiko",
+      "text": "Aktien brachten die höchsten Durchschnittsrenditen der behandelten Anlagen. Dafür tragen Aktionäre mehr Risiko als Anleihe- oder Geldmarktanleger.\n\nTrotz hoher Durchschnittsrendite hatten Aktienmärkte in rund 25 % der Jahre negative Renditen – deutlich häufiger als Geldmarkt- oder Anleihepapiere.",
+      "source": {
+        "chapter": "12 Historical Performance of US Markets",
+        "section": "12.4 Historical Picture of Returns to Stocks",
+        "bookPage": 376,
+        "pdfPage": 391
+      }
+    }
+  ]
+}

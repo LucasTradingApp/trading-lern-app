@@ -1,0 +1,280 @@
+{
+  "id": "m01-l10",
+  "title": "Risiken von Anleihen",
+  "summary": "Anleihen unterliegen vor allem dem Zinsänderungs- und dem Ausfallrisiko, das Rating-Agenturen bewerten, und Anleger verdienen über Zinsen und Kursgewinne, wobei Laddering das Risiko streuen kann.",
+  "cards": [
+    {
+      "id": "m01-l10-01",
+      "type": "info",
+      "title": "Anleihen haben Risiken",
+      "text": "Anleihen sind festverzinsliche Anlagen (Fixed Income). Deshalb unterliegen sie Risiken, die ihren Marktwert drücken können.\n\nDie häufigsten und bekanntesten sind das [[Zinsänderungsrisiko|interest-rate-risk]] und das [[Ausfallrisiko|default-risk]]. Daneben gibt es weitere Risiken, die man kennen sollte.",
+      "source": {
+        "chapter": "10 Bonds and Bond Valuation",
+        "section": "10.4 Risks of Interest Rates and Default",
+        "bookPage": 301,
+        "pdfPage": 316
+      }
+    },
+    {
+      "id": "m01-l10-02",
+      "type": "info",
+      "title": "Credit Risk",
+      "text": "Beim [[Credit Risk|credit-risk]] (Kreditrisiko) zweifeln Anleger daran, dass der Emittent seine Zahlungen leisten kann. Dann verlangen sie schon beim Kauf eine höhere Rendite.\n\nStaatsanleihen gelten wegen der relativen Stabilität von Staaten im Vergleich zu Unternehmen als Anleihen mit geringem Kreditrisiko.",
+      "source": {
+        "chapter": "10 Bonds and Bond Valuation",
+        "section": "10.4 Risks of Interest Rates and Default",
+        "bookPage": 301,
+        "pdfPage": 316
+      }
+    },
+    {
+      "id": "m01-l10-03",
+      "type": "info",
+      "title": "Liquidity Risk",
+      "text": "Beim [[Liquidity Risk|liquidity-risk]] (Liquiditätsrisiko) befürchten Anleger, dass sich eine Anleihe schwer verkaufen lässt. Sie hat dann meist eine höhere Rendite als Ausgleich.\n\nStaatsanleihen sind in der Regel sehr liquide und haben die niedrigsten Renditen. Nennenswertes Liquiditätsrisiko haben sie nur in schweren Wirtschaftskrisen.",
+      "source": {
+        "chapter": "10 Bonds and Bond Valuation",
+        "section": "10.4 Risks of Interest Rates and Default",
+        "bookPage": 301,
+        "pdfPage": 316
+      }
+    },
+    {
+      "id": "m01-l10-04",
+      "type": "info",
+      "title": "Duration Risk",
+      "text": "Das [[Duration Risk|duration-risk]] beschreibt, wie empfindlich der Kurs einer Anleihe auf eine Zinsänderung um 1 % reagiert.\n\nDie Duration wird als Zahl ausgedrückt: **Je höher die Duration, desto stärker reagiert die Anleihe auf Zinsänderungen.**",
+      "source": {
+        "chapter": "10 Bonds and Bond Valuation",
+        "section": "10.4 Risks of Interest Rates and Default",
+        "bookPage": 301,
+        "pdfPage": 316
+      }
+    },
+    {
+      "id": "m01-l10-05",
+      "type": "match",
+      "question": "Ordne das Risiko der passenden Beschreibung zu.",
+      "pairs": [
+        {
+          "left": "Credit Risk",
+          "right": "Der Emittent kann seine Zahlungen vielleicht nicht leisten"
+        },
+        {
+          "left": "Liquidity Risk",
+          "right": "Die Anleihe lässt sich womöglich schwer verkaufen"
+        },
+        {
+          "left": "Duration Risk",
+          "right": "Empfindlichkeit des Kurses gegenüber einer Zinsänderung um 1 %"
+        }
+      ],
+      "explanation": "Alle drei Risiken werden im Buch als weitere Anleiherisiken neben Zins- und Ausfallrisiko genannt.",
+      "source": {
+        "chapter": "10 Bonds and Bond Valuation",
+        "section": "10.4 Risks of Interest Rates and Default",
+        "bookPage": 301,
+        "pdfPage": 316
+      }
+    },
+    {
+      "id": "m01-l10-06",
+      "type": "info",
+      "title": "Call Risk und Reinvestment Risk",
+      "text": "[[Call Risk|call-risk]]: Hat eine Anleihe eine Kündigungsoption, kann der Emittent sie vor Fälligkeit zurückzahlen – meist wenn die Zinsen gefallen sind und er sich günstiger neu verschulden kann.\n\nDaraus folgt das [[Reinvestment Risk|reinvestment-risk]]: Der Anleger findet für das zurückgezahlte Geld nur schlechter verzinste Anlagen.",
+      "source": {
+        "chapter": "10 Bonds and Bond Valuation",
+        "section": "10.4 Risks of Interest Rates and Default",
+        "bookPage": 302,
+        "pdfPage": 317
+      }
+    },
+    {
+      "id": "m01-l10-07",
+      "type": "info",
+      "title": "Das Zinsänderungsrisiko",
+      "text": "Steigen die Zinsen, fallen die Anleihekurse. Das ist der Kern des [[Zinsänderungsrisikos|interest-rate-risk]].\n\nJeder Anleger in festverzinsliche Wertpapiere muss irgendwann damit umgehen. Es wird auch **Marktrisiko** genannt und steigt in der Regel, je länger man eine Anleihe hält.",
+      "source": {
+        "chapter": "10 Bonds and Bond Valuation",
+        "section": "10.4 Risks of Interest Rates and Default",
+        "bookPage": 302,
+        "pdfPage": 317
+      }
+    },
+    {
+      "id": "m01-l10-08",
+      "type": "tf",
+      "statement": "Das Zinsänderungsrisiko sinkt in der Regel, je länger ein Anleger eine Anleihe hält.",
+      "answer": false,
+      "explanation": "Falsch. Laut Buch steigt das Zinsänderungsrisiko (Marktrisiko) in der Regel, je länger man eine Anleihe hält.",
+      "source": {
+        "chapter": "10 Bonds and Bond Valuation",
+        "section": "10.4 Risks of Interest Rates and Default",
+        "bookPage": 302,
+        "pdfPage": 317
+      }
+    },
+    {
+      "id": "m01-l10-09",
+      "type": "info",
+      "title": "Das Ausfallrisiko",
+      "text": "Beim [[Ausfallrisiko|default-risk]] geht es darum, dass der Emittent Zahlungen verspätet leistet oder im schlimmsten Fall gar nicht mehr zahlen kann.\n\nUS-Staatsanleihen (Treasuries) gelten als frei von Ausfallrisiko, weil der Staat voll dahintersteht. Bei den meisten Unternehmensanleihen besteht dagegen eine gewisse Ausfallgefahr.",
+      "source": {
+        "chapter": "10 Bonds and Bond Valuation",
+        "section": "10.4 Risks of Interest Rates and Default",
+        "bookPage": 302,
+        "pdfPage": 317
+      }
+    },
+    {
+      "id": "m01-l10-10",
+      "type": "info",
+      "title": "Ratings und Rating-Agenturen",
+      "text": "[[Rating-Agenturen|rating-agency]] bewerten, wie wahrscheinlich ein Ausfall ist. Die drei größten sind Fitch, Moody's und S&P.\n\nDie beste Note ist **AAA** (Moody's: Aaa), dann **AA** (Aa) usw. Alles ab **BBB** (Moody's: Baa) aufwärts heißt [[Investment Grade|investment-grade]] und gilt als stark und stabil.",
+      "source": {
+        "chapter": "10 Bonds and Bond Valuation",
+        "section": "10.4 Risks of Interest Rates and Default",
+        "bookPage": 302,
+        "pdfPage": 317
+      }
+    },
+    {
+      "id": "m01-l10-11",
+      "type": "mc",
+      "question": "Welches ist bei S&P und Fitch die niedrigste Note, die noch als Investment Grade gilt?",
+      "options": [
+        "A",
+        "BB",
+        "AA",
+        "BBB"
+      ],
+      "answer": 3,
+      "explanation": "BBB (bei Moody's Baa) ist die Untergrenze für Investment Grade; darunter beginnt der spekulative Bereich.",
+      "source": {
+        "chapter": "10 Bonds and Bond Valuation",
+        "section": "10.4 Risks of Interest Rates and Default",
+        "bookPage": 302,
+        "pdfPage": 317
+      }
+    },
+    {
+      "id": "m01-l10-12",
+      "type": "info",
+      "title": "Junk Bonds",
+      "text": "Investment-Grade-Anleihen sind beliebt, auch weil viele Banken und einige Pensionsfonds nur solche Anleihen handeln dürfen.\n\nAnleihen mit einem Rating unter BBB (Moody's: Baa) heißen High-Yield Bonds oder [[Junk Bonds|junk-bond]]. Laut Ratingtabelle gelten sie als spekulativ; ab CCC droht wahrscheinlich die Insolvenz.",
+      "source": {
+        "chapter": "10 Bonds and Bond Valuation",
+        "section": "10.4 Risks of Interest Rates and Default",
+        "bookPage": 303,
+        "pdfPage": 318
+      }
+    },
+    {
+      "id": "m01-l10-13",
+      "type": "info",
+      "title": "Ratings sind nur Einschätzungen",
+      "text": "Ratings sind nur Urteile über die künftige Fähigkeit eines Unternehmens, seine Schulden zu bedienen. Es gibt keine feste Berechnungsmethode.\n\nAnalysten können ein Rating aber oft anhand von Kennzahlen des Emittenten abschätzen, etwa Verschuldungsgrad, Verhältnis von Gewinn zu Zinsen und Gesamtkapitalrendite.",
+      "source": {
+        "chapter": "10 Bonds and Bond Valuation",
+        "section": "10.4 Risks of Interest Rates and Default",
+        "bookPage": 303,
+        "pdfPage": 318
+      }
+    },
+    {
+      "id": "m01-l10-14",
+      "type": "info",
+      "title": "Beispiel Enron",
+      "text": "Das Ratingsystem ist nicht unfehlbar. Der Energiekonzern Enron brach 2001 zusammen.\n\nNur zwei Monate vor dem Zusammenbruch waren seine Anleihen noch als **Investment Grade** eingestuft und galten als relativ sicher mit geringem Risiko für Anleger.",
+      "source": {
+        "chapter": "10 Bonds and Bond Valuation",
+        "section": "10.4 Risks of Interest Rates and Default",
+        "bookPage": 303,
+        "pdfPage": 318
+      }
+    },
+    {
+      "id": "m01-l10-15",
+      "type": "tf",
+      "statement": "Die Anleihen von Enron galten zwei Monate vor dem Zusammenbruch noch als Investment Grade.",
+      "answer": true,
+      "explanation": "Richtig. Das Beispiel zeigt laut Buch, dass das Ratingsystem nicht unfehlbar ist.",
+      "source": {
+        "chapter": "10 Bonds and Bond Valuation",
+        "section": "10.4 Risks of Interest Rates and Default",
+        "bookPage": 303,
+        "pdfPage": 318
+      }
+    },
+    {
+      "id": "m01-l10-16",
+      "type": "info",
+      "title": "Zwei Ertragsquellen",
+      "text": "Anleger verdienen mit Anleihen auf zwei Wegen: durch **Zinserträge** (Kupons) und durch **[[Kursgewinne|capital-gain]]**.\n\nBeispiel aus dem Buch: Eine 5-%-Anleihe mit 1.000 $ Nennwert, 20 Jahren Laufzeit und jährlichem Kupon bringt 20 Kupons, zusammen 1.000 $.",
+      "source": {
+        "chapter": "10 Bonds and Bond Valuation",
+        "section": "10.4 Risks of Interest Rates and Default",
+        "bookPage": 305,
+        "pdfPage": 320
+      }
+    },
+    {
+      "id": "m01-l10-17",
+      "type": "calc",
+      "question": "Eine Anleihe hat 1.000 $ Nennwert, einen Kuponzins von 4 %, jährliche Kupons und 10 Jahre Laufzeit. Wie viel Zinsen erhält der Anleger insgesamt über die ganze Laufzeit?",
+      "answer": 400,
+      "tolerance": 0.5,
+      "unit": "$",
+      "explanation": "Rechenweg: Kupon pro Jahr = 1.000 $ × 0,04 = 40 $; über 10 Jahre: 10 × 40 $ = 400 $.",
+      "source": {
+        "chapter": "10 Bonds and Bond Valuation",
+        "section": "10.4 Risks of Interest Rates and Default",
+        "bookPage": 305,
+        "pdfPage": 320
+      }
+    },
+    {
+      "id": "m01-l10-18",
+      "type": "info",
+      "title": "Kursgewinne und -verluste",
+      "text": "Wer eine Anleihe vor Fälligkeit über einen Broker verkauft, macht Gewinn oder Verlust – je nachdem, ob sie über oder unter dem Nennwert verkauft wird.\n\nBeispiel: Bringt eine Anleihe 7 % und vergleichbare Anleihen rentieren plötzlich 10 %, muss der Verkäufer seinen Preis senken. Fallen die Marktzinsen, kann er dagegen teurer verkaufen.",
+      "source": {
+        "chapter": "10 Bonds and Bond Valuation",
+        "section": "10.4 Risks of Interest Rates and Default",
+        "bookPage": 305,
+        "pdfPage": 320
+      }
+    },
+    {
+      "id": "m01-l10-19",
+      "type": "info",
+      "title": "Bond Laddering",
+      "text": "Beim [[Bond Laddering|bond-laddering]] verteilt man das Geld auf Anleihen, die in regelmäßigen Abständen fällig werden – z. B. 10 Anleihen mit 1 bis 10 Jahren Laufzeit. Wird die erste fällig, kauft man eine neue 10-jährige.\n\nKurze Laufzeiten bringen Stabilität, lange höhere Erträge. Die Leiter ist weniger riskant als nur lange Anleihen.",
+      "source": {
+        "chapter": "10 Bonds and Bond Valuation",
+        "section": "10.4 Risks of Interest Rates and Default",
+        "bookPage": 305,
+        "pdfPage": 320
+      }
+    },
+    {
+      "id": "m01-l10-20",
+      "type": "mc",
+      "question": "Was ist laut Buch ein Vorteil einer Bond-Leiter (Bond Ladder)?",
+      "options": [
+        "Sie schließt jedes Zinsänderungsrisiko vollständig aus",
+        "Sie ist weniger riskant als eine Anlage nur in langfristige Anleihen",
+        "Sie enthält ausschließlich Anleihen mit gleicher Laufzeit",
+        "Sie garantiert immer die höchste Rendite am Markt"
+      ],
+      "answer": 1,
+      "explanation": "Der kurzfristige Teil der Leiter senkt das Gesamtrisiko im Vergleich zu einer reinen Langfrist-Anlage.",
+      "source": {
+        "chapter": "10 Bonds and Bond Valuation",
+        "section": "10.4 Risks of Interest Rates and Default",
+        "bookPage": 305,
+        "pdfPage": 320
+      }
+    }
+  ]
+}

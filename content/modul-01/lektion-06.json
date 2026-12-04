@@ -1,0 +1,245 @@
+{
+  "id": "m01-l06",
+  "title": "Inflation",
+  "summary": "Inflation lässt die Kaufkraft des Geldes sinken, verteilt Vermögen zwischen Kreditgebern, Kreditnehmern und Arbeitnehmern um und trifft nicht alle Güter gleich stark.",
+  "cards": [
+    {
+      "id": "m01-l06-01",
+      "type": "info",
+      "title": "Warum Inflation für Anleger zählt",
+      "text": "Renditen, die um Preisänderungen bereinigt sind, zeigen Wert und Vermögen besser.\n\nHalten deine Anlageerträge nicht mit den steigenden Preisen Schritt, hast du vielleicht ein **größeres Depot**, aber **weniger Kaufkraft**.",
+      "source": {
+        "chapter": "12 Historical Performance of US Markets",
+        "section": "12.2 Historical Picture of Inflation",
+        "bookPage": 362,
+        "pdfPage": 377
+      }
+    },
+    {
+      "id": "m01-l06-02",
+      "type": "info",
+      "title": "Was ist Inflation?",
+      "text": "[[Inflation|inflation]] liegt vor, wenn Dinge mehr kosten und dein Geld heute **weniger kauft** als gestern.\n\nDie [[Kaufkraft|purchasing-power]] deines Geldes sinkt also.",
+      "source": {
+        "chapter": "12 Historical Performance of US Markets",
+        "section": "12.2 Historical Picture of Inflation",
+        "bookPage": 362,
+        "pdfPage": 377
+      }
+    },
+    {
+      "id": "m01-l06-03",
+      "type": "info",
+      "title": "Das Ziel der Notenbank",
+      "text": "Viele Menschen mögen Inflation nicht und sorgen sich über steigende Preise.\n\nZwei der wichtigsten Ziele der US-Notenbank (Federal Reserve) sind daher **Preisstabilität** und **moderate Zinsen**.",
+      "source": {
+        "chapter": "12 Historical Performance of US Markets",
+        "section": "12.2 Historical Picture of Inflation",
+        "bookPage": 362,
+        "pdfPage": 377
+      }
+    },
+    {
+      "id": "m01-l06-04",
+      "type": "info",
+      "title": "Erwartete Inflation steckt im Zins",
+      "text": "Ökonomen sagen die Inflation im Durchschnitt recht gut voraus.\n\nDie [[erwartete Inflation|expected-inflation]] wird in die Zinsen eingerechnet, die Anleger für Finanzprodukte wie Kredite mit festem Zins oder Anleihen verlangen bzw. zu zahlen bereit sind.",
+      "source": {
+        "chapter": "12 Historical Performance of US Markets",
+        "section": "12.2 Historical Picture of Inflation",
+        "bookPage": 362,
+        "pdfPage": 377
+      }
+    },
+    {
+      "id": "m01-l06-05",
+      "type": "info",
+      "title": "Wenn die Inflation höher ausfällt als erwartet",
+      "text": "Liegt die tatsächliche Inflation über der erwarteten, zahlen Kreditnehmer – etwa bei einer Hypothek – mit **weniger wertvollen Dollar** zurück. Sie profitieren.\n\nKreditgeber erhalten genau diese Dollar und verlieren unerwartet Kaufkraft.",
+      "source": {
+        "chapter": "12 Historical Performance of US Markets",
+        "section": "12.2 Historical Picture of Inflation",
+        "bookPage": 362,
+        "pdfPage": 377
+      }
+    },
+    {
+      "id": "m01-l06-06",
+      "type": "tf",
+      "statement": "Ist die tatsächliche Inflation höher als erwartet, profitiert der Kreditgeber eines Festzinskredits.",
+      "answer": false,
+      "explanation": "Falsch. Der Kreditnehmer profitiert, weil er mit weniger wertvollen Dollar zurückzahlt. Der Kreditgeber verliert Kaufkraft.",
+      "source": {
+        "chapter": "12 Historical Performance of US Markets",
+        "section": "12.2 Historical Picture of Inflation",
+        "bookPage": 362,
+        "pdfPage": 377
+      }
+    },
+    {
+      "id": "m01-l06-07",
+      "type": "info",
+      "title": "Deflation: fallende Preise",
+      "text": "[[Deflation|deflation]] bedeutet fallende Preise. Sie wird mit Rezessionen oder sogar Depressionen in Verbindung gebracht und gilt als **noch ernsteres Problem** als Inflation.\n\nPolitiker befürworten deshalb meist eine moderate Inflation und meiden Preisänderungen von null oder darunter.",
+      "source": {
+        "chapter": "12 Historical Performance of US Markets",
+        "section": "12.2 Historical Picture of Inflation",
+        "bookPage": 362,
+        "pdfPage": 377
+      }
+    },
+    {
+      "id": "m01-l06-08",
+      "type": "mc",
+      "question": "Welche Preisentwicklung befürworten Politiker laut Buch in der Regel?",
+      "options": [
+        "Moderate Inflation",
+        "Deflation",
+        "Preisänderungen von genau null",
+        "Möglichst hohe Inflation"
+      ],
+      "answer": 0,
+      "explanation": "Deflation gilt als noch ernster als Inflation; deshalb wird eine moderate Inflation bevorzugt.",
+      "source": {
+        "chapter": "12 Historical Performance of US Markets",
+        "section": "12.2 Historical Picture of Inflation",
+        "bookPage": 362,
+        "pdfPage": 377
+      }
+    },
+    {
+      "id": "m01-l06-09",
+      "type": "info",
+      "title": "Inflation verteilt Vermögen um",
+      "text": "Inflation verteilt letztlich Vermögen um: Kreditgeber mit Festzins erhalten weniger wertvolle Dollar zurück, Kreditnehmer zahlen mit ihnen.\n\nAuch Arbeitnehmer erhalten weniger wertvolle Dollar – besonders, wenn ihre Lohnerhöhungen den Preisen hinterherhinken.",
+      "source": {
+        "chapter": "12 Historical Performance of US Markets",
+        "section": "12.2 Historical Picture of Inflation",
+        "bookPage": 363,
+        "pdfPage": 378
+      }
+    },
+    {
+      "id": "m01-l06-10",
+      "type": "info",
+      "title": "Ein bisschen Inflation, zu viel Inflation",
+      "text": "Moderate Inflation kann einer konsumgetriebenen Wirtschaft nützen, wenn Verbraucher Geld ausgeben, bevor die Preise steigen.\n\nZu viel Inflation kann jedoch zu hektischen Käufen führen, die Preise weiter treiben und schneller steigen als die Löhne.",
+      "source": {
+        "chapter": "12 Historical Performance of US Markets",
+        "section": "12.2 Historical Picture of Inflation",
+        "bookPage": 363,
+        "pdfPage": 378
+      }
+    },
+    {
+      "id": "m01-l06-11",
+      "type": "info",
+      "title": "Folgen für Zinsen und Wachstum",
+      "text": "Höhere Inflation erhöht die Zinsen für **neue** Kredite. Das kann Investitionen von Unternehmen und das Wirtschaftswachstum bremsen.\n\nAußerdem hebt Inflation das allgemeine Preisniveau – für Menschen mit **festem Einkommen** kann das zur Härte werden.",
+      "source": {
+        "chapter": "12 Historical Performance of US Markets",
+        "section": "12.2 Historical Picture of Inflation",
+        "bookPage": 363,
+        "pdfPage": 378
+      }
+    },
+    {
+      "id": "m01-l06-12",
+      "type": "match",
+      "question": "Ordne zu: Wie trifft Inflation die einzelnen Gruppen?",
+      "pairs": [
+        {
+          "left": "Kreditgeber mit Festzins",
+          "right": "erhalten weniger wertvolle Dollar zurück"
+        },
+        {
+          "left": "Kreditnehmer",
+          "right": "zahlen mit weniger wertvollen Dollar zurück"
+        },
+        {
+          "left": "Arbeitnehmer mit nachhinkenden Löhnen",
+          "right": "erhalten weniger wertvolle Dollar"
+        },
+        {
+          "left": "Menschen mit festem Einkommen",
+          "right": "können durch steigende Preise in Not geraten"
+        }
+      ],
+      "explanation": "Inflation verteilt Vermögen um – manche gewinnen, andere verlieren.",
+      "source": {
+        "chapter": "12 Historical Performance of US Markets",
+        "section": "12.2 Historical Picture of Inflation",
+        "bookPage": 363,
+        "pdfPage": 378
+      }
+    },
+    {
+      "id": "m01-l06-13",
+      "type": "info",
+      "title": "Nicht alles wird gleich teurer",
+      "text": "Inflation trifft nicht alle Güter gleich. Der [[Verbraucherpreisindex|consumer-price-index]] (CPI) stieg 1980–2020 im Schnitt um **2,90 %** pro Jahr.\n\nStudiengebühren stiegen um 6,49 % jährlich, Mieten um 3,67 %. Gebrauchte Autos und Trucks verteuerten sich nur um 2,12 % pro Jahr.",
+      "source": {
+        "chapter": "12 Historical Performance of US Markets",
+        "section": "12.2 Historical Picture of Inflation",
+        "bookPage": 363,
+        "pdfPage": 378
+      }
+    },
+    {
+      "id": "m01-l06-14",
+      "type": "mc",
+      "question": "Welche Preise stiegen 1980–2020 laut Buch deutlich langsamer als der CPI?",
+      "options": [
+        "Studiengebühren",
+        "Mieten",
+        "Gebrauchte Autos und Trucks",
+        "Alle Güter stiegen gleich schnell"
+      ],
+      "answer": 2,
+      "explanation": "Gebrauchte Autos und Trucks: 2,12 % pro Jahr gegenüber 2,90 % beim CPI. Studiengebühren und Mieten stiegen schneller.",
+      "source": {
+        "chapter": "12 Historical Performance of US Markets",
+        "section": "12.2 Historical Picture of Inflation",
+        "bookPage": 363,
+        "pdfPage": 378
+      }
+    },
+    {
+      "id": "m01-l06-15",
+      "type": "info",
+      "title": "Der CPI: ein Warenkorb",
+      "text": "Der CPI misst, wie sich die Preise für einen **Warenkorb** aus Gütern und Dienstleistungen in den USA verändert haben. Er umfasst acht große Ausgabenkategorien.\n\nRegionen und Bevölkerungsgruppen können unterschiedliche Inflation erleben – Rentner geben z. B. mehr für Gesundheit aus. Daher gibt es mehrere Inflationsmaße.",
+      "source": {
+        "chapter": "12 Historical Performance of US Markets",
+        "section": "12.2 Historical Picture of Inflation",
+        "bookPage": 363,
+        "pdfPage": 378
+      }
+    },
+    {
+      "id": "m01-l06-16",
+      "type": "info",
+      "title": "Kleine Raten, große Wirkung",
+      "text": "Ein Warenkorb, der 1984 100 $ kostete, kostete Ende 2020 etwa **260 $** – ein Anstieg um 160 %.\n\nDie durchschnittliche Inflationsrate lag dabei nur bei 2,55 % pro Jahr, unter dem langfristigen US-Durchschnitt von 3 %. Auch moderate Raten führen also zu deutlich höheren Preisen.",
+      "source": {
+        "chapter": "12 Historical Performance of US Markets",
+        "section": "12.2 Historical Picture of Inflation",
+        "bookPage": 363,
+        "pdfPage": 378
+      }
+    },
+    {
+      "id": "m01-l06-17",
+      "type": "tf",
+      "statement": "Laut Buch führte eine durchschnittliche Inflation von 2,55 % pro Jahr von 1984 bis 2020 nur zu einem geringen Preisanstieg.",
+      "answer": false,
+      "explanation": "Falsch. Der Warenkorb verteuerte sich von 100 $ auf etwa 260 $ – ein Plus von 160 %.",
+      "source": {
+        "chapter": "12 Historical Performance of US Markets",
+        "section": "12.2 Historical Picture of Inflation",
+        "bookPage": 363,
+        "pdfPage": 378
+      }
+    }
+  ]
+}

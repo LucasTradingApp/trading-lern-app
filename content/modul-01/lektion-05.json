@@ -1,0 +1,270 @@
+{
+  "id": "m01-l05",
+  "title": "Wechselkurse",
+  "summary": "Ein Wechselkurs ist der Preis einer Währung, der sich durch Angebot und Nachfrage verändert und Unternehmen verschiedenen Wechselkursrisiken aussetzt.",
+  "cards": [
+    {
+      "id": "m01-l05-01",
+      "type": "info",
+      "title": "Ein Wechselkurs ist ein Preis",
+      "text": "Ein [[Wechselkurs|exchange-rate]] ist einfach der Preis einer Währung. Wer in den USA lebt und nach Mexiko reist, braucht Pesos für Essen und Hotel – und muss diese Pesos mit Dollar **kaufen**.\n\nDer Wechselkurs sagt, zu welchem Preis man eine Währung gegen eine andere tauschen kann.",
+      "source": {
+        "chapter": "3 Economic Foundations: Money and Rates",
+        "section": "3.5 Foreign Exchange Rates",
+        "bookPage": 89,
+        "pdfPage": 104
+      }
+    },
+    {
+      "id": "m01-l05-02",
+      "type": "info",
+      "title": "Beispiel: Pesos kaufen",
+      "text": "Angenommen, die Bank verlangt 0,0625 $ für einen mexikanischen Peso. Ein Peso kostet also sechseinviertel Cent.\n\nWer 10.000 Pesos mit auf die Reise nehmen will, zahlt dafür 10.000 × 0,0625 $ = **625 $**.",
+      "source": {
+        "chapter": "3 Economic Foundations: Money and Rates",
+        "section": "3.5 Foreign Exchange Rates",
+        "bookPage": 89,
+        "pdfPage": 104
+      }
+    },
+    {
+      "id": "m01-l05-03",
+      "type": "info",
+      "title": "Der Spot-Kurs",
+      "text": "Den Preis, den du **jetzt sofort** für eine Währung zahlen würdest, nennt man [[Spot-Kurs|spot-exchange-rate]] (Spot Exchange Rate).\n\nIm Buch werden Kürzel verwendet: **MXN** steht für den mexikanischen Peso, **USD** für den US-Dollar.",
+      "source": {
+        "chapter": "3 Economic Foundations: Money and Rates",
+        "section": "3.5 Foreign Exchange Rates",
+        "bookPage": 89,
+        "pdfPage": 104
+      }
+    },
+    {
+      "id": "m01-l05-04",
+      "type": "calc",
+      "question": "Ein Peso kostet 0,0625 $. Wie viele Dollar kosten 8.000 Pesos?",
+      "answer": 500.0,
+      "tolerance": 0.5,
+      "unit": "$",
+      "explanation": "Rechenweg: 8.000 × 0,0625 $ = 500 $",
+      "source": {
+        "chapter": "3 Economic Foundations: Money and Rates",
+        "section": "3.5 Foreign Exchange Rates",
+        "bookPage": 89,
+        "pdfPage": 104
+      }
+    },
+    {
+      "id": "m01-l05-05",
+      "type": "info",
+      "title": "Den Kurs umdrehen",
+      "text": "Kennst du den Preis eines Pesos in Dollar, findest du leicht den Preis eines Dollars in Pesos: Teile 1 durch den Peso-Preis.\n\n1 ÷ 0,0625 = **16**. Wer Pesos besitzt und Dollar kaufen will, zahlt also 16 Pesos (MXN 16) pro Dollar.",
+      "source": {
+        "chapter": "3 Economic Foundations: Money and Rates",
+        "section": "3.5 Foreign Exchange Rates",
+        "bookPage": 89,
+        "pdfPage": 104
+      }
+    },
+    {
+      "id": "m01-l05-06",
+      "type": "calc",
+      "question": "Ein Peso kostet 0,05 $. Wie viele Pesos kostet dann ein US-Dollar?",
+      "answer": 20.0,
+      "tolerance": 0.01,
+      "unit": "MXN",
+      "explanation": "Rechenweg: 1 ÷ 0,05 = 20 Pesos pro Dollar.",
+      "source": {
+        "chapter": "3 Economic Foundations: Money and Rates",
+        "section": "3.5 Foreign Exchange Rates",
+        "bookPage": 90,
+        "pdfPage": 105
+      }
+    },
+    {
+      "id": "m01-l05-07",
+      "type": "info",
+      "title": "Aufwertung einer Währung",
+      "text": "Auch Währungspreise ändern sich – ähnlich wie der Benzinpreis. Eine [[Aufwertung|currency-appreciation]] liegt vor, wenn eine Währung **mehr kostet** als vorher.\n\nBeispiel: Kostet ein Peso jetzt 0,08 $ statt 0,0625 $, ist sein Preis gestiegen – der Peso hat aufgewertet.",
+      "source": {
+        "chapter": "3 Economic Foundations: Money and Rates",
+        "section": "3.5 Foreign Exchange Rates",
+        "bookPage": 89,
+        "pdfPage": 104
+      }
+    },
+    {
+      "id": "m01-l05-08",
+      "type": "info",
+      "title": "Angebot und Nachfrage bestimmen den Kurs",
+      "text": "Währungspreise entstehen am Markt durch Angebot und Nachfrage.\n\nDer Peso wertet auf, wenn entweder die **Nachfrage** nach Pesos **steigt** oder das **Angebot** an Pesos **sinkt**.",
+      "source": {
+        "chapter": "3 Economic Foundations: Money and Rates",
+        "section": "3.5 Foreign Exchange Rates",
+        "bookPage": 90,
+        "pdfPage": 105
+      }
+    },
+    {
+      "id": "m01-l05-09",
+      "type": "info",
+      "title": "Abwertung einer Währung",
+      "text": "Eine Währung kann auch [[abwerten|currency-depreciation]]: Kostet ein Peso nur noch 0,05 $, braucht man weniger Dollar für einen Peso – der Peso hat abgewertet.\n\nUrsache ist entweder eine **sinkende Nachfrage** nach Pesos oder ein **steigendes Angebot** an Pesos.",
+      "source": {
+        "chapter": "3 Economic Foundations: Money and Rates",
+        "section": "3.5 Foreign Exchange Rates",
+        "bookPage": 90,
+        "pdfPage": 105
+      }
+    },
+    {
+      "id": "m01-l05-10",
+      "type": "info",
+      "title": "Zwei Seiten derselben Medaille",
+      "text": "Ein Wechselkurs ist der Preis einer Währung, ausgedrückt in einer anderen. Wertet eine der beiden Währungen ab, muss die andere deshalb automatisch **aufwerten**.\n\nKostet ein Peso 0,05 $, kostet ein Dollar 1 ÷ 0,05 = 20 Pesos.",
+      "source": {
+        "chapter": "3 Economic Foundations: Money and Rates",
+        "section": "3.5 Foreign Exchange Rates",
+        "bookPage": 90,
+        "pdfPage": 105
+      }
+    },
+    {
+      "id": "m01-l05-11",
+      "type": "tf",
+      "statement": "Wenn der Peso gegenüber dem Dollar abwertet, wertet der Dollar gegenüber dem Peso gleichzeitig auf.",
+      "answer": true,
+      "explanation": "Richtig. Ein Wechselkurs verbindet immer zwei Währungen – wertet eine ab, wertet die andere per Definition auf.",
+      "source": {
+        "chapter": "3 Economic Foundations: Money and Rates",
+        "section": "3.5 Foreign Exchange Rates",
+        "bookPage": 90,
+        "pdfPage": 105
+      }
+    },
+    {
+      "id": "m01-l05-12",
+      "type": "mc",
+      "question": "Was kann laut Buch dazu führen, dass der Peso aufwertet?",
+      "options": [
+        "Das Angebot an Pesos steigt",
+        "Die Nachfrage nach Pesos sinkt",
+        "Die Nachfrage nach Pesos steigt",
+        "Der Dollar wertet gegenüber dem Peso auf"
+      ],
+      "answer": 2,
+      "explanation": "Eine steigende Nachfrage (oder ein sinkendes Angebot) macht den Peso teurer – er wertet auf.",
+      "source": {
+        "chapter": "3 Economic Foundations: Money and Rates",
+        "section": "3.5 Foreign Exchange Rates",
+        "bookPage": 90,
+        "pdfPage": 105
+      }
+    },
+    {
+      "id": "m01-l05-13",
+      "type": "info",
+      "title": "Wechselkursrisiko",
+      "text": "Unternehmen mit internationalen Geschäften tragen ein [[Wechselkursrisiko|exchange-rate-risk]]: Ändern sich Kurse, kann das die Firma auf verschiedene Weise treffen.\n\nEine Form ist das [[Transaction Exposure|transaction-exposure]]: Der Wert erwarteter Einnahmen oder Ausgaben ändert sich durch Kursbewegungen.",
+      "source": {
+        "chapter": "3 Economic Foundations: Money and Rates",
+        "section": "3.5 Foreign Exchange Rates",
+        "bookPage": 90,
+        "pdfPage": 105
+      }
+    },
+    {
+      "id": "m01-l05-14",
+      "type": "info",
+      "title": "Beispiel: die Töpferei",
+      "text": "Eine mexikanische Töpferei verkauft Ware für 20.000 $ in die USA. Löhne und Kosten zahlt sie in Pesos, also muss sie die Dollar umtauschen.\n\nBei 16 Pesos je Dollar erhält sie 320.000 Pesos, bei 20 Pesos je Dollar 400.000 Pesos. Wertet der Peso ab, bringen dieselben Dollar **mehr** Pesos.",
+      "source": {
+        "chapter": "3 Economic Foundations: Money and Rates",
+        "section": "3.5 Foreign Exchange Rates",
+        "bookPage": 90,
+        "pdfPage": 105
+      }
+    },
+    {
+      "id": "m01-l05-15",
+      "type": "calc",
+      "question": "Eine Firma erhält 15.000 $ und tauscht sie zu einem Kurs von 20 Pesos je Dollar. Wie viele Pesos bekommt sie?",
+      "answer": 300000.0,
+      "tolerance": 1,
+      "unit": "MXN",
+      "explanation": "Rechenweg: 15.000 × 20 = 300.000 Pesos.",
+      "source": {
+        "chapter": "3 Economic Foundations: Money and Rates",
+        "section": "3.5 Foreign Exchange Rates",
+        "bookPage": 90,
+        "pdfPage": 105
+      }
+    },
+    {
+      "id": "m01-l05-16",
+      "type": "info",
+      "title": "Translation Exposure",
+      "text": "Firmen, die Vermögen im Ausland halten, tragen auch ein [[Translation Exposure|translation-exposure]].\n\nIn der Bilanz wird alles in **einer** Währung ausgewiesen. Ändern sich die Wechselkurse, ändert sich der ausgewiesene Wert dieser Posten. Es ist ein **Buchhaltungsrisiko**.",
+      "source": {
+        "chapter": "3 Economic Foundations: Money and Rates",
+        "section": "3.5 Foreign Exchange Rates",
+        "bookPage": 90,
+        "pdfPage": 105
+      }
+    },
+    {
+      "id": "m01-l05-17",
+      "type": "info",
+      "title": "Economic Exposure",
+      "text": "[[Economic Exposure|economic-exposure]] ist das Risiko, dass Wechselkurse die Zahl der Kunden und die Umsätze verändern.\n\nBeispiel: Wertet der Dollar auf, bekommen US-Bürger mehr Pesos – Urlaub in Mexiko wird für sie günstiger. Mexikaner brauchen dagegen mehr Pesos für ein Hotel in den USA.",
+      "source": {
+        "chapter": "3 Economic Foundations: Money and Rates",
+        "section": "3.5 Foreign Exchange Rates",
+        "bookPage": 90,
+        "pdfPage": 105
+      }
+    },
+    {
+      "id": "m01-l05-18",
+      "type": "info",
+      "title": "Auch reine Inlandsfirmen sind betroffen",
+      "text": "Selbst Firmen, die sich nicht als international sehen, tragen Economic Exposure.\n\nEine Skihütte in Colorado verliert mexikanische Gäste, wenn der Dollar aufwertet. Und manche US-Gäste reisen dann lieber nach Mexiko, wo ihre Kaufkraft hoch ist.",
+      "source": {
+        "chapter": "3 Economic Foundations: Money and Rates",
+        "section": "3.5 Foreign Exchange Rates",
+        "bookPage": 90,
+        "pdfPage": 105
+      }
+    },
+    {
+      "id": "m01-l05-19",
+      "type": "match",
+      "question": "Ordne die Begriffe zu.",
+      "pairs": [
+        {
+          "left": "Spot-Kurs",
+          "right": "Preis, den man jetzt sofort für eine Währung zahlt"
+        },
+        {
+          "left": "Transaction Exposure",
+          "right": "Wert erwarteter Einnahmen oder Ausgaben ändert sich"
+        },
+        {
+          "left": "Translation Exposure",
+          "right": "Buchhaltungsrisiko bei Auslandsvermögen in der Bilanz"
+        },
+        {
+          "left": "Economic Exposure",
+          "right": "Kundenzahl und Umsätze ändern sich durch den Kurs"
+        }
+      ],
+      "explanation": "Das Buch unterscheidet drei Arten des Wechselkursrisikos; der Spot-Kurs ist der aktuelle Tauschpreis.",
+      "source": {
+        "chapter": "3 Economic Foundations: Money and Rates",
+        "section": "3.5 Foreign Exchange Rates",
+        "bookPage": 90,
+        "pdfPage": 105
+      }
+    }
+  ]
+}

@@ -1,0 +1,268 @@
+{
+  "id": "m01-l11",
+  "title": "Aktien bewerten mit Kennzahlen",
+  "summary": "Mit Kennzahlen wie Gewinn je Aktie, P/E Ratio und P/B Ratio vergleichen Anleger den Börsenpreis einer Aktie mit Gewinn und Buchwert des Unternehmens, sollten aber nie nur auf eine Kennzahl vertrauen.",
+  "cards": [
+    {
+      "id": "m01-l11-01",
+      "type": "info",
+      "title": "Gewinn je Aktie (EPS)",
+      "text": "[[Market Value Ratios|market-value-ratios]] helfen, den Marktpreis eines Unternehmens einzuschätzen.\n\nDie wichtigste Grundgröße ist der [[Gewinn je Aktie|earnings-per-share]] (EPS): der Anteil am Gewinn, der auf jede ausstehende Stammaktie entfällt. Steigende EPS können den Aktienkurs antreiben, fallende EPS ihn senken.",
+      "source": {
+        "chapter": "6 Measures of Financial Health",
+        "section": "6.5 Market Value Ratios",
+        "bookPage": 176,
+        "pdfPage": 191
+      }
+    },
+    {
+      "id": "m01-l11-02",
+      "type": "info",
+      "title": "So berechnet man EPS",
+      "text": "**EPS = (Jahresüberschuss − Vorzugsdividenden) ÷ durchschnittliche Zahl der Stammaktien**\n\nVorzugsdividenden werden abgezogen, weil dieser Gewinnteil den Stammaktionären nicht zusteht. Im Nenner nimmt man einen gewichteten Durchschnitt, weil sich die Aktienzahl im Jahr durch Ausgabe oder Rückkauf von Aktien ändern kann.",
+      "source": {
+        "chapter": "6 Measures of Financial Health",
+        "section": "6.5 Market Value Ratios",
+        "bookPage": 177,
+        "pdfPage": 192
+      }
+    },
+    {
+      "id": "m01-l11-03",
+      "type": "calc",
+      "question": "Ein Unternehmen erzielt 50.000 $ Jahresüberschuss und zahlt 10.000 $ Dividende auf Vorzugsaktien. Das ganze Jahr über sind 16.000 Stammaktien im Umlauf. Wie hoch ist der Gewinn je Aktie (EPS)?",
+      "answer": 2.5,
+      "tolerance": 0.01,
+      "unit": "$",
+      "explanation": "Rechenweg: (50.000 $ − 10.000 $) ÷ 16.000 = 2,50 $ je Aktie.",
+      "source": {
+        "chapter": "6 Measures of Financial Health",
+        "section": "6.5 Market Value Ratios",
+        "bookPage": 178,
+        "pdfPage": 193
+      }
+    },
+    {
+      "id": "m01-l11-04",
+      "type": "info",
+      "title": "Basic und Diluted EPS",
+      "text": "EPS ist eine zentrale Kennzahl für Aktionäre. Börsennotierte Unternehmen müssen sie nach GAAP direkt in der Gewinn- und Verlustrechnung zeigen – als einzige Kennzahl.\n\nSie melden zwei Werte: **basic** und **diluted** EPS. Diluted EPS berücksichtigt alle Wertpapiere, die den Gewinn je Aktie verwässern, also verringern, könnten.",
+      "source": {
+        "chapter": "6 Measures of Financial Health",
+        "section": "6.5 Market Value Ratios",
+        "bookPage": 178,
+        "pdfPage": 193
+      }
+    },
+    {
+      "id": "m01-l11-05",
+      "type": "info",
+      "title": "Aktienrückkäufe erhöhen EPS",
+      "text": "EPS kann auch steigen, wenn ein Unternehmen eigene Aktien zurückkauft ([[Treasury Stock|treasury-stock]]): Der Gewinn verteilt sich dann auf weniger Aktien.\n\nBeispiel aus dem Buch: Durch einen Rückkauf stieg der EPS von 2,56 $ auf 3,75 $, obwohl der Gewinn nur um 5.000 $ zunahm.",
+      "source": {
+        "chapter": "6 Measures of Financial Health",
+        "section": "6.5 Market Value Ratios",
+        "bookPage": 179,
+        "pdfPage": 194
+      }
+    },
+    {
+      "id": "m01-l11-06",
+      "type": "tf",
+      "statement": "Ein steigender Gewinn je Aktie zeigt immer an, dass sich das Geschäft des Unternehmens verbessert hat.",
+      "answer": false,
+      "explanation": "Falsch. EPS kann auch durch Aktienrückkäufe steigen, ohne dass der Gewinn entsprechend wächst.",
+      "source": {
+        "chapter": "6 Measures of Financial Health",
+        "section": "6.5 Market Value Ratios",
+        "bookPage": 178,
+        "pdfPage": 193
+      }
+    },
+    {
+      "id": "m01-l11-07",
+      "type": "info",
+      "title": "Die P/E Ratio (KGV)",
+      "text": "Die [[P/E Ratio|pe-ratio]] (Kurs-Gewinn-Verhältnis) setzt den aktuellen Aktienkurs ins Verhältnis zum EPS:\n\n**P/E = Aktienkurs ÷ EPS**\n\nBeispiel: Kurs 24 $, EPS 4 $ → P/E = 6. Anleger zahlen also 6 $ für jeden 1 $ Gewinn; die Aktie handelt „zum Sechsfachen“.",
+      "source": {
+        "chapter": "11 Stocks and Stock Valuation",
+        "section": "11.1 Multiple Approaches to Stock Valuation",
+        "bookPage": 321,
+        "pdfPage": 336
+      }
+    },
+    {
+      "id": "m01-l11-08",
+      "type": "calc",
+      "question": "Eine Aktie kostet 36 $. Der Gewinn je Aktie (EPS) beträgt 4 $. Wie hoch ist die P/E Ratio?",
+      "answer": 9,
+      "tolerance": 0.01,
+      "unit": "",
+      "explanation": "Rechenweg: 36 $ ÷ 4 $ = 9. Anleger zahlen 9 $ für jeden 1 $ Gewinn.",
+      "source": {
+        "chapter": "11 Stocks and Stock Valuation",
+        "section": "11.1 Multiple Approaches to Stock Valuation",
+        "bookPage": 321,
+        "pdfPage": 336
+      }
+    },
+    {
+      "id": "m01-l11-09",
+      "type": "info",
+      "title": "Trailing und Forward P/E",
+      "text": "Die P/E Ratio gibt es in zwei Formen:\n\n• [[Trailing P/E|trailing-pe]] – oft als **P/E (ttm)** angegeben: nutzt die Gewinne der letzten 12 Monate.\n• [[Forward P/E|forward-pe]] (leading P/E): nutzt geschätzte künftige Gewinne.\n\nMit aktuellem EPS gerechnet ist es also ein Trailing P/E.",
+      "source": {
+        "chapter": "11 Stocks and Stock Valuation",
+        "section": "11.1 Multiple Approaches to Stock Valuation",
+        "bookPage": 321,
+        "pdfPage": 336
+      }
+    },
+    {
+      "id": "m01-l11-10",
+      "type": "info",
+      "title": "P/E nur im Vergleich sinnvoll",
+      "text": "Allein sagt eine P/E Ratio wenig. Nützlich wird sie erst im Vergleich mit früheren Werten oder mit Firmen derselben Branche.\n\nEine häufige Deutung: Eine **hohe** P/E passt zu Wachstumsfirmen oder deutet auf Überbewertung hin. Eine **niedrige** P/E passt zu stabileren, reifen Firmen oder zu einer möglichen Chance auf Kursanstieg.",
+      "source": {
+        "chapter": "11 Stocks and Stock Valuation",
+        "section": "11.1 Multiple Approaches to Stock Valuation",
+        "bookPage": 321,
+        "pdfPage": 336
+      }
+    },
+    {
+      "id": "m01-l11-11",
+      "type": "mc",
+      "question": "Wie wird eine hohe P/E Ratio laut Buch häufig gedeutet?",
+      "options": [
+        "Die Aktie ist möglicherweise überbewertet oder es ist eine Wachstumsfirma",
+        "Das Unternehmen ist sicher kurz vor der Pleite",
+        "Die Aktie ist garantiert unterbewertet",
+        "Das Unternehmen zahlt keine Dividende"
+      ],
+      "answer": 0,
+      "explanation": "Hohe P/E: oft Wachstumsfirma oder Kurs hoch im Verhältnis zum Gewinn, also möglicherweise überbewertet. Das Buch rät, immer mehrere Methoden zu nutzen.",
+      "source": {
+        "chapter": "11 Stocks and Stock Valuation",
+        "section": "11.1 Multiple Approaches to Stock Valuation",
+        "bookPage": 321,
+        "pdfPage": 336
+      }
+    },
+    {
+      "id": "m01-l11-12",
+      "type": "info",
+      "title": "Buchwert vs. Marktwert",
+      "text": "Der [[Buchwert je Aktie|book-value-per-share]] zeigt den Wert laut Buchhaltung: (Eigenkapital − Vorzugskapital) ÷ Zahl der Aktien. Theoretisch ist das, was Stammaktionäre bei einer Auflösung erhielten.\n\nDer Marktwert entsteht durch Angebot und Nachfrage. Liegt er über dem Buchwert, gilt die Aktie als überbewertet, darunter als unterbewertet.",
+      "source": {
+        "chapter": "6 Measures of Financial Health",
+        "section": "6.5 Market Value Ratios",
+        "bookPage": 181,
+        "pdfPage": 196
+      }
+    },
+    {
+      "id": "m01-l11-13",
+      "type": "info",
+      "title": "Die P/B Ratio",
+      "text": "Die [[P/B Ratio|pb-ratio]] (auch M/B Ratio) vergleicht den Marktwert mit dem Buchwert: **Aktienkurs ÷ Buchwert je Aktie**.\n\nDer Marktwert ([[Marktkapitalisierung|market-capitalization]]) ist der aktuelle Preis aller ausstehenden Stammaktien. Der Buchwert ist, was nach Verkauf aller Vermögenswerte und Begleichen aller Schulden übrig bliebe.",
+      "source": {
+        "chapter": "11 Stocks and Stock Valuation",
+        "section": "11.1 Multiple Approaches to Stock Valuation",
+        "bookPage": 322,
+        "pdfPage": 337
+      }
+    },
+    {
+      "id": "m01-l11-14",
+      "type": "info",
+      "title": "P/B richtig einordnen",
+      "text": "Viele Analysten sehen eine P/B **unter 1** als Zeichen für Unterbewertung, **über 1** als Überbewertung. Andere Experten argumentieren genau umgekehrt.\n\nSchwäche: Die P/B Ratio erfasst Firmen mit vielen immateriellen Werten wie Patenten oder Marken schlecht. Beliebt ist sie etwa bei Finanzdienstleistern und Versicherungen.",
+      "source": {
+        "chapter": "11 Stocks and Stock Valuation",
+        "section": "11.1 Multiple Approaches to Stock Valuation",
+        "bookPage": 322,
+        "pdfPage": 337
+      }
+    },
+    {
+      "id": "m01-l11-15",
+      "type": "tf",
+      "statement": "Laut Buch sind sich Experten einig, dass eine P/B Ratio unter 1 immer eine Unterbewertung anzeigt.",
+      "answer": false,
+      "explanation": "Falsch. Viele deuten P/B unter 1 als Unterbewertung, doch viele Marktexperten argumentieren genau umgekehrt.",
+      "source": {
+        "chapter": "11 Stocks and Stock Valuation",
+        "section": "11.1 Multiple Approaches to Stock Valuation",
+        "bookPage": 322,
+        "pdfPage": 337
+      }
+    },
+    {
+      "id": "m01-l11-16",
+      "type": "info",
+      "title": "Weitere Equity Multiples",
+      "text": "Neben P/E und P/B gibt es weitere Kennzahlen:\n\n• [[Dividendenrendite|dividend-yield]]: Dividende je Aktie ÷ Aktienkurs.\n• [[P/S Ratio|ps-ratio]]: Aktienkurs ÷ Umsatz je Aktie – auch für Firmen mit Verlusten.\n• [[P/CF Ratio|pcf-ratio]]: Aktienkurs ÷ operativer Cashflow je Aktie – sinnvoll bei hohen nicht zahlungswirksamen Kosten wie Abschreibungen.",
+      "source": {
+        "chapter": "11 Stocks and Stock Valuation",
+        "section": "11.1 Multiple Approaches to Stock Valuation",
+        "bookPage": 323,
+        "pdfPage": 338
+      }
+    },
+    {
+      "id": "m01-l11-17",
+      "type": "match",
+      "question": "Ordne die Kennzahl ihrer Berechnung zu.",
+      "pairs": [
+        {
+          "left": "P/E Ratio",
+          "right": "Aktienkurs ÷ Gewinn je Aktie"
+        },
+        {
+          "left": "P/B Ratio",
+          "right": "Aktienkurs ÷ Buchwert je Aktie"
+        },
+        {
+          "left": "P/S Ratio",
+          "right": "Aktienkurs ÷ Umsatz je Aktie"
+        },
+        {
+          "left": "Dividendenrendite",
+          "right": "Dividende je Aktie ÷ Aktienkurs"
+        }
+      ],
+      "explanation": "Alle vier sind Equity Multiples, die im Buch zur Aktienbewertung genannt werden.",
+      "source": {
+        "chapter": "11 Stocks and Stock Valuation",
+        "section": "11.1 Multiple Approaches to Stock Valuation",
+        "bookPage": 323,
+        "pdfPage": 338
+      }
+    },
+    {
+      "id": "m01-l11-18",
+      "type": "info",
+      "title": "Grenzen von Multiples",
+      "text": "Multiples sind einfach zu nutzen und zu deuten. Aber: Werden komplexe Informationen auf eine Zahl reduziert, kann man sie leicht missverstehen, und wichtige Faktoren gehen unter.\n\nAußerdem ist jede Kennzahl nur eine Momentaufnahme. Das Buch rät, immer mehrere Kennzahlen und Methoden zu kombinieren.",
+      "source": {
+        "chapter": "11 Stocks and Stock Valuation",
+        "section": "11.1 Multiple Approaches to Stock Valuation",
+        "bookPage": 323,
+        "pdfPage": 338
+      }
+    },
+    {
+      "id": "m01-l11-19",
+      "type": "info",
+      "title": "Historische P/E des S&P 500",
+      "text": "Das Buch verweist auf die durchschnittliche P/E des S&P 500 über 90 Jahre.\n\nDer allgemeine Trend der historischen P/E-Werte zeigt nach oben. Im Mai 2009 erreichte die P/E den höchsten Wert der US-Geschichte – vor allem, weil die Gewinne in der Großen Rezession stark eingebrochen waren.",
+      "source": {
+        "chapter": "11 Stocks and Stock Valuation",
+        "section": "11.1 Multiple Approaches to Stock Valuation",
+        "bookPage": 325,
+        "pdfPage": 340
+      }
+    }
+  ]
+}
