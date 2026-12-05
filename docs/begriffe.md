@@ -19,7 +19,7 @@ Automatisch erzeugt von `tools/pruefen.py`. Regel: Kein Begriff wird benutzt, be
 | Eigenkapital | Equity | m01-l03-s2 | m01-l16-s1 |
 | Fremdkapital | Debt | m01-l03-s2 | m01-l16-s2 |
 | Aktie | Stock / Share | m01-l03-s2 | m01-l13-s1, m01-l14-s1, m01-l15-s1, m01-l15-s2, m01-l15-s3, m01-l16-s1, m01-l17-s1 |
-| Anleihe | Bond | m01-l03-s2 | m01-l13-s1, m01-l14-s1, m01-l15-s2, m01-l16-s2, m01-l17-s1 |
+| Anleihe | Bond | m01-l03-s2 | m01-l13-s1, m01-l14-s1, m01-l15-s1, m01-l15-s2, m01-l16-s2, m01-l17-s1 |
 | Sparen | Saving | m01-l03-s3 | – |
 | Investieren | Investing | m01-l03-s3 | m01-l13-s1 |
 | Liquidität | Liquidity | m01-l04-s1 | m01-l14-s2, m01-l17-s3 |

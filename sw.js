@@ -1,8 +1,8 @@
 /* Service Worker – macht die App offline nutzbar.
-   Mit Internet werden immer die neuesten Dateien geladen; ohne Internet die gespeicherten.
+   Mit Internet werden immer die neuesten Dateien geladen (am Browser-Zwischenspeicher vorbei); ohne Internet die gespeicherten.
    Bei einer neuen Version den CACHE-Namen erhöhen, damit alte Speicherstände aufgeräumt werden.
    Die Liste FILES wird von tools/pruefen.py automatisch aktualisiert. */
-const CACHE = 'tla-0.2.0';
+const CACHE = 'tla-0.3.0';
 const FILES = [
   /* FILES-START */
   './',
@@ -41,8 +41,13 @@ const FILES = [
   /* FILES-END */
 ];
 
+// Jede Datei einzeln speichern: Fehlt online eine Datei, scheitert nicht die ganze neue Version.
+// cache: 'no-cache' = beim Server nachfragen statt eine alte Kopie aus dem Browser-Zwischenspeicher zu nehmen.
 self.addEventListener('install', (event) => {
-  event.waitUntil(caches.open(CACHE).then((c) => c.addAll(FILES)).then(() => self.skipWaiting()));
+  self.skipWaiting();
+  event.waitUntil(caches.open(CACHE).then((c) => Promise.all(FILES.map((f) =>
+    fetch(f, { cache: 'no-cache' }).then((res) => { if (res.ok) return c.put(f, res); }).catch(() => {})
+  ))));
 });
 
 self.addEventListener('activate', (event) => {
@@ -58,7 +63,8 @@ self.addEventListener('fetch', (event) => {
   const req = event.request;
   if (req.method !== 'GET' || new URL(req.url).origin !== self.location.origin) return;
   event.respondWith(
-    fetch(req).then((res) => {
+    // Seitenaufrufe (navigate) lassen sich nicht umbauen, deshalb über die Adresse neu anfragen
+    (req.mode === 'navigate' ? fetch(req.url, { cache: 'no-cache' }) : fetch(req, { cache: 'no-cache' })).then((res) => {
       if (res.ok) {
         const copy = res.clone();
         caches.open(CACHE).then((c) => c.put(req, copy));

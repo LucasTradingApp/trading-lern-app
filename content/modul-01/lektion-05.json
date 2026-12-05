@@ -1,7 +1,7 @@
 {
   "id": "m01-l05",
   "title": "Was ist ein Zins?",
-  "summary": "Der Zins ist der Preis für geliehenes Geld: Sparer bekommen ihn, Kreditnehmer zahlen ihn, und seine Höhe hängt von Angebot und Nachfrage, vom Schuldner und in den USA auch von der Notenbank ab.",
+  "summary": "Der Zins ist der Preis für geliehenes Geld: Sparer bekommen ihn, Kreditnehmer zahlen ihn, und seine Höhe hängt von Angebot und Nachfrage, vom Schuldner und von der Zentralbank ab.",
   "sections": [
     {
       "id": "m01-l05-s1",
@@ -9,12 +9,12 @@
       "blocks": [
         {
           "type": "text",
-          "text": "Manche Menschen haben gerade mehr Geld, als sie ausgeben wollen. Andere wollen mehr ausgeben, als sie im Moment haben. Zum Beispiel eine Supermarktkette, die neue Filialen bauen möchte: Grundstücke und Gebäude kosten mehr, als sie gerade einnimmt.\n\nDie einen können den anderen ihr Geld leihen. Das Lehrbuch von OpenStax sagt es so: Wer Geld verleiht, **vermietet es auf Zeit**. Der Mietpreis dafür ist der **[[zins]]** (Interest). Geliehenes Geld nennt man **[[kredit]]** (Loan / Credit). Wer Geld verleiht, heißt Kreditgeber. Wer es sich leiht, heißt Kreditnehmer.\n\nDer Zins wird meist als Prozentsatz pro Jahr angegeben. Diesen Prozentsatz nennt man **[[zinssatz]]** (Interest Rate). Der Zins ist dann der Betrag in Euro, der sich daraus ergibt.\n\nDas zweite Buch (LibreTexts) beschreibt den Zinssatz von zwei Seiten: Er ist **die Kosten fürs Leihen** und zugleich **die Belohnung fürs Sparen**. Beide Sichtweisen meinen dasselbe Geschäft, nur aus verschiedenen Blickwinkeln."
+          "text": "Manche Menschen und Firmen haben gerade mehr Geld, als sie ausgeben wollen. Andere wollen mehr ausgeben, als sie im Moment einnehmen. Zum Beispiel eine Supermarktkette, die in neue Städte gehen und dort Filialen bauen möchte: Grundstücke und Gebäude kosten mehr, als sie gerade einnimmt. Auf lange Sicht soll sich der Ausbau lohnen, sodass sie geliehenes Geld zurückzahlen kann.\n\nStatt ihr übriges Geld nur aufzubewahren, können die einen es den anderen leihen. Man kann es so sehen: Wer Geld verleiht, **vermietet es auf Zeit**. Der Mietpreis dafür ist der **[[zins]]** (Interest). Geliehenes Geld nennt man **[[kredit]]** (Loan / Credit). Wer Geld verleiht, heißt Kreditgeber. Wer es sich leiht, heißt Kreditnehmer.\n\nDer Preis wird meist als Prozentsatz pro Jahr angegeben. Diesen Prozentsatz nennt man **[[zinssatz]]** (Interest Rate). Der Zins ist dann der Betrag in Euro, der sich daraus ergibt.\n\nDer Zinssatz hat zwei Seiten: Er ist **die Kosten fürs Leihen** und zugleich **die Belohnung fürs Sparen**. Beide Sichtweisen meinen dasselbe Geschäft, nur aus verschiedenen Blickwinkeln."
         },
         {
           "type": "box",
           "kind": "merke",
-          "text": "**Zinssatz = Preis fürs Geldleihen in Prozent pro Jahr.** Wer leiht, zahlt ihn. Wer verleiht, bekommt ihn."
+          "text": "**Zinssatz = Preis fürs Geldleihen in Prozent pro Jahr.** Wer sich Geld leiht, zahlt ihn. Wer Geld verleiht, bekommt ihn."
         },
         {
           "type": "box",
@@ -24,63 +24,136 @@
         }
       ],
       "sources": [
-        { "q": "openstax", "chapter": "3 Economic Foundations: Money and Rates", "section": "3.4 Interest Rates", "bookPage": 86, "pdfPage": 101 },
-        { "q": "libretexts", "chapter": "8 Banking, Interest Rates, and Financial Services", "section": "8.2 Interest Rates and Their Impact on Loans, Savings, and Credit", "pdfPage": 72 }
+        {
+          "q": "openstax",
+          "chapter": "3 Economic Foundations: Money and Rates",
+          "section": "3.4 Interest Rates",
+          "bookPage": 86,
+          "pdfPage": 101
+        },
+        {
+          "q": "libretexts",
+          "chapter": "8 Banking, Interest Rates, and Financial Services",
+          "section": "8.2 Interest Rates and Their Impact on Loans, Savings, and Credit",
+          "pdfPage": 72
+        }
       ],
       "tasks": [
         {
           "id": "m01-l05-s1-a1",
           "type": "mc",
-          "question": "Womit vergleicht das OpenStax-Buch den Zinssatz?",
+          "question": "Jonas hat mehr Geld, als er im Moment ausgeben will. Statt es zu Hause aufzubewahren, leiht er es einer Firma für ein Jahr. Was trifft auf Jonas zu?",
           "options": [
-            "Mit einer Steuer, die der Staat erhebt",
-            "Mit einem Mietpreis für Geld",
-            "Mit einer Gebühr für das Girokonto",
-            "Mit einem Geschenk der Bank"
+            "Er ist Kreditgeber und bekommt Zinsen.",
+            "Er ist Kreditnehmer und bekommt Zinsen.",
+            "Er ist Kreditgeber und zahlt Zinsen.",
+            "Er ist Kreditnehmer und zahlt Zinsen."
           ],
-          "answer": 1,
-          "explanation": "Wer Geld verleiht, überlässt es jemand anderem auf Zeit, ähnlich wie bei einer Miete. Der Zinssatz ist der Preis für diese Überlassung.",
+          "answer": 0,
+          "explanation": "Wer Geld verleiht, ist Kreditgeber. Er vermietet sein Geld auf Zeit und bekommt dafür den Mietpreis, also Zinsen. Die Firma ist Kreditnehmerin und zahlt sie.",
           "sources": [
-            { "q": "openstax", "chapter": "3 Economic Foundations: Money and Rates", "section": "3.4 Interest Rates", "bookPage": 86, "pdfPage": 101 }
+            {
+              "q": "openstax",
+              "chapter": "3 Economic Foundations: Money and Rates",
+              "section": "3.4 Interest Rates",
+              "bookPage": 86,
+              "pdfPage": 101
+            }
           ]
         },
         {
           "id": "m01-l05-s1-a2",
           "type": "match",
-          "question": "Ordne die Begriffe richtig zu.",
+          "question": "Ordne jedem Begriff das passende Beispiel zu.",
           "pairs": [
-            { "left": "Kreditgeber", "right": "verleiht Geld und bekommt Zinsen" },
-            { "left": "Kreditnehmer", "right": "leiht sich Geld und zahlt Zinsen" },
-            { "left": "Zinssatz", "right": "Preis fürs Leihen in Prozent pro Jahr" },
-            { "left": "Zins", "right": "der Betrag in Euro, der sich daraus ergibt" }
+            {
+              "left": "Kreditgeber",
+              "right": "eine Sparerin, die ihr übriges Geld verleiht"
+            },
+            {
+              "left": "Kreditnehmer",
+              "right": "eine Supermarktkette, die Geld für neue Filialen leiht"
+            },
+            {
+              "left": "Zinssatz",
+              "right": "4 % pro Jahr"
+            },
+            {
+              "left": "Zins",
+              "right": "40 € für ein Jahr"
+            }
           ],
-          "explanation": "Kreditgeber und Kreditnehmer sind die zwei Seiten eines Kredits. Der Zinssatz ist der Prozentsatz, der Zins der daraus berechnete Betrag.",
+          "explanation": "Kreditgeber verleihen, Kreditnehmer leihen sich Geld. Der Zinssatz ist ein Prozentsatz pro Jahr, der Zins der Betrag in Euro, der sich daraus ergibt.",
           "sources": [
-            { "q": "openstax", "chapter": "3 Economic Foundations: Money and Rates", "section": "3.4 Interest Rates", "bookPage": 86, "pdfPage": 101 },
-            { "q": "openstax", "chapter": "3 Economic Foundations: Money and Rates", "section": "3.4 Interest Rates", "bookPage": 87, "pdfPage": 102 }
+            {
+              "q": "openstax",
+              "chapter": "3 Economic Foundations: Money and Rates",
+              "section": "3.4 Interest Rates",
+              "bookPage": 86,
+              "pdfPage": 101
+            },
+            {
+              "q": "libretexts",
+              "chapter": "8 Banking, Interest Rates, and Financial Services",
+              "section": "8.2 Interest Rates and Their Impact on Loans, Savings, and Credit",
+              "pdfPage": 72
+            }
           ]
         },
         {
           "id": "m01-l05-s1-a3",
           "type": "tf",
-          "statement": "Laut LibreTexts ist der Zinssatz gleichzeitig die Kosten fürs Leihen und die Belohnung fürs Sparen.",
+          "statement": "Für eine Sparerin ist der Zinssatz eine Belohnung, für einen Kreditnehmer sind es Kosten. Gemeint ist trotzdem dasselbe Geschäft.",
           "answer": true,
-          "explanation": "Der Kreditnehmer zahlt den Zins, der Sparer bekommt ihn. Es ist dasselbe Geschäft, nur aus zwei Blickwinkeln.",
+          "explanation": "Der Zinssatz ist zugleich die Kosten fürs Leihen und die Belohnung fürs Sparen. Es ist dasselbe Geschäft, nur aus zwei Blickwinkeln.",
           "sources": [
-            { "q": "libretexts", "chapter": "8 Banking, Interest Rates, and Financial Services", "section": "8.2 Interest Rates and Their Impact on Loans, Savings, and Credit", "pdfPage": 72 }
+            {
+              "q": "libretexts",
+              "chapter": "8 Banking, Interest Rates, and Financial Services",
+              "section": "8.2 Interest Rates and Their Impact on Loans, Savings, and Credit",
+              "pdfPage": 72
+            }
           ]
         },
         {
           "id": "m01-l05-s1-a4",
           "type": "gap",
-          "text": "Eine Supermarktkette will neue Filialen bauen, hat aber zu wenig Geld. Sie ist deshalb {0}. Wer ihr Geld leiht, erwartet dafür einen {1}.",
+          "text": "Eine Supermarktkette will neue Filialen bauen. Grundstücke und Gebäude kosten mehr, als sie {0}. Sie leiht sich Geld und wird damit zur {1}. Zurückzahlen kann sie es, weil sich der Ausbau {2} lohnen soll.",
           "gaps": [
-            { "options": ["Kreditgeber", "Kreditnehmer", "Sparer"], "answer": 1 },
-            { "options": ["Rabatt", "Zins", "Notgroschen"], "answer": 1 }
+            {
+              "options": [
+                "gerade einnimmt",
+                "insgesamt je verdienen wird",
+                "an Zinsen zahlen muss"
+              ],
+              "answer": 0
+            },
+            {
+              "options": [
+                "Kreditgeberin",
+                "Kreditnehmerin",
+                "Sparerin"
+              ],
+              "answer": 1
+            },
+            {
+              "options": [
+                "auf lange Sicht",
+                "schon im ersten Monat",
+                "ganz ohne Kredit"
+              ],
+              "answer": 0
+            }
           ],
-          "explanation": "Wer mehr ausgeben will, als er hat, leiht sich Geld und ist damit Kreditnehmer. Der Kreditgeber verlangt dafür einen Zins als Preis.",
+          "explanation": "Die Kette will mehr ausgeben, als sie im Moment einnimmt, und leiht sich deshalb Geld. Der Ausbau soll sich auf lange Sicht lohnen, damit sie das Geld zurückzahlen kann.",
           "sources": [
-            { "q": "openstax", "chapter": "3 Economic Foundations: Money and Rates", "section": "3.4 Interest Rates", "bookPage": 86, "pdfPage": 101 }
+            {
+              "q": "openstax",
+              "chapter": "3 Economic Foundations: Money and Rates",
+              "section": "3.4 Interest Rates",
+              "bookPage": 86,
+              "pdfPage": 101
+            }
           ]
         },
         {
@@ -88,16 +161,28 @@
           "type": "error",
           "question": "Welche Aussage stimmt NICHT?",
           "options": [
-            "Ein Kredit ist geliehenes Geld, das zurückgezahlt werden muss.",
-            "Der Zinssatz wird meist in Prozent pro Jahr angegeben.",
-            "Der Zins ist ein Geschenk, für das der Kreditnehmer nichts zurückgeben muss.",
-            "Wer gerade Geld übrig hat, kann es anderen leihen."
+            "Ein Zinssatz von 5 % pro Jahr ist ein Prozentsatz; der Zins ist der Betrag in Euro, der sich daraus ergibt.",
+            "Wer mehr Geld hat, als er gerade ausgeben will, kann es verleihen, statt es nur aufzubewahren.",
+            "Der Zins ist der Prozentsatz, der Zinssatz ist der Betrag in Euro.",
+            "Wer Geld verleiht, überlässt es dem Kreditnehmer nur auf Zeit."
           ],
           "answer": 2,
-          "explanation": "Der Zins ist kein Geschenk, sondern ein Preis: Der Kreditnehmer zahlt ihn zusätzlich zum geliehenen Betrag. Die anderen drei Aussagen stimmen.",
+          "explanation": "Hier sind die Begriffe vertauscht: Der Zinssatz ist der Prozentsatz pro Jahr, der Zins der Betrag in Euro. Die anderen Aussagen stimmen.",
           "sources": [
-            { "q": "openstax", "chapter": "3 Economic Foundations: Money and Rates", "section": "3.4 Interest Rates", "bookPage": 86, "pdfPage": 101 },
-            { "q": "libretexts", "chapter": "8 Banking, Interest Rates, and Financial Services", "section": "8.2 Interest Rates and Their Impact on Loans, Savings, and Credit", "pdfPage": 72 }
+            {
+              "q": "openstax",
+              "chapter": "3 Economic Foundations: Money and Rates",
+              "section": "3.4 Interest Rates",
+              "bookPage": 86,
+              "pdfPage": 101
+            },
+            {
+              "q": "openstax",
+              "chapter": "3 Economic Foundations: Money and Rates",
+              "section": "3.4 Interest Rates",
+              "bookPage": 87,
+              "pdfPage": 102
+            }
           ]
         }
       ]
@@ -108,13 +193,13 @@
       "blocks": [
         {
           "type": "text",
-          "text": "**Beim Sparen bekommst du Zinsen.** Legst du Geld auf ein Sparkonto, zahlt dir die [[bank]] Zinsen dafür, dass das Geld dort bleibt. So wächst dein Guthaben.\n\n**Beim Leihen zahlst du Zinsen.** Wer einen [[kredit]] aufnimmt, muss später den geliehenen Betrag **plus Zinsen** zurückzahlen. Je höher der [[zinssatz]], desto teurer wird das Leihen. Deshalb lohnt es sich, Zinssätze zu vergleichen.\n\nBesonders teuer sind laut beiden Büchern **Kreditkarten**. Wer die Rechnung nicht jeden Monat voll bezahlt, zahlt oft sehr hohe Zinsen. Beide Bücher beschreiben dabei US-Kreditkarten."
+          "text": "**Beim Sparen bekommst du Zinsen.** Legst du Geld auf ein Sparkonto, zahlt dir die [[bank]] Zinsen dafür, dass das Geld dort bleibt. So wächst dein Guthaben. Je höher der Zinssatz, desto schneller wächst es.\n\n**Beim Leihen zahlst du Zinsen.** Wer einen [[kredit]] aufnimmt, muss später den geliehenen Betrag **plus Zinsen** zurückzahlen. Je höher der [[zinssatz]], desto mehr muss man insgesamt zurückzahlen. Deshalb lohnt es sich, Zinssätze zu vergleichen, bevor man einen Kredit aufnimmt.\n\nBesonders teuer sind **Kreditkarten**. Sie gehören zu den Krediten mit den höchsten Zinssätzen. Wer die Rechnung nicht jeden Monat voll bezahlt, zahlt oft sehr hohe Zinsen, und die Kosten wachsen schnell. Die Beispiele dazu stammen aus den USA."
         },
         {
           "type": "box",
           "kind": "beispiel",
           "title": "So rechnest du den Zins für ein Jahr",
-          "text": "Zins = Betrag × Zinssatz\n\nBeispiel aus dem OpenStax-Buch: 1.000 $ zu 6 % für ein Jahr.\n- Zins: 1.000 $ × 0,06 = 60 $\n- Kontostand nach einem Jahr: 1.000 $ + 60 $ = 1.060 $"
+          "text": "Zins = Betrag × Zinssatz\n\nEin Beispiel aus den USA: 1.000 $ zu 6 % für ein Jahr.\n- Zins: 1.000 $ × 0,06 = 60 $\n- Kontostand nach einem Jahr: 1.000 $ + 60 $ = 1.060 $"
         },
         {
           "type": "box",
@@ -124,46 +209,96 @@
         }
       ],
       "sources": [
-        { "q": "libretexts", "chapter": "8 Banking, Interest Rates, and Financial Services", "section": "8.2 Interest Rates and Their Impact on Loans, Savings, and Credit", "pdfPage": 72 },
-        { "q": "openstax", "chapter": "3 Economic Foundations: Money and Rates", "section": "3.4 Interest Rates", "bookPage": 87, "pdfPage": 102 },
-        { "q": "openstax", "chapter": "3 Economic Foundations: Money and Rates", "section": "3.4 Interest Rates", "bookPage": 88, "pdfPage": 103 }
+        {
+          "q": "libretexts",
+          "chapter": "8 Banking, Interest Rates, and Financial Services",
+          "section": "8.2 Interest Rates and Their Impact on Loans, Savings, and Credit",
+          "pdfPage": 72
+        },
+        {
+          "q": "openstax",
+          "chapter": "3 Economic Foundations: Money and Rates",
+          "section": "3.4 Interest Rates",
+          "bookPage": 87,
+          "pdfPage": 102
+        },
+        {
+          "q": "openstax",
+          "chapter": "3 Economic Foundations: Money and Rates",
+          "section": "3.4 Interest Rates",
+          "bookPage": 88,
+          "pdfPage": 103
+        }
       ],
       "tasks": [
         {
           "id": "m01-l05-s2-a1",
           "type": "calc",
-          "question": "Du legst 1.000 € für ein Jahr zu 3 % Zins auf ein Sparkonto. Wie hoch ist dein Kontostand nach einem Jahr?",
-          "answer": 1030,
+          "question": "Du legst 2.500 € für ein Jahr zu 2 % Zins auf ein Sparkonto. Wie hoch ist dein Kontostand nach einem Jahr?",
+          "answer": 2550,
           "unit": "€",
           "tolerance": 0.01,
-          "explanation": "Zins: 1.000 € × 0,03 = 30 €. Kontostand: 1.000 € + 30 € = 1.030 €. Das LibreTexts-Buch rechnet dasselbe Beispiel in Dollar.",
+          "explanation": "Zins: 2.500 € × 0,02 = 50 €. Der Kontostand ist der Betrag plus Zins: 2.500 € + 50 € = 2.550 €.",
           "sources": [
-            { "q": "libretexts", "chapter": "8 Banking, Interest Rates, and Financial Services", "section": "8.2 Interest Rates and Their Impact on Loans, Savings, and Credit", "pdfPage": 72 }
+            {
+              "q": "libretexts",
+              "chapter": "8 Banking, Interest Rates, and Financial Services",
+              "section": "8.2 Interest Rates and Their Impact on Loans, Savings, and Credit",
+              "pdfPage": 72
+            },
+            {
+              "q": "openstax",
+              "chapter": "3 Economic Foundations: Money and Rates",
+              "section": "3.4 Interest Rates",
+              "bookPage": 87,
+              "pdfPage": 102
+            }
           ]
         },
         {
           "id": "m01-l05-s2-a2",
           "type": "case",
           "lena": true,
-          "question": "Lena rechnet mit ihren 5.000 € und einem Beispielzins von 3 % pro Jahr. Wie viel Zinsen bekäme sie im ersten Jahr?",
-          "options": ["15 €", "300 €", "150 €", "5.150 €"],
-          "answer": 2,
-          "explanation": "5.000 € × 0,03 = 150 €. 5.150 € wäre der Kontostand nach einem Jahr, nicht der Zins.",
+          "question": "Lena vergleicht für ihre 5.000 € zwei Sparkonten: eins mit 3 % und eins mit 2 % Zins (Beispielzahlen). Wie viel Euro Zinsen bekäme sie beim besseren Konto im ersten Jahr mehr?",
+          "options": [
+            "50 €",
+            "150 €",
+            "100 €",
+            "250 €"
+          ],
+          "answer": 0,
+          "explanation": "3 % bringen 5.000 € × 0,03 = 150 €, 2 % bringen 5.000 € × 0,02 = 100 €. Der Unterschied beträgt 50 €. Deshalb lohnt sich der Vergleich von Zinssätzen.",
           "sources": [
-            { "q": "libretexts", "chapter": "8 Banking, Interest Rates, and Financial Services", "section": "8.2 Interest Rates and Their Impact on Loans, Savings, and Credit", "pdfPage": 72 },
-            { "q": "openstax", "chapter": "3 Economic Foundations: Money and Rates", "section": "3.4 Interest Rates", "bookPage": 87, "pdfPage": 102 }
+            {
+              "q": "libretexts",
+              "chapter": "8 Banking, Interest Rates, and Financial Services",
+              "section": "8.2 Interest Rates and Their Impact on Loans, Savings, and Credit",
+              "pdfPage": 72
+            },
+            {
+              "q": "openstax",
+              "chapter": "3 Economic Foundations: Money and Rates",
+              "section": "3.4 Interest Rates",
+              "bookPage": 87,
+              "pdfPage": 102
+            }
           ]
         },
         {
           "id": "m01-l05-s2-a3",
           "type": "calc",
-          "question": "Jemand leiht sich 5.000 € zu 8 % Zins pro Jahr. Wie viel Zinsen fallen für das erste Jahr an?",
-          "answer": 400,
+          "question": "Tom leiht sich 3.000 € für ein Jahr zu 9 % Zins. Wie viel muss er am Ende des Jahres insgesamt zurückzahlen?",
+          "answer": 3270,
           "unit": "€",
           "tolerance": 0.01,
-          "explanation": "5.000 € × 0,08 = 400 €. Diesen Betrag muss der Kreditnehmer zusätzlich zum geliehenen Geld zahlen.",
+          "explanation": "Zins: 3.000 € × 0,09 = 270 €. Zurückzahlen muss Tom den geliehenen Betrag plus Zinsen: 3.000 € + 270 € = 3.270 €.",
           "sources": [
-            { "q": "libretexts", "chapter": "8 Banking, Interest Rates, and Financial Services", "section": "8.2 Interest Rates and Their Impact on Loans, Savings, and Credit", "pdfPage": 72 }
+            {
+              "q": "libretexts",
+              "chapter": "8 Banking, Interest Rates, and Financial Services",
+              "section": "8.2 Interest Rates and Their Impact on Loans, Savings, and Credit",
+              "pdfPage": 72
+            }
           ]
         },
         {
@@ -171,31 +306,67 @@
           "type": "multi",
           "question": "Welche Aussagen stimmen? (mehrere richtig)",
           "options": [
-            "Auf einem Sparkonto bekommst du Zinsen.",
-            "Bei einem Kredit zahlst du den geliehenen Betrag plus Zinsen zurück.",
-            "Ein höherer Zinssatz macht einen Kredit billiger.",
-            "Kreditkarten gehören laut beiden Büchern zu den teuersten Arten, Geld zu leihen."
+            "Je höher der Zinssatz eines Kredits, desto mehr muss man insgesamt zurückzahlen.",
+            "Bei einem Kredit zahlt man nur die Zinsen zurück, den geliehenen Betrag darf man behalten.",
+            "Ein höherer Zinssatz auf dem Sparkonto lässt das Guthaben schneller wachsen.",
+            "Kreditkarten gehören zu den Krediten mit den niedrigsten Zinssätzen."
           ],
-          "answers": [0, 1, 3],
-          "explanation": "Sparer bekommen Zinsen, Kreditnehmer zahlen sie. Ein höherer Zinssatz macht das Leihen teurer, nicht billiger. Kreditkarten haben besonders hohe Zinssätze.",
+          "answers": [
+            0,
+            2
+          ],
+          "explanation": "Kreditnehmer zahlen den geliehenen Betrag plus Zinsen zurück, und ein höherer Zinssatz macht das teurer. Für Sparer wirkt ein höherer Zinssatz umgekehrt: Das Guthaben wächst schneller. Kreditkarten gehören zu den teuersten Krediten.",
           "sources": [
-            { "q": "libretexts", "chapter": "8 Banking, Interest Rates, and Financial Services", "section": "8.2 Interest Rates and Their Impact on Loans, Savings, and Credit", "pdfPage": 72 },
-            { "q": "openstax", "chapter": "3 Economic Foundations: Money and Rates", "section": "3.4 Interest Rates", "bookPage": 88, "pdfPage": 103 }
+            {
+              "q": "libretexts",
+              "chapter": "8 Banking, Interest Rates, and Financial Services",
+              "section": "8.2 Interest Rates and Their Impact on Loans, Savings, and Credit",
+              "pdfPage": 72
+            },
+            {
+              "q": "openstax",
+              "chapter": "3 Economic Foundations: Money and Rates",
+              "section": "3.4 Interest Rates",
+              "bookPage": 88,
+              "pdfPage": 103
+            }
           ]
         },
         {
           "id": "m01-l05-s2-a5",
           "type": "order",
-          "question": "Bring die Schritte in die richtige Reihenfolge, um den Kontostand nach einem Jahr zu berechnen.",
+          "question": "Du legst 2.000 € für ein Jahr zu 5 % an. Bring die Rechenschritte für den Kontostand nach einem Jahr in die richtige Reihenfolge.",
           "items": [
-            "Betrag und Zinssatz notieren (z. B. 1.000 € und 6 %)",
-            "Zinssatz als Dezimalzahl schreiben (6 % = 0,06)",
-            "Zins berechnen: 1.000 € × 0,06 = 60 €",
-            "Zins zum Betrag addieren: 1.000 € + 60 € = 1.060 €"
+            "Betrag und Zinssatz notieren: 2.000 € und 5 %",
+            "Zinssatz als Dezimalzahl schreiben: 5 % = 0,05",
+            "Zins berechnen: 2.000 € × 0,05 = 100 €",
+            "Zins zum Betrag addieren: 2.000 € + 100 € = 2.100 €"
           ],
-          "explanation": "Erst braucht man Betrag und Zinssatz, dann den Zinssatz als Dezimalzahl. Daraus folgt der Zins, und zum Schluss kommt der Zins zum Betrag dazu.",
+          "explanation": "Für die Rechnung braucht man den Zinssatz als Dezimalzahl. Damit berechnet man den Zins, und erst zum Schluss kommt der Zins zum Betrag dazu.",
           "sources": [
-            { "q": "openstax", "chapter": "3 Economic Foundations: Money and Rates", "section": "3.4 Interest Rates", "bookPage": 87, "pdfPage": 102 }
+            {
+              "q": "openstax",
+              "chapter": "3 Economic Foundations: Money and Rates",
+              "section": "3.4 Interest Rates",
+              "bookPage": 87,
+              "pdfPage": 102
+            }
+          ]
+        },
+        {
+          "id": "m01-l05-s2-a6",
+          "type": "tf",
+          "statement": "Wer 1.000 $ ein Jahr lang zu 6 % anlegt, bekommt 1.060 $ Zinsen.",
+          "answer": false,
+          "explanation": "Die Zinsen betragen 1.000 $ × 0,06 = 60 $. 1.060 $ ist der Kontostand nach einem Jahr, also Betrag plus Zinsen.",
+          "sources": [
+            {
+              "q": "openstax",
+              "chapter": "3 Economic Foundations: Money and Rates",
+              "section": "3.4 Interest Rates",
+              "bookPage": 87,
+              "pdfPage": 102
+            }
           ]
         }
       ]
@@ -206,7 +377,7 @@
       "blocks": [
         {
           "type": "text",
-          "text": "**Angebot und Nachfrage:** Wie bei anderen Preisen treffen sich beim Zins Angebot und Nachfrage. Ein höherer [[zinssatz]] lockt mehr Sparer an, die Geld verleihen. Gleichzeitig wollen dann weniger Leute Geld leihen. Wo sich beides trifft, entsteht der Zins.\n\n**Wer sich das Geld leiht:** Kreditgeber wollen mehr Zins, wenn die Gefahr größer ist, dass ihr Geld nicht pünktlich zurückkommt. In den USA gilt der Staat als sehr sicherer Schuldner und zahlt wenig. Unternehmen zahlen mehr, Privatpersonen meist noch mehr. Bei Kreditkarten gibt es kein Pfand, das der Kreditgeber zurückholen kann. Deshalb sind dort die Zinsen besonders hoch. LibreTexts nennt außerdem die Kreditwürdigkeit (in den USA den „Credit Score“) und die Dauer des [[Kredits|kredit]].\n\n**Die Notenbank:** Eine **[[zentralbank]]** (Central Bank) ist die oberste Bank eines Landes, sozusagen die Bank der Banken. Beide Bücher nennen als Beispiel die **US-Notenbank**, das Federal Reserve System („Fed“). Sie verleiht Geld an Geschäftsbanken und bestimmt den Zins dafür. Laut OpenStax will die Fed stabile Preise und gemäßigte Zinsen. Sie senkt Zinsen, um eine schwache Wirtschaft anzukurbeln, und hebt sie, wenn die Preise schneller steigen. Dieses Beispiel gilt für die USA.\n\nWie stark steigende Preise den Zins beeinflussen, lernst du in den Lektionen 6 und 7."
+          "text": "**Angebot und Nachfrage:** Wie bei anderen Preisen treffen sich beim Zins Angebot und Nachfrage. Ein höherer [[zinssatz]] lockt mehr Sparer an, die Geld verleihen. Gleichzeitig wollen dann weniger Leute Geld leihen. Bei niedrigen Zinsen ist es umgekehrt. Wo sich beides trifft, entsteht der Zins.\n\n**Wer sich das Geld leiht:** Kreditgeber verlangen mehr Zins, wenn die Gefahr größer ist, dass ihr Geld nicht pünktlich zurückkommt. In den USA gilt der Staat als sehr sicherer Schuldner und zahlt wenig. Unternehmen zahlen mehr. Privatpersonen zahlen meist noch mehr, weil sie zum Beispiel krank werden oder ihre Arbeit verlieren können. Bei einem Autokredit kann der Kreditgeber notfalls das Auto zurückholen. Bei Kreditkarten gibt es kein solches Pfand, deshalb sind dort die Zinsen besonders hoch. Auch die Kreditwürdigkeit (in den USA der „Credit Score“) und die Dauer des [[Kredits|kredit]] spielen eine Rolle.\n\n**Die Notenbank:** Eine **[[zentralbank]]** (Central Bank) ist sozusagen die Bank der Banken: Sie verleiht Geld an Geschäftsbanken und bestimmt den Zins dafür. Ein Beispiel ist die **US-Notenbank**, das Federal Reserve System („Fed“). Zu ihren wichtigsten Zielen gehören stabile Preise und gemäßigte Zinsen. Sie senkt Zinsen, um eine schwache Wirtschaft anzukurbeln, und hebt sie, wenn die Preise schneller steigen.\n\nWie stark steigende Preise den Zins beeinflussen, lernst du in den Lektionen 6 und 7."
         },
         {
           "type": "box",
@@ -215,38 +386,102 @@
         }
       ],
       "sources": [
-        { "q": "openstax", "chapter": "3 Economic Foundations: Money and Rates", "section": "3.4 Interest Rates", "bookPage": 86, "pdfPage": 101 },
-        { "q": "openstax", "chapter": "3 Economic Foundations: Money and Rates", "section": "3.4 Interest Rates", "bookPage": 87, "pdfPage": 102 },
-        { "q": "openstax", "chapter": "3 Economic Foundations: Money and Rates", "section": "3.4 Interest Rates", "bookPage": 88, "pdfPage": 103 },
-        { "q": "openstax", "chapter": "10 Bonds and Bond Valuation", "section": "10.3 Using the Yield Curve", "bookPage": 298, "pdfPage": 313 },
-        { "q": "openstax", "chapter": "10 Bonds and Bond Valuation", "section": "10.3 Using the Yield Curve", "bookPage": 299, "pdfPage": 314 },
-        { "q": "openstax", "chapter": "10 Bonds and Bond Valuation", "section": "Key Terms (cash rate)", "bookPage": 313, "pdfPage": 328 },
-        { "q": "openstax", "chapter": "12 Historical Performance of US Markets", "section": "12.2 Historical Picture of Inflation", "bookPage": 362, "pdfPage": 377 },
-        { "q": "libretexts", "chapter": "8 Banking, Interest Rates, and Financial Services", "section": "8.2 Interest Rates and Their Impact on Loans, Savings, and Credit", "pdfPage": 72 },
-        { "q": "libretexts", "chapter": "8 Banking, Interest Rates, and Financial Services", "section": "8.2 Interest Rates and Their Impact on Loans, Savings, and Credit", "pdfPage": 73 }
+        {
+          "q": "openstax",
+          "chapter": "3 Economic Foundations: Money and Rates",
+          "section": "3.4 Interest Rates",
+          "bookPage": 86,
+          "pdfPage": 101
+        },
+        {
+          "q": "openstax",
+          "chapter": "3 Economic Foundations: Money and Rates",
+          "section": "3.4 Interest Rates",
+          "bookPage": 87,
+          "pdfPage": 102
+        },
+        {
+          "q": "openstax",
+          "chapter": "3 Economic Foundations: Money and Rates",
+          "section": "3.4 Interest Rates",
+          "bookPage": 88,
+          "pdfPage": 103
+        },
+        {
+          "q": "openstax",
+          "chapter": "10 Bonds and Bond Valuation",
+          "section": "10.3 Using the Yield Curve",
+          "bookPage": 298,
+          "pdfPage": 313
+        },
+        {
+          "q": "openstax",
+          "chapter": "10 Bonds and Bond Valuation",
+          "section": "10.3 Using the Yield Curve",
+          "bookPage": 299,
+          "pdfPage": 314
+        },
+        {
+          "q": "openstax",
+          "chapter": "10 Bonds and Bond Valuation",
+          "section": "Key Terms (cash rate)",
+          "bookPage": 313,
+          "pdfPage": 328
+        },
+        {
+          "q": "openstax",
+          "chapter": "12 Historical Performance of US Markets",
+          "section": "12.2 Historical Picture of Inflation",
+          "bookPage": 362,
+          "pdfPage": 377
+        },
+        {
+          "q": "libretexts",
+          "chapter": "8 Banking, Interest Rates, and Financial Services",
+          "section": "8.2 Interest Rates and Their Impact on Loans, Savings, and Credit",
+          "pdfPage": 72
+        },
+        {
+          "q": "libretexts",
+          "chapter": "8 Banking, Interest Rates, and Financial Services",
+          "section": "8.2 Interest Rates and Their Impact on Loans, Savings, and Credit",
+          "pdfPage": 73
+        }
       ],
       "tasks": [
         {
           "id": "m01-l05-s3-a1",
           "type": "mc",
-          "question": "Wer zahlt laut OpenStax in den USA üblicherweise den niedrigsten Zins?",
+          "question": "Eine Bank kann 1 % Zins bekommen, wenn sie dem US-Staat Geld leiht. Unter welcher Bedingung leiht sie das Geld stattdessen einem Unternehmen?",
           "options": [
-            "Der US-Staat",
-            "Große Unternehmen",
-            "Privatpersonen mit Kreditkarte",
-            "Privatpersonen mit Autokredit"
+            "Nur wenn das Unternehmen mehr als 1 % Zins zahlt",
+            "Auch für 1 %, weil Unternehmen als sicherer gelten als der Staat",
+            "Auch für weniger als 1 %, weil Unternehmen mehr Geld brauchen",
+            "Nur wenn die Zentralbank ihren Zins vorher gesenkt hat"
           ],
           "answer": 0,
-          "explanation": "Der US-Staat gilt als sehr sicherer Schuldner, deshalb verlangen Kreditgeber von ihm am wenigsten Zins. Unternehmen und Privatpersonen zahlen mehr.",
+          "explanation": "Unternehmen geraten eher in Zahlungsschwierigkeiten als der US-Staat. Für diese größere Gefahr will der Kreditgeber mehr Zins als beim sicheren Staat.",
           "sources": [
-            { "q": "openstax", "chapter": "3 Economic Foundations: Money and Rates", "section": "3.4 Interest Rates", "bookPage": 87, "pdfPage": 102 },
-            { "q": "openstax", "chapter": "3 Economic Foundations: Money and Rates", "section": "3.4 Interest Rates", "bookPage": 88, "pdfPage": 103 }
+            {
+              "q": "openstax",
+              "chapter": "3 Economic Foundations: Money and Rates",
+              "section": "3.4 Interest Rates",
+              "bookPage": 87,
+              "pdfPage": 102
+            },
+            {
+              "q": "openstax",
+              "chapter": "3 Economic Foundations: Money and Rates",
+              "section": "3.4 Interest Rates",
+              "bookPage": 88,
+              "pdfPage": 103
+            }
           ]
         },
         {
           "id": "m01-l05-s3-a2",
           "type": "order",
-          "question": "Ordne die Kreditnehmer nach der Höhe des Zinses, den sie laut OpenStax typischerweise zahlen (niedrigster zuerst).",
+          "question": "Ordne die Kreditnehmer in den USA nach der Höhe des Zinses, den sie typischerweise zahlen (niedrigster zuerst).",
           "items": [
             "US-Staat (kurzfristige Kredite)",
             "Sehr solide große Unternehmen",
@@ -254,64 +489,156 @@
           ],
           "explanation": "Je größer die Gefahr, dass das Geld nicht zurückkommt, desto höher der Zins. Der US-Staat gilt als am sichersten, Kreditkarten ohne Pfand als am unsichersten.",
           "sources": [
-            { "q": "openstax", "chapter": "3 Economic Foundations: Money and Rates", "section": "3.4 Interest Rates", "bookPage": 88, "pdfPage": 103 }
+            {
+              "q": "openstax",
+              "chapter": "3 Economic Foundations: Money and Rates",
+              "section": "3.4 Interest Rates",
+              "bookPage": 87,
+              "pdfPage": 102
+            },
+            {
+              "q": "openstax",
+              "chapter": "3 Economic Foundations: Money and Rates",
+              "section": "3.4 Interest Rates",
+              "bookPage": 88,
+              "pdfPage": 103
+            }
           ]
         },
         {
           "id": "m01-l05-s3-a3",
           "type": "tf",
-          "statement": "Wenn der Zinssatz steigt, wollen laut OpenStax mehr Leute Geld leihen.",
-          "answer": false,
-          "explanation": "Ein höherer Zinssatz macht das Leihen teurer, deshalb wollen weniger Leute Geld leihen. Mehr Sparer sind dagegen bereit, Geld zu verleihen.",
+          "statement": "Wenn die Zinsen fallen, wollen mehr Leute Geld leihen, aber weniger Sparer sind bereit, Geld zu verleihen.",
+          "answer": true,
+          "explanation": "Niedrige Zinsen machen das Leihen billiger, also steigt die Nachfrage. Für Sparer lohnt sich das Verleihen weniger, also sinkt das Angebot.",
           "sources": [
-            { "q": "openstax", "chapter": "3 Economic Foundations: Money and Rates", "section": "3.4 Interest Rates", "bookPage": 86, "pdfPage": 101 }
+            {
+              "q": "openstax",
+              "chapter": "3 Economic Foundations: Money and Rates",
+              "section": "3.4 Interest Rates",
+              "bookPage": 86,
+              "pdfPage": 101
+            }
           ]
         },
         {
           "id": "m01-l05-s3-a4",
           "type": "gap",
-          "text": "Die US-Notenbank Fed ist ein Beispiel für eine {0}. Um eine schwache Wirtschaft anzukurbeln, {1} sie laut OpenStax die Zinsen.",
+          "text": "Die US-Wirtschaft wächst nur schwach. Die Fed wird die Zinsen dann eher {0}. Steigen dagegen die Preise schneller, wird sie die Zinsen eher {1}.",
           "gaps": [
-            { "options": ["Geschäftsbank", "Zentralbank", "Börse"], "answer": 1 },
-            { "options": ["senkt", "verdoppelt", "streicht"], "answer": 0 }
+            {
+              "options": [
+                "senken",
+                "erhöhen",
+                "unverändert lassen"
+              ],
+              "answer": 0
+            },
+            {
+              "options": [
+                "senken",
+                "erhöhen",
+                "unverändert lassen"
+              ],
+              "answer": 1
+            }
           ],
-          "explanation": "Die Fed ist das Zentralbanksystem der USA. Niedrigere Zinsen machen Kredite billiger und sollen so die Wirtschaft beleben.",
+          "explanation": "Mit niedrigeren Zinsen will die Fed eine schwache Wirtschaft ankurbeln. Steigen die Preise schneller, hebt sie die Zinsen, denn stabile Preise gehören zu ihren wichtigsten Zielen.",
           "sources": [
-            { "q": "openstax", "chapter": "10 Bonds and Bond Valuation", "section": "10.3 Using the Yield Curve", "bookPage": 299, "pdfPage": 314 },
-            { "q": "openstax", "chapter": "12 Historical Performance of US Markets", "section": "12.2 Historical Picture of Inflation", "bookPage": 365, "pdfPage": 380 }
+            {
+              "q": "openstax",
+              "chapter": "10 Bonds and Bond Valuation",
+              "section": "10.3 Using the Yield Curve",
+              "bookPage": 298,
+              "pdfPage": 313
+            },
+            {
+              "q": "openstax",
+              "chapter": "10 Bonds and Bond Valuation",
+              "section": "10.3 Using the Yield Curve",
+              "bookPage": 299,
+              "pdfPage": 314
+            },
+            {
+              "q": "openstax",
+              "chapter": "12 Historical Performance of US Markets",
+              "section": "12.2 Historical Picture of Inflation",
+              "bookPage": 362,
+              "pdfPage": 377
+            }
           ]
         },
         {
           "id": "m01-l05-s3-a5",
           "type": "multi",
-          "question": "Welche Einflüsse auf den Zinssatz nennt LibreTexts? (mehrere richtig)",
+          "question": "Zwei Personen wollen sich in den USA denselben Betrag leihen. Welche Umstände sprechen dafür, dass eine von ihnen einen höheren Zinssatz zahlen muss? (mehrere richtig)",
           "options": [
-            "Die Zinspolitik der US-Notenbank",
-            "Die Kreditwürdigkeit des Kreditnehmers",
-            "Die Dauer des Kredits",
-            "Die Lieblingsfarbe des Bankberaters"
+            "Sie hat eine schlechtere Kreditwürdigkeit (Credit Score).",
+            "Sie nutzt die Kreditkarte statt eines Autokredits, bei dem das Auto als Pfand dient.",
+            "Bei ihr ist die Gefahr geringer, dass das Geld nicht pünktlich zurückkommt.",
+            "Die Fed hat die Zinsen kurz vorher gesenkt."
           ],
-          "answers": [0, 1, 2],
-          "explanation": "LibreTexts nennt unter anderem die Politik der Fed, die Kreditwürdigkeit (Credit Score) und die Dauer und Rückzahlungsbedingungen des Kredits. Persönliche Vorlieben des Beraters spielen keine Rolle.",
+          "answers": [
+            0,
+            1
+          ],
+          "explanation": "Eine schlechtere Kreditwürdigkeit und ein Kredit ohne Pfand bedeuten mehr Gefahr für den Kreditgeber, also mehr Zins. Geringere Gefahr und gesenkte Notenbankzinsen sprechen eher für niedrigere Zinsen.",
           "sources": [
-            { "q": "libretexts", "chapter": "8 Banking, Interest Rates, and Financial Services", "section": "8.2 Interest Rates and Their Impact on Loans, Savings, and Credit", "pdfPage": 72 },
-            { "q": "libretexts", "chapter": "8 Banking, Interest Rates, and Financial Services", "section": "8.2 Interest Rates and Their Impact on Loans, Savings, and Credit", "pdfPage": 73 }
+            {
+              "q": "openstax",
+              "chapter": "3 Economic Foundations: Money and Rates",
+              "section": "3.4 Interest Rates",
+              "bookPage": 88,
+              "pdfPage": 103
+            },
+            {
+              "q": "libretexts",
+              "chapter": "8 Banking, Interest Rates, and Financial Services",
+              "section": "8.2 Interest Rates and Their Impact on Loans, Savings, and Credit",
+              "pdfPage": 72
+            },
+            {
+              "q": "libretexts",
+              "chapter": "8 Banking, Interest Rates, and Financial Services",
+              "section": "8.2 Interest Rates and Their Impact on Loans, Savings, and Credit",
+              "pdfPage": 73
+            }
           ]
         },
         {
           "id": "m01-l05-s3-a6",
           "type": "error",
-          "question": "Welche Aussage über Kreditkarten stimmt laut OpenStax NICHT?",
+          "question": "Welche Aussage stimmt NICHT?",
           "options": [
-            "Kreditkartenzinsen sind deutlich höher als Zinsen für große Unternehmen.",
-            "Bei einem Autokredit kann der Kreditgeber notfalls das Auto zurückholen.",
-            "Bei Kreditkarten gibt es kein Pfand, das der Kreditgeber zurückholen kann.",
-            "Kreditkarten haben niedrige Zinsen, weil sie für den Kreditgeber besonders sicher sind."
+            "Eine Zentralbank verleiht Geld an Geschäftsbanken und bestimmt den Zins dafür.",
+            "Stabile Preise und gemäßigte Zinsen gehören zu den wichtigsten Zielen der Fed.",
+            "Kreditkartenzinsen sind hoch, obwohl der Kreditgeber notfalls die gekauften Waren zurückholen kann.",
+            "Privatpersonen zahlen meist mehr Zins als Unternehmen."
           ],
-          "answer": 3,
-          "explanation": "Kreditkarten sind für den Kreditgeber gerade nicht sicher, weil es kein Pfand gibt. Deshalb sind die Zinsen dort besonders hoch.",
+          "answer": 2,
+          "explanation": "Bei Kreditkarten gibt es gerade kein Pfand: Wer mit der Karte Lebensmittel kauft, dem kann man sie nicht wieder wegnehmen. Deshalb sind die Zinsen dort so hoch.",
           "sources": [
-            { "q": "openstax", "chapter": "3 Economic Foundations: Money and Rates", "section": "3.4 Interest Rates", "bookPage": 88, "pdfPage": 103 }
+            {
+              "q": "openstax",
+              "chapter": "3 Economic Foundations: Money and Rates",
+              "section": "3.4 Interest Rates",
+              "bookPage": 88,
+              "pdfPage": 103
+            },
+            {
+              "q": "openstax",
+              "chapter": "10 Bonds and Bond Valuation",
+              "section": "Key Terms (cash rate)",
+              "bookPage": 313,
+              "pdfPage": 328
+            },
+            {
+              "q": "openstax",
+              "chapter": "12 Historical Performance of US Markets",
+              "section": "12.2 Historical Picture of Inflation",
+              "bookPage": 362,
+              "pdfPage": 377
+            }
           ]
         }
       ]

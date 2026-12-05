@@ -15,7 +15,7 @@
     },
     {
      "type": "text",
-     "text": "Oft brauchst du die umgekehrte Frage: **Was ist ein Betrag, den du erst später bekommst, heute wert?** Diesen Rückwärts-Schritt nennt man [[abzinsen]] (Discounting).\n\nAufzinsen und Abzinsen sind genaue Gegenstücke. Beim Aufzinsen wächst Geld von heute in die Zukunft. Beim Abzinsen holst du einen künftigen Betrag in die Gegenwart zurück und machst ihn dabei kleiner. Das Ergebnis ist der [[barwert]].\n\nDer Zinssatz, mit dem du abzinst, heißt [[diskontierungszins]] (Discount Rate). Er bringt das Geld sozusagen zurück in der Zeit. OpenStax beschreibt ihn als jährliche Verringerung eines künftigen Werts, also als Umkehrung der Wachstumsrate.\n\nEin Beispiel aus OpenStax (dort in Dollar): Du willst in einem Jahr 20.000 € für ein Auto haben und bekommst 5 % Zins. Dann musst du heute nur rund 19.047,62 € zurücklegen. Denn 19.047,62 € wachsen in einem Jahr mit 5 % auf 20.000 €.\n\nAbzinsen hilft dir zum Beispiel bei diesen Fragen: Wie viel muss ich heute anlegen, um ein späteres Ziel zu erreichen? Ist eine Zahlung in einigen Jahren mehr wert als ein Betrag heute?"
+     "text": "Oft brauchst du die umgekehrte Frage: **Was ist ein Betrag, den du erst später bekommst, heute wert?** Diesen Rückwärts-Schritt nennt man [[abzinsen]] (Discounting).\n\nAufzinsen und Abzinsen sind genaue Gegenstücke. Beim Aufzinsen wächst Geld von heute in die Zukunft. Beim Abzinsen holst du einen künftigen Betrag in die Gegenwart zurück und machst ihn dabei kleiner. Das Ergebnis ist der [[barwert]].\n\nDer Zinssatz, mit dem du abzinst, heißt [[diskontierungszins]] (Discount Rate). Er bringt das Geld sozusagen zurück in der Zeit. Man kann ihn als jährliche Verringerung eines künftigen Werts verstehen, also als Umkehrung der Wachstumsrate.\n\nEin Beispiel: Du willst in einem Jahr 20.000 € für ein Auto haben und bekommst 5 % Zins. Dann musst du heute nur rund 19.047,62 € zurücklegen. Denn 19.047,62 € wachsen in einem Jahr mit 5 % auf 20.000 €.\n\nAbzinsen hilft dir zum Beispiel bei diesen Fragen: Wie viel muss ich heute anlegen, um ein späteres Ziel zu erreichen? Ist eine Zahlung in einigen Jahren mehr wert als ein Betrag heute?"
     },
     {
      "type": "box",
@@ -62,15 +62,15 @@
     {
      "id": "m01-l11-s1-a1",
      "type": "mc",
-     "question": "Was bedeutet Abzinsen?",
+     "question": "Du möchtest wissen, wie viel du heute zurücklegen musst, damit du in 4 Jahren 3.000 € hast. Welchen Rechenschritt brauchst du?",
      "options": [
-      "Einen heutigen Betrag in die Zukunft hochrechnen",
-      "Einen künftigen Betrag in seinen heutigen Wert umrechnen",
-      "Die Zinsen eines Jahres vom Kontostand abziehen",
-      "Den Zinssatz eines Kredits senken"
+      "Abzinsen: die 3.000 € in ihren heutigen Wert umrechnen",
+      "Aufzinsen: die 3.000 € mit dem Zins in die Zukunft hochrechnen",
+      "Die Zinsen eines Jahres von den 3.000 € abziehen",
+      "Die 3.000 € durch die Zahl der Jahre teilen"
      ],
-     "answer": 1,
-     "explanation": "Abzinsen holt einen späteren Betrag in die Gegenwart zurück. Das Hochrechnen in die Zukunft ist das Gegenstück, das Aufzinsen.",
+     "answer": 0,
+     "explanation": "Gesucht ist der heutige Wert eines künftigen Betrags, also der Barwert. Den bekommst du durch Abzinsen; Aufzinsen geht in die andere Richtung, von heute in die Zukunft.",
      "sources": [
       {
        "q": "libretexts",
@@ -90,9 +90,9 @@
     {
      "id": "m01-l11-s1-a2",
      "type": "tf",
-     "statement": "Bei einem Zinssatz von 4 % ist der Barwert eines Betrags immer kleiner als dieser Betrag in der Zukunft.",
-     "answer": true,
-     "explanation": "Solange der Zins positiv ist, schrumpft ein Betrag beim Abzinsen. Nur bei einem negativen Zins wäre der Barwert größer.",
+     "statement": "Bei einem Zinssatz von 4 % kann der Barwert eines künftigen Betrags größer sein als der Betrag selbst.",
+     "answer": false,
+     "explanation": "Bei einem positiven Zins wird ein Betrag beim Abzinsen immer kleiner. Ein Barwert über dem künftigen Betrag ist ein Zeichen für einen Rechenfehler.",
      "sources": [
       {
        "q": "openstax",
@@ -145,26 +145,26 @@
     {
      "id": "m01-l11-s1-a4",
      "type": "gap",
-     "text": "Um in einem Jahr 20.000 € zu haben, legst du bei 5 % Zins heute rund {0} zurück. Dieser Betrag ist der {1}.",
+     "text": "Um in einem Jahr 20.000 € zu haben, legst du bei 5 % Zins heute rund {0} zurück. Legst du stattdessen nur 19.000 € zurück, hast du nach einem Jahr {1}.",
      "gaps": [
       {
        "options": [
-        "21.000,00 €",
         "19.047,62 €",
-        "19.000,00 €"
+        "19.000,00 €",
+        "21.000,00 €"
        ],
-       "answer": 1
+       "answer": 0
       },
       {
        "options": [
-        "Endwert",
-        "Barwert",
-        "Zinssatz"
+        "genau 20.000 €",
+        "19.950 €, also etwas zu wenig",
+        "mehr als 20.000 €"
        ],
        "answer": 1
       }
      ],
-     "explanation": "20.000 € ÷ 1,05 = 19.047,62 €. Das ist der heutige Wert, also der Barwert. 19.000 € wäre zu wenig, weil der Zins auf 19.047,62 € berechnet wird, nicht auf 20.000 €.",
+     "explanation": "20.000 € ÷ 1,05 ≈ 19.047,62 €. Mit 19.000 € kommst du nur auf 19.000 € × 1,05 = 19.950 €, weil der Zins auf den kleineren Startbetrag berechnet wird.",
      "sources": [
       {
        "q": "openstax",
@@ -180,13 +180,13 @@
      "type": "error",
      "question": "Welche Aussage stimmt nicht?",
      "options": [
-      "Abzinsen ist das Gegenstück zum Aufzinsen.",
-      "Der Diskontierungszins bringt einen Betrag gedanklich zurück in der Zeit.",
-      "Beim Abzinsen wird ein Betrag bei positivem Zins größer.",
-      "Mit Abzinsen kannst du ausrechnen, wie viel du heute für ein späteres Ziel brauchst."
+      "Abzinsen ist das genaue Gegenstück zum Aufzinsen.",
+      "Das Ergebnis des Abzinsens heißt Barwert.",
+      "Beim Abzinsen wird ein künftiger Betrag bei positivem Zins größer, weil Zinsen dazukommen.",
+      "Mit Abzinsen kannst du prüfen, ob eine Zahlung in einigen Jahren mehr wert ist als ein Betrag heute."
      ],
      "answer": 2,
-     "explanation": "Beim Abzinsen wird ein Betrag bei positivem Zins kleiner, nicht größer. Größer wird er nur beim Aufzinsen.",
+     "explanation": "Beim Abzinsen holst du einen Betrag in die Gegenwart zurück und machst ihn dabei kleiner. Zinsen kommen nur beim Aufzinsen dazu.",
      "sources": [
       {
        "q": "openstax",
@@ -207,6 +207,37 @@
        "chapter": "6 Applying Time Value of Money Concepts",
        "section": "6.2 The Role of Compounding and Discounting in Financial Decisions",
        "pdfPage": 52
+      }
+     ]
+    },
+    {
+     "id": "m01-l11-s1-a6",
+     "type": "multi",
+     "question": "Bei welchen Fragen hilft dir Abzinsen? (mehrere Antworten)",
+     "options": [
+      "Wie viel muss ich heute anlegen, um in 5 Jahren 4.000 € zu haben?",
+      "Sind 1.200 € in 3 Jahren mehr wert als 1.000 € heute?",
+      "Wie viel werden meine 1.000 € von heute in 3 Jahren sein?",
+      "Wie viel Zinsen bringen mir 1.000 € im ersten Jahr?"
+     ],
+     "answers": [
+      0,
+      1
+     ],
+     "explanation": "Abzinsen beantwortet Fragen nach dem heutigen Wert eines späteren Betrags. Wie viel aus Geld von heute später wird, rechnest du dagegen mit Aufzinsen.",
+     "sources": [
+      {
+       "q": "libretexts",
+       "chapter": "6 Applying Time Value of Money Concepts",
+       "section": "6.2 The Role of Compounding and Discounting in Financial Decisions",
+       "pdfPage": 52
+      },
+      {
+       "q": "openstax",
+       "chapter": "7 Time Value of Money I: Single Payment Value",
+       "section": "7.4 Applications of TVM in Finance",
+       "bookPage": 215,
+       "pdfPage": 230
       }
      ]
     }
@@ -272,15 +303,15 @@
      "id": "m01-l11-s2-a1",
      "type": "case",
      "lena": true,
-     "question": "Lena rechnet den Barwert von 6.000 €, die sie in 5 Jahren bekäme, bei 3 % Zins. Welches Ergebnis stimmt?",
+     "question": "Lena hat ausgerechnet: 6.000 € in 5 Jahren sind bei 3 % heute rund 5.175,65 € wert. Was passiert mit dem Barwert, wenn sie stattdessen mit 6 % abzinst?",
      "options": [
-      "6.955,64 €",
-      "5.100,00 €",
-      "5.175,65 €",
-      "5.825,24 €"
+      "Er wird kleiner als 5.175,65 €, weil ein höherer Zinssatz den Barwert verkleinert.",
+      "Er wird größer als 5.175,65 €, weil ein höherer Zins mehr Ertrag bringt.",
+      "Er bleibt gleich, weil die 6.000 € und die 5 Jahre gleich bleiben.",
+      "Er wird kleiner, weil die Wartezeit dadurch länger wird."
      ],
-     "answer": 2,
-     "explanation": "6.000 € / 1,03⁵ = 6.000 € / 1,15927 ≈ 5.175,65 €. 6.955,64 € wäre aufgezinst statt abgezinst, 5.825,24 € wäre nur ein Jahr abgezinst.",
+     "answer": 0,
+     "explanation": "Ein höherer Zinssatz vergrößert den Nenner (1 + r)ⁿ, also sinkt der Barwert, hier auf rund 4.483,55 €. Die Wartezeit bleibt dabei unverändert 5 Jahre.",
      "sources": [
       {
        "q": "openstax",
@@ -300,11 +331,11 @@
     {
      "id": "m01-l11-s2-a2",
      "type": "calc",
-     "question": "Du bekommst in 2 Jahren 1.000 €. Wie hoch ist der Barwert bei einem Diskontierungszins von 5 %? (auf Cent runden)",
-     "answer": 907.03,
+     "question": "Du bekommst in 2 Jahren 1.000 €. Der Diskontierungszins ist 5 %. Um wie viele Euro ist der Barwert kleiner als die 1.000 €? (auf Cent runden)",
+     "answer": 92.97,
      "unit": "€",
      "tolerance": 0.01,
-     "explanation": "PV = 1.000 € / 1,05² = 1.000 € / 1,1025 ≈ 907,03 €. Du teilst zweimal durch 1,05, weil zwei Jahre vergehen.",
+     "explanation": "Barwert = 1.000 € / 1,05² = 1.000 € / 1,1025 ≈ 907,03 €. Die Differenz zu 1.000 € beträgt 92,97 €.",
      "sources": [
       {
        "q": "openstax",
@@ -328,7 +359,7 @@
      "answer": 8889.96,
      "unit": "€",
      "tolerance": 0.01,
-     "explanation": "PV = 10.000 € / 1,04³ = 10.000 € / 1,124864 ≈ 8.889,96 €. Die Zinsen über drei Jahre erledigen den Rest.",
+     "explanation": "Barwert = 10.000 € / 1,04³ = 10.000 € / 1,124864 ≈ 8.889,96 €. Die Zinsen über drei Jahre erledigen den Rest.",
      "sources": [
       {
        "q": "libretexts",
@@ -348,18 +379,18 @@
     {
      "id": "m01-l11-s2-a4",
      "type": "multi",
-     "question": "Was macht den Barwert eines festen künftigen Betrags kleiner? (mehrere Antworten)",
+     "question": "Ein fester künftiger Betrag wird abgezinst. Welche Änderungen machen seinen Barwert kleiner? (mehrere Antworten)",
      "options": [
-      "Ein höherer Diskontierungszins",
-      "Eine längere Wartezeit bis zur Zahlung",
-      "Ein niedrigerer Diskontierungszins",
-      "Eine kürzere Wartezeit bis zur Zahlung"
+      "Der Diskontierungszins steigt von 3 % auf 5 %.",
+      "Die Zahlung kommt erst in 6 statt in 4 Jahren.",
+      "Die Zahlung kommt schon in 2 statt in 4 Jahren.",
+      "Der Diskontierungszins sinkt von 5 % auf 3 %."
      ],
      "answers": [
       0,
       1
      ],
-     "explanation": "In PV = FV / (1 + r)ⁿ wird der Nenner größer, wenn r oder n steigt. Ein größerer Nenner ergibt einen kleineren Barwert.",
+     "explanation": "Ein höherer Zinssatz und eine längere Wartezeit machen den Nenner (1 + r)ⁿ größer und den Barwert damit kleiner. Kürzere Wartezeit oder niedrigerer Zins wirken umgekehrt.",
      "sources": [
       {
        "q": "openstax",
@@ -379,7 +410,7 @@
     {
      "id": "m01-l11-s2-a5",
      "type": "read",
-     "question": "Die Tabelle zeigt den Barwert von 1.000 €, die du in 5 Jahren bekommst. Welche Aussage passt zur Tabelle?",
+     "question": "Die Tabelle zeigt den Barwert von 1.000 €, die du in 5 Jahren bekommst. Um wie viel sinkt der Barwert, wenn der Diskontierungszins von 2 % auf 6 % steigt?",
      "table": {
       "head": [
        "Diskontierungszins",
@@ -401,13 +432,60 @@
       ]
      },
      "options": [
-      "Je höher der Zins, desto höher der Barwert.",
-      "Bei 4 % sind die 1.000 € heute rund 822 € wert.",
-      "Der Barwert ist bei allen Zinssätzen gleich.",
-      "Bei 6 % ist der Barwert größer als 1.000 €."
+      "um rund 158 €",
+      "um rund 84 €",
+      "um rund 75 €",
+      "um rund 253 €"
      ],
-     "answer": 1,
-     "explanation": "In der Zeile für 4 % steht 821,93 €, also rund 822 €. Die Tabelle zeigt auch: Je höher der Zins, desto kleiner der Barwert.",
+     "answer": 0,
+     "explanation": "905,73 € − 747,26 € = 158,47 €. 84 € und 75 € sind nur die Schritte von 2 % auf 4 % bzw. von 4 % auf 6 %, 253 € ist der Abstand zu den 1.000 €.",
+     "sources": [
+      {
+       "q": "openstax",
+       "chapter": "7 Time Value of Money I: Single Payment Value",
+       "section": "7.4 Applications of TVM in Finance",
+       "bookPage": 214,
+       "pdfPage": 229
+      },
+      {
+       "q": "libretexts",
+       "chapter": "6 Applying Time Value of Money Concepts",
+       "section": "6.2 The Role of Compounding and Discounting in Financial Decisions",
+       "pdfPage": 52
+      }
+     ]
+    },
+    {
+     "id": "m01-l11-s2-a6",
+     "type": "gap",
+     "text": "In PV = FV / (1 + r)ⁿ setzt du r als {0} ein, bei 3 % also {1}. n ist die {2}.",
+     "gaps": [
+      {
+       "options": [
+        "Dezimalzahl",
+        "ganze Zahl",
+        "Prozentzahl ohne Umrechnung"
+       ],
+       "answer": 0
+      },
+      {
+       "options": [
+        "3",
+        "0,03",
+        "0,3"
+       ],
+       "answer": 1
+      },
+      {
+       "options": [
+        "Anzahl der Zinsperioden bis zur Zahlung",
+        "Höhe des künftigen Betrags",
+        "Zahl der Zinszahlungen pro Monat"
+       ],
+       "answer": 0
+      }
+     ],
+     "explanation": "Der Zinssatz pro Periode wird als Dezimalzahl eingesetzt (3 % = 0,03). n zählt, wie viele Zinsperioden bis zur Zahlung vergehen, so oft wird durch (1 + r) geteilt.",
      "sources": [
       {
        "q": "openstax",
@@ -457,7 +535,7 @@
     },
     {
      "type": "text",
-     "text": "Die Antwort hängt also vom Zinssatz ab. Bei 3 % lohnt sich das Warten knapp, bei 5 % nicht mehr.\n\nSo vergleicht man auch größere Entscheidungen, etwa eine einmalige Summe heute gegen spätere Zahlungen. OpenStax zeigt das an einer Entschädigung, die entweder auf einmal oder in Raten gezahlt wird: Ein Angebot auf einmal sollte man nur annehmen, wenn es mindestens so hoch ist wie der Barwert der Raten."
+     "text": "Die Antwort hängt also vom Zinssatz ab. Bei 3 % lohnt sich das Warten knapp, bei 5 % nicht mehr.\n\nSo vergleicht man auch größere Entscheidungen, etwa eine einmalige Summe heute gegen spätere Zahlungen. Ein Beispiel aus den USA ist eine Entschädigung, die entweder auf einmal oder in Raten gezahlt wird: Ein Angebot auf einmal sollte man nur annehmen, wenn es mindestens so hoch ist wie der Barwert der Raten."
     },
     {
      "type": "box",
@@ -504,15 +582,15 @@
     {
      "id": "m01-l11-s3-a1",
      "type": "mc",
-     "question": "Wie vergleichst du 1.000 € heute mit 1.100 € in 3 Jahren am besten?",
+     "question": "Dir werden 2.000 € heute oder 2.200 € in 2 Jahren angeboten. Wie gehst du vor?",
      "options": [
-      "Die größere Zahl gewinnt immer.",
-      "Ich ziehe einfach 3 % pro Jahr von 1.100 € ab.",
-      "Ich frage, welcher Betrag schneller auf dem Konto ist.",
-      "Ich rechne die 1.100 € mit einem Diskontierungszins auf heute um und vergleiche die Barwerte."
+      "Die 2.200 € mit dem Zinssatz abzinsen, den du sonst bekommen könntest, und den Barwert mit 2.000 € vergleichen",
+      "Die 2.000 € abzinsen und das Ergebnis mit den 2.200 € vergleichen",
+      "Die 2.200 € wählen, weil der Betrag größer ist",
+      "Die 2.000 € wählen, weil Geld heute in jedem Fall mehr wert ist"
      ],
-     "answer": 3,
-     "explanation": "Beträge zu verschiedenen Zeitpunkten sind erst vergleichbar, wenn beide in heutigem Geld ausgedrückt sind. Dafür zinst du den späteren Betrag ab.",
+     "answer": 0,
+     "explanation": "Die 2.000 € heute sind schon ein Barwert. Nur der spätere Betrag muss abgezinst werden, erst dann sind beide vergleichbar. Welche Möglichkeit gewinnt, hängt vom Zinssatz ab.",
      "sources": [
       {
        "q": "libretexts",
@@ -532,11 +610,11 @@
     {
      "id": "m01-l11-s3-a2",
      "type": "calc",
-     "question": "Wie hoch ist der Barwert von 1.100 € in 3 Jahren bei einem Diskontierungszins von 5 %? (auf Cent runden)",
-     "answer": 950.22,
+     "question": "Wieder 1.000 € heute oder 1.100 € in 3 Jahren, diesmal mit einem Diskontierungszins von 4 %. Um wie viele Euro liegt der Barwert der 1.100 € unter den 1.000 € heute? (auf Cent runden)",
+     "answer": 22.1,
      "unit": "€",
      "tolerance": 0.01,
-     "explanation": "1.100 € / 1,05³ = 1.100 € / 1,157625 ≈ 950,22 €. Das ist weniger als 1.000 €, also wären bei 5 % die 1.000 € heute besser.",
+     "explanation": "1.100 € / 1,04³ = 1.100 € / 1,124864 ≈ 977,90 €. Das sind 22,10 € weniger als 1.000 €, also wären bei 4 % schon die 1.000 € heute besser.",
      "sources": [
       {
        "q": "openstax",
@@ -551,15 +629,15 @@
      "id": "m01-l11-s3-a3",
      "type": "case",
      "lena": true,
-     "question": "Rechenbeispiel: Angenommen, Lena könnte wählen zwischen 5.000 € heute und 6.000 € in 5 Jahren. Der Diskontierungszins ist 3 %, der Barwert der 6.000 € beträgt 5.175,65 €. Was zeigt der Vergleich?",
+     "question": "Rechenbeispiel: Lena könnte zwischen 5.000 € heute und 6.000 € in 5 Jahren wählen. Bei 3 % ist der Barwert der 6.000 € rund 5.175,65 €, bei 6 % rund 4.483,55 €. Was folgt daraus?",
      "options": [
-      "Die 5.000 € heute sind mehr wert, weil Geld heute immer besser ist.",
-      "Bei 3 % sind die 6.000 € in 5 Jahren mehr wert, weil ihr Barwert über 5.000 € liegt.",
-      "Beide sind gleich viel wert.",
-      "Man kann es nicht vergleichen, weil die Zeitpunkte verschieden sind."
+      "Bei 3 % ist Warten besser, bei 6 % sind die 5.000 € heute besser.",
+      "In beiden Fällen ist Warten besser, weil 6.000 € mehr sind als 5.000 €.",
+      "In beiden Fällen sind die 5.000 € heute besser, weil Geld heute immer mehr wert ist.",
+      "Bei 3 % sind die 5.000 € heute besser, bei 6 % ist Warten besser."
      ],
-     "answer": 1,
-     "explanation": "5.175,65 € ist größer als 5.000 €. Bei 3 % wäre der spätere Betrag also mehr wert. Bei einem höheren Zinssatz könnte das Ergebnis kippen.",
+     "answer": 0,
+     "explanation": "Entscheidend ist der Vergleich der Barwerte mit 5.000 €: 5.175,65 € liegt darüber, 4.483,55 € darunter. Der gewählte Zinssatz kippt also das Ergebnis.",
      "sources": [
       {
        "q": "openstax",
@@ -579,9 +657,9 @@
     {
      "id": "m01-l11-s3-a4",
      "type": "tf",
-     "statement": "Ob ein Betrag heute oder ein höherer Betrag später besser ist, kann vom gewählten Diskontierungszins abhängen.",
+     "statement": "Als Diskontierungszins für die Entscheidung wählst du den Zinssatz, den du in der Zwischenzeit sonst bekommen könntest.",
      "answer": true,
-     "explanation": "Im Beispiel lohnt sich das Warten bei 3 %, bei 5 % aber nicht mehr. Der Zinssatz entscheidet mit.",
+     "explanation": "Wer auf das spätere Geld wartet, verzichtet auf diese Zinsen. Das sind die Opportunitätskosten, deshalb ist dieser Zinssatz der passende Maßstab.",
      "sources": [
       {
        "q": "openstax",
@@ -629,6 +707,28 @@
        "chapter": "6 Applying Time Value of Money Concepts",
        "section": "6.3 Practical Applications of TVM in Saving, Investing, and Debt Management",
        "pdfPage": 55
+      }
+     ]
+    },
+    {
+     "id": "m01-l11-s3-a6",
+     "type": "mc",
+     "question": "Eine Entschädigung wird entweder auf einmal oder in Raten angeboten. Der Barwert aller Raten beträgt 40.000 €. Wann solltest du das Angebot auf einmal annehmen?",
+     "options": [
+      "Wenn es mindestens 40.000 € beträgt",
+      "Erst wenn es mindestens so hoch ist wie die Summe aller Raten",
+      "Nur wenn es höher ist als der Endwert der Raten",
+      "Immer, weil Geld heute mehr wert ist als Geld später"
+     ],
+     "answer": 0,
+     "explanation": "Maßstab ist der Barwert der Raten: Eine Summe auf einmal lohnt sich, wenn sie mindestens so hoch ist. Die einfache Summe der Raten übersieht, dass spätere Zahlungen heute weniger wert sind.",
+     "sources": [
+      {
+       "q": "openstax",
+       "chapter": "8 Time Value of Money II: Equal Multiple Payments",
+       "section": "8.2 Annuities",
+       "bookPage": 235,
+       "pdfPage": 250
       }
      ]
     }

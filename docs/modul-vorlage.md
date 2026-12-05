@@ -9,9 +9,12 @@
 - Jede Lektion ist **ein durchgehender Text zum Runterscrollen**, gegliedert in **Abschnitte**
 - Ein Abschnitt hat **150–300 Wörter** (1–2 Handy-Bildschirme)
 - Nach jedem Abschnitt **4–6 Aufgaben** nur zu diesem Abschnitt, mindestens **3 verschiedene Aufgabentypen**
-- Jede Aufgabe: sofortige Rückmeldung mit kurzer Erklärung und Quelle
+- Aufgaben sind etwas anspruchsvoller als reines Wiedererkennen: anwenden, Details, zwei Stellen verknüpfen; plausible falsche Antworten; keine Fangfragen, nur Inhalte aus dem Abschnitt davor
+- Jede Aufgabe wird **einmal** beantwortet. Richtig: Rückmeldung mit Erklärung und Quelle. Falsch: Hinweis auf den Abschnitt, **keine Lösung**; die Aufgabe kommt in „Aufgaben wiederholen“ (oben auf der Modulseite) und kann dort beliebig oft neu versucht werden (Status „nachgeholt“)
+- Zuordnen: 3–6 Paare; Rechenaufgaben nie mit den Zahlen der Beispielrechnung
 - Am Ende: **Abschnitts-Abschluss** mit einem Satz Zusammenfassung (kein Pausen-Hinweis)
-- Boxen sparsam: **Merke** · **Lena** · **Rückblick** · **Beispielrechnung** · **Ausblick**
+- Boxen sparsam: **Merke** · **Lena** · **Rückblick** (nur auf frühere Lektionen) · **Beispielrechnung** · **Ausblick**
+- Keine Quellennamen im Lesetext; die Herkunft steht hinter „Wo steht das?“
 - Grafiken nur, wenn sie wirklich etwas erklären; bevorzugt selbst gezeichnet (Block `chart`)
 
 ## 3. Modulende

@@ -25,6 +25,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 os.chdir(ROOT)
 
 errors, warns = [], []
+STRICT = '--streng' in sys.argv or True  # ab 0.3.0: Quellennennungen im Text sind Fehler
 def err(m): errors.append(m)
 def warn(m): warns.append(m)
 
@@ -130,6 +131,18 @@ for m in avail:
     if mod.get('end') and (not mod['end'].get('summary') or not mod['end'].get('bridge')):
         err(f'{mid}: Modulende (Zusammenfassung/Brücke) unvollständig')
 
+def lesson_pos(sid):
+    """Position der Lektion eines Abschnitts (für Prüfungen auf Lektionsebene)."""
+    return order.get('-'.join(str(sid).split('-')[:2]) + '-s1', order.get(sid, 0))
+
+# Quellen werden im Lesetext nicht genannt (nur hinter „Wo steht das?“)
+SOURCE_WORDS = re.compile(r'OpenStax|LibreTexts|Lehrb[uü]ch\w*|Hauptbuch\w*|Zweitbuch\w*|Leitquelle|Zweitquelle|\b(?:das|die|beide[n]?|im|einem|dem|ein|den|diese[nm]?|beiden|zwei|andere[nm]?) Büch(?:er|ern)?\b|\b(?:das|im|dem|laut dem|ein|einem|anderen?) Buch\b|\bBuchs?\b(?= (?:nennt|sagt|zeigt|rechnet|betont|beschreibt))|\bQuellen? (?:nennt|nennen|sagt|sagen|zeigt|zeigen)\b', re.I)
+def check_source_mentions(texts_, where):
+    for t in texts_:
+        m = SOURCE_WORDS.search(t)
+        if m: SOURCE_MENTIONS.append(f'{where}: „{m.group(0)}“ im Text')
+SOURCE_MENTIONS = []
+
 def check_task(t, where):
     ty = t.get('type')
     if ty not in TASK_TYPES: err(f'{where}: unbekannter Aufgabentyp {ty}'); return
@@ -155,6 +168,7 @@ def check_task(t, where):
     elif ty == 'match':
         p = t.get('pairs') or []
         if len(p) < 2 or any(not x.get('left') or not x.get('right') for x in p): err(f'{where}: Zuordnung ungültig')
+        if not 3 <= len(p) <= 6: err(f'{where}: Zuordnen braucht 3–6 Paare (hat {len(p)})')
         if len({x.get('right') for x in p}) != len(p): err(f'{where}: Zuordnung mit doppelten rechten Seiten')
     elif ty == 'order':
         if len(t.get('items') or []) < 3: err(f'{where}: Reihenfolge braucht mind. 3 Punkte')
@@ -167,10 +181,6 @@ def forms(g):
     for part in re.split(r'\s*/\s*|\s*\(\s*|\)', g.get('en') or ''):
         if len(part.strip()) > 3: out.add(part.strip())
     return {f for f in out if len(f) >= 3}
-
-def lesson_pos(sid):
-    """Position der Lektion eines Abschnitts (für Prüfungen auf Lektionsebene)."""
-    return order.get('-'.join(str(sid).split('-')[:2]) + '-s1', order.get(sid, 0))
 
 used_in = {gid: [] for gid in G}
 section_rows = []
@@ -188,6 +198,7 @@ for m, L, s in sections:
             if b.get('kind') == 'rueckblick':
                 if b.get('link') not in order: err(f'{w}: Rückblick-Link {b.get("link")} zeigt ins Leere')
                 elif order[b['link']] >= order[w]: err(f'{w}: Rückblick-Link {b["link"]} zeigt nach vorn')
+                elif lesson_pos(b['link']) == lesson_pos(w): err(f'{w}: Rückblick auf die eigene Lektion ({b["link"]}) – nur andere Lektionen erlaubt')
         if bt == 'chart':
             for ser in b.get('series', []):
                 if len(ser.get('values', [])) != len(b.get('x', [])): err(f'{w}: Diagramm-Reihe "{ser.get("name")}" passt nicht zur x-Achse')
@@ -204,6 +215,7 @@ for m, L, s in sections:
     if not 150 <= wc <= 320: warn(f'{w}: {wc} Wörter (Ziel 150–300)')
     # Glossar-Verweise und Vorgriffe
     alltext = texts(blocks) + texts(tasks) + [s.get('title', '')]
+    check_source_mentions(alltext, w)
     seen = set()
     for txt in alltext:
         for mm in REF.finditer(txt):
@@ -223,6 +235,13 @@ for m, L, s in sections:
                 if re.search(r'(?<![\wäöüÄÖÜß-])' + re.escape(f) + r'(?![\wäöüÄÖÜß])', body, re.I):
                     warn(f'{w}: Wort "{f}" kommt vor, Begriff wird erst in {home} eingeführt')
                     break
+    # Rechenaufgaben: Das Ergebnis darf nicht schon im Lesetext stehen (sonst reicht Abschreiben)
+    sec_text = ' '.join(x for b in blocks for x in texts(b))
+    for t in tasks:
+        if t.get('type') == 'calc' and isinstance(t.get('answer'), (int, float)) and abs(t['answer']) >= 10:
+            a = f'{t["answer"]:,.2f}'.replace(',', 'X').replace('.', ',').replace('X', '.')
+            if a in sec_text or a.rstrip('0').rstrip(',') + ' ' in sec_text:
+                warn(f'{w}/{t.get("id")}: Rechenergebnis {a} steht schon im Lesetext')
     # Fallbeispiel Lena: alles mit Lena-Bezug muss markiert sein, damit der Schalter es ausblenden kann
     if not s.get('lena'):
         for b in blocks:
@@ -248,6 +267,8 @@ for mid, T in tests.items():
     uid(T.get('id'), f'{mid}/modultest')
     for t in T.get('tasks', []):
         uid(t.get('id'), f'{mid}/modultest')
+        if t.get('ref') not in order: err(f'{mid}/modultest/{t.get("id")}: "ref" (Abschnitt zum Nachlesen) fehlt oder ungültig')
+        check_source_mentions(texts(t), f'{mid}/modultest/{t.get("id")}')
         check_task(t, f'{mid}/modultest/{t.get("id")}')
         for txt in texts(t):
             for mm in REF.finditer(txt):
@@ -330,6 +351,9 @@ lines.append('')
 lines += ['## Glossar', '']
 for g in sorted(glossar, key=lambda g: g['term'].lower()):
     lines.append(f'- [ ] **{g["term"]}** ({g["id"]}, Heimat {g.get("home")}): ' + '; '.join(src_md(x) for x in g.get('sources', [])))
+# Handgeschriebenes Prüfprotokoll (was inhaltlich geprüft und geändert wurde) anhängen
+if os.path.exists('docs/pruefprotokoll.md'):
+    lines += ['', '---', '', open('docs/pruefprotokoll.md', encoding='utf-8').read().strip()]
 with open('docs/pruefliste.md', 'w', encoding='utf-8') as f:
     f.write('\n'.join(lines) + '\n')
 
@@ -367,6 +391,11 @@ for mid, lst in lessons_by_mod.items():
 print(f'Gesamt: {len(section_rows)} Abschnitte, {grand_w} Wörter, {grand_t} Aufgaben, {len(glossar)} Glossarbegriffe')
 print(f'Abschnitte mit nur 1 Quelle: {len(ONE_SOURCE)}' + (f' ({", ".join(ONE_SOURCE)})' if ONE_SOURCE else ''))
 for w_ in warns: print('WARNUNG', w_)
+if SOURCE_MENTIONS:
+    print(f'Quellennennungen im Lesetext: {len(SOURCE_MENTIONS)}')
+    if STRICT: errors.extend(SOURCE_MENTIONS)
+    else:
+        for x in SOURCE_MENTIONS[:15]: print('  ', x)
 for e in errors: print('FEHLER ', e)
 print('OK – keine Fehler' if not errors else f'{len(errors)} Fehler')
 sys.exit(1 if errors else 0)

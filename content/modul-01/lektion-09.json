@@ -8,14 +8,13 @@
       "blocks": [
         {
           "type": "text",
-          "text": "Wie viele Zinsen bringt ein Betrag in einem Jahr? Die Rechnung ist einfach: Anfangsbetrag mal [[zinssatz]]. Den Anfangsbetrag nennt man auch Kapital (Principal).\n\nOpenStax zeigt das so: 1.000 $ zu 4 % bringen in einem Jahr 1.000 $ × 0,04 = 40 $ Zinsen. LibreTexts rechnet mit 1.000 $ zu 3 %: Nach einem Jahr stehen 1.030 $ auf dem Konto.\n\nBeim [[einfachen Zins|einfacher-zins]] (Simple Interest) gibt es **Zinsen immer nur auf das ursprüngliche Kapital**. Die Zinsen, die schon dazugekommen sind, bringen selbst keine weiteren Zinsen. Deshalb kommt jedes Jahr genau derselbe Betrag dazu. Das Guthaben wächst gleichmäßig, wie eine Treppe mit gleich hohen Stufen.\n\nSo rechnest du:\n- Zinsen = Kapital × Zinssatz × Anzahl der Jahre\n- [[endwert]] = Kapital + Zinsen\n\nOpenStax weist darauf hin: Im ersten Jahr gilt immer der einfache Zins, denn es gibt noch keine alten Zinsen, die selbst etwas bringen könnten. Erst ab dem zweiten Jahr macht es einen Unterschied, ob auch die Zinsen verzinst werden. Das ist das Thema des nächsten Abschnitts."
+          "text": "Wie viele Zinsen bringt ein Betrag in einem Jahr? Die Rechnung ist einfach: Anfangsbetrag mal [[zinssatz]]. Den Anfangsbetrag nennt man auch Kapital (Principal).\n\nZwei Beispiele in US-Dollar: 1.000 $ zu 4 % bringen in einem Jahr 1.000 $ × 0,04 = 40 $ Zinsen. Bei 1.000 $ zu 3 % stehen nach einem Jahr 1.030 $ auf dem Konto.\n\nBeim [[einfachen Zins|einfacher-zins]] (Simple Interest) gibt es **Zinsen immer nur auf das ursprüngliche Kapital**. Die Zinsen, die schon dazugekommen sind, bringen selbst keine weiteren Zinsen. Deshalb kommt jedes Jahr genau derselbe Betrag dazu. Das Guthaben wächst gleichmäßig, wie eine Treppe mit gleich hohen Stufen.\n\nSo rechnest du:\n- Zinsen = Kapital × Zinssatz × Anzahl der Jahre\n- [[endwert]] = Kapital + Zinsen\n\nWichtig: Im ersten Jahr gilt immer der einfache Zins, denn es gibt noch keine alten Zinsen, die selbst etwas bringen könnten. Erst ab dem zweiten Jahr macht es einen Unterschied, ob auch die Zinsen verzinst werden. Das ist das Thema des nächsten Abschnitts."
         },
         {
           "type": "box",
           "kind": "rueckblick",
-          "text": "In Lektion 5 hat Lena schon gerechnet: 5.000 € × 3 % = 150 € Zinsen im ersten Jahr.",
-          "link": "m01-l05-s2",
-          "lena": true
+          "text": "Die Grundrechnung kennst du aus Lektion 5: Zins = Betrag × Zinssatz, zum Beispiel 1.000 $ × 0,06 = 60 $ in einem Jahr.",
+          "link": "m01-l05-s2"
         },
         {
           "type": "box",
@@ -55,11 +54,11 @@
         {
           "id": "m01-l09-s1-a1",
           "type": "calc",
-          "question": "Du legst 1.500 € zu 4 % einfachem Zins an. Wie viele Zinsen bekommst du in 3 Jahren insgesamt?",
-          "answer": 180,
+          "question": "Du legst 2.400 € zu 2,5 % einfachem Zins an. Wie hoch ist dein Guthaben nach 6 Jahren?",
+          "answer": 2760,
           "unit": "€",
           "tolerance": 0.01,
-          "explanation": "Zinsen = 1.500 € × 0,04 × 3 = 180 €. Beim einfachen Zins kommen jedes Jahr dieselben 60 € dazu.",
+          "explanation": "Zinsen = 2.400 € × 0,025 × 6 = 360 €. Endwert = 2.400 € + 360 € = 2.760 €.",
           "sources": [
             {
               "q": "openstax",
@@ -67,6 +66,12 @@
               "section": "7.2 Time Value of Money (TVM) Basics",
               "bookPage": 193,
               "pdfPage": 208
+            },
+            {
+              "q": "libretexts",
+              "chapter": "8 Banking, Interest Rates, and Financial Services",
+              "section": "8.2 Interest Rates and Their Impact on Loans, Savings, and Credit",
+              "pdfPage": 72
             }
           ]
         },
@@ -74,15 +79,15 @@
           "id": "m01-l09-s1-a2",
           "type": "case",
           "lena": true,
-          "question": "Lena rechnet mit einfachem Zins: 5.000 € zu 3 % (Beispielzahl). Wie viel hat sie nach 10 Jahren?",
+          "question": "Lena rechnet mit einfachem Zins: 5.000 € zu 3 % (Beispielzahl). Nach wie vielen Jahren hat sie zum ersten Mal mehr als 6.000 €?",
           "options": [
-            "5.150,00 €",
-            "6.719,58 €",
-            "6.500,00 €",
-            "8.000,00 €"
+            "Nach 6 Jahren",
+            "Nach 7 Jahren",
+            "Nach 10 Jahren",
+            "Nach 20 Jahren"
           ],
-          "answer": 2,
-          "explanation": "Jedes Jahr kommen 150 € dazu: 5.000 € + 10 × 150 € = 6.500,00 €. Die 6.719,58 € gelten für den Zinseszins.",
+          "answer": 1,
+          "explanation": "Jedes Jahr kommen 150 € dazu. Nach 6 Jahren sind es 5.900 €, nach 7 Jahren 6.050 €. Erst dann liegt sie über 6.000 €.",
           "sources": [
             {
               "q": "openstax",
@@ -112,26 +117,26 @@
         {
           "id": "m01-l09-s1-a4",
           "type": "gap",
-          "text": "Beim einfachen Zins gilt: Zinsen = {0} × Zinssatz × {1}.",
+          "text": "Beim einfachen Zins ist der Zuwachs im fünften Jahr {0} der Zuwachs im ersten Jahr, denn Zinsen gibt es nur auf {1}.",
           "gaps": [
             {
               "options": [
-                "Endwert",
-                "Kapital",
-                "Inflation"
+                "genauso groß wie",
+                "größer als",
+                "kleiner als"
               ],
-              "answer": 1
+              "answer": 0
             },
             {
               "options": [
-                "Anzahl der Jahre",
-                "Kaufkraft",
-                "Anzahl der Konten"
+                "das ursprüngliche Kapital",
+                "das aktuelle Guthaben",
+                "die bisherigen Zinsen"
               ],
               "answer": 0
             }
           ],
-          "explanation": "Man nimmt das Anfangskapital mal den Zinssatz und mal die Anzahl der Jahre. Der Endwert kommt erst heraus, wenn man die Zinsen zum Kapital addiert.",
+          "explanation": "Weil immer nur das ursprüngliche Kapital verzinst wird, kommt jedes Jahr derselbe Betrag dazu, wie bei einer Treppe mit gleich hohen Stufen.",
           "sources": [
             {
               "q": "openstax",
@@ -139,21 +144,28 @@
               "section": "7.2 Time Value of Money (TVM) Basics",
               "bookPage": 193,
               "pdfPage": 208
+            },
+            {
+              "q": "openstax",
+              "chapter": "7 Time Value of Money I: Single Payment Value",
+              "section": "7.2 Time Value of Money (TVM) Basics",
+              "bookPage": 194,
+              "pdfPage": 209
             }
           ]
         },
         {
           "id": "m01-l09-s1-a5",
           "type": "mc",
-          "question": "Warum macht es im ersten Jahr keinen Unterschied, ob einfacher Zins oder Zinseszins gilt?",
+          "question": "Warum gibt es im ersten Jahr keinen Unterschied zwischen einfachem Zins und Zinseszins?",
           "options": [
-            "Weil es im ersten Jahr noch keine alten Zinsen gibt, die verzinst werden könnten",
-            "Weil im ersten Jahr keine Zinsen gezahlt werden",
-            "Weil der Zinssatz im ersten Jahr immer null ist",
-            "Weil Banken im ersten Jahr nur einfachen Zins kennen"
+            "Weil es noch keine alten Zinsen gibt, die selbst Zinsen bringen könnten",
+            "Weil die Zinsen des ersten Jahres erst im zweiten Jahr berechnet werden",
+            "Weil der Zinssatz im ersten Jahr niedriger ist",
+            "Weil beim Zinseszins die Zinsen erst ab dem dritten Jahr mitverzinst werden"
           ],
           "answer": 0,
-          "explanation": "Im ersten Jahr wird nur das Kapital verzinst, weil noch keine Zinsen angefallen sind. Erst ab dem zweiten Jahr können Zinsen selbst Zinsen bringen.",
+          "explanation": "Im ersten Jahr wird nur das Kapital verzinst, weil noch keine Zinsen angefallen sind. Schon ab dem zweiten Jahr können Zinsen selbst Zinsen bringen.",
           "sources": [
             {
               "q": "openstax",
@@ -172,7 +184,7 @@
       "blocks": [
         {
           "type": "text",
-          "text": "Was passiert, wenn du die Zinsen nicht abhebst, sondern auf dem Konto lässt? Dann bekommst du im nächsten Jahr Zinsen auf das Kapital **und** auf die bisherigen Zinsen. Das nennt man [[zinseszins]] (Compound Interest), oft kurz „Zinsen auf Zinsen“.\n\nOpenStax führt das Beispiel weiter: Die 1.040 $ nach dem ersten Jahr bleiben angelegt. Im zweiten Jahr gibt es 4 % auf 1.040 $, also 41,60 $. Davon sind 40 $ Zinsen auf das Kapital und 1,60 $ Zinsen auf die Zinsen des ersten Jahres. Nach zwei Jahren stehen 1.081,60 $ auf dem Konto. Mit einfachem Zins wären es nur 1.080 $.\n\nDie 1,60 $ wirken klein. Aber **der Zinseszins wird mit jedem Jahr größer**, denn die Zinsen kommen auf einen immer größeren Betrag. Das Geld wächst nicht gleichmäßig, sondern immer schneller.\n\nDer Zeitraum, nach dem Zinsen gutgeschrieben werden und ab dann selbst Zinsen bringen, heißt [[zinsperiode]] (Compounding Period). Steht nichts anderes dabei, ist laut OpenStax eine Zinsperiode ein Jahr. Zinsen können aber auch zum Beispiel vierteljährlich oder monatlich gutgeschrieben werden. Was das ändert, lernst du in Lektion 12.\n\nLibreTexts betont: Weil der Zinseszins Zeit braucht, belohnt er vor allem frühes und langes Sparen."
+          "text": "Was passiert, wenn du die Zinsen nicht abhebst, sondern auf dem Konto lässt? Dann bekommst du im nächsten Jahr Zinsen auf das Kapital **und** auf die bisherigen Zinsen. Das nennt man [[zinseszins]] (Compound Interest), oft kurz „Zinsen auf Zinsen“.\n\nDas Beispiel von eben geht weiter: Die 1.040 $ nach dem ersten Jahr bleiben angelegt. Im zweiten Jahr gibt es 4 % auf 1.040 $, also 41,60 $. Davon sind 40 $ Zinsen auf das Kapital und 1,60 $ Zinsen auf die Zinsen des ersten Jahres. Nach zwei Jahren stehen 1.081,60 $ auf dem Konto. Mit einfachem Zins wären es nur 1.080 $.\n\nDie 1,60 $ wirken klein. Aber **der Zinseszins wird mit jedem Jahr größer**, denn die Zinsen kommen auf einen immer größeren Betrag. Das Geld wächst nicht gleichmäßig, sondern immer schneller.\n\nDer Zeitraum, nach dem Zinsen gutgeschrieben werden und ab dann selbst Zinsen bringen, heißt [[zinsperiode]] (Compounding Period). Steht nichts anderes dabei, ist eine Zinsperiode ein Jahr. Zinsen können aber auch zum Beispiel vierteljährlich oder monatlich gutgeschrieben werden. Was das ändert, lernst du in Lektion 12.\n\nWeil der Zinseszins Zeit braucht, belohnt er vor allem frühes und langes Sparen."
         },
         {
           "type": "box",
@@ -226,15 +238,15 @@
         {
           "id": "m01-l09-s2-a1",
           "type": "mc",
-          "question": "Was versteht man unter Zinseszins?",
+          "question": "Jemand hebt die Zinsen jedes Jahr ab, sodass nur das ursprüngliche Kapital auf dem Konto bleibt. Was passiert?",
           "options": [
-            "Zinsen, die nur im ersten Jahr gezahlt werden",
-            "Zinsen, die man für einen Kredit doppelt zahlt",
-            "Zinsen, die jedes Jahr gleich hoch sind",
-            "Zinsen auf das Kapital und auf die bisherigen Zinsen"
+            "Er bekommt jedes Jahr gleich viel Zinsen, wie beim einfachen Zins.",
+            "Er bekommt trotzdem Zinseszins, weil die Zinsen kurz gutgeschrieben waren.",
+            "Er bekommt jedes Jahr etwas mehr Zinsen als im Vorjahr.",
+            "Er bekommt ab dem zweiten Jahr keine Zinsen mehr."
           ],
-          "answer": 3,
-          "explanation": "Beim Zinseszins werden die gutgeschriebenen Zinsen mitverzinst. Deshalb spricht man von Zinsen auf Zinsen.",
+          "answer": 0,
+          "explanation": "Zinseszins entsteht nur, wenn die Zinsen auf dem Konto bleiben und mitverzinst werden. Werden sie abgehoben, wird jedes Jahr nur das Kapital verzinst.",
           "sources": [
             {
               "q": "openstax",
@@ -254,14 +266,14 @@
         {
           "id": "m01-l09-s2-a2",
           "type": "order",
-          "question": "Bringe die Schritte aus dem OpenStax-Beispiel (1.000 $ zu 4 %) in die richtige Reihenfolge.",
+          "question": "800 € werden zu 5 % mit Zinseszins angelegt. Bringe die Schritte in die richtige Reihenfolge.",
           "items": [
-            "1.000 $ werden angelegt.",
-            "Nach einem Jahr kommen 40 $ Zinsen dazu: 1.040 $.",
-            "Im zweiten Jahr gibt es 4 % auf 1.040 $, also 41,60 $.",
-            "Nach zwei Jahren stehen 1.081,60 $ auf dem Konto."
+            "800 € werden angelegt.",
+            "Nach einem Jahr kommen 40 € Zinsen dazu: 840 €.",
+            "Im zweiten Jahr gibt es 5 % auf 840 €, also 42 €.",
+            "Nach zwei Jahren stehen 882 € auf dem Konto."
           ],
-          "explanation": "Erst wird das Kapital verzinst, dann der gewachsene Betrag. So entstehen im zweiten Jahr 1,60 $ Zinsen auf die Zinsen.",
+          "explanation": "Erst wird das Kapital verzinst, dann der gewachsene Betrag. Von den 42 € im zweiten Jahr sind 2 € Zinsen auf die Zinsen des ersten Jahres.",
           "sources": [
             {
               "q": "openstax",
@@ -282,11 +294,11 @@
         {
           "id": "m01-l09-s2-a3",
           "type": "calc",
-          "question": "500 € werden 2 Jahre zu 10 % mit Zinseszins angelegt. Wie hoch ist der Betrag nach 2 Jahren?",
-          "answer": 605,
+          "question": "Du legst 2.500 € zu 6 % mit Zinseszins an. Wie viele Euro der Zinsen im zweiten Jahr sind Zinsen auf die Zinsen des ersten Jahres?",
+          "answer": 9,
           "unit": "€",
           "tolerance": 0.01,
-          "explanation": "Jahr 1: 500 € × 1,10 = 550 €. Jahr 2: 550 € × 1,10 = 605 €. Mit einfachem Zins wären es nur 600 €.",
+          "explanation": "Im ersten Jahr gibt es 2.500 € × 0,06 = 150 € Zinsen. Im zweiten Jahr bringen diese 150 € selbst 150 € × 0,06 = 9 €. Das sind die Zinsen auf die Zinsen.",
           "sources": [
             {
               "q": "openstax",
@@ -300,9 +312,9 @@
         {
           "id": "m01-l09-s2-a4",
           "type": "tf",
-          "statement": "Wenn nichts anderes angegeben ist, gilt laut OpenStax eine Zinsperiode von einem Jahr.",
-          "answer": true,
-          "explanation": "OpenStax schreibt: Ist die Zinsperiode nicht genannt, nimmt man an, dass jährlich verzinst wird.",
+          "statement": "Steht bei einem Zinssatz nicht dabei, wie oft Zinsen gutgeschrieben werden, geht man von einer monatlichen Gutschrift aus.",
+          "answer": false,
+          "explanation": "Ohne andere Angabe ist eine Zinsperiode ein Jahr. Monatliche Gutschrift ist möglich, muss aber dabeistehen.",
           "sources": [
             {
               "q": "openstax",
@@ -322,7 +334,7 @@
               "options": [
                 "immer schneller",
                 "gleichmäßig",
-                "gar nicht"
+                "immer langsamer"
               ],
               "answer": 0
             },
@@ -330,7 +342,7 @@
               "options": [
                 "immer schneller",
                 "gleichmäßig",
-                "rückwärts"
+                "immer langsamer"
               ],
               "answer": 1
             }
@@ -355,29 +367,22 @@
         {
           "id": "m01-l09-s2-a6",
           "type": "error",
-          "question": "Welche Aussage über die Zinsperiode stimmt NICHT?",
+          "question": "Welche Aussage zum Beispiel mit 1.000 $ zu 4 % stimmt NICHT?",
           "options": [
-            "Sie ist der Zeitraum, nach dem Zinsen gutgeschrieben werden.",
-            "Zinsen können auch monatlich gutgeschrieben werden.",
-            "Nach jeder Zinsperiode bringen die neuen Zinsen selbst Zinsen.",
-            "Eine Zinsperiode ist immer genau ein Monat."
+            "Im zweiten Jahr gibt es 41,60 $ Zinsen.",
+            "Davon sind 1,60 $ Zinsen auf die Zinsen des ersten Jahres.",
+            "Nach zwei Jahren stehen 1.081,60 $ auf dem Konto.",
+            "Mit einfachem Zins stünden nach zwei Jahren ebenfalls 1.081,60 $ auf dem Konto."
           ],
           "answer": 3,
-          "explanation": "Eine Zinsperiode kann ein Jahr, ein Vierteljahr, ein Monat oder anders lang sein. Ohne Angabe nimmt man ein Jahr an.",
+          "explanation": "Mit einfachem Zins gäbe es zweimal 40 $, also 1.080 $. Die 1,60 $ mehr kommen nur durch den Zinseszins zustande.",
           "sources": [
             {
               "q": "openstax",
               "chapter": "7 Time Value of Money I: Single Payment Value",
-              "section": "7.3 Methods for Solving Time Value of Money Problems",
-              "bookPage": 203,
-              "pdfPage": 218
-            },
-            {
-              "q": "openstax",
-              "chapter": "7 Time Value of Money I: Single Payment Value",
-              "section": "7.4 Applications of TVM in Finance",
-              "bookPage": 218,
-              "pdfPage": 233
+              "section": "7.2 Time Value of Money (TVM) Basics",
+              "bookPage": 194,
+              "pdfPage": 209
             }
           ]
         }
@@ -389,7 +394,7 @@
       "blocks": [
         {
           "type": "text",
-          "text": "Für den Zinseszins gibt es eine kurze Formel. Sie steht in beiden Büchern:\n\n**FV = PV × (1 + r)ⁿ**\n\n- FV = [[endwert]] (Future Value)\n- PV = [[barwert]] (Present Value), also der Anfangsbetrag\n- r = [[zinssatz]] pro [[zinsperiode]], als Dezimalzahl (3 % = 0,03)\n- n = Anzahl der Zinsperioden\n\nDas „hoch n“ heißt: Man multipliziert n-mal mit (1 + r). Das Guthaben wächst also in jeder Periode um denselben Faktor.\n\nLibreTexts rechnet: 1.000 $ zu 5 % über 10 Jahre ergeben 1.000 $ × 1,05¹⁰ ≈ 1.628,89 $. OpenStax zeigt mit 1.000 $ zu 4 %: nach 10 Jahren rund 1.480 $, nach 50 Jahren sogar rund 7.107 $. **Je länger die Zeit und je höher der Zinssatz, desto größer der Endwert.**"
+          "text": "Für den Zinseszins gibt es eine kurze Formel:\n\n**FV = PV × (1 + r)ⁿ**\n\n- FV = [[endwert]] (Future Value)\n- PV = [[barwert]] (Present Value), also der Anfangsbetrag\n- r = [[zinssatz]] pro [[zinsperiode]], als Dezimalzahl (3 % = 0,03)\n- n = Anzahl der Zinsperioden\n\nDas „hoch n“ heißt: Man multipliziert n-mal mit (1 + r). Das Guthaben wächst also in jeder Periode um denselben Faktor.\n\nZwei Beispiele in US-Dollar: 1.000 $ zu 5 % über 10 Jahre ergeben 1.000 $ × 1,05¹⁰ ≈ 1.628,89 $. 1.000 $ zu 4 % werden nach 10 Jahren zu rund 1.480 $, nach 50 Jahren sogar zu rund 7.107 $. **Je länger die Zeit und je höher der Zinssatz, desto größer der Endwert.**"
         },
         {
           "type": "box",
@@ -488,11 +493,11 @@
         {
           "id": "m01-l09-s3-a1",
           "type": "calc",
-          "question": "Wie viel werden 1.000 € nach 3 Jahren bei 6 % Zinseszins? (Auf Cent runden)",
-          "answer": 1191.02,
+          "question": "Mia legt 2.000 € zu 4 % an, mit jährlichem Zinseszins. Wie viele Euro Zinsen kommen allein im 3. Jahr dazu? (Auf Cent runden)",
+          "answer": 86.53,
           "unit": "€",
           "tolerance": 0.01,
-          "explanation": "FV = 1.000 € × 1,06³ = 1.000 € × 1,191016 ≈ 1.191,02 €.",
+          "explanation": "Nach 2 Jahren hat Mia 2.000 € × 1,04² = 2.163,20 €. Im 3. Jahr kommen 4 % davon dazu: 2.163,20 € × 0,04 ≈ 86,53 €.",
           "sources": [
             {
               "q": "openstax",
@@ -512,11 +517,11 @@
         {
           "id": "m01-l09-s3-a2",
           "type": "calc",
-          "question": "Wie viel werden 2.000 € nach 5 Jahren bei 4 % Zinseszins? (Auf Cent runden)",
-          "answer": 2433.31,
+          "question": "4.000 € werden 3 Jahre zu 5 % angelegt. Um wie viele Euro liegt der Endwert mit Zinseszins über dem Endwert mit einfachem Zins? (Auf Cent runden)",
+          "answer": 30.5,
           "unit": "€",
           "tolerance": 0.01,
-          "explanation": "FV = 2.000 € × 1,04⁵ = 2.000 € × 1,216653 ≈ 2.433,31 €.",
+          "explanation": "Zinseszins: 4.000 € × 1,05³ = 4.630,50 €. Einfacher Zins: 4.000 € + 3 × 200 € = 4.600 €. Der Unterschied sind 30,50 €.",
           "sources": [
             {
               "q": "openstax",
@@ -526,17 +531,18 @@
               "pdfPage": 209
             },
             {
-              "q": "libretexts",
-              "chapter": "6 Applying Time Value of Money Concepts",
-              "section": "6.2 The Role of Compounding and Discounting in Financial Decisions",
-              "pdfPage": 51
+              "q": "openstax",
+              "chapter": "7 Time Value of Money I: Single Payment Value",
+              "section": "7.2 Time Value of Money (TVM) Basics",
+              "bookPage": 193,
+              "pdfPage": 208
             }
           ]
         },
         {
           "id": "m01-l09-s3-a3",
           "type": "read",
-          "question": "Lies ab: Wie groß ist der Unterschied zwischen Zinseszins und einfachem Zins nach 5 Jahren?",
+          "question": "Lies ab: Wie viel kommt beim Zinseszins von Jahr 5 bis Jahr 10 dazu?",
           "table": {
             "head": [
               "Jahr",
@@ -562,13 +568,13 @@
             ]
           },
           "options": [
-            "219,58 €",
-            "46,37 €",
+            "923,21 €",
             "750,00 €",
-            "796,37 €"
+            "796,37 €",
+            "219,58 €"
           ],
-          "answer": 1,
-          "explanation": "Nach 5 Jahren: 5.796,37 € − 5.750,00 € = 46,37 €. Nach 10 Jahren ist der Unterschied mit 219,58 € schon fast fünfmal so groß.",
+          "answer": 0,
+          "explanation": "6.719,58 € − 5.796,37 € = 923,21 €. Das ist mehr als in den ersten 5 Jahren (796,37 €), weil die Zinsen auf einen immer größeren Betrag kommen.",
           "sources": [
             {
               "q": "openstax",
@@ -583,15 +589,15 @@
           "id": "m01-l09-s3-a4",
           "type": "case",
           "lena": true,
-          "question": "Lena vergleicht nach 10 Jahren bei 3 % (Beispielzahl): Wie viel mehr bringt ihr der Zinseszins als der einfache Zins?",
+          "question": "Lena rechnet mit 3 % (Beispielzahl) über 10 Jahre. Mit welcher Rechnung bekommt sie den Endwert mit Zinseszins?",
           "options": [
-            "150,00 €",
-            "1.500,00 €",
-            "1.719,58 €",
-            "219,58 €"
+            "5.000 € × 1,03¹⁰",
+            "5.000 € × 1,3¹⁰",
+            "5.000 € + 10 × 150 €",
+            "5.000 € × 1,03 × 10"
           ],
-          "answer": 3,
-          "explanation": "6.719,58 € − 6.500,00 € = 219,58 €. Das sind die Zinsen auf die Zinsen über 10 Jahre.",
+          "answer": 0,
+          "explanation": "r wird als Dezimalzahl eingesetzt (3 % = 0,03), und man multipliziert 10-mal mit 1,03. 5.000 € + 10 × 150 € ist die Rechnung für den einfachen Zins.",
           "sources": [
             {
               "q": "openstax",
@@ -599,6 +605,12 @@
               "section": "7.2 Time Value of Money (TVM) Basics",
               "bookPage": 194,
               "pdfPage": 209
+            },
+            {
+              "q": "libretexts",
+              "chapter": "6 Applying Time Value of Money Concepts",
+              "section": "6.2 The Role of Compounding and Discounting in Financial Decisions",
+              "pdfPage": 51
             }
           ]
         },
@@ -630,8 +642,8 @@
               "q": "openstax",
               "chapter": "7 Time Value of Money I: Single Payment Value",
               "section": "7.2 Time Value of Money (TVM) Basics",
-              "bookPage": 194,
-              "pdfPage": 209
+              "bookPage": 195,
+              "pdfPage": 210
             },
             {
               "q": "libretexts",
@@ -646,26 +658,27 @@
           "type": "error",
           "question": "Welche Aussage zur Formel FV = PV × (1 + r)ⁿ stimmt NICHT?",
           "options": [
-            "3 % setzt man als 0,03 ein.",
-            "Bei 3 % setzt man r = 3 ein, also (1 + 3).",
-            "Je größer n, desto größer der Endwert (bei positivem Zins).",
-            "Je höher r, desto größer der Endwert."
+            "Das „hoch n“ heißt: Man multipliziert n-mal mit (1 + r).",
+            "r ist der Zinssatz pro Zinsperiode als Dezimalzahl.",
+            "Bei positivem Zins wird der Endwert umso größer, je größer n ist.",
+            "Verdoppelt man die Zahl der Jahre, verdoppelt sich auch der Endwert."
           ],
-          "answer": 1,
-          "explanation": "In der Formel steht r als Dezimalzahl: 3 % = 0,03, also (1 + 0,03) = 1,03. Mit (1 + 3) käme ein viel zu großer Wert heraus.",
+          "answer": 3,
+          "explanation": "Der Endwert wächst mit dem Faktor (1 + r)ⁿ, nicht im gleichen Verhältnis wie die Jahre. Beispiel mit der Formel: 1.000 $ zu 4 % sind nach 10 Jahren rund 1.480 $, nach 20 Jahren 1.000 $ × 1,04²⁰ ≈ 2.191 $, also nicht doppelt so viel (2.960 $). Der Anfangsbetrag verdoppelt sich ja nicht mit.",
           "sources": [
+            {
+              "q": "openstax",
+              "chapter": "7 Time Value of Money I: Single Payment Value",
+              "section": "7.2 Time Value of Money (TVM) Basics",
+              "bookPage": 194,
+              "pdfPage": 209
+            },
             {
               "q": "openstax",
               "chapter": "7 Time Value of Money I: Single Payment Value",
               "section": "7.2 Time Value of Money (TVM) Basics",
               "bookPage": 195,
               "pdfPage": 210
-            },
-            {
-              "q": "libretexts",
-              "chapter": "6 Applying Time Value of Money Concepts",
-              "section": "6.2 The Role of Compounding and Discounting in Financial Decisions",
-              "pdfPage": 51
             }
           ]
         }

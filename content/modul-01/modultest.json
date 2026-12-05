@@ -6,15 +6,15 @@
     {
       "id": "m01-test-a1",
       "type": "mc",
-      "question": "Welches dieser Ziele erfüllt die SMART-Regel am besten?",
+      "question": "Aus dem Vorsatz „mehr Geld zurücklegen“ soll ein [[smart-ziel]] werden. Welche Fassung ist zugleich messbar und terminiert?",
       "options": [
-        "Ich will irgendwann reich sein.",
-        "Ich will mehr Geld zurücklegen.",
-        "Ich lege in zwölf Monaten 1.200 € für ein neues Fahrrad zurück, also 100 € pro Monat.",
-        "Ab nächstem Jahr spare ich, so viel es eben geht."
+        "Ich lege jeden Monat etwas mehr zurück als bisher.",
+        "Ich lege 900 € für einen Laptop zurück, sobald es finanziell passt.",
+        "Bis zum 31. Dezember lege ich 900 € für einen Laptop zurück.",
+        "Bis zum 31. Dezember lege ich deutlich mehr zurück als im letzten Jahr."
       ],
       "answer": 2,
-      "explanation": "Nur dieses Ziel ist genau beschrieben, messbar (1.200 €, 100 € pro Monat) und hat eine Frist (zwölf Monate). Die anderen Ziele sind vage und lassen sich nicht überprüfen.",
+      "explanation": "Messbar heißt, der Fortschritt lässt sich an einer Zahl verfolgen (900 €), terminiert heißt, es gibt eine feste Frist (31. Dezember). „Sobald es passt“ ist keine Frist, und „deutlich mehr“ lässt sich nicht messen.",
       "sources": [
         {
           "q": "libretexts",
@@ -41,31 +41,32 @@
           "section": "12.4 Chapter 12 Summary",
           "pdfPage": 125
         }
-      ]
+      ],
+      "ref": "m01-l01-s2"
     },
     {
       "id": "m01-test-a2",
       "type": "match",
-      "question": "Ordne jedem Marktteilnehmer das passende Beispiel zu.",
+      "question": "Ordne jeder Situation zu, wie oder wo das Geld fließt.",
       "pairs": [
         {
-          "left": "Haushalt",
-          "right": "Ein Student zahlt jeden Monat Miete und legt den Rest auf ein Konto."
+          "left": "Primärmarkt",
+          "right": "Eine Firma gibt neue Anteile aus, und das Geld der Käufer geht direkt an die Firma."
         },
         {
-          "left": "Unternehmen",
-          "right": "Ein Möbelhersteller gibt Schuldscheine aus, um eine neue Fabrik zu bauen."
+          "left": "Sekundärmarkt",
+          "right": "Eine Anlegerin verkauft ihre Anteile an einen anderen Anleger. Die Firma bekommt dabei nichts."
         },
         {
-          "left": "Staat",
-          "right": "Eine Gemeinde leiht sich Geld für den Bau einer Schule."
+          "left": "Weg über einen Finanzintermediär",
+          "right": "Du zahlst Geld bei einer Bank ein, und die Bank verleiht Geld an jemanden, der ein Haus kauft."
         },
         {
-          "left": "Finanzintermediär",
-          "right": "Eine Bank nimmt Einlagen an und verleiht das Geld an andere weiter."
+          "left": "Börse",
+          "right": "An einem organisierten Handelsplatz werden Anteile an Firmen gekauft und verkauft."
         }
       ],
-      "explanation": "Haushalte legen Geld zurück oder leihen es, Unternehmen und Staat suchen Geld für Projekte. Ein [[finanzintermediaer]] wie die Bank nimmt Geld von den einen an und stellt es anderen zur Verfügung.",
+      "explanation": "Nur beim ersten Ausgeben (Primärmarkt) bekommt die Firma das Geld, beim Weiterverkauf (Sekundärmarkt) wechselt es nur zwischen Anlegern. Beim Weg über einen [[finanzintermediaer]] richtet sich dein Anspruch an die Bank, nicht an den Kreditnehmer.",
       "sources": [
         {
           "q": "openstax",
@@ -84,16 +85,9 @@
         {
           "q": "openstax",
           "chapter": "1 Introduction to Finance",
-          "section": "1.7 Financial Instruments",
-          "bookPage": 27,
-          "pdfPage": 42
-        },
-        {
-          "q": "openstax",
-          "chapter": "2 Corporate Structure and Governance",
-          "section": "2.5 Interacting with Investors, Intermediaries, and Other Market Participants",
-          "bookPage": 54,
-          "pdfPage": 69
+          "section": "1.5 Markets and Participants",
+          "bookPage": 23,
+          "pdfPage": 38
         },
         {
           "q": "libretexts",
@@ -103,42 +97,68 @@
         },
         {
           "q": "libretexts",
-          "chapter": "8 Banking, Interest Rates, and Financial Services",
-          "section": "8.1 The Role of Banks and Financial Institutions in Personal Finance",
-          "pdfPage": 71
+          "chapter": "12 Investment Basics — Stocks, Bonds, Mutual Funds, and Money Markets",
+          "section": "Chapter 12 Introduction",
+          "pdfPage": 115
+        },
+        {
+          "q": "openstax",
+          "chapter": "1 Introduction to Finance",
+          "section": "1.7 Financial Instruments",
+          "bookPage": 28,
+          "pdfPage": 43
+        },
+        {
+          "q": "openstax",
+          "chapter": "1 Introduction to Finance",
+          "section": "1.1 What Is Finance?",
+          "bookPage": 10,
+          "pdfPage": 25
+        },
+        {
+          "q": "libretexts",
+          "chapter": "1 Introduction to Personal Financial Planning",
+          "section": "1.4 Social, Political, and Economic Institutions in Financial Decisions",
+          "pdfPage": 14
         }
-      ]
+      ],
+      "ref": "m01-l02-s3"
     },
     {
       "id": "m01-test-a3",
       "type": "gap",
-      "text": "Wer eine Anleihe kauft, gibt dem Unternehmen {0}. Wann und wie viel gezahlt wird, ist {1} festgelegt. Bei einer Aktie gibt es dagegen {2} festen Rückzahlungsbetrag.",
+      "text": "Ein Unternehmen gibt Anleihen aus, um eine neue Halle zu bauen. Für das Unternehmen ist dieses Geld {0}. Wer die Anleihen kauft, wird {1}. Die Zahlungen an die Käufer sind {2}, deshalb gelten sie als {3} als die Zahlungen aus Aktien.",
       "gaps": [
         {
           "options": [
             "Eigenkapital",
-            "Fremdkapital",
-            "Bargeld für die Kasse"
+            "Fremdkapital"
           ],
           "answer": 1
         },
         {
           "options": [
-            "vertraglich",
-            "gar nicht",
-            "nur mündlich"
+            "Miteigentümer des Unternehmens",
+            "Geldgeber des Unternehmens"
+          ],
+          "answer": 1
+        },
+        {
+          "options": [
+            "vertraglich festgelegt",
+            "nicht vertraglich festgelegt"
           ],
           "answer": 0
         },
         {
           "options": [
-            "einen",
-            "keinen"
+            "sicherer",
+            "unsicherer"
           ],
-          "answer": 1
+          "answer": 0
         }
       ],
-      "explanation": "Eine [[anleihe]] ist geliehenes Geld, also [[fremdkapital]], und ein Vertrag legt die Zahlungen fest. Eine [[aktie]] ist ein Eigentumsanteil: Was sie einbringt, garantiert niemand.",
+      "explanation": "Eine [[anleihe]] ist geliehenes Geld, also [[fremdkapital]], und der Käufer ist Geldgeber, nicht Miteigentümer. Weil ein Vertrag Höhe und Termine der Zahlungen festlegt, sind sie planbarer als die Zahlungen aus einer [[aktie]].",
       "sources": [
         {
           "q": "openstax",
@@ -173,16 +193,22 @@
           "section": "12.4 Chapter 12 Summary",
           "pdfPage": 125
         }
-      ]
+      ],
+      "ref": "m01-l03-s2"
     },
     {
       "id": "m01-test-a4",
-      "type": "calc",
-      "question": "Paul hat notwendige Ausgaben von 1.300 € im Monat. Wie hoch ist die Obergrenze der üblichen Empfehlung für seinen [[notgroschen]]?",
-      "answer": 7800,
-      "unit": "€",
-      "tolerance": 0.01,
-      "explanation": "Empfohlen werden drei bis sechs Monate der notwendigen Ausgaben. Obergrenze: 6 × 1.300 € = 7.800 €.",
+      "type": "case",
+      "lena": true,
+      "question": "Gedankenspiel: Lena überlegt, ihren Notgroschen von 3.600 € in Aktien zu stecken, weil Aktien mehr Rendite bringen können. Was spricht dagegen?",
+      "options": [
+        "Ein Notgroschen muss im Notfall sofort und ohne großen Verlust verfügbar sein und gehört getrennt vom investierten Geld. Aktienkurse können aber gerade dann gefallen sein.",
+        "Aktien lassen sich grundsätzlich nicht verkaufen, solange das Unternehmen besteht.",
+        "Aktien brachten in den USA im Durchschnitt weniger als kurzfristige Staatspapiere.",
+        "Ein Notgroschen darf nur als Bargeld zu Hause liegen, nicht auf einem Konto."
+      ],
+      "answer": 0,
+      "explanation": "Der [[notgroschen]] muss [[liquide|liquiditaet]] sein, also schnell und ohne großen Wertverlust zu Geld werden, und er gehört getrennt vom investierten Geld. Aktien sind zwar gut handelbar, ihr Kurs schwankt aber, sodass Lena im Notfall womöglich mit Verlust verkaufen müsste.",
       "sources": [
         {
           "q": "libretexts",
@@ -208,21 +234,37 @@
           "chapter": "13 Risk, Return, and Asset Allocation",
           "section": "13.1 The Relationship Between Risk and Return in Personal Finance",
           "pdfPage": 129
+        },
+        {
+          "q": "openstax",
+          "chapter": "1 Introduction to Finance",
+          "section": "1.7 Financial Instruments",
+          "bookPage": 25,
+          "pdfPage": 40
+        },
+        {
+          "q": "openstax",
+          "chapter": "6 Measures of Financial Health",
+          "section": "6.3 Liquidity Ratios",
+          "bookPage": 172,
+          "pdfPage": 187
         }
-      ]
+      ],
+      "ref": "m01-l04-s2"
     },
     {
       "id": "m01-test-a5",
       "type": "tf",
-      "statement": "Beim Sparen zahlst du der Bank Zinsen dafür, dass sie dein Geld aufbewahrt.",
-      "answer": false,
-      "explanation": "Es ist umgekehrt: Beim Sparen bekommst du Zinsen von der Bank, weil dein Geld dort bleibt. Zinsen zahlst du, wenn du dir Geld leihst.",
+      "statement": "Bei einer Kreditkarte verlangen Kreditgeber unter anderem deshalb besonders hohe Zinsen, weil es kein Pfand gibt, das sie zurückholen könnten.",
+      "answer": true,
+      "explanation": "Je unsicherer die Rückzahlung, desto höher der Zins. Bei Kreditkarten fehlt ein Pfand, deshalb ist das Risiko für den Kreditgeber groß und der [[zinssatz]] besonders hoch.",
       "sources": [
         {
-          "q": "libretexts",
-          "chapter": "8 Banking, Interest Rates, and Financial Services",
-          "section": "8.2 Interest Rates and Their Impact on Loans, Savings, and Credit",
-          "pdfPage": 72
+          "q": "openstax",
+          "chapter": "3 Economic Foundations: Money and Rates",
+          "section": "3.4 Interest Rates",
+          "bookPage": 86,
+          "pdfPage": 101
         },
         {
           "q": "openstax",
@@ -237,8 +279,49 @@
           "section": "3.4 Interest Rates",
           "bookPage": 88,
           "pdfPage": 103
+        },
+        {
+          "q": "openstax",
+          "chapter": "10 Bonds and Bond Valuation",
+          "section": "10.3 Using the Yield Curve",
+          "bookPage": 298,
+          "pdfPage": 313
+        },
+        {
+          "q": "openstax",
+          "chapter": "10 Bonds and Bond Valuation",
+          "section": "10.3 Using the Yield Curve",
+          "bookPage": 299,
+          "pdfPage": 314
+        },
+        {
+          "q": "openstax",
+          "chapter": "10 Bonds and Bond Valuation",
+          "section": "Key Terms (cash rate)",
+          "bookPage": 313,
+          "pdfPage": 328
+        },
+        {
+          "q": "openstax",
+          "chapter": "12 Historical Performance of US Markets",
+          "section": "12.2 Historical Picture of Inflation",
+          "bookPage": 362,
+          "pdfPage": 377
+        },
+        {
+          "q": "libretexts",
+          "chapter": "8 Banking, Interest Rates, and Financial Services",
+          "section": "8.2 Interest Rates and Their Impact on Loans, Savings, and Credit",
+          "pdfPage": 72
+        },
+        {
+          "q": "libretexts",
+          "chapter": "8 Banking, Interest Rates, and Financial Services",
+          "section": "8.2 Interest Rates and Their Impact on Loans, Savings, and Credit",
+          "pdfPage": 73
         }
-      ]
+      ],
+      "ref": "m01-l05-s3"
     },
     {
       "id": "m01-test-a6",
@@ -255,31 +338,31 @@
           ],
           [
             "1",
-            "103,00 €"
+            "104,00 €"
           ],
           [
             "2",
-            "106,09 €"
+            "108,16 €"
           ],
           [
             "5",
-            "115,93 €"
+            "121,67 €"
           ],
           [
             "10",
-            "134,39 €"
+            "148,02 €"
           ]
         ]
       },
-      "question": "Die Tabelle zeigt einen Warenkorb, der heute 100 € kostet, bei 3 % Inflation pro Jahr (Beispielzahl, selbst gerechnet). Um wie viel Euro ist er nach 10 Jahren teurer als heute?",
+      "question": "Die Tabelle zeigt einen Warenkorb, der heute 100 € kostet, bei 4 % Inflation pro Jahr (Beispielzahl, selbst gerechnet). Wie viel vom heutigen Warenkorb kaufen 100 € nach 10 Jahren ungefähr noch?",
       "options": [
-        "34,39 €",
-        "30,00 €",
-        "134,39 €",
-        "15,93 €"
+        "etwa 68 %",
+        "etwa 60 %",
+        "etwa 52 %",
+        "etwa 48 %"
       ],
       "answer": 0,
-      "explanation": "134,39 € − 100,00 € = 34,39 €. Das ist mehr als 10 × 3 € = 30 €, weil die 3 % jedes Jahr auf den schon gestiegenen Preis kommen.",
+      "explanation": "Du teilst 100 € durch den neuen Preis: 100 € ÷ 148,02 € ≈ 0,68, also etwa 68 %. Einfach 10 × 4 % oder die 48 % Preisanstieg abzuziehen, führt zu einem falschen Ergebnis, weil sich die [[kaufkraft]] aus dem Verhältnis von Geld und Preis ergibt.",
       "sources": [
         {
           "q": "openstax",
@@ -314,16 +397,21 @@
           "section": "12.2 Basics of Risk and Return: Diversification and Portfolio Building",
           "pdfPage": 119
         }
-      ]
+      ],
+      "ref": "m01-l06-s2"
     },
     {
       "id": "m01-test-a7",
-      "type": "calc",
-      "question": "Ein Fahrrad kostet heute 2.000 €. Du kaufst es nicht, sondern legst deine 2.000 € ein Jahr zu 5 % Zins an. Bei 2 % Inflation kostet das Fahrrad dann 2.040 €. Wie viel Euro bleiben dir übrig, wenn du es nach einem Jahr kaufst?",
-      "answer": 60,
-      "unit": "€",
-      "tolerance": 0.01,
-      "explanation": "Nach einem Jahr hast du 2.000 € × 1,05 = 2.100 €. Minus 2.040 € bleiben 60 € übrig. Das sind 3 % von 2.000 €, also genau der [[realzins]]: 5 % − 2 % = 3 %.",
+      "type": "mc",
+      "question": "Nico legt 6.000 € ein Jahr lang zu 2,5 % Zins an. Die Inflation liegt in dieser Zeit bei 4,5 % (Beispielzahlen). Welche Aussage beschreibt seine Lage nach einem Jahr richtig?",
+      "options": [
+        "Sein Guthaben ist um 150 € gestiegen. Für Waren, die heute 6.000 € kosten, fehlen ihm trotzdem 120 €.",
+        "Weil sein Guthaben gestiegen ist, kann er mehr kaufen als heute.",
+        "Er hat 270 € an Kaufkraft verloren, denn so viel teurer sind die Waren geworden.",
+        "Sein Realzins beträgt rund +2 %, weil Zins und Inflation zusammengezählt werden."
+      ],
+      "answer": 0,
+      "explanation": "Guthaben: 6.000 € × 1,025 = 6.150 €. Die Waren kosten dann 6.000 € × 1,045 = 6.270 €, es fehlen also 120 €. Das passt zum negativen [[realzins]] von 2,5 % − 4,5 % = −2 %.",
       "sources": [
         {
           "q": "openstax",
@@ -333,32 +421,78 @@
           "pdfPage": 102
         },
         {
+          "q": "openstax",
+          "chapter": "12 Historical Performance of US Markets",
+          "section": "12.2 Historical Picture of Inflation",
+          "bookPage": 362,
+          "pdfPage": 377
+        },
+        {
+          "q": "openstax",
+          "chapter": "12 Historical Performance of US Markets",
+          "section": "12.2 Historical Picture of Inflation",
+          "bookPage": 363,
+          "pdfPage": 378
+        },
+        {
+          "q": "libretexts",
+          "chapter": "12 Investment Basics- Stocks, Bonds, Mutual Funds, and Money Markets",
+          "section": "12.2 Basics of Risk and Return: Diversification and Portfolio Building",
+          "pdfPage": 119
+        },
+        {
+          "q": "libretexts",
+          "chapter": "6 Applying Time Value of Money Concepts",
+          "section": "6.1 Time Value of Money (TVM): Present and Future Value Concepts",
+          "pdfPage": 48
+        },
+        {
           "q": "libretexts",
           "chapter": "8 Banking, Interest Rates, and Financial Services",
           "section": "8.2 Interest Rates and Their Impact on Loans, Savings, and Credit",
           "pdfPage": 72
-        },
-        {
-          "q": "libretexts",
-          "chapter": "6 Applying Time Value of Money Concepts",
-          "section": "6.1 Time Value of Money (TVM): Present and Future Value Concepts",
-          "pdfPage": 48
         }
-      ]
+      ],
+      "ref": "m01-l07-s2"
     },
     {
       "id": "m01-test-a8",
-      "type": "tf",
-      "statement": "Lässt du 1.000 € ungenutzt liegen, statt sie auf ein Sparkonto zu legen, sind die entgangenen Zinsen deine Opportunitätskosten.",
-      "answer": true,
-      "explanation": "[[opportunitaetskosten]] sind der Wert der Möglichkeit, auf die du verzichtest. Auch Nichtstun hat diesen Preis: Hier sind es die Zinsen, die das Sparkonto gebracht hätte.",
+      "type": "multi",
+      "question": "Mara kann 2.000 € entweder heute bekommen oder von einer Bekannten, die ihr verspricht, ihr in zwei Jahren genau 2.000 € zu zahlen. Welche Gründe sprechen dafür, das Geld heute zu nehmen? (mehrere richtig)",
+      "options": [
+        "Heute erhaltenes Geld könnte sie zwei Jahre lang verzinst anlegen.",
+        "Steigen die Preise, kauft sie mit 2.000 € in zwei Jahren weniger als heute.",
+        "Die Bekannte könnte ihr Versprechen nicht einhalten.",
+        "Bei Inflation schrumpft der Betrag von 2.000 € auf dem Konto von selbst.",
+        "Die spätere Zahlung wächst durch den Zinseszins automatisch über 2.000 €."
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "Zinsen, Inflation und Unsicherheit sind Gründe für den [[zeitwert-des-geldes]]. Inflation nimmt aber kein Geld weg, nur [[kaufkraft]], und die versprochene Zahlung bleibt bei genau 2.000 €.",
       "sources": [
         {
           "q": "openstax",
           "chapter": "7 Time Value of Money I: Single Payment Value",
+          "section": "7 Why It Matters",
+          "bookPage": 191,
+          "pdfPage": 206
+        },
+        {
+          "q": "openstax",
+          "chapter": "7 Time Value of Money I: Single Payment Value",
+          "section": "7.1 Now versus Later Concepts",
+          "bookPage": 192,
+          "pdfPage": 207
+        },
+        {
+          "q": "openstax",
+          "chapter": "7 Time Value of Money I: Single Payment Value",
           "section": "7.4 Applications of TVM in Finance",
-          "bookPage": 221,
-          "pdfPage": 236
+          "bookPage": 215,
+          "pdfPage": 230
         },
         {
           "q": "libretexts",
@@ -367,21 +501,43 @@
           "pdfPage": 48
         },
         {
+          "q": "openstax",
+          "chapter": "3 Economic Foundations: Money and Rates",
+          "section": "3.2 Macroeconomics",
+          "bookPage": 77,
+          "pdfPage": 92
+        },
+        {
+          "q": "openstax",
+          "chapter": "12 Historical Performance of US Markets",
+          "section": "12.2 Historical Picture of Inflation",
+          "bookPage": 362,
+          "pdfPage": 377
+        },
+        {
+          "q": "openstax",
+          "chapter": "12 Historical Performance of US Markets",
+          "section": "12.2 Historical Picture of Inflation",
+          "bookPage": 363,
+          "pdfPage": 378
+        },
+        {
           "q": "libretexts",
-          "chapter": "6 Applying Time Value of Money Concepts",
-          "section": "6.4 Chapter 6 Summary (Key Terms)",
-          "pdfPage": 57
+          "chapter": "12 Investment Basics- Stocks, Bonds, Mutual Funds, and Money Markets",
+          "section": "12.2 Basics of Risk and Return: Diversification and Portfolio Building",
+          "pdfPage": 119
         }
-      ]
+      ],
+      "ref": "m01-l08-s1"
     },
     {
       "id": "m01-test-a9",
       "type": "calc",
-      "question": "Du legst 3.000 € für 4 Jahre zu 5 % Zinseszins pro Jahr an. Wie hoch ist der [[endwert]]? (auf Cent runden)",
-      "answer": 3646.52,
+      "question": "Du legst 2.500 € für 3 Jahre zu 4 % pro Jahr an. Um wie viel Euro ist der [[endwert]] mit [[zinseszins]] höher als mit [[einfachem Zins|einfacher-zins]]? (auf Cent runden)",
+      "answer": 12.16,
       "unit": "€",
       "tolerance": 0.01,
-      "explanation": "FV = PV × (1 + r)ⁿ = 3.000 € × 1,05⁴ = 3.000 € × 1,21551 ≈ 3.646,52 €.",
+      "explanation": "Zinseszins: 2.500 € × 1,04³ = 2.812,16 €. Einfacher Zins: 2.500 € + 3 × 100 € = 2.800 €. Der Unterschied von 12,16 € sind die Zinsen auf bereits gutgeschriebene Zinsen.",
       "sources": [
         {
           "q": "openstax",
@@ -408,17 +564,40 @@
           "chapter": "6 Applying Time Value of Money Concepts",
           "section": "6.1 Time Value of Money (TVM): Present and Future Value Concepts",
           "pdfPage": 49
+        },
+        {
+          "q": "openstax",
+          "chapter": "7 Time Value of Money I: Single Payment Value",
+          "section": "7.2 Time Value of Money (TVM) Basics",
+          "bookPage": 193,
+          "pdfPage": 208
+        },
+        {
+          "q": "libretexts",
+          "chapter": "8 Banking, Interest Rates, and Financial Services",
+          "section": "8.2 Interest Rates and Their Impact on Loans, Savings, and Credit",
+          "pdfPage": 72
+        },
+        {
+          "q": "libretexts",
+          "chapter": "8 Banking, Interest Rates, and Financial Services",
+          "section": "8.4 Chapter 8 Summary (Review Questions)",
+          "pdfPage": 79
         }
-      ]
+      ],
+      "ref": "m01-l09-s3"
     },
     {
       "id": "m01-test-a10",
-      "type": "calc",
-      "question": "Die Inflation liegt bei 4 % pro Jahr. Nach wie vielen Jahren hat Geld nach der [[regel-72]] ungefähr die Hälfte seiner Kaufkraft verloren?",
-      "answer": 18,
-      "unit": "Jahre",
-      "tolerance": 0.1,
-      "explanation": "Die 72er-Regel funktioniert auch bei der Inflation: 72 ÷ 4 = 18 Jahre. Der Zinssatz wird als ganze Zahl eingesetzt, nicht als 0,04.",
+      "type": "order",
+      "question": "Schätze mit der [[regel-72]] und ordne von der kürzesten zur längsten Dauer.",
+      "items": [
+        "Eine Kreditkartenschuld zu 18 % pro Jahr verdoppelt sich ohne Rückzahlung.",
+        "Eine Anlage mit 8 % pro Jahr verdoppelt sich.",
+        "Ein Sparkonto mit 4 % pro Jahr verdoppelt sich.",
+        "Bei 2,5 % Inflation halbiert sich die Kaufkraft des Geldes."
+      ],
+      "explanation": "72 ÷ 18 = 4 Jahre, 72 ÷ 8 = 9 Jahre, 72 ÷ 4 = 18 Jahre und 72 ÷ 2,5 ≈ 29 Jahre. Die Regel funktioniert für Schulden, Anlagen und Inflation gleichermaßen: Je höher der Satz, desto schneller geht es.",
       "sources": [
         {
           "q": "openstax",
@@ -433,29 +612,81 @@
           "section": "7.4 Applications of TVM in Finance",
           "bookPage": 220,
           "pdfPage": 235
+        },
+        {
+          "q": "libretexts",
+          "chapter": "6 Applying Time Value of Money Concepts",
+          "section": "6.3 Practical Applications of TVM in Saving, Investing, and Debt Management",
+          "pdfPage": 55
+        },
+        {
+          "q": "libretexts",
+          "chapter": "8 Banking, Interest Rates, and Financial Services",
+          "section": "8.2 Interest Rates and Their Impact on Loans, Savings, and Credit",
+          "pdfPage": 72
+        },
+        {
+          "q": "libretexts",
+          "chapter": "9 Short-Term Money Management and Credit Markets",
+          "section": "9.3 Debt Management Strategies and the Impact of Credit on Financial Decisions",
+          "pdfPage": 88
+        },
+        {
+          "q": "openstax",
+          "chapter": "7 Time Value of Money I: Single Payment Value",
+          "section": "7.4 Applications of TVM in Finance",
+          "bookPage": 221,
+          "pdfPage": 236
         }
-      ]
+      ],
+      "ref": "m01-l10-s2"
     },
     {
       "id": "m01-test-a11",
       "type": "case",
       "lena": true,
-      "question": "Lena hat ausgerechnet: 6.000 €, die sie erst in 5 Jahren bekäme, haben bei 3 % Zins (Beispielzahl) einen Barwert von rund 5.175,65 €. Was bedeutet dieses Ergebnis?",
+      "question": "Gedankenspiel: Jemand bietet Lena entweder 5.000 € heute oder 5.800 € in 5 Jahren an. Sie rechnet mit 3 % Zins (Beispielzahl). Welche Wahl ist bei diesem Zinssatz besser, und warum?",
       "options": [
-        "6.000 € in fünf Jahren sind heute genauso viel wert wie 6.000 € heute.",
-        "Legt Lena heute rund 5.175,65 € zu 3 % für fünf Jahre an, hat sie danach rund 6.000 €.",
-        "Lena verliert in fünf Jahren sicher 824,35 € an Zinsen.",
-        "Bei einem höheren Zinssatz wäre der Barwert der 6.000 € größer."
+        "Die 5.800 € später, weil ihr Barwert bei 3 % rund 5.003 € beträgt und damit knapp über 5.000 € liegt.",
+        "Die 5.000 € heute, weil der Barwert der 5.800 € bei 3 % unter 5.000 € liegt.",
+        "Das lässt sich nicht vergleichen, weil die Zahlungen zu verschiedenen Zeitpunkten fließen.",
+        "Die 5.800 € später, und bei einem Diskontierungszins von 5 % wäre das Warten sogar noch lohnender."
       ],
-      "answer": 1,
-      "explanation": "Der [[barwert]] ist der Betrag, der heute angelegt bis zum Zahlungstag genau auf den späteren Betrag anwächst: 5.175,65 € × 1,03⁵ ≈ 6.000 €. Ein höherer Zinssatz würde den Barwert kleiner machen, nicht größer.",
+      "answer": 0,
+      "explanation": "Barwert = 5.800 € / 1,03⁵ ≈ 5.003 €, also knapp mehr als 5.000 € heute. Ein höherer [[diskontierungszins]] macht den [[barwert]] kleiner: Bei 5 % wären es nur rund 4.544 €, dann wäre das Geld heute besser.",
       "sources": [
+        {
+          "q": "openstax",
+          "chapter": "8 Time Value of Money II: Equal Multiple Payments",
+          "section": "8.2 Annuities",
+          "bookPage": 235,
+          "pdfPage": 250
+        },
         {
           "q": "openstax",
           "chapter": "7 Time Value of Money I: Single Payment Value",
           "section": "7.4 Applications of TVM in Finance",
           "bookPage": 214,
           "pdfPage": 229
+        },
+        {
+          "q": "openstax",
+          "chapter": "7 Time Value of Money I: Single Payment Value",
+          "section": "7.4 Applications of TVM in Finance",
+          "bookPage": 221,
+          "pdfPage": 236
+        },
+        {
+          "q": "libretexts",
+          "chapter": "6 Applying Time Value of Money Concepts",
+          "section": "6.3 Practical Applications of TVM in Saving, Investing, and Debt Management",
+          "pdfPage": 55
+        },
+        {
+          "q": "libretexts",
+          "chapter": "6 Applying Time Value of Money Concepts",
+          "section": "6.2 The Role of Compounding and Discounting in Financial Decisions",
+          "pdfPage": 52
         },
         {
           "q": "openstax",
@@ -474,25 +705,20 @@
         {
           "q": "libretexts",
           "chapter": "6 Applying Time Value of Money Concepts",
-          "section": "6.2 The Role of Compounding and Discounting in Financial Decisions",
-          "pdfPage": 52
-        },
-        {
-          "q": "libretexts",
-          "chapter": "6 Applying Time Value of Money Concepts",
           "section": "6.1 Time Value of Money (TVM): Present and Future Value Concepts",
           "pdfPage": 48
         }
-      ]
+      ],
+      "ref": "m01-l11-s3"
     },
     {
       "id": "m01-test-a12",
       "type": "calc",
-      "question": "Dir werden in 2 Jahren 1.200 € versprochen. Wie hoch ist ihr Barwert bei einem [[diskontierungszins]] von 4 %? (auf Cent runden)",
-      "answer": 1109.47,
+      "question": "Du willst in 3 Jahren 4.500 € für eine Reise haben und bekommst 6 % Zins pro Jahr. Wie viel Euro musst du heute anlegen? (auf Cent runden)",
+      "answer": 3778.29,
       "unit": "€",
       "tolerance": 0.01,
-      "explanation": "PV = FV / (1 + r)ⁿ = 1.200 € / 1,04² = 1.200 € / 1,0816 ≈ 1.109,47 €.",
+      "explanation": "Gesucht ist der [[barwert]]: PV = 4.500 € / 1,06³ = 4.500 € / 1,191016 ≈ 3.778,29 €. Probe: 3.778,29 € × 1,06³ ≈ 4.500 €.",
       "sources": [
         {
           "q": "openstax",
@@ -526,17 +752,59 @@
           "chapter": "6 Applying Time Value of Money Concepts",
           "section": "6.1 Time Value of Money (TVM): Present and Future Value Concepts",
           "pdfPage": 48
+        },
+        {
+          "q": "openstax",
+          "chapter": "7 Time Value of Money I: Single Payment Value",
+          "section": "7.3 Methods for Solving Time Value of Money Problems",
+          "bookPage": 199,
+          "pdfPage": 214
+        },
+        {
+          "q": "libretexts",
+          "chapter": "6 Applying Time Value of Money Concepts",
+          "section": "6.2 The Role of Compounding and Discounting in Financial Decisions",
+          "pdfPage": 51
         }
-      ]
+      ],
+      "ref": "m01-l11-s2"
     },
     {
       "id": "m01-test-a13",
-      "type": "calc",
-      "question": "Ein Angebot nennt 2 % Zins pro Quartal, also vier Zinsperioden im Jahr. Wie hoch ist der [[effektivzins]] pro Jahr? (in Prozent, auf zwei Nachkommastellen)",
-      "answer": 8.24,
-      "unit": "%",
-      "tolerance": 0.01,
-      "explanation": "Effektivzins = (1 + 0,02)⁴ − 1 = 1,08243 − 1 ≈ 8,24 %. Das ist mehr als 4 × 2 % = 8 %, weil schon während des Jahres Zinsen auf Zinsen dazukommen.",
+      "type": "read",
+      "table": {
+        "head": [
+          "Sparangebot",
+          "angegebener Zins pro Jahr",
+          "Zinsen werden gutgeschrieben"
+        ],
+        "rows": [
+          [
+            "A",
+            "4,00 %",
+            "jährlich"
+          ],
+          [
+            "B",
+            "3,92 %",
+            "monatlich"
+          ],
+          [
+            "C",
+            "3,96 %",
+            "vierteljährlich"
+          ]
+        ]
+      },
+      "question": "Welches Sparangebot bringt den höchsten [[effektivzins]]?",
+      "options": [
+        "Angebot A, weil sein angegebener Zins am höchsten ist",
+        "Angebot B, weil dort am häufigsten verzinst wird",
+        "Angebot C mit effektiv rund 4,02 %",
+        "Alle drei sind effektiv gleich gut."
+      ],
+      "answer": 2,
+      "explanation": "A: effektiv 4,00 %, weil nur einmal im Jahr verzinst wird. B: (1 + 0,0392/12)¹² − 1 ≈ 3,99 %. C: (1 + 0,0396/4)⁴ − 1 ≈ 4,02 %. Häufigere Verzinsung hilft, aber nur der Effektivzins zeigt, welches Angebot unterm Strich vorn liegt.",
       "sources": [
         {
           "q": "openstax",
@@ -577,17 +845,44 @@
           "chapter": "10 Purchasing and Financing Personal Assets",
           "section": "10.2 Understanding Loans and Financing Options",
           "pdfPage": 95
+        },
+        {
+          "q": "openstax",
+          "chapter": "7 Time Value of Money I: Single Payment Value",
+          "section": "7.4 Applications of TVM in Finance",
+          "bookPage": 218,
+          "pdfPage": 233
+        },
+        {
+          "q": "openstax",
+          "chapter": "7 Time Value of Money I: Single Payment Value",
+          "section": "7.4 Applications of TVM in Finance",
+          "bookPage": 219,
+          "pdfPage": 234
+        },
+        {
+          "q": "libretexts",
+          "chapter": "8 Banking, Interest Rates, and Financial Services",
+          "section": "8.2 Interest Rates and Their Impact on Loans, Savings, and Credit",
+          "pdfPage": 72
+        },
+        {
+          "q": "libretexts",
+          "chapter": "6 Applying Time Value of Money Concepts",
+          "section": "6.1 Time Value of Money (TVM): Present and Future Value Concepts",
+          "pdfPage": 48
         }
-      ]
+      ],
+      "ref": "m01-l12-s3"
     },
     {
       "id": "m01-test-a14",
       "type": "calc",
-      "question": "Du kaufst eine Anlage für 80 €. Nach einem Jahr ist sie 86 € wert, und du hast 2 € laufenden Ertrag bekommen. Wie hoch ist die [[rendite]] in Prozent?",
-      "answer": 10.0,
+      "question": "Du kaufst eine Aktie für 250 €. Nach einem Jahr ist sie nur noch 240 € wert, du hast aber 15 € [[dividende]] bekommen. Wie hoch ist deine [[rendite]] in Prozent?",
+      "answer": 2.0,
       "unit": "%",
       "tolerance": 0.1,
-      "explanation": "Rendite = (86 € − 80 € + 2 €) / 80 € = 8 € / 80 € = 10 %. Davon stammen 7,5 % aus dem Kursgewinn und 2,5 % aus dem laufenden Ertrag.",
+      "explanation": "Rendite = (240 € − 250 € + 15 €) / 250 € = 5 € / 250 € = 2 %. Der [[laufende Ertrag|laufender-ertrag]] ist größer als der Kursverlust, deshalb bleibt die Rendite positiv.",
       "sources": [
         {
           "q": "openstax",
@@ -614,45 +909,28 @@
           "chapter": "12 Investment Basics — Stocks, Bonds, Mutual Funds, and Money Markets",
           "section": "12.2 Basics of Risk and Return: Diversification and Portfolio Building",
           "pdfPage": 119
+        },
+        {
+          "q": "libretexts",
+          "chapter": "12 Investment Basics — Stocks, Bonds, Mutual Funds, and Money Markets",
+          "section": "Key Terms (Chapter 12)",
+          "pdfPage": 125
         }
-      ]
+      ],
+      "ref": "m01-l13-s2"
     },
     {
       "id": "m01-test-a15",
-      "type": "read",
-      "table": {
-        "head": [
-          "Jahr",
-          "Rendite",
-          "Wert am Jahresende"
-        ],
-        "rows": [
-          [
-            "Start",
-            "",
-            "200 €"
-          ],
-          [
-            "1",
-            "+20 %",
-            "240 €"
-          ],
-          [
-            "2",
-            "−20 %",
-            "192 €"
-          ]
-        ]
-      },
-      "question": "Die Tabelle zeigt eine Beispiel-Anlage über zwei Jahre. Welche Aussage stimmt?",
+      "type": "error",
+      "question": "Eine Anlage von 1.000 € macht im ersten Jahr +10 % und im zweiten Jahr −10 %. Welche Aussage stimmt nicht?",
       "options": [
-        "Der einfache Durchschnitt ist 0 %, also sind am Ende wieder 200 € da.",
-        "Der geometrische Durchschnitt ist größer als der einfache Durchschnitt.",
-        "Der Wert ist über die zwei Jahre um 20 % gesunken.",
-        "Der einfache Durchschnitt ist 0 %, der geometrische liegt bei etwa −2 % pro Jahr."
+        "Der einfache Durchschnitt der beiden Jahresrenditen ist 0 %.",
+        "Nach zwei Jahren sind von den 1.000 € noch 990 € übrig.",
+        "In umgekehrter Reihenfolge (erst −10 %, dann +10 %) wären am Ende wieder 1.000 € da.",
+        "Der geometrische Durchschnitt liegt unter 0 % pro Jahr."
       ],
-      "answer": 3,
-      "explanation": "Einfacher Durchschnitt: (20 % − 20 %) / 2 = 0 %. Geometrisch: √(1,2 × 0,8) − 1 = √0,96 − 1 ≈ −2,0 % pro Jahr, passend zu 200 € → 192 €.",
+      "answer": 2,
+      "explanation": "Die Reihenfolge spielt keine Rolle: 1.000 € × 0,9 × 1,1 ergibt ebenfalls 990 €. Deshalb liegt der geometrische Durchschnitt mit etwa −0,5 % pro Jahr unter dem einfachen Durchschnitt von 0 % (siehe [[durchschnittsrendite]]).",
       "sources": [
         {
           "q": "openstax",
@@ -675,7 +953,8 @@
           "bookPage": 455,
           "pdfPage": 470
         }
-      ]
+      ],
+      "ref": "m01-l13-s3"
     },
     {
       "id": "m01-test-a16",
@@ -684,22 +963,26 @@
       "pairs": [
         {
           "left": "Marktrisiko",
-          "right": "Ein großes Unwetter belastet fast alle Unternehmen eines Landes gleichzeitig."
+          "right": "Eine Pandemie lässt die Kurse fast aller Unternehmen gleichzeitig fallen."
         },
         {
           "left": "Inflationsrisiko",
-          "right": "Deine Anlage bringt 2 % im Jahr, die Preise steigen aber um 4 %."
+          "right": "Dein Sparkonto bringt 1,5 % Zins, die Preise steigen aber um 3 %."
+        },
+        {
+          "left": "Zinsänderungsrisiko",
+          "right": "Neue Anleihen zahlen plötzlich höhere Zinsen, und der Kurs deiner älteren Anleihe sinkt."
         },
         {
           "left": "Ausfallrisiko",
-          "right": "Eine Firma kann die Zinsen auf ihre Anleihe nicht mehr bezahlen."
+          "right": "Ein Unternehmen kann seine Anleihe am Ende der Laufzeit nicht zurückzahlen."
         },
         {
           "left": "Liquiditätsrisiko",
-          "right": "Du brauchst dein Geld sofort, findest für deine Anlage aber lange keinen Käufer."
+          "right": "Du willst ein Ferienhaus schnell verkaufen, findest aber nur Käufer, die weit unter Wert zahlen."
         }
       ],
-      "explanation": "[[marktrisiko]] trifft fast alle gleichzeitig, [[inflationsrisiko]] frisst Kaufkraft, beim [[ausfallrisiko]] zahlt ein Schuldner nicht. [[liquiditaetsrisiko]] heißt: Die Anlage lässt sich nicht schnell zu Geld machen.",
+      "explanation": "[[marktrisiko]] trifft fast alle zugleich, [[inflationsrisiko]] frisst [[kaufkraft]], beim [[zinsaenderungsrisiko]] fällt der Wert bestehender Anleihen bei steigenden Zinsen. Beim [[ausfallrisiko]] zahlt ein Schuldner nicht, beim [[liquiditaetsrisiko]] lässt sich eine Anlage nicht schnell ohne Verlust zu Geld machen.",
       "sources": [
         {
           "q": "libretexts",
@@ -741,25 +1024,26 @@
           "bookPage": 461,
           "pdfPage": 476
         }
-      ]
+      ],
+      "ref": "m01-l14-s2"
     },
     {
       "id": "m01-test-a17",
       "type": "multi",
-      "question": "Welche Aussagen zur Diversifikation stimmen? (mehrere richtig)",
+      "question": "Kim hat ihr ganzes Geld in Aktien einer einzigen Fluggesellschaft angelegt. Welche Änderungen würden ihr Risiko durch [[diversifikation]] spürbar verringern? (mehrere richtig)",
       "options": [
-        "Diversifikation heißt, das Geld auf verschiedene Anlagen zu verteilen.",
-        "Aktien von zwei Fluggesellschaften zu kaufen senkt das Risiko besonders stark.",
-        "Gewinne einer Anlage können Verluste einer anderen teilweise ausgleichen.",
-        "Ereignisse, die den ganzen Markt treffen, lassen sich durch Streuen vollständig ausschalten.",
-        "Man kann über Anlageklassen, Branchen und Länder streuen."
+        "Die Hälfte in Aktien eines Ölkonzerns umschichten",
+        "Die Hälfte in Aktien einer zweiten Fluggesellschaft umschichten",
+        "Einen Teil in Anleihen anlegen, also in eine andere Anlageklasse",
+        "Einen Teil in Aktien aus anderen Branchen und Ländern anlegen",
+        "So breit streuen, dass eine Pandemie ihr Portfolio gar nicht mehr treffen kann"
       ],
       "answers": [
         0,
         2,
-        4
+        3
       ],
-      "explanation": "[[diversifikation]] verteilt Geld auf Anlagen, die sich nicht immer gleich bewegen. Zwei Fluggesellschaften bewegen sich meist ähnlich, und das Marktrisiko bleibt immer bestehen.",
+      "explanation": "Streuen hilft, wenn sich Anlagen nicht gleich bewegen, etwa über [[Anlageklassen|anlageklasse]], Branchen und Länder. Zwei Fluggesellschaften bewegen sich meist ähnlich, und Ereignisse wie Pandemien treffen den ganzen Markt: Das [[marktrisiko]] bleibt.",
       "sources": [
         {
           "q": "openstax",
@@ -801,20 +1085,39 @@
           "section": "12.2 Basics of Risk and Return: Diversification and Portfolio Building",
           "pdfPage": 120
         }
-      ]
+      ],
+      "ref": "m01-l15-s3"
     },
     {
       "id": "m01-test-a18",
-      "type": "error",
-      "question": "Welche Aussage stimmt nicht?",
-      "options": [
-        "Steigt der Marktzins, sinkt der Preis einer bereits ausgegebenen Anleihe.",
-        "Der Preis einer Anleihe ist der Barwert ihrer künftigen Zahlungen.",
-        "Wer eine Anleihe bis zum Fälligkeitstag behält, bekommt nach gestiegenen Zinsen nur noch den gesunkenen Preis zurück.",
-        "Je niedriger der Kupon, desto stärker reagiert der Preis auf Zinsänderungen."
+      "type": "gap",
+      "text": "Eine Anleihe mit [[nennwert]] 1.000 € und 2 % [[kupon]] hat noch genau ein Jahr [[laufzeit]]. Am Ende zahlt sie {0}. Steigt der Marktzins für vergleichbare Anleihen auf 4 %, liegt ihr Preis heute {1} 1.000 €. Wer sie bis zum Fälligkeitstag behält, bekommt am Ende {2}, sofern der Emittent zahlt.",
+      "gaps": [
+        {
+          "options": [
+            "1.020 €",
+            "1.000 €",
+            "1.040 €"
+          ],
+          "answer": 0
+        },
+        {
+          "options": [
+            "unter",
+            "über",
+            "genau bei"
+          ],
+          "answer": 0
+        },
+        {
+          "options": [
+            "trotzdem den vollen Nennwert und den letzten Kupon",
+            "nur noch den gesunkenen Preis"
+          ],
+          "answer": 0
+        }
       ],
-      "answer": 2,
-      "explanation": "Wer bis zum Fälligkeitstag wartet, bekommt den vollen [[nennwert]] zurück, sofern der Emittent zahlt. Der gesunkene Preis trifft dich vor allem, wenn du vorher verkaufst.",
+      "explanation": "Am Ende kommen Nennwert und letzter Kupon: 1.000 € + 20 € = 1.020 €. Abgezinst mit 4 % ist das heute nur 1.020 € / 1,04 ≈ 980,77 € wert, also weniger als 1.000 €. Der Preisrückgang trifft dich vor allem, wenn du vor dem Fälligkeitstag verkaufst.",
       "sources": [
         {
           "q": "openstax",
@@ -849,29 +1152,50 @@
           "chapter": "12 Investment Basics: Stocks, Bonds, Mutual Funds, and Money Markets",
           "section": "12.2 Basics of Risk and Return: Diversification and Portfolio Building",
           "pdfPage": 119
+        },
+        {
+          "q": "openstax",
+          "chapter": "10 Bonds and Bond Valuation",
+          "section": "10.1 Characteristics of Bonds",
+          "bookPage": 284,
+          "pdfPage": 299
+        },
+        {
+          "q": "openstax",
+          "chapter": "10 Bonds and Bond Valuation",
+          "section": "10.1 Characteristics of Bonds",
+          "bookPage": 285,
+          "pdfPage": 300
+        },
+        {
+          "q": "openstax",
+          "chapter": "10 Bonds and Bond Valuation",
+          "section": "10.1 Characteristics of Bonds",
+          "bookPage": 286,
+          "pdfPage": 301
+        },
+        {
+          "q": "libretexts",
+          "chapter": "12 Investment Basics: Stocks, Bonds, Mutual Funds, and Money Markets",
+          "section": "12.1 Introduction to Investment Vehicles and Asset Classes",
+          "pdfPage": 116
+        },
+        {
+          "q": "libretexts",
+          "chapter": "12 Investment Basics: Stocks, Bonds, Mutual Funds, and Money Markets",
+          "section": "12.4 Chapter 12 Summary",
+          "pdfPage": 125
         }
-      ]
+      ],
+      "ref": "m01-l16-s3"
     },
     {
       "id": "m01-test-a19",
-      "type": "mc",
-      "question": "Was sind Sachwerte?",
-      "options": [
-        "Greifbare Dinge wie Immobilien, Gold oder Rohstoffe",
-        "Anteile am Eigentum eines Unternehmens",
-        "Sehr kurzfristige Anlagen mit Laufzeiten unter einem Jahr",
-        "Geld, das man einem Staat leiht"
-      ],
-      "answer": 0,
-      "explanation": "[[sachwerte]] sind greifbare Werte. Laut Zweitbuch können sie die Streuung verbessern und vor Inflation schützen. Die anderen Antworten beschreiben Aktien, den Geldmarkt und Anleihen.",
+      "type": "tf",
+      "statement": "Ein ETF, der nur kurzfristige Staatspapiere enthält, ist genauso riskant wie ein ETF aus Aktien, weil beide wie eine Aktie an der Börse gehandelt werden.",
+      "answer": false,
+      "explanation": "Ein [[etf]] ist keine eigene Anlageklasse, sondern eine Verpackung. Wie riskant er ist, hängt davon ab, was im Korb liegt, nicht davon, wie er gehandelt wird.",
       "sources": [
-        {
-          "q": "openstax",
-          "chapter": "1 Introduction to Finance",
-          "section": "1.7 Financial Instruments",
-          "bookPage": 25,
-          "pdfPage": 40
-        },
         {
           "q": "openstax",
           "chapter": "12 Historical Performance of US Markets",
@@ -883,15 +1207,8 @@
           "q": "openstax",
           "chapter": "12 Historical Performance of US Markets",
           "section": "12.1 Overview of US Financial Markets",
-          "bookPage": 355,
-          "pdfPage": 370
-        },
-        {
-          "q": "openstax",
-          "chapter": "1 Introduction to Finance",
-          "section": "1.1 What Is Finance?",
-          "bookPage": 9,
-          "pdfPage": 24
+          "bookPage": 356,
+          "pdfPage": 371
         },
         {
           "q": "libretexts",
@@ -904,55 +1221,105 @@
           "chapter": "12 Investment Basics: Stocks, Bonds, Mutual Funds, and Money Markets",
           "section": "12.3 How to Choose Between Different Types of Investments Based on Goals",
           "pdfPage": 123
+        },
+        {
+          "q": "libretexts",
+          "chapter": "12 Investment Basics: Stocks, Bonds, Mutual Funds, and Money Markets",
+          "section": "12.4 Chapter 12 Summary",
+          "pdfPage": 125
         }
-      ]
+      ],
+      "ref": "m01-l17-s2"
     },
     {
       "id": "m01-test-a20",
-      "type": "order",
-      "question": "Du legst 1.000 € für ein Jahr zu 4 % pro Jahr an. Ordne die Varianten nach dem Endwert, vom kleinsten zum größten.",
-      "items": [
-        "jährlich verzinst",
-        "vierteljährlich verzinst",
-        "monatlich verzinst",
-        "täglich verzinst"
+      "type": "error",
+      "question": "Welche Aussage zu Rendite und Risiko stimmt nicht?",
+      "options": [
+        "Aktien großer US-Unternehmen brachten im Durchschnitt mehr als kurzfristige US-Staatspapiere. Deshalb brachten sie auch in jedem einzelnen Jahr mehr.",
+        "Kurzfristige US-Staatspapiere hatten im betrachteten Zeitraum kein einziges Jahr mit Minus.",
+        "Mehr Risiko bedeutet die Chance auf mehr Rendite, aber keine Garantie.",
+        "Geldmarktanlagen sind sehr liquide und risikoarm, bringen dafür aber meist wenig Rendite."
       ],
-      "explanation": "Je häufiger verzinst wird, desto größer der Endwert, weil Zinsen schon während des Jahres dazukommen und selbst Zinsen bringen. Die [[zinshaeufigkeit]] macht hier den Unterschied.",
+      "answer": 0,
+      "explanation": "Ein Durchschnitt sagt wenig über ein einzelnes Jahr: Über die lange Sicht (US-Daten ab 1928) lagen Aktien in etwa jedem vierten Jahr im Minus, kurzfristige Staatspapiere nie. Das ist der [[risiko-rendite]]-Zusammenhang: Die höhere Durchschnittsrendite ist die Belohnung dafür, solche schlechten Jahre zu tragen.",
       "sources": [
         {
           "q": "openstax",
-          "chapter": "7 Time Value of Money I: Single Payment Value",
-          "section": "7.4 Applications of TVM in Finance",
-          "bookPage": 218,
-          "pdfPage": 233
+          "chapter": "15 How to Think about Investing",
+          "section": "15.1 Risk and Return to an Individual Asset",
+          "bookPage": 450,
+          "pdfPage": 465
         },
         {
           "q": "openstax",
-          "chapter": "7 Time Value of Money I: Single Payment Value",
-          "section": "7.4 Applications of TVM in Finance",
-          "bookPage": 219,
-          "pdfPage": 234
+          "chapter": "15 How to Think about Investing",
+          "section": "15.3 The Capital Asset Pricing Model (CAPM)",
+          "bookPage": 462,
+          "pdfPage": 477
         },
         {
           "q": "openstax",
-          "chapter": "8 Time Value of Money II: Equal Multiple Payments",
-          "section": "8.4 Stated versus Effective Rates",
-          "bookPage": 243,
-          "pdfPage": 258
+          "chapter": "20 Risk Management and the Financial Manager",
+          "section": "20.1 The Importance of Risk Management",
+          "bookPage": 601,
+          "pdfPage": 616
         },
         {
           "q": "libretexts",
-          "chapter": "8 Banking, Interest Rates, and Financial Services",
-          "section": "8.2 Interest Rates and Their Impact on Loans, Savings, and Credit",
-          "pdfPage": 72
+          "chapter": "13 Risk, Return, and Asset Allocation",
+          "section": "13.1 The Relationship Between Risk and Return in Personal Finance",
+          "pdfPage": 128
         },
         {
           "q": "libretexts",
-          "chapter": "6 Applying Time Value of Money Concepts",
-          "section": "6.1 Time Value of Money (TVM): Present and Future Value Concepts",
-          "pdfPage": 48
+          "chapter": "12 Investment Basics - Stocks, Bonds, Mutual Funds, and Money Markets",
+          "section": "12.2 Basics of Risk and Return: Diversification and Portfolio Building",
+          "pdfPage": 119
+        },
+        {
+          "q": "openstax",
+          "chapter": "12 Historical Performance of US Markets",
+          "section": "12.4 Historical Picture of Returns to Stocks",
+          "bookPage": 372,
+          "pdfPage": 387
+        },
+        {
+          "q": "openstax",
+          "chapter": "12 Historical Performance of US Markets",
+          "section": "12 Summary (12.4 Historical Picture of Returns to Stocks)",
+          "bookPage": 376,
+          "pdfPage": 391
+        },
+        {
+          "q": "openstax",
+          "chapter": "12 Historical Performance of US Markets",
+          "section": "12.3 Historical Picture of Returns to Bonds",
+          "bookPage": 366,
+          "pdfPage": 381
+        },
+        {
+          "q": "openstax",
+          "chapter": "12 Historical Performance of US Markets",
+          "section": "12.3 Historical Picture of Returns to Bonds",
+          "bookPage": 367,
+          "pdfPage": 382
+        },
+        {
+          "q": "openstax",
+          "chapter": "12 Historical Performance of US Markets",
+          "section": "12.4 Historical Picture of Returns to Stocks",
+          "bookPage": 371,
+          "pdfPage": 386
+        },
+        {
+          "q": "libretexts",
+          "chapter": "12 Investment Basics - Stocks, Bonds, Mutual Funds, and Money Markets",
+          "section": "12.1 Introduction to Investment Vehicles and Asset Classes",
+          "pdfPage": 116
         }
-      ]
+      ],
+      "ref": "m01-l15-s1"
     }
   ]
 }

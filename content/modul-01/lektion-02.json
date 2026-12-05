@@ -9,7 +9,7 @@
       "blocks": [
         {
           "type": "text",
-          "text": "Auf einem Wochenmarkt treffen sich Leute, die Gemüse verkaufen, und Leute, die Gemüse kaufen wollen. Ein [[finanzmarkt]] (Financial Market) funktioniert ähnlich, nur geht es um Geld und um Ansprüche auf Geld. **Auf Finanzmärkten treffen sich die, die Geld übrig haben, und die, die Geld brauchen.** Gehandelt werden zum Beispiel Anteile an Firmen und Schuldscheine von Staaten und Unternehmen. Diese Grundtypen lernst du in Lektion 3 genauer kennen.\n\nOpenStax unterscheidet zwei Arten von Märkten:\n- Auf dem **Primärmarkt** (Primary Market) wird etwas zum ersten Mal ausgegeben. Das Geld der Käufer fließt direkt an die Firma oder den Staat.\n- Auf dem **Sekundärmarkt** (Secondary Market) wird später weiterverkauft. Das Geld fließt dann vom Käufer zum bisherigen Besitzer. Die Firma selbst bekommt nichts.\n\nDas Buch vergleicht das mit Autos: Neuwagen und Gebrauchtwagen. Der weitaus größte Teil des Handels ist „gebraucht“.\n\nEin bekannter Ort für diesen Handel ist die [[boerse]] (Exchange). **An einer Börse werden Anteile an Firmen organisiert gekauft und verkauft.** Dadurch lässt sich Eigentum an einer Firma leicht an andere weitergeben. Als Beispiel nennt OpenStax die zwei größten Börsen der Welt, die beide in den USA stehen.\n\nAuch LibreTexts zählt Finanzmärkte zu den wirtschaftlichen Einrichtungen, die beeinflussen, wie Menschen mit Geld umgehen und Vermögen aufbauen. **Finanzmärkte sind also kein Thema nur für Profis. Sie betreffen auch dein eigenes Geld.**"
+          "text": "Auf einem Wochenmarkt treffen sich Leute, die Gemüse verkaufen, und Leute, die Gemüse kaufen wollen. Ein [[finanzmarkt]] (Financial Market) funktioniert ähnlich, nur geht es um Geld und um Ansprüche auf Geld. **Auf Finanzmärkten treffen sich die, die Geld übrig haben, und die, die Geld brauchen.** Gehandelt werden zum Beispiel Anteile an Firmen und Schuldscheine von Staaten und Unternehmen. Diese Grundtypen lernst du in Lektion 3 genauer kennen.\n\nMan unterscheidet zwei Arten von Märkten:\n- Auf dem **Primärmarkt** (Primary Market) wird etwas zum ersten Mal ausgegeben. Das Geld der Käufer fließt direkt an die Firma oder den Staat.\n- Auf dem **Sekundärmarkt** (Secondary Market) wird später weiterverkauft. Das Geld fließt dann vom Käufer zum bisherigen Besitzer. Die Firma selbst bekommt nichts.\n\nDas ist wie bei Autos: Neuwagen und Gebrauchtwagen. Der weitaus größte Teil des Handels ist „gebraucht“.\n\nEin bekannter Ort für diesen Handel ist die [[boerse]] (Exchange). **An einer Börse werden Anteile an Firmen organisiert gekauft und verkauft.** Dadurch lässt sich Eigentum an einer Firma leicht an andere weitergeben. Die zwei größten Börsen der Welt stehen übrigens beide in den USA.\n\nFinanzmärkte gehören zu den wirtschaftlichen Einrichtungen, die beeinflussen, wie Menschen mit Geld umgehen und Vermögen aufbauen. **Finanzmärkte sind also kein Thema nur für Profis. Sie betreffen auch dein eigenes Geld.**"
         },
         {
           "type": "box",
@@ -56,15 +56,15 @@
         {
           "id": "m01-l02-s1-a1",
           "type": "mc",
-          "question": "Was passiert auf einem Finanzmarkt?",
+          "question": "Eine Firma gibt zum ersten Mal neue Anteile aus, und Anleger kaufen sie. Auf welchem Markt passiert das, und wer bekommt das Geld?",
           "options": [
-            "Dort werden nur Lebensmittel gehandelt.",
-            "Dort druckt der Staat neues Geld.",
-            "Dort treffen sich die, die Geld übrig haben, und die, die Geld brauchen.",
-            "Dort bekommt jeder Geld geschenkt."
+            "Primärmarkt, das Geld geht an die Firma",
+            "Sekundärmarkt, das Geld geht an die Firma",
+            "Primärmarkt, das Geld geht an die Börse",
+            "Sekundärmarkt, das Geld geht an den bisherigen Besitzer"
           ],
-          "answer": 2,
-          "explanation": "Ein Finanzmarkt bringt Geldgeber und Geldsuchende zusammen. Gehandelt werden Geld und Ansprüche auf Geld, etwa Firmenanteile und Schuldscheine.",
+          "answer": 0,
+          "explanation": "Wird etwas zum ersten Mal ausgegeben, ist das der Primärmarkt, und das Geld der Käufer fließt direkt an die Firma. Erst beim Weiterverkauf auf dem Sekundärmarkt geht das Geld an den bisherigen Besitzer.",
           "sources": [
             {
               "q": "openstax",
@@ -72,12 +72,6 @@
               "section": "1.5 Markets and Participants",
               "bookPage": 21,
               "pdfPage": 36
-            },
-            {
-              "q": "libretexts",
-              "chapter": "12 Investment Basics — Stocks, Bonds, Mutual Funds, and Money Markets",
-              "section": "Chapter 12 Introduction",
-              "pdfPage": 115
             }
           ]
         },
@@ -86,6 +80,10 @@
           "type": "match",
           "question": "Ordne jedem Begriff die passende Beschreibung zu.",
           "pairs": [
+            {
+              "left": "Finanzmarkt",
+              "right": "hier treffen sich die, die Geld übrig haben, und die, die Geld brauchen"
+            },
             {
               "left": "Primärmarkt",
               "right": "wie ein Neuwagen: etwas wird zum ersten Mal verkauft"
@@ -99,7 +97,7 @@
               "right": "organisierter Ort für den Handel mit Firmenanteilen"
             }
           ],
-          "explanation": "OpenStax vergleicht Primär- und Sekundärmarkt mit Neu- und Gebrauchtwagen. Die Börse ist ein organisierter Handelsplatz für Anteile an Firmen.",
+          "explanation": "Der Finanzmarkt ist der Oberbegriff. Primär- und Sekundärmarkt unterscheiden sich wie Neu- und Gebrauchtwagen, und die Börse ist ein organisierter Handelsplatz für Firmenanteile.",
           "sources": [
             {
               "q": "openstax",
@@ -120,77 +118,10 @@
         {
           "id": "m01-l02-s1-a3",
           "type": "tf",
-          "statement": "Wenn Firmenanteile auf dem Sekundärmarkt den Besitzer wechseln, bekommt die Firma das Geld.",
+          "statement": "Die meisten Geschäfte mit Firmenanteilen betreffen neu ausgegebene Anteile.",
           "answer": false,
-          "explanation": "Auf dem Sekundärmarkt fließt das Geld vom Käufer zum bisherigen Besitzer. Nur beim ersten Verkauf auf dem Primärmarkt geht das Geld direkt an die Firma.",
+          "explanation": "Der weitaus größte Teil des Handels ist „gebraucht“: Investoren verkaufen bereits ausgegebene Anteile untereinander weiter. Neue Anteile werden viel seltener ausgegeben.",
           "sources": [
-            {
-              "q": "openstax",
-              "chapter": "1 Introduction to Finance",
-              "section": "1.5 Markets and Participants",
-              "bookPage": 21,
-              "pdfPage": 36
-            }
-          ]
-        },
-        {
-          "id": "m01-l02-s1-a4",
-          "type": "gap",
-          "text": "Auf Finanzmärkten treffen sich Menschen, die Geld {0} haben, und Menschen, die Geld {1}.",
-          "gaps": [
-            {
-              "options": [
-                "übrig",
-                "verloren",
-                "gefälscht"
-              ],
-              "answer": 0
-            },
-            {
-              "options": [
-                "verschenken",
-                "brauchen",
-                "drucken"
-              ],
-              "answer": 1
-            }
-          ],
-          "explanation": "Der Kern jedes Finanzmarkts: Geld wandert von denen, die es gerade nicht brauchen, zu denen, die es für Projekte brauchen.",
-          "sources": [
-            {
-              "q": "openstax",
-              "chapter": "1 Introduction to Finance",
-              "section": "1.5 Markets and Participants",
-              "bookPage": 21,
-              "pdfPage": 36
-            },
-            {
-              "q": "libretexts",
-              "chapter": "12 Investment Basics — Stocks, Bonds, Mutual Funds, and Money Markets",
-              "section": "Chapter 12 Introduction",
-              "pdfPage": 115
-            }
-          ]
-        },
-        {
-          "id": "m01-l02-s1-a5",
-          "type": "error",
-          "question": "Welche Aussage stimmt NICHT?",
-          "options": [
-            "Finanzmärkte betreffen nur Profis, nicht dein eigenes Geld.",
-            "Der weitaus größte Teil des Handels findet mit „gebrauchten“ Anteilen statt.",
-            "An einer Börse werden Firmenanteile organisiert gehandelt.",
-            "Auf dem Primärmarkt fließt das Geld direkt an die Firma."
-          ],
-          "answer": 0,
-          "explanation": "LibreTexts zählt Finanzmärkte zu den Einrichtungen, die beeinflussen, wie jeder Mensch mit Geld umgeht. Die übrigen Aussagen stimmen laut OpenStax.",
-          "sources": [
-            {
-              "q": "libretexts",
-              "chapter": "1 Introduction to Personal Financial Planning",
-              "section": "1.4 Social, Political, and Economic Institutions in Financial Decisions",
-              "pdfPage": 14
-            },
             {
               "q": "openstax",
               "chapter": "1 Introduction to Finance",
@@ -206,6 +137,67 @@
               "pdfPage": 43
             }
           ]
+        },
+        {
+          "id": "m01-l02-s1-a4",
+          "type": "gap",
+          "text": "Ein Staat gibt neue Schuldscheine aus. Das geschieht auf dem {0}. Verkauft ein Käufer sie später weiter, fließt das Geld an {1}.",
+          "gaps": [
+            {
+              "options": [
+                "Primärmarkt",
+                "Sekundärmarkt",
+                "Wochenmarkt"
+              ],
+              "answer": 0
+            },
+            {
+              "options": [
+                "den bisherigen Besitzer",
+                "den Staat",
+                "die Börse"
+              ],
+              "answer": 0
+            }
+          ],
+          "explanation": "Die erste Ausgabe ist der Primärmarkt, dabei bekommt der Staat das Geld. Beim Weiterverkauf auf dem Sekundärmarkt wechselt das Geld nur zwischen Käufer und bisherigem Besitzer.",
+          "sources": [
+            {
+              "q": "openstax",
+              "chapter": "1 Introduction to Finance",
+              "section": "1.5 Markets and Participants",
+              "bookPage": 21,
+              "pdfPage": 36
+            }
+          ]
+        },
+        {
+          "id": "m01-l02-s1-a5",
+          "type": "error",
+          "question": "Welche Aussage stimmt NICHT?",
+          "options": [
+            "An einer Börse lässt sich Eigentum an einer Firma nur schwer an andere weitergeben.",
+            "Auf Finanzmärkten werden Geld und Ansprüche auf Geld gehandelt.",
+            "Die zwei größten Börsen der Welt stehen beide in den USA.",
+            "Finanzmärkte beeinflussen auch, wie Privatleute Vermögen aufbauen."
+          ],
+          "answer": 0,
+          "explanation": "Es ist umgekehrt: Weil Anteile an der Börse organisiert gehandelt werden, lässt sich Eigentum an einer Firma leicht weitergeben. Die anderen Aussagen stehen so im Text.",
+          "sources": [
+            {
+              "q": "openstax",
+              "chapter": "1 Introduction to Finance",
+              "section": "1.7 Financial Instruments",
+              "bookPage": 28,
+              "pdfPage": 43
+            },
+            {
+              "q": "libretexts",
+              "chapter": "1 Introduction to Personal Financial Planning",
+              "section": "1.4 Social, Political, and Economic Institutions in Financial Decisions",
+              "pdfPage": 14
+            }
+          ]
         }
       ]
     },
@@ -215,7 +207,7 @@
       "blocks": [
         {
           "type": "text",
-          "text": "Alle, die auf Finanzmärkten Geld anbieten oder suchen, sind [[marktteilnehmer]] (Market Participants). OpenStax betont: Dazu gehören Fachleute, aber auch **„du und ich“**. Aus beiden Büchern lassen sich vier Gruppen ablesen:\n- **Haushalte:** Menschen wie du, die Geld zurücklegen, Rechnungen bezahlen oder sich Geld leihen.\n- **Unternehmen:** Sie brauchen Geld für Wachstum und geben dafür neue Anteile oder Schuldscheine aus.\n- **Staat:** Auch Regierungen leihen sich Geld. In den USA verkauft das Finanzministerium dafür jede Woche Schuldscheine in Milliardenhöhe. Auch Bundesstaaten und Gemeinden leihen sich dort Geld.\n- **Vermittler:** Sie bringen die anderen Gruppen zusammen.\n\nWer Geld zur Verfügung stellt, damit es mit der Zeit mehr wert wird, ist ein [[investor]] (Investor). Das kann eine Privatperson sein oder eine große Einrichtung. Für Firmen sind Investoren so wichtig, dass große Unternehmen eigene Abteilungen haben, die sie informieren.\n\nEin [[finanzintermediaer]] (Financial Intermediary) ist ein Vermittler, der **Geld von den einen annimmt und es anderen zur Verfügung stellt**. Das bekannteste Beispiel ist die [[bank]] (Bank): **Sie nimmt Einlagen ihrer Kunden an und verleiht Geld an andere.** LibreTexts nennt weitere Aufgaben von Banken: Geld sicher aufbewahren, Zahlungen abwickeln (Karte, Überweisung, Lohneingang) und Konten zum Zurücklegen anbieten.\n\nLaut OpenStax machen Vermittler Geldgeschäfte **einfacher, schneller und sicherer**. Sie bringen Geld, Fachwissen und Netzwerke mit, die einzelne Menschen nicht haben. Es gibt noch weitere Vermittler, die Käufer und Verkäufer zusammenbringen. Sie lernst du in Modul 2 kennen."
+          "text": "Alle, die auf Finanzmärkten Geld anbieten oder suchen, sind [[marktteilnehmer]] (Market Participants). Dazu gehören Fachleute, aber auch ganz normale Leute wie **du und ich**. Man kann vier Gruppen unterscheiden:\n- **Haushalte:** Menschen wie du, die Geld zurücklegen, Rechnungen bezahlen oder sich Geld leihen.\n- **Unternehmen:** Sie brauchen Geld für Wachstum und geben dafür neue Anteile oder Schuldscheine aus.\n- **Staat:** Auch Regierungen leihen sich Geld. In den USA verkauft das Finanzministerium dafür jede Woche Schuldscheine in Milliardenhöhe. Auch Bundesstaaten und Gemeinden leihen sich dort Geld.\n- **Vermittler:** Sie bringen die anderen Gruppen zusammen.\n\nWer Geld zur Verfügung stellt, damit es mit der Zeit mehr wert wird, ist ein [[investor]] (Investor). Das kann eine Privatperson sein oder eine große Einrichtung. Für Firmen sind Investoren so wichtig, dass Firmen, deren Anteile öffentlich gehandelt werden, eigene Abteilungen haben, die Investoren informieren.\n\nEin [[finanzintermediaer]] (Financial Intermediary) ist ein Vermittler, der **Geld von den einen annimmt und es anderen zur Verfügung stellt**. Das bekannteste Beispiel ist die [[bank]] (Bank): **Sie nimmt Einlagen ihrer Kunden an und verleiht Geld an andere.** Banken haben noch weitere Aufgaben: Geld sicher aufbewahren, Zahlungen abwickeln (Karte, Überweisung, Lohneingang) und Konten zum Zurücklegen anbieten.\n\nVermittler machen Geldgeschäfte **einfacher, schneller und sicherer**. Sie bringen Geld, Fachwissen und Netzwerke mit, die einzelne Menschen nicht haben. Es gibt noch weitere Vermittler, die Käufer und Verkäufer zusammenbringen. Sie lernst du in Modul 2 kennen."
         },
         {
           "type": "box",
@@ -273,7 +265,7 @@
           "pairs": [
             {
               "left": "Haushalt",
-              "right": "Eine Angestellte legt jeden Monat etwas Geld auf ein Konto."
+              "right": "Ein Student leiht sich Geld, um ein gebrauchtes Auto zu kaufen."
             },
             {
               "left": "Unternehmen",
@@ -281,14 +273,14 @@
             },
             {
               "left": "Staat",
-              "right": "Das US-Finanzministerium verkauft jede Woche Schuldscheine."
+              "right": "Eine Gemeinde leiht sich Geld über Schuldscheine."
             },
             {
               "left": "Finanzintermediär",
               "right": "Eine Bank nimmt Einlagen an und verleiht Geld weiter."
             }
           ],
-          "explanation": "Haushalte, Unternehmen und Staat bieten oder suchen Geld. Finanzintermediäre wie Banken stehen dazwischen und vermitteln.",
+          "explanation": "Haushalte, Unternehmen und Staat bieten oder suchen Geld. Zum Staat zählen auch Bundesstaaten und Gemeinden. Finanzintermediäre wie Banken stehen dazwischen und vermitteln.",
           "sources": [
             {
               "q": "openstax",
@@ -300,9 +292,9 @@
             {
               "q": "openstax",
               "chapter": "1 Introduction to Finance",
-              "section": "1.5 Markets and Participants",
-              "bookPage": 22,
-              "pdfPage": 37
+              "section": "1.7 Financial Instruments",
+              "bookPage": 27,
+              "pdfPage": 42
             },
             {
               "q": "libretexts",
@@ -315,21 +307,30 @@
         {
           "id": "m01-l02-s2-a2",
           "type": "multi",
-          "question": "Welche Aufgaben von Banken nennt LibreTexts? Wähle alle passenden Antworten.",
+          "question": "Welche Aufgaben von Banken nennt der Text? Wähle alle passenden Antworten.",
           "options": [
-            "Einen Gewinn für jeden Kunden garantieren",
+            "Einlagen annehmen und Geld an andere verleihen",
+            "Jedem Kunden einen Gewinn garantieren",
             "Geld sicher aufbewahren",
-            "Zahlungen abwickeln, z. B. per Karte oder Überweisung",
+            "Zahlungen abwickeln, z. B. den Lohneingang",
             "Die Preise aller Firmenanteile festlegen",
             "Konten zum Zurücklegen anbieten"
           ],
           "answers": [
-            1,
+            0,
             2,
-            4
+            3,
+            5
           ],
-          "explanation": "LibreTexts nennt sichere Aufbewahrung, Zahlungsdienste und Angebote zum Zurücklegen. Gewinne garantieren oder Preise festlegen gehört nicht zu den Aufgaben von Banken.",
+          "explanation": "Eine Bank vermittelt zwischen Einlegern und Geldnehmern, bewahrt Geld auf, wickelt Zahlungen ab und bietet Konten zum Zurücklegen an. Gewinne garantieren oder Preise festlegen gehört nicht dazu.",
           "sources": [
+            {
+              "q": "openstax",
+              "chapter": "1 Introduction to Finance",
+              "section": "1.5 Markets and Participants",
+              "bookPage": 22,
+              "pdfPage": 37
+            },
             {
               "q": "libretexts",
               "chapter": "8 Banking, Interest Rates, and Financial Services",
@@ -347,15 +348,15 @@
         {
           "id": "m01-l02-s2-a3",
           "type": "mc",
-          "question": "Was ist ein Finanzintermediär?",
+          "question": "Ein Verein hat gerade Geld übrig und zahlt es bei einer Bank ein. Die Bank verleiht es an eine Familie weiter, die ein Haus kauft. Welche Rolle hat die Bank dabei?",
           "options": [
-            "Eine Person, die nur ihr eigenes Geld verwaltet",
-            "Ein Vermittler, der Geld von den einen annimmt und es anderen zur Verfügung stellt",
-            "Eine Behörde, die Münzen prägt",
-            "Ein Unternehmen, das nur Schuldscheine ausgibt"
+            "Finanzintermediär",
+            "Investor, weil sie das Geld für sich selbst vermehren will",
+            "Haushalt",
+            "Staat"
           ],
-          "answer": 1,
-          "explanation": "OpenStax beschreibt Finanzintermediäre wie Banken als Vermittler: Eine Bank nimmt Einlagen von Kunden an und verleiht Geld an andere.",
+          "answer": 0,
+          "explanation": "Die Bank nimmt Geld von den einen an und stellt es anderen zur Verfügung. Genau das macht einen Finanzintermediär aus.",
           "sources": [
             {
               "q": "openstax",
@@ -369,9 +370,9 @@
         {
           "id": "m01-l02-s2-a4",
           "type": "tf",
-          "statement": "Laut OpenStax sind nur Fachleute Marktteilnehmer, Privatpersonen gehören nicht dazu.",
+          "statement": "Privatpersonen zählen nicht zu den Marktteilnehmern, weil sie nur kleine Beträge bewegen.",
           "answer": false,
-          "explanation": "OpenStax zählt ausdrücklich auch „du und ich“ zu den Marktteilnehmern. Privatpersonen machen als Haushalte mit.",
+          "explanation": "Zu den Marktteilnehmern gehören neben Fachleuten ausdrücklich auch ganz normale Leute wie du und ich. Als Haushalte legen sie Geld zurück, bezahlen Rechnungen oder leihen sich Geld.",
           "sources": [
             {
               "q": "openstax",
@@ -385,26 +386,34 @@
         {
           "id": "m01-l02-s2-a5",
           "type": "gap",
-          "text": "Laut OpenStax machen Vermittler Geldgeschäfte einfacher, {0} und {1}.",
+          "text": "Vermittler machen Geldgeschäfte einfacher, {0} und {1}. Dafür bringen sie Geld, Fachwissen und {2} mit, die einzelne Menschen nicht haben.",
           "gaps": [
             {
               "options": [
-                "langsamer",
                 "schneller",
+                "langsamer",
                 "teurer"
               ],
-              "answer": 1
+              "answer": 0
             },
             {
               "options": [
                 "sicherer",
                 "seltener",
-                "unübersichtlicher"
+                "riskanter"
+              ],
+              "answer": 0
+            },
+            {
+              "options": [
+                "Netzwerke",
+                "Gewinngarantien",
+                "Gesetze"
               ],
               "answer": 0
             }
           ],
-          "explanation": "Vermittler bringen Geld, Fachwissen und Netzwerke mit. Dadurch werden Geschäfte einfacher, schneller und sicherer.",
+          "explanation": "Vermittler bringen Geld, Fachwissen und Netzwerke mit. Dadurch werden Geldgeschäfte einfacher, schneller und sicherer.",
           "sources": [
             {
               "q": "openstax",
@@ -412,6 +421,42 @@
               "section": "1.5 Markets and Participants",
               "bookPage": 21,
               "pdfPage": 36
+            }
+          ]
+        },
+        {
+          "id": "m01-l02-s2-a6",
+          "type": "error",
+          "question": "Welche Aussage stimmt NICHT?",
+          "options": [
+            "Ein Investor stellt Geld zur Verfügung, damit es mit der Zeit mehr wert wird.",
+            "Investoren können Privatpersonen oder große Einrichtungen sein.",
+            "In den USA leiht sich nur die Regierung des ganzen Landes Geld, Bundesstaaten und Gemeinden dagegen nicht.",
+            "Das US-Finanzministerium verkauft jede Woche Schuldscheine in Milliardenhöhe."
+          ],
+          "answer": 2,
+          "explanation": "Auch Bundesstaaten und Gemeinden leihen sich in den USA Geld über Schuldscheine. Die übrigen Aussagen stimmen.",
+          "sources": [
+            {
+              "q": "openstax",
+              "chapter": "1 Introduction to Finance",
+              "section": "1.5 Markets and Participants",
+              "bookPage": 21,
+              "pdfPage": 36
+            },
+            {
+              "q": "openstax",
+              "chapter": "1 Introduction to Finance",
+              "section": "1.5 Markets and Participants",
+              "bookPage": 22,
+              "pdfPage": 37
+            },
+            {
+              "q": "openstax",
+              "chapter": "1 Introduction to Finance",
+              "section": "1.7 Financial Instruments",
+              "bookPage": 27,
+              "pdfPage": 42
             }
           ]
         }
@@ -423,18 +468,12 @@
       "blocks": [
         {
           "type": "text",
-          "text": "Jetzt fügen wir die Teile zusammen. Auf der einen Seite stehen Menschen, die mehr Geld haben, als sie gerade brauchen. Auf der anderen Seite stehen Unternehmen und der Staat, die Geld für Projekte brauchen. **Finanzmärkte und Vermittler sorgen dafür, dass Geld von der einen zur anderen Seite fließt.** LibreTexts sagt: Alle Finanzeinrichtungen tragen zum Geldfluss in der Wirtschaft bei.\n\nDafür gibt es zwei Wege:\n- **Direkt über den Markt:** Eine Firma gibt neue Anteile oder Schuldscheine aus. Investoren kaufen sie auf dem Primärmarkt, und das Geld geht direkt an die Firma. Wird später weiterverkauft, wechselt das Geld nur zwischen den Investoren.\n- **Über einen Vermittler:** Du zahlst Geld bei einer Bank ein. Die Bank verleiht Geld weiter, zum Beispiel an jemanden, der ein Haus kauft. Dein Anspruch richtet sich an die Bank, nicht an den, der sich das Geld geliehen hat. Zahlt dieser nicht zurück, bist du laut OpenStax davon nicht direkt betroffen.\n\nWarum der Umweg über Vermittler? Ohne sie müsstest du selbst eine Firma finden, prüfen und ihr dein Geld geben. Laut OpenStax **senken Vermittler die Kosten**, sammeln Informationen und helfen so, Missbrauch und Betrug zu verhindern. Manchmal kommen Geldgeber und Geldnehmer aber auch ohne Vermittler zusammen.\n\nFür Privatleute heißt das laut LibreTexts: Wer Geld auf Finanzmärkten einsetzt, kann es mit der Zeit wachsen lassen."
+          "text": "Jetzt fügen wir die Teile zusammen. Auf der einen Seite stehen Menschen, die mehr Geld haben, als sie gerade brauchen. Auf der anderen Seite stehen Unternehmen und der Staat, die Geld für Projekte brauchen. **Finanzmärkte und Vermittler sorgen dafür, dass Geld von der einen zur anderen Seite fließt.** Alle Finanzeinrichtungen tragen zum Geldfluss in der Wirtschaft bei.\n\nDafür gibt es zwei Wege:\n- **Direkt über den Markt:** Eine Firma gibt neue Anteile oder Schuldscheine aus. Investoren kaufen sie auf dem Primärmarkt, und das Geld geht direkt an die Firma. Wird später weiterverkauft, wechselt das Geld nur zwischen den Investoren.\n- **Über einen Vermittler:** Du zahlst Geld bei einer Bank ein. Die Bank verleiht Geld weiter, zum Beispiel an jemanden, der ein Haus kauft. Dein Anspruch richtet sich an die Bank, nicht an den, der sich das Geld geliehen hat. Zahlt dieser nicht zurück, bist du davon nicht direkt betroffen.\n\nWarum der Umweg über Vermittler? Ohne sie müsstest du selbst eine Firma finden, prüfen und ihr dein Geld geben. **Vermittler senken die Kosten**, sammeln Informationen und helfen so, Missbrauch und Betrug zu verhindern. Manchmal kommen Geldgeber und Geldnehmer aber auch ohne Vermittler zusammen.\n\nFür Privatleute heißt das: Wer Geld auf Finanzmärkten einsetzt, kann es mit der Zeit wachsen lassen."
         },
         {
           "type": "box",
           "kind": "merke",
           "text": "Geld fließt entweder **direkt** über den Markt (Primärmarkt) oder **indirekt** über Vermittler wie Banken zu Unternehmen und Staat."
-        },
-        {
-          "type": "box",
-          "kind": "rueckblick",
-          "text": "Primär- und Sekundärmarkt hast du in Abschnitt 1 kennengelernt.",
-          "link": "m01-l02-s1"
         }
       ],
       "sources": [
@@ -484,7 +523,7 @@
             "Das Geld fließt an die Firma.",
             "Später verkaufen Investoren die Anteile untereinander weiter."
           ],
-          "explanation": "Erst braucht die Firma Geld, dann gibt sie Anteile aus, die Investoren auf dem Primärmarkt kaufen. Der spätere Weiterverkauf findet auf dem Sekundärmarkt statt.",
+          "explanation": "Erst braucht die Firma Geld, dann gibt sie Anteile aus, die Investoren auf dem Primärmarkt kaufen, und das Geld geht an die Firma. Der spätere Weiterverkauf findet auf dem Sekundärmarkt statt.",
           "sources": [
             {
               "q": "openstax",
@@ -498,15 +537,15 @@
         {
           "id": "m01-l02-s3-a2",
           "type": "mc",
-          "question": "Du zahlst Geld bei einer Bank ein. Die Bank verleiht Geld an jemanden, der ein Haus kauft. An wen richtet sich dein Anspruch?",
+          "question": "Du hast Geld bei einer Bank eingezahlt. Die Bank hat einem Hauskäufer Geld geliehen, und er zahlt nicht zurück. Was bedeutet das für dich?",
           "options": [
-            "An die Person, die das Haus kauft",
-            "An den Staat",
-            "An die Bank",
-            "An niemanden"
+            "Du bist nicht direkt betroffen, weil sich dein Anspruch an die Bank richtet.",
+            "Du verlierst einen Teil deines Geldes, weil die Bank dein Geld verliehen hat.",
+            "Du musst den Hauskäufer selbst zur Rückzahlung auffordern.",
+            "Du bekommst statt deines Geldes einen Anteil am Haus."
           ],
-          "answer": 2,
-          "explanation": "Die Bank steht als Vermittler dazwischen. Laut OpenStax bist du nicht direkt betroffen, wenn jemand sein bei der Bank geliehenes Geld nicht zurückzahlt.",
+          "answer": 0,
+          "explanation": "Beim Weg über einen Vermittler richtet sich dein Anspruch an die Bank, nicht an den, der sich das Geld geliehen hat. Zahlt er nicht zurück, bist du davon nicht direkt betroffen.",
           "sources": [
             {
               "q": "openstax",
@@ -527,11 +566,11 @@
         {
           "id": "m01-l02-s3-a3",
           "type": "calc",
-          "question": "Eine Firma gibt auf dem Primärmarkt 10.000 neue Anteile zu je 20 € aus. Wie viel Geld fließt an die Firma?",
+          "question": "Eine Firma gibt auf dem Primärmarkt 10.000 neue Anteile zu je 20 € aus. Ein Jahr später verkauft ein Investor 2.000 dieser Anteile zu je 25 € an einen anderen Investor. Wie viel Geld hat die Firma aus beiden Vorgängen zusammen bekommen?",
           "answer": 200000,
           "unit": "€",
           "tolerance": 0.01,
-          "explanation": "10.000 × 20 € = 200.000 €. Beim ersten Verkauf fließt das Geld direkt an die Firma.",
+          "explanation": "Beim ersten Verkauf fließen 10.000 × 20 € = 200.000 € an die Firma. Der Weiterverkauf ist Sekundärmarkt: Die 50.000 € gehen an den verkaufenden Investor, die Firma bekommt davon nichts.",
           "sources": [
             {
               "q": "openstax",
@@ -544,57 +583,40 @@
         },
         {
           "id": "m01-l02-s3-a4",
-          "type": "calc",
-          "question": "Ein Jahr später verkauft ein Investor 2.000 dieser Anteile zu je 25 € an einen anderen Investor. Wie viel Geld bekommt die Firma aus diesem Verkauf?",
-          "answer": 0,
-          "unit": "€",
-          "tolerance": 0.01,
-          "explanation": "Das ist ein Verkauf auf dem Sekundärmarkt. Die 50.000 € fließen vom Käufer zum Verkäufer, die Firma bekommt nichts.",
-          "sources": [
-            {
-              "q": "openstax",
-              "chapter": "1 Introduction to Finance",
-              "section": "1.5 Markets and Participants",
-              "bookPage": 21,
-              "pdfPage": 36
-            }
-          ]
-        },
-        {
-          "id": "m01-l02-s3-a5",
           "type": "read",
-          "question": "In welcher Zeile handelt es sich um einen Verkauf auf dem Sekundärmarkt?",
+          "question": "In welcher Zeile fließt das Geld über einen Vermittler zum Geldnehmer?",
           "table": {
             "head": [
               "Zeile",
-              "Vorgang",
-              "Wer bekommt das Geld?"
+              "Vorgang"
             ],
             "rows": [
               [
                 "1",
-                "Firma gibt neue Anteile aus",
-                "die Firma"
+                "Eine Firma gibt neue Anteile aus, Investoren kaufen sie."
               ],
               [
                 "2",
-                "Investorin A verkauft ihre Anteile an Investor B",
-                "Investorin A"
+                "Investorin A verkauft ihre Anteile an Investor B."
               ],
               [
                 "3",
-                "Staat gibt neue Schuldscheine aus",
-                "der Staat"
+                "Viele Leute zahlen Geld bei einer Bank ein, die Bank leiht einer Firma Geld."
+              ],
+              [
+                "4",
+                "Der Staat gibt neue Schuldscheine aus, Anleger kaufen sie."
               ]
             ]
           },
           "options": [
             "Zeile 1",
             "Zeile 2",
-            "Zeile 3"
+            "Zeile 3",
+            "Zeile 4"
           ],
-          "answer": 1,
-          "explanation": "In Zeile 2 wird weiterverkauft, das Geld geht an die bisherige Besitzerin. In den Zeilen 1 und 3 wird etwas neu ausgegeben, das ist der Primärmarkt.",
+          "answer": 2,
+          "explanation": "In Zeile 3 steht die Bank als Vermittler zwischen den Einlegern und der Firma. In den Zeilen 1 und 4 fließt das Geld direkt über den Primärmarkt, Zeile 2 ist ein Weiterverkauf zwischen Investoren.",
           "sources": [
             {
               "q": "openstax",
@@ -602,21 +624,69 @@
               "section": "1.5 Markets and Participants",
               "bookPage": 21,
               "pdfPage": 36
+            },
+            {
+              "q": "openstax",
+              "chapter": "1 Introduction to Finance",
+              "section": "1.5 Markets and Participants",
+              "bookPage": 22,
+              "pdfPage": 37
+            }
+          ]
+        },
+        {
+          "id": "m01-l02-s3-a5",
+          "type": "error",
+          "question": "Welche Aussage stimmt NICHT?",
+          "options": [
+            "Beim direkten Weg kaufen Investoren neue Anteile auf dem Primärmarkt.",
+            "Beim Weiterverkauf wechselt das Geld nur zwischen den Investoren.",
+            "Beim Weg über eine Bank gibst du dein Geld selbst direkt der Firma, die es braucht.",
+            "Manchmal kommen Geldgeber und Geldnehmer auch ohne Vermittler zusammen."
+          ],
+          "answer": 2,
+          "explanation": "Beim Weg über eine Bank zahlst du bei der Bank ein, und die Bank verleiht das Geld weiter. Du musst die Firma also nicht selbst finden und prüfen.",
+          "sources": [
+            {
+              "q": "openstax",
+              "chapter": "1 Introduction to Finance",
+              "section": "1.5 Markets and Participants",
+              "bookPage": 21,
+              "pdfPage": 36
+            },
+            {
+              "q": "openstax",
+              "chapter": "1 Introduction to Finance",
+              "section": "1.5 Markets and Participants",
+              "bookPage": 22,
+              "pdfPage": 37
+            },
+            {
+              "q": "openstax",
+              "chapter": "1 Introduction to Finance",
+              "section": "1.5 Markets and Participants",
+              "bookPage": 23,
+              "pdfPage": 38
             }
           ]
         },
         {
           "id": "m01-l02-s3-a6",
-          "type": "error",
-          "question": "Welche Aussage stimmt NICHT?",
+          "type": "multi",
+          "question": "Welche Vorteile von Vermittlern nennt der Text? Wähle alle passenden Antworten.",
           "options": [
-            "Vermittler senken laut OpenStax die Kosten von Geldgeschäften.",
-            "Vermittler helfen, Missbrauch und Betrug zu verhindern.",
-            "Alle Finanzeinrichtungen tragen zum Geldfluss in der Wirtschaft bei.",
-            "Ohne Vermittler kann überhaupt kein Geld fließen."
+            "Sie senken die Kosten von Geldgeschäften.",
+            "Sie sammeln Informationen.",
+            "Sie helfen, Missbrauch und Betrug zu verhindern.",
+            "Sie garantieren, dass jede Geldanlage Gewinn bringt.",
+            "Sie machen Finanzmärkte überflüssig."
           ],
-          "answer": 3,
-          "explanation": "OpenStax schreibt, dass Geldgeber und Geldnehmer manchmal auch ohne Vermittler zusammenkommen. Die übrigen Aussagen stehen so in den Büchern.",
+          "answers": [
+            0,
+            1,
+            2
+          ],
+          "explanation": "Vermittler senken Kosten, sammeln Informationen und helfen so gegen Missbrauch und Betrug. Einen Gewinn garantieren sie nicht, und Finanzmärkte gibt es neben ihnen weiterhin.",
           "sources": [
             {
               "q": "openstax",
@@ -624,12 +694,6 @@
               "section": "1.5 Markets and Participants",
               "bookPage": 23,
               "pdfPage": 38
-            },
-            {
-              "q": "libretexts",
-              "chapter": "8 Banking, Interest Rates, and Financial Services",
-              "section": "8.1 The Role of Banks and Financial Institutions in Personal Finance",
-              "pdfPage": 70
             }
           ]
         }

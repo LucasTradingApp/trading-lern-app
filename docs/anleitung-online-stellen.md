@@ -54,7 +54,7 @@ Danach liegt das türkise App-Symbol auf deinem Startbildschirm. Nach dem ersten
 3. Auf GitHub im Repository **Add file** → **Upload files** wählen und die geänderte Datei bzw. den Ordner erneut hineinziehen. Gleichnamige Dateien werden ersetzt. Danach auf **Commit changes** klicken.
 4. Nach 1–3 Minuten ist die neue Version online. Das Handy lädt sie beim nächsten Öffnen mit Internet automatisch.
 
-## Teil G: Von 0.1.0 auf 0.2.0 aktualisieren
+## Teil G: Eine neue Version hochladen (z. B. 0.3.0)
 Wenn die alte Version schon online ist:
 1. Öffne dein Repository `trading-lern-app` auf github.com.
 2. Klicke auf **Add file** → **Upload files**.
@@ -66,8 +66,33 @@ Wenn die alte Version schon online ist:
 4. Unten auf **Commit changes** klicken und 1–3 Minuten warten.
 5. Öffne die App auf dem Handy **mit Internet**. Beim ersten Öffnen lädt sie die neue Version.
    - Falls noch die alte Ansicht mit wischbaren Karten erscheint: App ganz schließen (aus der Liste der offenen Apps wegwischen) und neu öffnen.
-   - Die App meldet dann einmal „Neu in Version 0.2.0“. Dein alter Fortschritt wird dabei zurückgesetzt, weil die Lektionen komplett neu sind.
+   - Die App meldet dann einmal „Neu in Version …“. Bei 0.3.0 werden deine bisherigen Antworten zurückgesetzt, weil die Aufgaben neu geschrieben sind (Hell/Dunkel und Karteikarten bleiben).
 6. Neu installieren musst du die App nicht. Das Symbol auf dem Startbildschirm bleibt.
+
+## Teil H: Das Handy zeigt die neue Version nicht
+Geh die Schritte der Reihe nach durch. Meist liegt es an Schritt 1 oder 2.
+
+**1. Ist die neue Version wirklich online?**
+- Öffne auf dem Handy im Browser (nicht in der installierten App):
+  `https://DEIN-NAME.github.io/trading-lern-app/js/app.js`
+- In der ersten Zeile steht die Version, z. B. `Trading-Lern-App 0.3.0`.
+  - Steht dort die neue Nummer: Weiter mit Schritt 3.
+  - Steht dort `0.1.0`: Die Dateien sind nicht richtig auf GitHub angekommen, weiter mit Schritt 2.
+
+**2. Auf GitHub nachsehen (am Computer)**
+- Öffne dein Repository. In der Dateiliste müssen `index.html`, `sw.js` und die Ordner `css`, `js`, `content` **direkt auf der ersten Ebene** stehen.
+  - Häufiger Fehler: Es gibt dort einen Ordner `C - Daten Basis`, und die neuen Dateien liegen darin. Dann hast du den ganzen Ordner statt seines Inhalts hineingezogen. Öffne den Ordner auf deinem Computer, markiere die Dateien und Ordner **darin** und lade diese hoch.
+- Öffne `content/modul-01`. Dort muss `lektion-17.json` liegen (die gab es in 0.1.0 nicht).
+- Klicke oben auf **Actions**. Der oberste Eintrag „pages build and deployment“ braucht einen grünen Haken. Ein gelber Punkt heißt: noch nicht fertig, 1–3 Minuten warten. Ein rotes Kreuz: Eintrag anklicken und rechts oben **Re-run all jobs** wählen.
+
+**3. Den alten Speicher auf dem Handy löschen**
+Das Löschen der App vom Startbildschirm entfernt den gespeicherten Offline-Stand **nicht**. Er gehört zur Webseite und muss dort gelöscht werden.
+- **Android (Chrome):** Chrome öffnen → **⋮** → **Einstellungen** → **Website-Einstellungen** → **Alle Websites** → `DEIN-NAME.github.io` antippen → **Löschen und zurücksetzen** (je nach Version auch „Daten löschen“).
+- **iPhone:** **Einstellungen** → **Apps** → **Safari** → **Erweitert** → **Websitedaten** → nach `github.io` suchen → nach links wischen → **Löschen**. Bei älteren iOS-Versionen: Einstellungen → Safari → Erweitert → Websitedaten.
+- Danach die Adresse im Browser neu öffnen und die App wieder zum Startbildschirm hinzufügen.
+
+**4. Kontrolle**
+In der App unten auf **Start** tippen, ganz nach unten scrollen und **Info** öffnen. Unter „Version“ muss die neue Nummer stehen.
 
 ## Gut zu wissen
 - Dein **Lernfortschritt** liegt nur auf dem jeweiligen Gerät. Handy und Computer haben jeweils ihren eigenen Stand.

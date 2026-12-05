@@ -9,7 +9,7 @@
    "blocks": [
     {
      "type": "text",
-     "text": "Ein **[[fonds]]** (Mutual Fund) ist wie ein großer gemeinsamer Topf. Eine Fondsgesellschaft sammelt das Geld vieler Anleger ein und kauft davon viele verschiedene Anlagen, zum Beispiel [[Aktien|aktie]] und [[Anleihen|anleihe]]. Wer einzahlt, bekommt Anteile und ist damit am ganzen Topf beteiligt. Die Fondsgesellschaft ist ein [[finanzintermediaer]]: Sie steht zwischen den Anlegern und denen, die das Geld bekommen.\n\nDie Bücher nennen drei Vorteile:\n- **Breite Streuung:** Schon mit einem Anteil steckst du in vielen Anlagen gleichzeitig.\n- **Geringere Kosten:** Weil viele mitmachen, lässt sich ein großes [[portfolio]] günstig kaufen und verwalten.\n- **Kleine Beträge:** Manche Märkte verlangen sehr hohe Mindestsummen. Über einen Fonds können auch Anleger mit wenig Geld teilnehmen.\n\nDas Zweitbuch hält Fonds deshalb für geeignet für Einsteiger und für langfristiges Anlegen.\n\n**Ein Fonds ist so riskant wie das, was in ihm steckt.** Ein Fonds aus Aktien trägt die Risiken von Aktien. Die Streuung mildert Verluste einzelner Anlagen, aber auch ein Fonds trägt [[marktrisiko]]."
+     "text": "Ein **[[fonds]]** (Mutual Fund) ist wie ein großer gemeinsamer Topf. Eine Fondsgesellschaft sammelt das Geld vieler Anleger ein und kauft davon viele verschiedene Anlagen, zum Beispiel [[Aktien|aktie]] und [[Anleihen|anleihe]]. Wer einzahlt, bekommt Anteile und ist damit am ganzen Topf beteiligt. Die Fondsgesellschaft ist ein [[finanzintermediaer]]: Sie steht zwischen den Anlegern und denen, die das Geld bekommen.\n\nFonds haben drei Vorteile:\n- **Breite Streuung:** Schon mit einem Anteil steckst du in vielen Anlagen gleichzeitig.\n- **Geringere Kosten:** Weil viele mitmachen, lässt sich ein großes [[portfolio]] günstig kaufen und verwalten.\n- **Kleine Beträge:** Manche Märkte verlangen sehr hohe Mindestsummen. Über einen Fonds können auch Anleger mit wenig Geld teilnehmen.\n\nFonds gelten deshalb als geeignet für Einsteiger und für langfristiges Anlegen.\n\n**Ein Fonds ist so riskant wie das, was in ihm steckt.** Ein Fonds aus Aktien trägt die Risiken von Aktien. Die Streuung mildert Verluste einzelner Anlagen, aber auch ein Fonds trägt [[marktrisiko]]."
     },
     {
      "type": "box",
@@ -67,15 +67,15 @@
     {
      "id": "m01-l17-s1-a1",
      "type": "mc",
-     "question": "Was beschreibt einen Fonds am besten?",
+     "question": "Tim kauft für 50 € Anteile an einem Fonds, der 200 verschiedene Aktien und Anleihen hält. Was besitzt er damit?",
      "options": [
-      "Ein Kredit an ein einzelnes Unternehmen",
-      "Ein Sparkonto mit festem Zins",
-      "Ein gemeinsamer Topf: Das Geld vieler Anleger steckt in vielen verschiedenen Anlagen",
-      "Ein Anteil an genau einer Firma"
+      "Eine einzelne Aktie, die die Fondsgesellschaft für ihn auswählt",
+      "Einen Kredit an die Fondsgesellschaft mit festem Zins",
+      "Einen kleinen Anteil am ganzen Topf, also an allen 200 Anlagen",
+      "Nichts, solange er nicht die Mindestsumme des Marktes erreicht"
      ],
      "answer": 2,
-     "explanation": "Ein Fonds bündelt das Geld vieler Anleger und kauft damit viele Anlagen. Jeder Anleger ist am ganzen Topf beteiligt.",
+     "explanation": "Wer in einen Fonds einzahlt, ist am ganzen Topf beteiligt. Gerade über Fonds können auch Anleger mit kleinen Beträgen teilnehmen.",
      "sources": [
       {
        "q": "openstax",
@@ -95,20 +95,20 @@
     {
      "id": "m01-l17-s1-a2",
      "type": "multi",
-     "question": "Welche Vorteile von Fonds nennen die Bücher?",
+     "question": "Welche Punkte zählen zu den Vorteilen von Fonds?",
      "options": [
       "Breite Streuung schon mit einem Anteil",
-      "Ein garantierter Gewinn",
-      "Günstigeres Kaufen und Verwalten eines großen Portfolios",
-      "Gar kein Risiko",
-      "Teilnahme auch mit kleinen Beträgen"
+      "Schutz vor Marktrisiko durch die Streuung",
+      "Günstigeres Kaufen und Verwalten eines großen Portfolios, weil viele mitmachen",
+      "Eine feste Ausschüttung in jedem Jahr",
+      "Teilnahme auch mit kleinen Beträgen an Märkten mit hohen Mindestsummen"
      ],
      "answers": [
       0,
       2,
       4
      ],
-     "explanation": "Streuung, niedrigere Kosten und kleine Mindestbeträge sind die genannten Vorteile. Garantien und Risikofreiheit gibt es bei keiner Anlage.",
+     "explanation": "Streuung, niedrigere Kosten und kleine Beträge sind die Vorteile. Die Streuung mildert nur Verluste einzelner Anlagen, vor Marktrisiko schützt sie nicht, und feste Ausschüttungen verspricht ein Fonds nicht.",
      "sources": [
       {
        "q": "openstax",
@@ -135,9 +135,9 @@
     {
      "id": "m01-l17-s1-a3",
      "type": "tf",
-     "statement": "Ein Fonds aus Aktien ist risikofrei, weil er breit gestreut ist.",
-     "answer": false,
-     "explanation": "Streuung mildert Verluste einzelner Anlagen. Ein Aktienfonds trägt aber weiter die Risiken von Aktien, zum Beispiel das Marktrisiko.",
+     "statement": "Ein breit gestreuter Aktienfonds kann deutlich an Wert verlieren, wenn der ganze Aktienmarkt fällt.",
+     "answer": true,
+     "explanation": "Ein Fonds ist so riskant wie das, was in ihm steckt. Die Streuung hilft gegen Verluste einzelner Aktien, aber das Marktrisiko trägt auch ein Fonds.",
      "sources": [
       {
        "q": "libretexts",
@@ -156,34 +156,34 @@
     {
      "id": "m01-l17-s1-a4",
      "type": "gap",
-     "text": "Die Fondsgesellschaft sammelt das Geld vieler {0} und kauft davon viele verschiedene {1}. Damit ist sie ein {2}.",
+     "text": "Die Fondsgesellschaft sammelt das Geld vieler {0} und kauft davon viele verschiedene Anlagen. Weil sie zwischen diesen und denen steht, die das Geld bekommen, ist sie ein {1}. Wer einzahlt, ist am {2} beteiligt.",
      "gaps": [
       {
        "options": [
         "Emittenten",
         "Anleger",
-        "Zentralbanken"
+        "Unternehmen"
        ],
        "answer": 1
       },
       {
        "options": [
-        "Anlagen",
-        "Rohstoffe für die eigene Produktion",
-        "Sparbücher für ihre Mitarbeiter"
+        "Emittent",
+        "Finanzintermediär",
+        "Notgroschen"
        ],
-       "answer": 0
+       "answer": 1
       },
       {
        "options": [
-        "Emittent",
-        "Zentralbank",
-        "Finanzintermediär"
+        "ganzen Topf",
+        "Gewinn der Fondsgesellschaft",
+        "größten Einzelwert im Fonds"
        ],
-       "answer": 2
+       "answer": 0
       }
      ],
-     "explanation": "Die Fondsgesellschaft vermittelt zwischen vielen Anlegern und den Anlagen, in die das Geld fließt. Deshalb zählt das Hauptbuch sie zu den Finanzintermediären.",
+     "explanation": "Die Fondsgesellschaft vermittelt zwischen vielen Anlegern und den Anlagen, in die das Geld fließt. Deshalb zählt sie zu den Finanzintermediären, und jeder Anteil gehört zum ganzen Topf.",
      "sources": [
       {
        "q": "openstax",
@@ -201,8 +201,8 @@
      "options": [
       "Ein Fonds kann Aktien und Anleihen enthalten.",
       "Mit einem Fondsanteil hast du nur in ein einzelnes Unternehmen investiert.",
-      "Anleger erhalten Anteile am ganzen Topf.",
-      "Das Zweitbuch hält Fonds für geeignet für Einsteiger."
+      "Ein Fonds aus Aktien trägt die Risiken von Aktien.",
+      "Fonds gelten als geeignet für Einsteiger und für langfristiges Anlegen."
      ],
      "answer": 1,
      "explanation": "Ein Fondsanteil steht für einen kleinen Teil an allen Anlagen im Fonds, nicht für ein einzelnes Unternehmen.",
@@ -230,12 +230,12 @@
    "blocks": [
     {
      "type": "text",
-     "text": "Ein **[[etf]]** (Exchange-Traded Fund, börsengehandelter Fonds) ist ein Fonds, dessen Anteile an der [[boerse]] gehandelt werden, genau wie eine Aktie. Das Hauptbuch beschreibt ihn als **Korb aus vielen Anlagen**. Kaufst du einen ETF-Anteil, besitzt du ein kleines Bündel aller Anlagen in diesem Korb.\n\nDas hat zwei praktische Folgen:\n- **Breite Streuung in einem Schritt:** Mit einem einzigen Kauf oder Verkauf bewegst du die ganze Gruppe von Anlagen.\n- **Handel wie bei einer Aktie:** Du kaufst und verkaufst den Anteil an der Börse wie eine einzelne Aktie.\n\nETFs gibt es mit ganz unterschiedlichem Inhalt. Das Hauptbuch nennt als Beispiel einen ETF, der nur US-Staatsanleihen mit drei bis sieben Jahren Laufzeit enthält. Auch für sehr kurzfristige Anlagen gibt es ETFs.\n\n**Ein ETF ist keine eigene Anlageklasse, sondern eine Verpackung.** Ob er eher sicher oder eher riskant ist, hängt davon ab, was im Korb liegt.\n\nDas Zweitbuch nennt Fonds und ETFs gemeinsam als Weg, breit gestreut und langfristig anzulegen, etwa für die Altersvorsorge."
+     "text": "Ein **[[etf]]** (Exchange-Traded Fund, börsengehandelter Fonds) ist ein Fonds, dessen Anteile an der [[boerse]] gehandelt werden, genau wie eine Aktie. Man kann ihn sich als **Korb aus vielen Anlagen** vorstellen. Kaufst du einen ETF-Anteil, besitzt du ein kleines Bündel aller Anlagen in diesem Korb.\n\nDas hat zwei praktische Folgen:\n- **Breite Streuung in einem Schritt:** Mit einem einzigen Kauf oder Verkauf bewegst du die ganze Gruppe von Anlagen.\n- **Handel wie bei einer Aktie:** Du kaufst und verkaufst den Anteil an der Börse wie eine einzelne Aktie.\n\nETFs gibt es mit ganz unterschiedlichem Inhalt. Ein Beispiel aus den USA: ein ETF, der nur US-Staatsanleihen mit drei bis sieben Jahren Laufzeit enthält. Auch für sehr kurzfristige Anlagen gibt es ETFs.\n\n**Ein ETF ist keine eigene Anlageklasse, sondern eine Verpackung.** Ob er eher sicher oder eher riskant ist, hängt davon ab, was im Korb liegt.\n\nFonds und ETFs gelten gemeinsam als Weg, breit gestreut und langfristig anzulegen, etwa für die Altersvorsorge."
     },
     {
      "type": "box",
      "kind": "lena",
-     "text": "Lena vergleicht, sie kauft nichts. In einer Tabelle des Zweitbuchs stehen für sehr lange Ziele (20 Jahre und mehr) Aktien, Fonds und ETFs. Ihr eigener [[zeithorizont]] liegt bei 10 Jahren und mehr. Sie merkt sich: Bevor sie überhaupt etwas kauft, will sie verstehen, wie die Börse funktioniert."
+     "text": "Lena vergleicht, sie kauft nichts. In einer Übersicht, welche Anlagen zu welchem Ziel passen, stehen für die Altersvorsorge (20 Jahre und mehr) Aktien, Fonds und ETFs. Ihr eigener [[zeithorizont]] liegt bei 10 Jahren und mehr. Sie merkt sich: Bevor sie überhaupt etwas kauft, will sie verstehen, wie die Börse funktioniert."
     },
     {
      "type": "box",
@@ -309,9 +309,9 @@
     {
      "id": "m01-l17-s2-a2",
      "type": "tf",
-     "statement": "Ein ETF ist immer risikoarm, weil er ein Fonds ist.",
+     "statement": "Ein ETF, der nur Aktien enthält, ist genauso riskant wie ein ETF, der nur Staatsanleihen enthält, denn beides sind ETFs.",
      "answer": false,
-     "explanation": "Ein ETF ist nur die Verpackung. Wie riskant er ist, hängt davon ab, welche Anlagen im Korb liegen.",
+     "explanation": "Ein ETF ist nur die Verpackung. Wie riskant er ist, hängt vom Inhalt des Korbs ab, und Aktien sind riskanter als Anleihen.",
      "sources": [
       {
        "q": "openstax",
@@ -371,15 +371,15 @@
      "id": "m01-l17-s2-a4",
      "type": "case",
      "lena": true,
-     "question": "Lena liest, dass das Zweitbuch Fonds und ETFs für sehr lange Ziele nennt. Was ist ihr nächster sinnvoller Schritt?",
+     "question": "Lena sieht, dass Fonds und ETFs für die Altersvorsorge genannt werden. Was ist ihr nächster sinnvoller Schritt?",
      "options": [
       "Sie kauft sofort einen ETF mit ihrem Notgroschen.",
-      "Sie verzichtet für immer auf ETFs, weil sie riskant sind.",
-      "Sie leiht sich Geld, um mehr ETFs kaufen zu können.",
+      "Sie verzichtet für immer auf ETFs, weil jeder ETF riskant ist.",
+      "Sie kauft sofort einen ETF mit ihren 5.000 €, weil ETFs gestreut und damit sicher sind.",
       "Sie kauft noch nichts und will zuerst verstehen, wie die Börse funktioniert."
      ],
      "answer": 3,
-     "explanation": "ETFs werden an der Börse gehandelt. Ohne zu wissen, wie dieser Handel funktioniert, kann Lena keinen Anteil kaufen. Ihr Notgroschen bleibt ohnehin getrennt.",
+     "explanation": "ETFs werden an der Börse gehandelt. Bevor Lena etwas kauft, will sie verstehen, wie dieser Handel funktioniert. Außerdem macht die Streuung einen ETF nicht sicher, und der Notgroschen bleibt ohnehin getrennt.",
      "sources": [
       {
        "q": "libretexts",
@@ -401,13 +401,13 @@
      "type": "error",
      "question": "Welche Aussage über ETFs stimmt nicht?",
      "options": [
-      "Ein ETF-Anteil ist ein kleines Bündel aller Anlagen im Korb.",
-      "Mit einem Kauf bewegst du die ganze Gruppe von Anlagen.",
-      "Ein ETF kann nur Aktien enthalten, niemals Anleihen.",
-      "ETFs gelten als bequemer Weg, breit gestreut anzulegen."
+      "Ein ETF-Anteil wird an der Börse gekauft und verkauft wie eine einzelne Aktie.",
+      "Mit einem einzigen Kauf bewegst du die ganze Gruppe von Anlagen im Korb.",
+      "ETFs enthalten immer Aktien, reine Anleihe-ETFs gibt es nicht.",
+      "Es gibt auch ETFs für sehr kurzfristige Anlagen."
      ],
      "answer": 2,
-     "explanation": "Das Hauptbuch nennt selbst einen ETF, der nur Staatsanleihen enthält. ETFs gibt es mit ganz unterschiedlichem Inhalt.",
+     "explanation": "Ein Beispiel aus den USA ist ein ETF, der nur Staatsanleihen enthält. ETFs gibt es mit ganz unterschiedlichem Inhalt.",
      "sources": [
       {
        "q": "openstax",
@@ -415,32 +415,39 @@
        "section": "12.1 Overview of US Financial Markets",
        "bookPage": 356,
        "pdfPage": 371
+      },
+      {
+       "q": "openstax",
+       "chapter": "12 Historical Performance of US Markets",
+       "section": "12.1 Overview of US Financial Markets",
+       "bookPage": 354,
+       "pdfPage": 369
       }
      ]
     },
     {
      "id": "m01-l17-s2-a6",
      "type": "gap",
-     "text": "Ein ETF ist keine eigene Anlageklasse, sondern eine {0}. Ob er riskant ist, hängt davon ab, was im {1} liegt.",
+     "text": "Ein ETF enthält nur US-Staatsanleihen mit drei bis sieben Jahren Laufzeit. Wie riskant er ist, hängt vor allem von {0} ab. Kaufen und verkaufen kannst du ihn {1}.",
      "gaps": [
       {
        "options": [
-        "Verpackung",
-        "Garantie",
-        "Anleihe"
+        "der Tatsache, dass er ein Fonds ist",
+        "den Anleihen im Korb",
+        "der Zahl seiner Anleger"
        ],
-       "answer": 0
+       "answer": 1
       },
       {
        "options": [
-        "Tresor",
-        "Korb",
-        "Kupon"
+        "nur direkt beim Staat",
+        "nur am Ende der Laufzeit",
+        "an der Börse wie eine Aktie"
        ],
-       "answer": 1
+       "answer": 2
       }
      ],
-     "explanation": "Der ETF selbst ist nur der Korb, in dem Anlagen gebündelt werden. Sein Risiko kommt vom Inhalt.",
+     "explanation": "Ein ETF ist nur die Verpackung, sein Risiko kommt vom Inhalt des Korbs. Gehandelt wird jeder ETF an der Börse, so wie eine einzelne Aktie.",
      "sources": [
       {
        "q": "openstax",
@@ -465,7 +472,7 @@
    "blocks": [
     {
      "type": "text",
-     "text": "Neben Aktien und Anleihen gibt es zwei weitere große [[Anlageklassen|anlageklasse]]: Cash mit dem Geldmarkt und Sachwerte.\n\nDer **[[geldmarkt]]** (Money Market) ist der Markt für sehr kurzfristige Anlagen mit Laufzeiten unter einem Jahr, manchmal nur über Nacht. Seine Kennzeichen: **geringes [[risiko]]** und **hohe [[liquiditaet]]**. Als Beispiel nennt das Hauptbuch kurzfristige US-Staatsanleihen (Treasury Bills). Oft geht es um sehr große Beträge. Privatanleger kommen über Geldmarktfonds oder bestimmte ETFs heran. Das Zweitbuch zählt auch Sparprodukte zum Bereich „Cash und Cash-Ähnliches“. Der Preis für die Sicherheit: meist eine **niedrigere [[rendite]]**. Laut Zweitbuch passt dieser Bereich zum [[notgroschen]] und zu kurzfristigen Zielen.\n\n**[[sachwerte]]** (Real Assets) sind greifbare Dinge, zum Beispiel Immobilien, Gold oder Rohstoffe. Laut Zweitbuch können sie die Streuung verbessern und vor [[inflation]] schützen. Das Hauptbuch nennt sie nur kurz als Anlagemöglichkeit."
+     "text": "Neben Aktien und Anleihen gibt es zwei weitere große [[Anlageklassen|anlageklasse]]: Cash mit dem Geldmarkt und Sachwerte.\n\nDer **[[geldmarkt]]** (Money Market) ist der Markt für sehr kurzfristige Anlagen mit Laufzeiten unter einem Jahr, manchmal nur über Nacht. Seine Kennzeichen: **geringes [[risiko]]** und **hohe [[liquiditaet]]**. Ein Beispiel aus den USA sind kurzfristige US-Staatsanleihen (Treasury Bills). Oft geht es um sehr große Beträge. Privatanleger kommen über Geldmarktfonds oder bestimmte ETFs heran. Zum Bereich „Cash und Cash-Ähnliches“ zählen außerdem Sparprodukte. Der Preis für die Sicherheit: meist eine **niedrigere [[rendite]]**. Dieser Bereich passt zum [[notgroschen]] und zu kurzfristigen Zielen.\n\n**[[sachwerte]]** (Real Assets) sind greifbare Dinge, zum Beispiel Immobilien, Gold oder Rohstoffe. Sie können die Streuung verbessern und vor [[inflation]] schützen."
     },
     {
      "type": "table",
@@ -498,10 +505,10 @@
        "Sachwerte",
        "Immobilien, Gold, Rohstoffe",
        "Streuung, möglicher Inflationsschutz",
-       "in den Büchern kaum beschrieben"
+       "hier nicht näher behandelt"
       ]
      ],
-     "caption": "Grober Überblick nach beiden Lehrbüchern, keine Empfehlung."
+     "caption": "Grober Überblick, keine Empfehlung."
     },
     {
      "type": "box",
@@ -584,12 +591,12 @@
        ]
       ]
      },
-     "question": "Du brauchst Geld in wenigen Monaten sicher zurück. Welche Anlageklasse passt laut Tabelle am ehesten?",
+     "question": "Du brauchst Geld in wenigen Monaten sicher zurück. Welche Anlageklasse passt laut Tabelle am ehesten, und was nimmst du dafür in Kauf?",
      "options": [
-      "Aktien",
-      "Anleihen",
-      "Cash / Geldmarkt",
-      "Alle passen gleich gut"
+      "Aktien; dafür nimmst du ein hohes Risiko in Kauf",
+      "Anleihen; dafür nimmst du eine mittlere Rendite in Kauf",
+      "Cash / Geldmarkt; dafür nimmst du eine niedrige mögliche Rendite in Kauf",
+      "Cash / Geldmarkt; dafür nimmst du ein mittleres Risiko in Kauf"
      ],
      "answer": 2,
      "explanation": "Für kurze Zeiträume zählt vor allem Sicherheit. Cash und Geldmarkt haben das geringste Risiko, dafür auch die niedrigste mögliche Rendite.",
@@ -611,20 +618,20 @@
     {
      "id": "m01-l17-s3-a2",
      "type": "multi",
-     "question": "Welche Merkmale hat der Geldmarkt laut Hauptbuch?",
+     "question": "Was gehört zum Geldmarkt oder verschafft Privatanlegern Zugang zu ihm?",
      "options": [
-      "Laufzeiten unter einem Jahr",
-      "Besonders hohe Renditen",
-      "Geringes Risiko",
-      "Laufzeiten von 20 bis 30 Jahren",
-      "Hohe Liquidität"
+      "Eine US-Staatsanleihe mit 26 Wochen Laufzeit",
+      "Eine Anlage, die nur über Nacht läuft",
+      "Eine Staatsanleihe mit 2 Jahren Laufzeit",
+      "Ein Barren Gold",
+      "Ein Geldmarktfonds, über den Privatanleger mit kleineren Beträgen teilnehmen"
      ],
      "answers": [
       0,
-      2,
+      1,
       4
      ],
-     "explanation": "Kurz, sicher und leicht verkäuflich: Das sind die Kennzeichen des Geldmarkts. Hohe Renditen gehören nicht dazu.",
+     "explanation": "Zum Geldmarkt gehören Anlagen mit Laufzeiten unter einem Jahr, manchmal nur über Nacht. Privatanleger kommen über Geldmarktfonds heran. Zwei Jahre sind zu lang, und Gold ist ein Sachwert.",
      "sources": [
       {
        "q": "openstax",
@@ -639,6 +646,13 @@
        "section": "12.1 Overview of US Financial Markets",
        "bookPage": 354,
        "pdfPage": 369
+      },
+      {
+       "q": "openstax",
+       "chapter": "12 Historical Performance of US Markets",
+       "section": "12.1 Overview of US Financial Markets",
+       "bookPage": 355,
+       "pdfPage": 370
       }
      ]
     },
@@ -648,12 +662,12 @@
      "question": "Ordne jeder Anlageklasse ihr Kennzeichen zu.",
      "pairs": [
       {
-       "left": "Geldmarkt",
-       "right": "kurzfristig, sicher, sehr liquide"
+       "left": "Cash / Geldmarkt",
+       "right": "passt zu Notgroschen und kurzfristigen Zielen"
       },
       {
        "left": "Sachwerte",
-       "right": "greifbare Dinge wie Immobilien oder Gold"
+       "right": "greifbare Dinge, möglicher Schutz vor Inflation"
       },
       {
        "left": "Aktien",
@@ -673,11 +687,10 @@
        "pdfPage": 116
       },
       {
-       "q": "openstax",
-       "chapter": "1 Introduction to Finance",
-       "section": "1.7 Financial Instruments",
-       "bookPage": 25,
-       "pdfPage": 40
+       "q": "libretexts",
+       "chapter": "12 Investment Basics: Stocks, Bonds, Mutual Funds, and Money Markets",
+       "section": "12.3 How to Choose Between Different Types of Investments Based on Goals",
+       "pdfPage": 123
       },
       {
        "q": "openstax",
@@ -692,15 +705,15 @@
      "id": "m01-l17-s3-a4",
      "type": "case",
      "lena": true,
-     "question": "Wo gehört Lenas Notgroschen von 3.600 € nach dem Zweitbuch am ehesten hin?",
+     "question": "Wo gehört Lenas Notgroschen von 3.600 € am ehesten hin?",
      "options": [
       "In den Bereich Cash, zum Beispiel Sparkonto oder Geldmarkt",
       "In Aktien, weil sie langfristig wachsen können",
-      "In Sachwerte wie Gold",
-      "In eine Anleihe mit 30 Jahren Laufzeit"
+      "In Sachwerte wie Gold, weil sie vor Inflation schützen können",
+      "In eine Anleihe mit 30 Jahren Laufzeit, weil sie planbare Zinsen zahlt"
      ],
      "answer": 0,
-     "explanation": "Ein Notgroschen muss sicher und schnell verfügbar sein. Dafür nennt das Zweitbuch Sparprodukte und den Geldmarkt.",
+     "explanation": "Ein Notgroschen muss sicher und schnell verfügbar sein. Dazu passen Sparprodukte und der Geldmarkt mit geringem Risiko und hoher Liquidität.",
      "sources": [
       {
        "q": "libretexts",
@@ -712,16 +725,30 @@
     },
     {
      "id": "m01-l17-s3-a5",
-     "type": "tf",
-     "statement": "Laut Zweitbuch können Sachwerte wie Immobilien oder Rohstoffe vor Inflation schützen.",
-     "answer": true,
-     "explanation": "Das Zweitbuch nennt Streuung und möglichen Inflationsschutz als Rolle der Sachwerte. Das Hauptbuch erwähnt Sachwerte nur kurz.",
+     "type": "mc",
+     "question": "Ein Privatanleger möchte 2.000 € am Geldmarkt anlegen. Wie geht das am ehesten?",
+     "options": [
+      "Über einen Geldmarktfonds oder einen bestimmten ETF, weil am Geldmarkt oft sehr große Beträge gehandelt werden",
+      "Er kauft direkt Geldmarktpapiere, denn Mindestbeträge gibt es am Geldmarkt nicht",
+      "Gar nicht, denn Privatanleger haben keinen Zugang zum Geldmarkt",
+      "Über eine Immobilie, weil Immobilien zum Geldmarkt zählen"
+     ],
+     "answer": 0,
+     "explanation": "Am Geldmarkt geht es oft um sehr große Beträge. Privatanleger kommen deshalb über Geldmarktfonds oder bestimmte ETFs heran.",
      "sources": [
       {
-       "q": "libretexts",
-       "chapter": "12 Investment Basics: Stocks, Bonds, Mutual Funds, and Money Markets",
-       "section": "12.1 Introduction to Investment Vehicles and Asset Classes",
-       "pdfPage": 116
+       "q": "openstax",
+       "chapter": "12 Historical Performance of US Markets",
+       "section": "12.1 Overview of US Financial Markets",
+       "bookPage": 354,
+       "pdfPage": 369
+      },
+      {
+       "q": "openstax",
+       "chapter": "12 Historical Performance of US Markets",
+       "section": "12.1 Overview of US Financial Markets",
+       "bookPage": 355,
+       "pdfPage": 370
       }
      ]
     },

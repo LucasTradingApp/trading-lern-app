@@ -9,12 +9,12 @@
       "blocks": [
         {
           "type": "text",
-          "text": "Bisher ging es um einen einzelnen Betrag. Oft zahlst du aber regelmäßig: zum Beispiel jedes Jahr denselben Sparbetrag oder jeden Monat dieselbe Rate für einen [[kredit]]. Eine Reihe **gleich hoher Zahlungen in festen Abständen** heißt [[annuitaet]] (Annuity).\n\nKommt jede Zahlung am Ende einer Periode, spricht OpenStax von einer gewöhnlichen Annuität (Ordinary Annuity). Das hat zwei Folgen: Die erste Zahlung wird erst nach einem Jahr verzinst, und **die letzte Zahlung bekommt gar keinen Zins mehr**, weil sie erst am letzten Tag eingeht.\n\nWeil alle Zahlungen gleich sind, musst du nicht jede einzeln aufzinsen. Den [[endwert]] berechnest du in einem Schritt:\n\n**Endwert = Zahlung × ((1 + r)ⁿ − 1) / r**\n\nDabei ist r der Zinssatz pro Periode und n die Zahl der Zahlungen."
+          "text": "Bisher ging es um einen einzelnen Betrag. Oft zahlst du aber regelmäßig: zum Beispiel jedes Jahr denselben Sparbetrag oder jeden Monat dieselbe Rate für einen [[kredit]]. Eine Reihe **gleich hoher Zahlungen in festen Abständen** heißt [[annuitaet]] (Annuity).\n\nKommt jede Zahlung am Ende einer Periode, spricht man von einer gewöhnlichen Annuität (Ordinary Annuity). Das hat zwei Folgen: Die erste Zahlung wird erst nach einem Jahr verzinst, und **die letzte Zahlung bekommt gar keinen Zins mehr**, weil sie erst am letzten Tag eingeht.\n\nWeil alle Zahlungen gleich sind, musst du nicht jede einzeln aufzinsen. Den [[endwert]] berechnest du in einem Schritt:\n\n**Endwert = Zahlung × ((1 + r)ⁿ − 1) / r**\n\nDabei ist r der Zinssatz pro Periode und n die Zahl der Zahlungen."
         },
         {
           "type": "box",
           "kind": "lena",
-          "text": "Lena überlegt, jedes Jahr 1.200 € dazuzusparen (100 € im Monat), immer am Jahresende, 10 Jahre lang, bei 3 % Zins. Umgesetzt hat sie das noch nicht.\n\nEndwert = 1.200 € × (1,03¹⁰ − 1) / 0,03 = 1.200 € × 11,46388 ≈ **13.756,66 €**\n\nEingezahlt hätte sie 12.000 €, die Zinsen brächten rund 1.756,66 €. Die 3 % sind eine Beispielzahl, keine Prognose."
+          "text": "Lena überlegt, jedes Jahr 1.200 € dazuzusparen (das entspricht 100 € im Monat; sie zahlt den Betrag gesammelt am Jahresende ein), 10 Jahre lang, bei 3 % Zins. Umgesetzt hat sie das noch nicht.\n\nEndwert = 1.200 € × (1,03¹⁰ − 1) / 0,03 = 1.200 € × 11,46388 ≈ **13.756,66 €**\n\nEingezahlt hätte sie 12.000 €, die Zinsen brächten rund 1.756,66 €. Die 3 % sind eine Beispielzahl, keine Prognose."
         },
         {
           "type": "chart",
@@ -93,15 +93,15 @@
         {
           "id": "m01-l12-s1-a1",
           "type": "mc",
-          "question": "Was ist eine Annuität?",
+          "question": "Welche dieser Zahlungsreihen ist eine Annuität?",
           "options": [
-            "Eine einmalige große Zahlung",
-            "Ein Zins, der jedes Jahr steigt",
-            "Eine Reihe gleich hoher Zahlungen in festen Abständen",
-            "Der Barwert einer einzelnen Zahlung"
+            "Jeden Monat 150 € Kreditrate, immer am Monatsende",
+            "Einmalig 5.000 € auf ein Sparkonto",
+            "Jedes Jahr ein Sparbetrag, der um 100 € größer ist als im Vorjahr",
+            "Einzahlungen immer dann, wenn gerade Geld übrig ist"
           ],
-          "answer": 2,
-          "explanation": "Eine Annuität ist ein Strom fester, regelmäßiger Zahlungen, zum Beispiel ein jährlicher Sparbetrag oder eine feste Kreditrate.",
+          "answer": 0,
+          "explanation": "Eine Annuität braucht gleich hohe Zahlungen in festen Abständen. Ein steigender Sparbetrag ist nicht gleich hoch, unregelmäßige Einzahlungen haben keine festen Abstände.",
           "sources": [
             {
               "q": "openstax",
@@ -122,15 +122,15 @@
           "id": "m01-l12-s1-a2",
           "type": "case",
           "lena": true,
-          "question": "Lena würde 10 Jahre lang am Jahresende je 1.200 € bei 3 % sparen und käme auf 13.756,66 €. Wie viel davon wären Zinsen?",
+          "question": "Lena würde 10 Jahre lang am Ende jedes Jahres 1.200 € bei 3 % einzahlen. Wie viel Zinsen bringt ihr allein die letzte Einzahlung bis zum Ende des Sparplans?",
           "options": [
-            "13.756,66 €",
-            "360,00 €",
-            "3.600,00 €",
+            "0 €, weil sie erst am letzten Tag eingeht",
+            "36 €, also 3 % von 1.200 €",
+            "rund 175,67 €, ein Zehntel aller Zinsen",
             "1.756,66 €"
           ],
-          "answer": 3,
-          "explanation": "Eingezahlt wären 10 × 1.200 € = 12.000 €. 13.756,66 € − 12.000 € = 1.756,66 € Zinsen.",
+          "answer": 0,
+          "explanation": "Bei einer gewöhnlichen Annuität kommt jede Zahlung am Periodenende. Die letzte Zahlung geht erst am letzten Tag ein und hat keine Zeit mehr, Zinsen zu bringen.",
           "sources": [
             {
               "q": "openstax",
@@ -138,17 +138,24 @@
               "section": "8.2 Annuities",
               "bookPage": 236,
               "pdfPage": 251
+            },
+            {
+              "q": "openstax",
+              "chapter": "8 Time Value of Money II: Equal Multiple Payments",
+              "section": "8.2 Annuities",
+              "bookPage": 237,
+              "pdfPage": 252
             }
           ]
         },
         {
           "id": "m01-l12-s1-a3",
           "type": "calc",
-          "question": "Du zahlst 4 Jahre lang am Ende jedes Jahres 500 € ein. Der Zins beträgt 2 % pro Jahr. Wie hoch ist der Endwert? (auf Cent runden)",
-          "answer": 2060.8,
+          "question": "Du zahlst 4 Jahre lang am Ende jedes Jahres 500 € ein, der Zins beträgt 2 % pro Jahr. Wie viele Euro Zinsen stecken am Ende im Kontostand? (auf Cent runden)",
+          "answer": 60.8,
           "unit": "€",
           "tolerance": 0.01,
-          "explanation": "Endwert = 500 € × (1,02⁴ − 1) / 0,02 = 500 € × 4,121608 ≈ 2.060,80 €. Eingezahlt sind 2.000 €, der Rest sind Zinsen.",
+          "explanation": "Endwert = 500 € × (1,02⁴ − 1) / 0,02 = 500 € × 4,121608 ≈ 2.060,80 €. Eingezahlt sind 4 × 500 € = 2.000 €, also sind 60,80 € Zinsen.",
           "sources": [
             {
               "q": "openstax",
@@ -162,9 +169,9 @@
         {
           "id": "m01-l12-s1-a4",
           "type": "tf",
-          "statement": "Bei einer gewöhnlichen Annuität bekommt die letzte Zahlung keinen Zins mehr.",
-          "answer": true,
-          "explanation": "Die letzte Zahlung geht erst am Ende der letzten Periode ein. Sie hat keine Zeit mehr, Zinsen zu bringen.",
+          "statement": "Bei einer gewöhnlichen Annuität mit jährlichen Zahlungen wird die erste Zahlung schon ab dem ersten Tag des ersten Jahres verzinst.",
+          "answer": false,
+          "explanation": "Bei einer gewöhnlichen Annuität kommt jede Zahlung am Ende der Periode. Die erste Zahlung wird deshalb erst nach einem Jahr verzinst.",
           "sources": [
             {
               "q": "openstax",
@@ -185,7 +192,8 @@
         {
           "id": "m01-l12-s1-a5",
           "type": "read",
-          "question": "Lies das Diagramm: Am Ende welchen Jahres liegt Lenas Kontostand in ihrer Sparplan-Idee zum ersten Mal über 5.000 €?",
+          "lena": true,
+          "question": "Lies das Diagramm zu Lenas Sparplan-Idee (1.200 € am Jahresende, 3 %): Um wie viel wächst der Kontostand von Jahr 4 auf Jahr 5, und wie viel davon sind Zinsen?",
           "chart": {
             "kind": "bar",
             "title": "Kontostand am Jahresende",
@@ -211,13 +219,13 @@
             "unit": "€"
           },
           "options": [
-            "Jahr 3",
-            "Jahr 4",
-            "Jahr 5",
-            "Jahr 2"
+            "Um 1.350,61 €, davon 150,61 € Zinsen",
+            "Um 1.350,61 €, davon 1.200 € Zinsen",
+            "Um 1.200 €, davon 0 € Zinsen",
+            "Um 1.350,61 €, davon 36 € Zinsen"
           ],
-          "answer": 1,
-          "explanation": "Am Ende von Jahr 3 sind es 3.709,08 €, am Ende von Jahr 4 schon 5.020,35 €. Also ist Jahr 4 das erste Jahr über 5.000 €.",
+          "answer": 0,
+          "explanation": "6.370,96 € − 5.020,35 € = 1.350,61 €. Davon sind 1.200 € die neue Einzahlung, die übrigen 150,61 € sind 3 % Zinsen auf den Stand von Jahr 4.",
           "sources": [
             {
               "q": "openstax",
@@ -226,8 +234,40 @@
               "bookPage": 236,
               "pdfPage": 251
             }
+          ]
+        },
+        {
+          "id": "m01-l12-s1-a6",
+          "type": "gap",
+          "text": "In der Formel Endwert = Zahlung × ((1 + r)ⁿ − 1) / r ist n {0} und r {1}.",
+          "gaps": [
+            {
+              "options": [
+                "die Zahl der Zahlungen",
+                "die Zahl der Jahre bis zur ersten Zahlung",
+                "der Endwert"
+              ],
+              "answer": 0
+            },
+            {
+              "options": [
+                "der Zinssatz pro Periode",
+                "immer der Zinssatz pro Jahr, auch bei Monatsraten",
+                "die Höhe einer Zahlung"
+              ],
+              "answer": 0
+            }
           ],
-          "lena": true
+          "explanation": "n zählt die Zahlungen, r ist der Zinssatz pro Periode. Bei Monatsraten muss r deshalb ein Monatszins sein.",
+          "sources": [
+            {
+              "q": "openstax",
+              "chapter": "8 Time Value of Money II: Equal Multiple Payments",
+              "section": "8.2 Annuities",
+              "bookPage": 236,
+              "pdfPage": 251
+            }
+          ]
         }
       ]
     },
@@ -243,7 +283,7 @@
         },
         {
           "type": "text",
-          "text": "Zinsen werden nicht immer nur einmal im Jahr gutgeschrieben. Sie können auch vierteljährlich, monatlich oder sogar täglich dazukommen. Wie oft das passiert, nennt man [[zinshaeufigkeit]] (Compounding Frequency).\n\nDie Grundregel aus OpenStax: **Je häufiger verzinst wird, desto größer wird der Endwert**, wenn alles andere gleich bleibt. Der Grund: Zinsen kommen schon während des Jahres dazu und bringen sofort selbst Zinsen.\n\nDie Formel bleibt dieselbe: FV = PV × (1 + r)ⁿ. Du musst aber r und n anpassen. r ist der Zins **pro Periode**, n die **Zahl der Perioden**. Bei 6 % pro Jahr und monatlicher Verzinsung ist r = 6 % / 12 = 0,5 % und n = 12. Bei vierteljährlicher Verzinsung ist r = 6 % / 4 = 1,5 % und n = 4."
+          "text": "Zinsen werden nicht immer nur einmal im Jahr gutgeschrieben. Sie können auch vierteljährlich, monatlich oder sogar täglich dazukommen. Wie oft das passiert, nennt man [[zinshaeufigkeit]] (Compounding Frequency).\n\nDie Grundregel: **Je häufiger verzinst wird, desto größer wird der Endwert**, wenn alles andere gleich bleibt. Der Grund: Zinsen kommen schon während des Jahres dazu und bringen sofort selbst Zinsen.\n\nDie Formel bleibt dieselbe: FV = PV × (1 + r)ⁿ. Du musst aber r und n anpassen. r ist der Zins **pro Periode**, n die **Zahl der Perioden**. Bei 6 % pro Jahr und monatlicher Verzinsung ist r = 6 % / 12 = 0,5 % und n = 12. Bei vierteljährlicher Verzinsung ist r = 6 % / 4 = 1,5 % und n = 4."
         },
         {
           "type": "table",
@@ -269,7 +309,7 @@
               "1.061,68 €"
             ]
           ],
-          "caption": "1.000 € bei 6 % pro Jahr, nach dem Beispiel in OpenStax (eigene Rechnung)"
+          "caption": "Beispielrechnung: 1.000 € bei 6 % pro Jahr, ein Jahr lang"
         },
         {
           "type": "text",
@@ -315,15 +355,15 @@
         {
           "id": "m01-l12-s2-a1",
           "type": "mc",
-          "question": "Was beschreibt die Zinshäufigkeit?",
+          "question": "Zwei Konten bieten beide 4 % pro Jahr. Konto A schreibt die Zinsen jährlich gut, Konto B vierteljährlich. Was gilt nach einem Jahr bei gleichem Betrag?",
           "options": [
-            "Wie hoch der Zinssatz pro Jahr ist",
-            "Wie oft im Jahr Zinsen gutgeschrieben und mitverzinst werden",
-            "Wie viele Jahre man spart",
-            "Wie viele Banken Zinsen anbieten"
+            "B hat einen etwas höheren Endwert, weil Zinsen schon während des Jahres mitverzinst werden.",
+            "Beide haben genau gleich viel, weil der Jahreszins gleich ist.",
+            "A hat mehr, weil die Zinsen auf einmal kommen.",
+            "B hat viermal so viele Zinsen wie A."
           ],
-          "answer": 1,
-          "explanation": "Die Zinshäufigkeit sagt, wie oft Zinsen dazukommen, zum Beispiel jährlich, vierteljährlich oder monatlich.",
+          "answer": 0,
+          "explanation": "Je häufiger verzinst wird, desto größer wird bei sonst gleichen Werten der Endwert. Der Vorsprung ist aber klein, nicht das Vierfache.",
           "sources": [
             {
               "q": "openstax",
@@ -337,26 +377,26 @@
         {
           "id": "m01-l12-s2-a2",
           "type": "gap",
-          "text": "Bei 6 % pro Jahr und monatlicher Verzinsung ist der Zins pro Periode {0} und die Zahl der Perioden in einem Jahr {1}.",
+          "text": "Ein Betrag wird 3 Jahre lang zu 8 % pro Jahr angelegt, die Zinsen werden vierteljährlich gutgeschrieben. Dann ist r = {0} und n = {1}.",
           "gaps": [
             {
               "options": [
-                "6 %",
-                "0,5 %",
-                "1,5 %"
+                "2 %",
+                "8 %",
+                "0,67 %"
               ],
-              "answer": 1
+              "answer": 0
             },
             {
               "options": [
-                "1",
+                "3",
                 "4",
                 "12"
               ],
               "answer": 2
             }
           ],
-          "explanation": "6 % / 12 = 0,5 % pro Monat, und ein Jahr hat 12 Monate. r und n müssen immer zur Zinsperiode passen.",
+          "explanation": "Pro Quartal gibt es 8 % / 4 = 2 %. Ein Jahr hat 4 Quartale, drei Jahre also 12 Perioden. r und n müssen immer zur Zinsperiode passen.",
           "sources": [
             {
               "q": "openstax",
@@ -370,11 +410,11 @@
         {
           "id": "m01-l12-s2-a3",
           "type": "calc",
-          "question": "Du legst 2.000 € für ein Jahr an. Der Zins beträgt 4 % pro Jahr und wird vierteljährlich gutgeschrieben (1 % pro Quartal). Wie hoch ist der Endwert? (auf Cent runden)",
-          "answer": 2081.21,
+          "question": "Du legst 2.000 € für ein Jahr zu 4 % pro Jahr an, die Zinsen werden vierteljährlich gutgeschrieben (1 % pro Quartal). Wie viele Euro mehr hast du nach einem Jahr als bei jährlicher Verzinsung? (auf Cent runden)",
+          "answer": 1.21,
           "unit": "€",
           "tolerance": 0.01,
-          "explanation": "2.000 € × 1,01⁴ = 2.000 € × 1,040604 ≈ 2.081,21 €. Bei jährlicher Verzinsung wären es nur 2.080,00 €.",
+          "explanation": "Vierteljährlich: 2.000 € × 1,01⁴ ≈ 2.081,21 €. Jährlich: 2.000 € × 1,04 = 2.080,00 €. Der Unterschied beträgt 1,21 €.",
           "sources": [
             {
               "q": "openstax",
@@ -388,9 +428,9 @@
         {
           "id": "m01-l12-s2-a4",
           "type": "tf",
-          "statement": "Bei gleichem Jahreszins bringt monatliche Verzinsung einen kleineren Endwert als jährliche Verzinsung.",
-          "answer": false,
-          "explanation": "Es ist umgekehrt: Bei monatlicher Verzinsung bringen die Zinsen schon während des Jahres Zinsen. Der Endwert wird größer.",
+          "statement": "Bei 1.000 € und 6 % pro Jahr bringt monatliche Verzinsung nach einem Jahr weniger als 2 € mehr als jährliche Verzinsung.",
+          "answer": true,
+          "explanation": "1.061,68 € gegenüber 1.060,00 €, also 1,68 € mehr. Bei kleinen Beträgen und kurzer Zeit sind die Unterschiede klein.",
           "sources": [
             {
               "q": "openstax",
@@ -413,13 +453,13 @@
           "type": "error",
           "question": "Welche Aussage stimmt nicht?",
           "options": [
-            "Zinsen können auch vierteljährlich oder monatlich gutgeschrieben werden.",
-            "Bei großen Beträgen und langen Zeiträumen wird die Zinshäufigkeit wichtiger.",
-            "Auch Schulden können durch Zinseszins schnell wachsen.",
-            "Die Zinshäufigkeit spielt beim Rechnen keine Rolle, nur der Jahreszins zählt."
+            "Zinsen können auch vierteljährlich, monatlich oder täglich gutgeschrieben werden.",
+            "Bei häufigerer Verzinsung bleibt die Formel FV = PV × (1 + r)ⁿ gleich, nur r und n werden angepasst.",
+            "Bei monatlicher Verzinsung ist n die Zahl der Jahre.",
+            "Auch Schulden können durch hohe Zinsen und Zinseszins schnell wachsen."
           ],
-          "answer": 3,
-          "explanation": "Die Zinshäufigkeit verändert r und n in der Formel und damit den Endwert. Sie spielt also sehr wohl eine Rolle.",
+          "answer": 2,
+          "explanation": "n ist die Zahl der Perioden. Bei monatlicher Verzinsung zählt man also Monate, ein Jahr hat n = 12.",
           "sources": [
             {
               "q": "openstax",
@@ -442,6 +482,32 @@
               "pdfPage": 72
             }
           ]
+        },
+        {
+          "id": "m01-l12-s2-a6",
+          "type": "multi",
+          "question": "Wann werden die Unterschiede durch die Zinshäufigkeit deutlich größer? (mehrere Antworten)",
+          "options": [
+            "Bei großen Beträgen",
+            "Bei hohen Zinsen",
+            "Bei langen Zeiträumen",
+            "Bei niedrigen Zinsen"
+          ],
+          "answers": [
+            0,
+            1,
+            2
+          ],
+          "explanation": "Bei kleinen Beträgen und einem Jahr sind die Unterschiede klein. Große Beträge, hohe Zinsen und lange Zeiträume machen sie deutlich.",
+          "sources": [
+            {
+              "q": "openstax",
+              "chapter": "7 Time Value of Money I: Single Payment Value",
+              "section": "7.4 Applications of TVM in Finance",
+              "bookPage": 219,
+              "pdfPage": 234
+            }
+          ]
         }
       ]
     },
@@ -451,17 +517,17 @@
       "blocks": [
         {
           "type": "text",
-          "text": "Auf einer Kreditkarten-Abrechnung steht zum Beispiel: 1,5 % Zins pro Monat auf offene Beträge. Viele rechnen dann 12 × 1,5 % = 18 % pro Jahr. Das ist der **angegebene Zins (Stated Rate)**. Er übersieht aber, dass jeden Monat Zinsen auf Zinsen dazukommen.\n\nDer [[effektivzins]] (Effective Annual Rate, EAR) berücksichtigt diese Verzinsung innerhalb eines Jahres:\n\n**Effektivzins = (1 + Zins pro Periode)^(Perioden pro Jahr) − 1**"
+          "text": "Auf einer Kreditkarten-Abrechnung steht zum Beispiel: 1,5 % Zins pro Monat auf offene Beträge. Viele rechnen dann 12 × 1,5 % = 18 % pro Jahr. Das ist der **angegebene Zins (Stated Rate)**. Er übersieht aber, dass jeden Monat Zinsen auf Zinsen dazukommen.\n\nDer [[effektivzins]] (Effective Annual Rate, EAR) berücksichtigt diese Verzinsung innerhalb eines Jahres:\n\n**Effektivzins = (1 + Zins pro Periode)^(Perioden pro Jahr) − 1**\n\nDer Effektivzins zeigt hier nur die Wirkung von Zinsen auf Zinsen innerhalb eines Jahres. Gebühren sind darin nicht enthalten."
         },
         {
           "type": "box",
           "kind": "beispiel",
-          "title": "Beispiel aus OpenStax",
+          "title": "Beispiel: 1,5 % pro Monat",
           "text": "(1 + 0,015)¹² − 1 = 1,19562 − 1 = 0,19562 ≈ **19,56 %**\n\nDer echte Jahreszins ist also höher als die 18 %, die man im Kopf ausrechnet. Wird nur einmal im Jahr verzinst, sind angegebener Zins und Effektivzins gleich."
         },
         {
           "type": "text",
-          "text": "Das gilt in beide Richtungen: Als Sparer profitierst du von häufiger Verzinsung, als Schuldner zahlst du mehr.\n\nIn US-Büchern begegnet dir oft die [[apr]] (Annual Percentage Rate). Das ist ein **US-Begriff**. LibreTexts beschreibt sie als jährliche Gesamtkosten eines Kredits, einschließlich Zinsen und Gebühren. OpenStax nennt als Beispiel eine Kreditkarte mit 24 % APR. Welche Angaben in Deutschland üblich sind, lernst du später aus anderen Quellen.\n\nAchtung: Manche Texte nennen den angegebenen Zins auch „nominal“. Das heißt hier nur „angegeben“, nicht „vor Abzug der Inflation“ wie beim [[nominalzins]]."
+          "text": "Das gilt in beide Richtungen: Als Sparer profitierst du von häufiger Verzinsung, als Schuldner zahlst du mehr.\n\nIn den USA begegnet dir oft die [[apr]] (Annual Percentage Rate). Das ist ein **US-Begriff**. Gemeint sind die jährlichen Gesamtkosten eines Kredits, einschließlich Zinsen und Gebühren. Ein Beispiel aus den USA ist eine Kreditkarte mit 24 % APR. Welche Angaben in Deutschland üblich sind, ist hier nicht beschrieben.\n\nAchtung: Manche Texte nennen den angegebenen Zins auch „nominal“. Das heißt hier nur „angegeben“, nicht „vor Abzug der Inflation“ wie beim [[nominalzins]]."
         },
         {
           "type": "box",
@@ -515,11 +581,11 @@
         {
           "id": "m01-l12-s3-a1",
           "type": "calc",
-          "question": "Ein Kredit kostet 1 % Zins pro Monat, monatlich verzinst. Wie hoch ist der Effektivzins pro Jahr? (in Prozent, eine Nachkommastelle)",
-          "answer": 12.7,
+          "question": "Ein Kredit kostet 2 % Zins pro Quartal, die Zinsen werden vierteljährlich berechnet. Wie hoch ist der Effektivzins pro Jahr? (in Prozent, eine Nachkommastelle)",
+          "answer": 8.2,
           "unit": "%",
           "tolerance": 0.1,
-          "explanation": "(1 + 0,01)¹² − 1 = 1,126825 − 1 ≈ 0,1268, also rund 12,7 %. Der Kopf-Wert 12 × 1 % = 12 % ist zu niedrig.",
+          "explanation": "(1 + 0,02)⁴ − 1 = 1,082432 − 1 ≈ 0,0824, also rund 8,2 %. Der Kopf-Wert 4 × 2 % = 8 % ist zu niedrig.",
           "sources": [
             {
               "q": "openstax",
@@ -536,12 +602,12 @@
           "question": "Eine Kreditkarte verlangt 1,5 % pro Monat. Warum ist der Effektivzins höher als 18 %?",
           "options": [
             "Weil jeden Monat Zinsen auf die bisherigen Zinsen dazukommen",
-            "Weil die Bank Gebühren dazurechnet",
-            "Weil die Inflation abgezogen wird",
-            "Weil ein Jahr 13 Monate hat"
+            "Weil zusätzlich Gebühren eingerechnet werden",
+            "Weil die Inflation hinzugerechnet wird",
+            "Weil der Monatszins im Lauf des Jahres steigt"
           ],
           "answer": 0,
-          "explanation": "Durch die monatliche Verzinsung wächst der Betrag mit Zinseszins. Daraus ergeben sich 19,56 % statt 18 %.",
+          "explanation": "18 % ist der angegebene Zins, 12 × 1,5 % ohne Zinseszins. Durch die monatliche Verzinsung wachsen auch die Zinsen mit, daraus ergeben sich 19,56 %.",
           "sources": [
             {
               "q": "openstax",
@@ -562,7 +628,7 @@
         {
           "id": "m01-l12-s3-a3",
           "type": "read",
-          "question": "Zwei Sparangebote im Vergleich. Welches bringt dir als Sparer nach einem Jahr mehr?",
+          "question": "Du willst dir Geld leihen und vergleichst drei Kreditangebote. Welches ist für dich am günstigsten?",
           "table": {
             "head": [
               "Angebot",
@@ -573,26 +639,32 @@
             "rows": [
               [
                 "A",
-                "6 % pro Jahr",
+                "12 % pro Jahr",
                 "jährlich",
-                "6,00 %"
+                "12,00 %"
               ],
               [
                 "B",
-                "0,5 % pro Monat",
+                "1 % pro Monat",
                 "monatlich",
-                "6,17 %"
+                "12,68 %"
+              ],
+              [
+                "C",
+                "3 % pro Quartal",
+                "vierteljährlich",
+                "12,55 %"
               ]
             ]
           },
           "options": [
-            "Angebot A, weil 6 % mehr ist als 0,5 %",
-            "Beide bringen genau gleich viel",
-            "Angebot B, weil sein Effektivzins höher ist",
-            "Das lässt sich ohne den Betrag nicht sagen"
+            "A, weil sein Effektivzins am niedrigsten ist",
+            "B, weil sein Effektivzins am höchsten ist",
+            "Alle gleich, weil alle aufs Jahr gerechnet 12 % ergeben",
+            "C, weil vierteljährliche Verzinsung in der Mitte liegt"
           ],
-          "answer": 2,
-          "explanation": "Fair vergleichen kannst du nur über den Effektivzins. B hat 6,17 % und bringt damit mehr als A mit 6,00 %.",
+          "answer": 0,
+          "explanation": "Fair vergleichen kannst du nur über den Effektivzins. Als Schuldner zahlst du bei häufiger Verzinsung mehr, also ist das Angebot mit dem niedrigsten Effektivzins am günstigsten.",
           "sources": [
             {
               "q": "openstax",
@@ -603,10 +675,10 @@
             },
             {
               "q": "openstax",
-              "chapter": "7 Time Value of Money I: Single Payment Value",
-              "section": "7.4 Applications of TVM in Finance",
-              "bookPage": 218,
-              "pdfPage": 233
+              "chapter": "8 Time Value of Money II: Equal Multiple Payments",
+              "section": "8.4 Stated versus Effective Rates",
+              "bookPage": 244,
+              "pdfPage": 259
             }
           ]
         },
@@ -641,14 +713,14 @@
             },
             {
               "left": "APR",
-              "right": "US-Angabe für die jährlichen Kosten eines Kredits"
+              "right": "US-Angabe für die jährlichen Gesamtkosten eines Kredits"
             },
             {
               "left": "Zinshäufigkeit",
               "right": "Wie oft im Jahr Zinsen dazukommen"
             }
           ],
-          "explanation": "Der angegebene Zins ist die einfache Hochrechnung, der Effektivzins der echte Jahreswert. APR ist ein US-Begriff für Kreditkosten.",
+          "explanation": "Der angegebene Zins ist die einfache Hochrechnung, der Effektivzins der echte Jahreswert. APR ist ein US-Begriff für Kreditkosten einschließlich Gebühren.",
           "sources": [
             {
               "q": "openstax",
@@ -671,12 +743,12 @@
           "question": "Welche Aussage stimmt nicht?",
           "options": [
             "Der Effektivzins hilft, Angebote mit unterschiedlicher Zinshäufigkeit zu vergleichen.",
-            "Die APR ist eine in den USA übliche Zinsangabe.",
-            "Der Effektivzins ist immer niedriger als der angegebene Zins.",
-            "Auch Schuldner sollten auf den Effektivzins achten."
+            "Von häufiger Verzinsung profitierst du als Sparer, als Schuldner zahlst du dadurch mehr.",
+            "Wird ein angegebener Zins „nominal“ genannt, ist damit immer ein Zins vor Abzug der Inflation gemeint.",
+            "Die APR ist ein US-Begriff."
           ],
           "answer": 2,
-          "explanation": "Bei Verzinsung innerhalb des Jahres ist der Effektivzins höher als der angegebene Zins, bei jährlicher Verzinsung gleich hoch. Niedriger ist er nicht.",
+          "explanation": "Bei Zinsangaben heißt „nominal“ oft nur „angegeben“. Das ist etwas anderes als der Nominalzins, der der Zins vor Abzug der Inflation ist.",
           "sources": [
             {
               "q": "openstax",

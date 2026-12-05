@@ -11,7 +11,7 @@ Zum endgültigen Entfernen: Die Liste aller Stellen steht in `docs/pruefliste.md
 | Beruf | angestellt, festes Einkommen |
 | Startkapital | **5.000 €**, gespart, mehrere Jahre nicht gebraucht |
 | Notgroschen | **3.600 €** extra auf einem Sparkonto (3 Monate × 1.200 € Grundausgaben) |
-| Ziel | langfristig Vermögen aufbauen, Zeithorizont **10 Jahre und mehr** |
+| Ziel | langfristig Vermögen aufbauen; SMART-Ziel mit festem Endpunkt: **bis zu ihrem 38. Geburtstag** (also 10 Jahre) |
 | Sparrate (Idee ab Modul 1, Lektion 12) | 1.200 € pro Jahr (100 € im Monat), noch nicht umgesetzt |
 
 Alle Zinssätze und Renditen in den Lena-Boxen sind **Beispielzahlen zum Rechnen**, keine Prognosen und keine Empfehlung.
@@ -21,7 +21,7 @@ Standard-Beispielzahlen: Sparzins **3 %**, Inflation **2 %**, Anlagerendite **6 
 ### Modul 1 – Finanz-Grundlagen (Lena investiert noch nichts)
 | Lektion | Was Lena macht | Zahlen |
 |---|---|---|
-| 1 | stellt sich vor, formuliert ein SMART-Ziel | 5.000 €, Ziel in 10 Jahren |
+| 1 | stellt sich vor, formuliert ein SMART-Ziel | 5.000 €, Frist: bis zu ihrem 38. Geburtstag (seit 0.3.0; vorher „mindestens 10 Jahre“ – das ist keine Frist) |
 | 4 | prüft ihren Notgroschen | 3.600 € = 3 × 1.200 €; liegt getrennt von den 5.000 € |
 | 5 | rechnet Zinsen auf dem Sparkonto | 5.000 € × 3 % = 150 € im ersten Jahr |
 | 6 | sieht, was Inflation mit Preisen macht | 2 % Inflation: 100 € → 102 € nach 1 Jahr |

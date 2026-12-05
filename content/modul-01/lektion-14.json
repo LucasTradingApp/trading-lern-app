@@ -9,7 +9,7 @@
       "blocks": [
         {
           "type": "text",
-          "text": "Wer Geld anlegt, hofft auf eine [[rendite]]. Doch **keine Anlage ist eine sichere Sache.** Das Ergebnis kann anders ausfallen, als du erwartest. Genau diese Unsicherheit nennt man in der Finanzwelt [[risiko]] (Risk).\n\nRisiko entsteht, weil niemand die Zukunft vorhersagen kann. Kaufst du ein Brot, zahlst du und bekommst sofort das Brot. Kaufst du dagegen eine [[anleihe]], gibst du heute Geld und bekommst dafür nur ein Versprechen auf spätere Zahlungen. Ob dieses Versprechen gehalten wird, weiß heute niemand sicher.\n\nWichtig: Risiko heißt nicht nur „Verlust“. Es bedeutet, dass das **tatsächliche Ergebnis vom erwarteten abweichen kann**, nach unten, aber auch nach oben. Ein Verlust ist dabei immer möglich.\n\nDas OpenStax-Buch zeigt das an der [[aktie]] einer US-Fluggesellschaft. Von 2011 bis 2020 lag ihre [[durchschnittliche Rendite|durchschnittsrendite]] bei 22,4 % pro Jahr. Aber in keinem einzigen Jahr gab es genau 22,4 %. 2013 waren es +132,61 %, 2011 dagegen −35,79 %. **Je stärker die Ergebnisse von Jahr zu Jahr schwanken, desto größer ist das Risiko.**"
+          "text": "Wer Geld anlegt, hofft auf eine [[rendite]]. Doch **keine Anlage ist eine sichere Sache.** Das Ergebnis kann anders ausfallen, als du erwartest. Genau diese Unsicherheit nennt man in der Finanzwelt [[risiko]] (Risk).\n\nRisiko entsteht, weil niemand die Zukunft vorhersagen kann. Kaufst du ein Brot, zahlst du und bekommst sofort das Brot. Kaufst du dagegen eine [[anleihe]], gibst du heute Geld und bekommst dafür nur ein Versprechen auf spätere Zahlungen. Ob dieses Versprechen gehalten wird, weiß heute niemand sicher. Selbst ein ehrlicher Schuldner kann durch unvorhergesehene Ereignisse daran gehindert werden.\n\nWichtig: Risiko heißt nicht nur „Verlust“. Es bedeutet, dass das **tatsächliche Ergebnis vom erwarteten abweichen kann**, nach unten, aber auch nach oben. Ein Verlust ist dabei immer möglich.\n\nEin Beispiel aus den USA ist die [[aktie]] einer Fluggesellschaft. Von 2011 bis 2020 lag ihre [[durchschnittliche Rendite|durchschnittsrendite]] bei 22,4 % pro Jahr. Aber in keinem einzigen Jahr gab es genau 22,4 %. 2013 waren es +132,61 %, 2011 dagegen −35,79 %. **Je stärker die Ergebnisse von Jahr zu Jahr schwanken, desto größer ist das Risiko.**"
         },
         {
           "type": "box",
@@ -63,13 +63,13 @@
           "type": "mc",
           "question": "Was bedeutet Risiko in der Finanzwelt?",
           "options": [
-            "Dass man mit Sicherheit Geld verliert",
-            "Dass eine Anlage keine Zinsen zahlt",
-            "Dass das Ergebnis einer Anlage unsicher ist",
-            "Dass eine Anlage besonders teuer ist"
+            "Dass das Ergebnis einer Anlage unsicher ist und vom erwarteten abweichen kann",
+            "Dass eine Anlage mit Sicherheit Geld verliert",
+            "Dass das Ergebnis einer Anlage nur nach unten vom erwarteten abweichen kann",
+            "Dass eine Anlage im Durchschnitt weniger bringt als erwartet"
           ],
-          "answer": 2,
-          "explanation": "Beide Bücher beschreiben Risiko als Unsicherheit: Das tatsächliche Ergebnis kann vom erwarteten abweichen. Ein Verlust ist möglich, aber nicht sicher.",
+          "answer": 0,
+          "explanation": "Risiko ist die Unsicherheit über das Ergebnis: Es kann vom erwarteten abweichen, nach unten wie nach oben. Ein Verlust ist möglich, aber nicht sicher.",
           "sources": [
             {
               "q": "openstax",
@@ -89,9 +89,9 @@
         {
           "id": "m01-l14-s1-a2",
           "type": "tf",
-          "statement": "Risiko bedeutet nur, dass eine Anlage weniger bringen kann als erwartet.",
-          "answer": false,
-          "explanation": "Risiko heißt, dass das Ergebnis vom erwarteten abweicht, und das in beide Richtungen. Die Aktie der US-Fluggesellschaft brachte 2013 weit mehr als ihren Durchschnitt, 2011 dagegen ein dickes Minus.",
+          "statement": "Eine Aktie bringt in einem Jahr deutlich mehr als ihren Durchschnitt. Auch diese Abweichung nach oben gehört zum Risiko.",
+          "answer": true,
+          "explanation": "Risiko heißt, dass das tatsächliche Ergebnis vom erwarteten abweicht, und zwar in beide Richtungen. Ein Jahr weit über dem Durchschnitt zeigt genauso, wie unsicher das Ergebnis ist.",
           "sources": [
             {
               "q": "libretexts",
@@ -111,7 +111,7 @@
         {
           "id": "m01-l14-s1-a3",
           "type": "read",
-          "question": "Welche Aussage passt zur Tabelle?",
+          "question": "Welche Aussage passt zur Tabelle und zum Abschnitt?",
           "table": {
             "head": [
               "Jahr",
@@ -147,13 +147,13 @@
             ]
           },
           "options": [
-            "Aktie B hat in jedem Jahr mehr gebracht als Aktie A.",
-            "Aktie A hat die höhere durchschnittliche Rendite, schwankt aber viel stärker.",
-            "Beide Aktien hatten in keinem Jahr ein Minus.",
-            "Aktie A hat jedes Jahr genau 22,40 % gebracht."
+            "Aktie A hat die höhere durchschnittliche Rendite, ihre Jahresergebnisse liegen aber viel weiter auseinander.",
+            "Aktie B hat die höhere durchschnittliche Rendite und schwankt zugleich weniger.",
+            "Aktie B hatte in den gezeigten Jahren kein einziges Minus.",
+            "Aktie A ist weniger riskant, weil ihre durchschnittliche Rendite höher ist."
           ],
-          "answer": 1,
-          "explanation": "Aktie A liegt im Durchschnitt vorn, springt aber zwischen −35,79 % und +132,61 %. Ihre Ergebnisse sind viel unsicherer, also ist ihr Risiko größer (Zahlen aus OpenStax, Tabelle 15.6).",
+          "answer": 0,
+          "explanation": "Aktie A liegt im Durchschnitt vorn, springt aber zwischen −35,79 % und +132,61 %. Das Risiko misst sich an der Schwankung, nicht am Durchschnitt, also ist Aktie A riskanter.",
           "sources": [
             {
               "q": "openstax",
@@ -174,52 +174,59 @@
         {
           "id": "m01-l14-s1-a4",
           "type": "calc",
-          "question": "Im besten Jahr brachte die Aktie der US-Fluggesellschaft +132,61 %, im schlechtesten −35,79 %. Wie viele Prozentpunkte liegen zwischen dem besten und dem schlechtesten Jahr?",
-          "answer": 168.4,
+          "question": "Aktie B aus der Tabelle (US-Gesundheitsunternehmen) hatte von 2011 bis 2020 ihr bestes Jahr mit +50,38 % und ihr schlechtestes mit −17,83 %. Wie viele Prozentpunkte liegen zwischen dem besten und dem schlechtesten Jahr?",
+          "answer": 68.21,
           "unit": "Prozentpunkte",
-          "tolerance": 0.1,
-          "explanation": "132,61 − (−35,79) = 132,61 + 35,79 = 168,4 Prozentpunkte. So groß ist die Spanne, obwohl der Durchschnitt bei 22,4 % lag.",
+          "tolerance": 0.01,
+          "explanation": "50,38 − (−17,83) = 50,38 + 17,83 = 68,21 Prozentpunkte. Bei der Fluggesellschaft (+132,61 % und −35,79 %) ist die Spanne mehr als doppelt so groß, ihre Ergebnisse schwanken also viel stärker.",
           "sources": [
             {
               "q": "openstax",
               "chapter": "15 How to Think about Investing",
               "section": "15.1 Risk and Return to an Individual Asset",
-              "bookPage": 455,
-              "pdfPage": 470
+              "bookPage": 456,
+              "pdfPage": 471
+            },
+            {
+              "q": "openstax",
+              "chapter": "15 How to Think about Investing",
+              "section": "15.1 Risk and Return to an Individual Asset",
+              "bookPage": 457,
+              "pdfPage": 472
             }
           ]
         },
         {
           "id": "m01-l14-s1-a5",
           "type": "gap",
-          "text": "Bei einer {0} gibst du heute Geld und bekommst dafür ein {1} auf spätere Zahlungen. Weil niemand die Zukunft kennt, ist das Ergebnis {2}.",
+          "text": "Beim Kauf eines Brotes {0}. Bei einer Anleihe zahlst du heute und bekommst {1}. Risiko entsteht, weil {2}.",
           "gaps": [
             {
               "options": [
-                "Brotkauf",
-                "Anleihe",
-                "Spardose"
-              ],
-              "answer": 1
-            },
-            {
-              "options": [
-                "Versprechen",
-                "Geschenk",
-                "Pfand"
+                "ist das Geschäft sofort erledigt",
+                "zahlst du erst später",
+                "bekommst du ein Versprechen"
               ],
               "answer": 0
             },
             {
               "options": [
-                "garantiert",
-                "festgelegt",
-                "unsicher"
+                "sofort die ganze Rendite",
+                "ein Versprechen auf spätere Zahlungen",
+                "eine Garantie auf Rückzahlung"
+              ],
+              "answer": 1
+            },
+            {
+              "options": [
+                "Schuldner meist unehrlich sind",
+                "Anleihen immer Verlust bringen",
+                "niemand die Zukunft vorhersagen kann"
               ],
               "answer": 2
             }
           ],
-          "explanation": "OpenStax vergleicht einen Brotkauf, bei dem sofort alles erledigt ist, mit einer Anleihe: Dort zahlst du heute und vertraust auf ein Versprechen. Darum steckt in solchen Geschäften Risiko.",
+          "explanation": "Beim Brot ist sofort alles erledigt. Bei der Anleihe vertraust du auf ein Versprechen, und selbst ein ehrlicher Schuldner kann durch unvorhergesehene Ereignisse an der Zahlung gehindert werden.",
           "sources": [
             {
               "q": "openstax",
@@ -238,7 +245,7 @@
       "blocks": [
         {
           "type": "text",
-          "text": "Risiko hat verschiedene Ursachen. Diese fünf Arten nennen die Bücher besonders oft:\n\n- [[marktrisiko]] (Market Risk): Der Wert einer Anlage ändert sich, weil sich die Wirtschaft oder der ganze Markt bewegt. OpenStax nennt Ereignisse, die fast alle Unternehmen treffen, etwa Zinsentscheidungen der US-Notenbank, große Unwetter oder Pandemien.\n- [[inflationsrisiko]] (Inflation Risk): Die [[kaufkraft]] deines Geldes sinkt mit der Zeit. Bringt eine Anlage weniger als die [[inflation]], verlierst du real an Wert.\n- [[zinsaenderungsrisiko]] (Interest Rate Risk): **Steigen die Zinsen, fällt der Wert bereits ausgegebener Anleihen.** Laut OpenStax wächst dieses Risiko meist, je länger man eine Anleihe hält.\n- [[ausfallrisiko]] (Default Risk / Credit Risk): Ein Schuldner zahlt zu spät oder gar nicht. US-Staatsanleihen gelten laut OpenStax als praktisch frei davon, die meisten Unternehmensanleihen nicht.\n- [[liquiditaetsrisiko]] (Liquidity Risk): Du kannst eine Anlage nur schwer oder nicht schnell zu Geld machen. Es geht also um fehlende [[liquiditaet]]. Für dieses Risiko verlangen Anleger einen höheren Ertrag.\n\n**Keine Anlage ist frei von jedem Risiko.** Eine Anlage kann sehr sicher vor Ausfall sein und trotzdem durch steigende Zinsen oder Inflation an Wert verlieren.\n\nHinweis: Im Anleihe-Kapitel nennt OpenStax das Zinsänderungsrisiko auch „market risk“. In dieser App meint Marktrisiko die Schwankungen des ganzen Marktes."
+          "text": "Risiko hat verschiedene Ursachen. Diese fünf Arten werden besonders oft genannt:\n\n- [[marktrisiko]] (Market Risk): Der Wert einer Anlage ändert sich, weil sich die Wirtschaft oder der ganze Markt bewegt. Auslöser sind Ereignisse, die fast alle Unternehmen treffen, etwa Zinsentscheidungen der US-Notenbank, große Unwetter oder Pandemien.\n- [[inflationsrisiko]] (Inflation Risk): Die [[kaufkraft]] deines Geldes sinkt mit der Zeit. Bringt eine Anlage weniger als die [[inflation]], verlierst du real an Wert.\n- [[zinsaenderungsrisiko]] (Interest Rate Risk): **Steigen die Zinsen, fällt der Wert bereits ausgegebener Anleihen.** Je länger man in eine Anleihe investiert bleibt, desto länger ist man diesem Risiko ausgesetzt. Deshalb wächst es meist mit der Anlagedauer.\n- [[ausfallrisiko]] (Default Risk / Credit Risk): Ein Schuldner zahlt zu spät oder gar nicht. US-Staatsanleihen gelten als praktisch frei davon, die meisten Unternehmensanleihen nicht.\n- [[liquiditaetsrisiko]] (Liquidity Risk): Du kannst eine Anlage nur schwer oder nicht schnell zu Geld machen. Es geht also um fehlende [[liquiditaet]]. Für dieses Risiko verlangen Anleger einen höheren Ertrag.\n\n**Keine Anlage ist frei von jedem Risiko.** Eine Anlage kann sehr sicher vor Ausfall sein und trotzdem durch steigende Zinsen oder Inflation an Wert verlieren.\n\nHinweis zum Begriff Marktrisiko: Dazu gibt es unterschiedliche Definitionen: Manchmal wird auch das Zinsänderungsrisiko von Anleihen „market risk“ genannt. In dieser App meint Marktrisiko die Schwankungen des ganzen Marktes."
         },
         {
           "type": "box",
@@ -297,22 +304,26 @@
           "pairs": [
             {
               "left": "Marktrisiko",
-              "right": "Eine Pandemie lässt fast alle Aktien gleichzeitig fallen."
+              "right": "Eine Pandemie lässt die Kurse fast aller Unternehmen gleichzeitig fallen."
             },
             {
               "left": "Zinsänderungsrisiko",
-              "right": "Die Zinsen steigen, deine ältere Anleihe verliert an Wert."
+              "right": "Die Zinsen am Markt steigen, deine ältere Anleihe verliert an Wert."
             },
             {
               "left": "Ausfallrisiko",
-              "right": "Ein Unternehmen kann seine Schulden nicht mehr zurückzahlen."
+              "right": "Ein Unternehmen zahlt die Zinsen auf seine Anleihe nicht mehr."
             },
             {
               "left": "Liquiditätsrisiko",
-              "right": "Du findest für deine Anlage nicht schnell einen Käufer."
+              "right": "Du willst deine Anlage verkaufen, findest aber nicht schnell einen Käufer."
+            },
+            {
+              "left": "Inflationsrisiko",
+              "right": "Dein Sparkonto bringt 1 % Zinsen, die Preise steigen um 3 %."
             }
           ],
-          "explanation": "Marktrisiko trifft den ganzen Markt, Zinsänderungsrisiko den Wert von Anleihen, Ausfallrisiko die Zahlungsfähigkeit des Schuldners und Liquiditätsrisiko die Frage, wie schnell du verkaufen kannst.",
+          "explanation": "Marktrisiko trifft den ganzen Markt, Zinsänderungsrisiko den Wert vorhandener Anleihen, Ausfallrisiko die Zahlungen des Schuldners, Liquiditätsrisiko den schnellen Verkauf und Inflationsrisiko die Kaufkraft.",
           "sources": [
             {
               "q": "libretexts",
@@ -338,17 +349,27 @@
         },
         {
           "id": "m01-l14-s2-a2",
-          "type": "mc",
-          "question": "Eine Anlage bringt 1 % im Jahr, die Inflation liegt bei 3 %. Welches Risiko zeigt sich hier?",
+          "type": "multi",
+          "question": "Jemand kauft eine US-Staatsanleihe mit festem Zins. Kurz danach steigen die Zinsen am Markt, und die Preise steigen stärker als sein Zins. Welche Risiken treffen ihn in dieser Lage?",
           "options": [
-            "Ausfallrisiko",
-            "Liquiditätsrisiko",
             "Zinsänderungsrisiko",
-            "Inflationsrisiko"
+            "Inflationsrisiko",
+            "Ausfallrisiko",
+            "Liquiditätsrisiko"
           ],
-          "answer": 3,
-          "explanation": "Die Preise steigen schneller, als die Anlage wächst. Die Kaufkraft sinkt, genau das beschreibt das Inflationsrisiko.",
+          "answers": [
+            0,
+            1
+          ],
+          "explanation": "Steigende Zinsen senken den Wert seiner vorhandenen Anleihe, und weil die Preise schneller steigen als sein Zins, sinkt seine Kaufkraft. US-Staatsanleihen gelten als praktisch frei von Ausfallrisiko, und von Schwierigkeiten beim Verkaufen ist in der Lage keine Rede.",
           "sources": [
+            {
+              "q": "openstax",
+              "chapter": "10 Bonds and Bond Valuation",
+              "section": "10.4 Risks of Interest Rates and Default",
+              "bookPage": 302,
+              "pdfPage": 317
+            },
             {
               "q": "libretexts",
               "chapter": "12 Investment Basics - Stocks, Bonds, Mutual Funds, and Money Markets",
@@ -366,9 +387,9 @@
         {
           "id": "m01-l14-s2-a3",
           "type": "tf",
-          "statement": "US-Staatsanleihen gelten laut OpenStax als praktisch frei von Ausfallrisiko. Ihr Wert kann trotzdem schwanken, wenn sich die Zinsen ändern.",
-          "answer": true,
-          "explanation": "OpenStax sieht bei US-Staatsanleihen kaum Ausfallrisiko. Trotzdem ändern sie ihren Wert, wenn sich die Zinsen ändern: Das ist das Zinsänderungsrisiko.",
+          "statement": "Je länger man eine Anleihe hält, desto kleiner wird meist ihr Zinsänderungsrisiko.",
+          "answer": false,
+          "explanation": "Es ist umgekehrt: Je länger man in eine Anleihe investiert bleibt, desto länger ist man dem Risiko steigender Zinsen ausgesetzt. Deshalb wächst das Zinsänderungsrisiko meist mit der Anlagedauer.",
           "sources": [
             {
               "q": "openstax",
@@ -376,13 +397,6 @@
               "section": "10.4 Risks of Interest Rates and Default",
               "bookPage": 302,
               "pdfPage": 317
-            },
-            {
-              "q": "openstax",
-              "chapter": "12 Historical Performance of US Markets",
-              "section": "12.3 Historical Picture of Returns to Bonds",
-              "bookPage": 366,
-              "pdfPage": 381
             }
           ]
         },
@@ -391,13 +405,13 @@
           "type": "error",
           "question": "Welche Aussage stimmt nicht?",
           "options": [
-            "Steigen die Zinsen, fällt der Wert bereits ausgegebener Anleihen.",
-            "Ausfallrisiko heißt, dass ein Schuldner zu spät oder gar nicht zahlt.",
-            "Wer nur sehr sichere Anlagen wählt, hat überhaupt kein Risiko.",
-            "Liquiditätsrisiko heißt, dass sich eine Anlage nur schwer schnell verkaufen lässt."
+            "Für schwer verkäufliche Anlagen verlangen Anleger einen höheren Ertrag.",
+            "Die meisten Unternehmensanleihen tragen ein Ausfallrisiko.",
+            "Eine Anlage, die praktisch frei von Ausfallrisiko ist, kann auch nicht an Wert verlieren.",
+            "Bringt eine Anlage weniger als die Inflation, verlierst du real an Wert."
           ],
           "answer": 2,
-          "explanation": "Laut LibreTexts trägt jede Anlage ein gewisses Risiko. Auch sehr sichere Anlagen können zum Beispiel durch Inflation an Kaufkraft verlieren.",
+          "explanation": "Keine Anlage ist frei von jedem Risiko. Auch eine Anlage ohne nennenswertes Ausfallrisiko kann durch steigende Zinsen oder Inflation an Wert verlieren.",
           "sources": [
             {
               "q": "libretexts",
@@ -411,40 +425,42 @@
               "section": "10.4 Risks of Interest Rates and Default",
               "bookPage": 301,
               "pdfPage": 316
+            },
+            {
+              "q": "openstax",
+              "chapter": "10 Bonds and Bond Valuation",
+              "section": "10.4 Risks of Interest Rates and Default",
+              "bookPage": 302,
+              "pdfPage": 317
             }
           ]
         },
         {
           "id": "m01-l14-s2-a5",
-          "type": "multi",
-          "question": "Welche Ereignisse treffen laut OpenStax fast alle Unternehmen gleichzeitig, gehören also zum Marktrisiko?",
+          "type": "mc",
+          "question": "Du vergleichst eine US-Staatsanleihe mit der Anleihe eines Unternehmens. Bei welchem Risiko unterscheiden sie sich am deutlichsten?",
           "options": [
-            "Eine Pandemie",
-            "Zinsentscheidungen der US-Notenbank",
-            "Ein Rechtsstreit um ein fehlerhaftes Produkt einer einzelnen Firma",
-            "Große Unwetter",
-            "Eine neue Erfindung einer einzelnen Firma"
+            "Ausfallrisiko",
+            "Zinsänderungsrisiko",
+            "Inflationsrisiko",
+            "Marktrisiko"
           ],
-          "answers": [
-            0,
-            1,
-            3
-          ],
-          "explanation": "Pandemien, große Unwetter und Zinsentscheidungen wirken auf den ganzen Markt. Ein Rechtsstreit oder eine Erfindung betrifft dagegen nur eine einzelne Firma.",
+          "answer": 0,
+          "explanation": "US-Staatsanleihen gelten als praktisch frei von Ausfallrisiko, die meisten Unternehmensanleihen nicht. Steigende Zinsen und Inflation können dagegen beide Anleihen treffen.",
           "sources": [
             {
               "q": "openstax",
-              "chapter": "15 How to Think about Investing",
-              "section": "15.2 Risk and Return to Multiple Assets",
-              "bookPage": 460,
-              "pdfPage": 475
+              "chapter": "10 Bonds and Bond Valuation",
+              "section": "10.4 Risks of Interest Rates and Default",
+              "bookPage": 302,
+              "pdfPage": 317
             },
             {
               "q": "openstax",
-              "chapter": "15 How to Think about Investing",
-              "section": "15.2 Risk and Return to Multiple Assets",
-              "bookPage": 461,
-              "pdfPage": 476
+              "chapter": "10 Bonds and Bond Valuation",
+              "section": "10.4 Risks of Interest Rates and Default",
+              "bookPage": 301,
+              "pdfPage": 316
             }
           ]
         }
@@ -456,7 +472,7 @@
       "blocks": [
         {
           "type": "text",
-          "text": "Wie viel Risiko passt zu dir? Das beschreibt deine [[risikotoleranz]] (Risk Tolerance): **wie gut du Wertschwankungen und mögliche Verluste aushalten kannst und willst**, um dafür auf mehr Ertrag zu hoffen. Sie ist bei jedem Menschen anders.\n\nZwei Seiten spielen zusammen:\n- **Fähigkeit:** Kannst du einen Verlust verkraften, ohne dass Miete oder Essen in Gefahr sind? Ein [[notgroschen]], ein festes Einkommen und wenig Schulden helfen.\n- **Bereitschaft:** Bleibst du ruhig, wenn deine Anlage fällt? Wer mehr Risiko eingeht, als er aushält, verkauft oft in Panik zum falschen Zeitpunkt. Dann wird der Verlust endgültig.\n\nSehr wichtig ist dein [[zeithorizont]]. Brauchst du das Geld bald, etwa in ein bis drei Jahren, passt eher eine sichere Anlage. Bei Zielen in zehn Jahren und mehr bleibt Zeit, einen Einbruch wieder aufzuholen. OpenStax zeigt dasselbe: Geld für ein festes Ziel in wenigen Jahren soll sicher bleiben. Geld für ferne Ziele darf mehr riskieren.\n\nEine hilfreiche Frage aus dem LibreTexts-Buch: Wie würde ich reagieren, wenn meine Anlagen in einem Jahr 15 % verlieren?"
+          "text": "Wie viel Risiko passt zu dir? Das beschreibt deine [[risikotoleranz]] (Risk Tolerance): **wie gut du Wertschwankungen und mögliche Verluste aushalten kannst und willst**, um dafür auf mehr Ertrag zu hoffen. Sie ist bei jedem Menschen anders.\n\nZwei Seiten spielen zusammen:\n- **Fähigkeit:** Kannst du einen Verlust verkraften, ohne dass Miete oder Essen in Gefahr sind? Ein [[notgroschen]], ein festes Einkommen und wenig Schulden helfen.\n- **Bereitschaft:** Bleibst du ruhig, wenn deine Anlage fällt? Wer mehr Risiko eingeht, als er aushält, verkauft oft in Panik zum falschen Zeitpunkt. Dann wird der Verlust endgültig.\n\nSehr wichtig ist dein [[zeithorizont]]. Brauchst du das Geld bald, etwa in ein bis drei Jahren, passt eher eine sichere Anlage. Bei Zielen in zehn Jahren und mehr bleibt Zeit, einen Einbruch wieder aufzuholen. Kurz gesagt: Geld für ein festes Ziel in wenigen Jahren soll sicher bleiben. Geld für ferne Ziele darf mehr riskieren.\n\nEine hilfreiche Frage an dich selbst: Wie würde ich reagieren, wenn meine Anlagen in einem Jahr 15 % verlieren?"
         },
         {
           "type": "box",
@@ -495,11 +511,12 @@
         {
           "id": "m01-l14-s3-a1",
           "type": "calc",
-          "question": "Lena stellt sich vor, ihre 5.000 € wären zeitweise nur noch 4.000 € wert. Um wie viel Prozent wäre der Wert gefallen?",
-          "answer": 20,
-          "unit": "%",
-          "tolerance": 0.1,
-          "explanation": "Verlust: 5.000 € − 4.000 € = 1.000 €. Bezogen auf den Startwert: 1.000 € ÷ 5.000 € = 0,20 = 20 %.",
+          "lena": true,
+          "question": "Lena stellt sich die Frage aus dem Abschnitt: Was wäre, wenn ihre 5.000 € in einem Jahr 15 % verlieren? Wie viele Euro wären dann noch übrig?",
+          "answer": 4250,
+          "unit": "€",
+          "tolerance": 0.01,
+          "explanation": "15 % von 5.000 € sind 0,15 × 5.000 € = 750 €. Übrig bleiben 5.000 € − 750 € = 4.250 €, also etwas mehr als in ihrem Gedankenspiel mit −20 %.",
           "sources": [
             {
               "q": "libretexts",
@@ -507,17 +524,16 @@
               "section": "13.3 Evaluating Your Personal Risk Tolerance in Investing",
               "pdfPage": 135
             }
-          ],
-          "lena": true
+          ]
         },
         {
           "id": "m01-l14-s3-a2",
           "type": "calc",
-          "question": "Eine Anlage fällt von 100 € auf 80 €, also um 20 %. Um wie viel Prozent muss sie danach steigen, damit sie wieder 100 € wert ist?",
-          "answer": 25,
+          "question": "Eine Anlage über 4.000 € verliert in einem Einbruch 25 %. Um wie viel Prozent muss sie danach steigen, damit sie wieder 4.000 € wert ist? Runde auf eine Nachkommastelle.",
+          "answer": 33.3,
           "unit": "%",
           "tolerance": 0.1,
-          "explanation": "Es fehlen 20 €, aber der Anstieg rechnet sich vom kleineren Betrag 80 €: 20 € ÷ 80 € = 0,25 = 25 %. Wie bei OpenStax (+50 % und −50 % ergeben am Ende ein Minus) gleichen sich gleich große Prozente nicht aus.",
+          "explanation": "Nach −25 % sind noch 3.000 € übrig. Es fehlen 1.000 €, gerechnet vom kleineren Betrag: 1.000 € ÷ 3.000 € ≈ 33,3 %. Gleich große Prozente gleichen sich nicht aus, darum braucht das Aufholen Zeit.",
           "sources": [
             {
               "q": "openstax",
@@ -525,6 +541,12 @@
               "section": "15.1 Risk and Return to an Individual Asset",
               "bookPage": 453,
               "pdfPage": 468
+            },
+            {
+              "q": "libretexts",
+              "chapter": "13 Risk, Return, and Asset Allocation",
+              "section": "13.3 Evaluating Your Personal Risk Tolerance in Investing",
+              "pdfPage": 134
             }
           ]
         },
@@ -532,15 +554,15 @@
           "id": "m01-l14-s3-a3",
           "type": "case",
           "lena": true,
-          "question": "Welche Umstände sprechen dafür, dass Lena ein zeitweises Minus von 20 % eher verkraften könnte?",
+          "question": "Welcher Umstand stärkt Lenas Fähigkeit, ein zeitweises Minus von 20 % zu verkraften?",
           "options": [
-            "Sie hat 3.600 € Notgroschen extra und einen Zeithorizont von 10 Jahren und mehr.",
-            "Sie braucht die 5.000 € schon im nächsten Monat.",
-            "Sie hat keinerlei Ersparnisse außerhalb der 5.000 €.",
-            "Sie will das Geld nächstes Jahr für einen Urlaub ausgeben."
+            "Ihr Notgroschen von 3.600 € liegt getrennt von den 5.000 €.",
+            "Sie nimmt sich fest vor, bei einem Minus ruhig zu bleiben.",
+            "Sie hofft, mit einer Anlage mehr Ertrag zu bekommen als auf dem Sparkonto.",
+            "Sie würde bei einem Minus sofort verkaufen, um Schlimmeres zu verhindern."
           ],
           "answer": 0,
-          "explanation": "Ein Notgroschen außerhalb der Anlage und ein langer Zeithorizont erhöhen die Fähigkeit, Verluste auszuhalten. Die anderen Optionen beschreiben einen kurzen Zeithorizont oder fehlende Reserven.",
+          "explanation": "Fähigkeit heißt: einen Verlust verkraften, ohne dass Miete oder Essen in Gefahr sind. Ein Notgroschen außerhalb der Anlage hilft genau dabei. Ruhig zu bleiben ist dagegen eine Frage der Bereitschaft.",
           "sources": [
             {
               "q": "libretexts",
@@ -566,7 +588,7 @@
             "Vermögensaufbau über 10 Jahre",
             "Ruhestand in 30 Jahren"
           ],
-          "explanation": "Je weiter ein Ziel entfernt ist, desto mehr Zeit bleibt, einen Einbruch aufzuholen. Für nahe Ziele empfehlen die Bücher sichere Anlagen.",
+          "explanation": "Je weiter ein Ziel entfernt ist, desto mehr Zeit bleibt, einen Einbruch aufzuholen. Für nahe Ziele passt eher eine sichere Anlage.",
           "sources": [
             {
               "q": "libretexts",
@@ -585,40 +607,46 @@
         {
           "id": "m01-l14-s3-a5",
           "type": "gap",
-          "text": "Deine Risikotoleranz hängt von deiner {0} ab, Verluste zu verkraften, und von deiner {1}, Schwankungen auszuhalten. Bei einem {2} Zeithorizont bleibt mehr Zeit, Verluste aufzuholen.",
+          "text": "Ein Notgroschen und ein festes Einkommen stärken deine {0}, Verluste zu verkraften. Ob du bei einem Einbruch ruhig bleibst, ist eine Frage deiner {1}. Für Geld, das du in zwei Jahren brauchst, passt eher eine {2} Anlage.",
           "gaps": [
             {
               "options": [
                 "Fähigkeit",
-                "Pflicht",
-                "Bank"
+                "Bereitschaft",
+                "Rendite"
               ],
               "answer": 0
             },
             {
               "options": [
-                "Steuer",
+                "Fähigkeit",
                 "Bereitschaft",
-                "Rendite"
+                "Liquidität"
               ],
               "answer": 1
             },
             {
               "options": [
-                "kurzen",
-                "festen",
-                "langen"
+                "riskante",
+                "stark schwankende",
+                "sichere"
               ],
               "answer": 2
             }
           ],
-          "explanation": "Laut LibreTexts beschreibt Risikotoleranz die Fähigkeit und die Bereitschaft, Wertschwankungen und Verluste zu tragen. Ein langer Zeithorizont gibt Zeit, sich von Einbrüchen zu erholen.",
+          "explanation": "Reserven und Einkommen betreffen die Fähigkeit, Verluste zu tragen, das Ruhigbleiben die Bereitschaft. Wer das Geld in ein bis drei Jahren braucht, hat wenig Zeit zum Aufholen und wählt eher sicher.",
           "sources": [
             {
               "q": "libretexts",
               "chapter": "13 Risk, Return, and Asset Allocation",
               "section": "13.3 Evaluating Your Personal Risk Tolerance in Investing",
               "pdfPage": 134
+            },
+            {
+              "q": "libretexts",
+              "chapter": "13 Risk, Return, and Asset Allocation",
+              "section": "13.1 The Relationship Between Risk and Return in Personal Finance",
+              "pdfPage": 129
             }
           ]
         },
@@ -626,14 +654,14 @@
           "id": "m01-l14-s3-a6",
           "type": "case",
           "lena": true,
-          "question": "Angenommen, Lena würde bei −20 % sehr nervös. Was wäre laut LibreTexts die größte Gefahr, wenn sie trotzdem viel Risiko eingeht?",
+          "question": "Angenommen, Lena würde bei −20 % sehr nervös. Was ist die größte Gefahr, wenn sie trotzdem viel Risiko eingeht?",
           "options": [
-            "Sie bekäme automatisch höhere Zinsen.",
-            "Ihr Notgroschen würde von selbst wachsen.",
             "Sie könnte im Einbruch in Panik verkaufen und den Verlust endgültig machen.",
-            "Die Inflation würde sinken."
+            "Ihr Verlust bliebe in jedem Fall vorübergehend, egal was sie tut.",
+            "Ihr Notgroschen würde dadurch automatisch kleiner.",
+            "Ihr Zeithorizont würde sich dadurch von selbst verlängern."
           ],
-          "answer": 2,
+          "answer": 0,
           "explanation": "Wer mehr Risiko eingeht, als er aushält, verkauft oft zum falschen Zeitpunkt. Dann wird aus einem vorübergehenden Minus ein echter Verlust.",
           "sources": [
             {

@@ -68,7 +68,7 @@
     "id": "smart-ziel",
     "term": "SMART-Ziel",
     "en": "SMART Goal",
-    "definition": "Ein SMART-Ziel ist ein [[finanzziel]], das fünf Bedingungen erfüllt: Es ist spezifisch (Specific), messbar (Measurable), erreichbar (Achievable), bedeutsam für dich (Relevant) und hat eine Frist (Time-bound). So wird aus einem vagen Vorsatz wie „mehr Geld zurücklegen“ ein überprüfbarer Plan wie „in drei Monaten 500 € zurücklegen“.",
+    "definition": "Ein SMART-Ziel ist ein [[finanzziel]], das fünf Bedingungen erfüllt: Es ist spezifisch (Specific), messbar (Measurable), erreichbar (Achievable), bedeutsam für dich (Relevant) und terminiert (Time-bound), hat also eine Frist mit festem Endpunkt. So wird aus einem vagen Vorsatz wie „mehr Geld zurücklegen“ ein überprüfbarer Plan wie „in drei Monaten 500 € zurücklegen“.",
     "short": "Ein Ziel, das spezifisch, messbar, erreichbar, bedeutsam und terminiert ist.",
     "home": "m01-l01-s2",
     "sources": [
@@ -87,7 +87,7 @@
     "id": "zeithorizont",
     "term": "Zeithorizont",
     "en": "Time Horizon",
-    "definition": "Der Zeithorizont ist die Zeitspanne, bis man das Geld für ein Ziel braucht. LibreTexts nennt in Kapitel 1.2 bis zu einem Jahr kurzfristig, ein bis fünf Jahre mittelfristig und mehr als fünf Jahre langfristig; an anderer Stelle zieht das Buch die Grenzen bei 3 und 10 Jahren. Je kürzer der Zeithorizont, desto wichtiger ist es, dass das eingesetzte Geld erhalten bleibt.",
+    "definition": "Der Zeithorizont ist die Zeitspanne, bis man das Geld für ein Ziel braucht. Dazu gibt es unterschiedliche Einteilungen: Eine verbreitete nennt bis zu einem Jahr kurzfristig, ein bis fünf Jahre mittelfristig und mehr als fünf Jahre langfristig; eine andere nennt 1 bis 3 Jahre kurzfristig, 3 bis 10 Jahre mittelfristig und 10 Jahre und mehr langfristig. Je kürzer der Zeithorizont, desto wichtiger ist es, dass das eingesetzte Geld erhalten bleibt.",
     "short": "Die Zeitspanne, bis du das Geld für ein Ziel brauchst.",
     "home": "m01-l01-s2",
     "sources": [
@@ -183,7 +183,7 @@
     "id": "marktteilnehmer",
     "term": "Marktteilnehmer",
     "en": "Market Participant",
-    "definition": "Marktteilnehmer sind alle, die auf einem [[finanzmarkt]] Geld anbieten oder suchen: Haushalte, Unternehmen, der Staat und Vermittler. Laut OpenStax gehören neben Fachleuten auch ganz normale Privatpersonen dazu. Vermittler machen die Geschäfte einfacher, schneller und sicherer.",
+    "definition": "Marktteilnehmer sind alle, die auf einem [[finanzmarkt]] Geld anbieten oder suchen: Haushalte, Unternehmen, der Staat und Vermittler. Neben Fachleuten gehören auch ganz normale Privatpersonen dazu. Vermittler machen die Geschäfte einfacher, schneller und sicherer.",
     "short": "Alle, die auf Finanzmärkten Geld anbieten oder suchen: Haushalte, Unternehmen, Staat und Vermittler.",
     "home": "m01-l02-s2",
     "sources": [
@@ -236,7 +236,7 @@
     "id": "finanzintermediaer",
     "term": "Finanzintermediär",
     "en": "Financial Intermediary",
-    "definition": "Ein Finanzintermediär ist ein Vermittler, der Geld von den einen annimmt und es anderen zur Verfügung stellt. Das bekannteste Beispiel ist die [[bank]]. Finanzintermediäre senken laut OpenStax die Kosten von Geldgeschäften, sammeln Informationen und helfen, Betrug zu verhindern.",
+    "definition": "Ein Finanzintermediär ist ein Vermittler, der Geld von den einen annimmt und es anderen zur Verfügung stellt. Das bekannteste Beispiel ist die [[bank]]. Finanzintermediäre senken die Kosten von Geldgeschäften, sammeln Informationen und helfen, Missbrauch und Betrug zu verhindern.",
     "short": "Vermittler, der Geld von den einen annimmt und es anderen zur Verfügung stellt, z. B. eine Bank.",
     "home": "m01-l02-s2",
     "sources": [
@@ -298,7 +298,7 @@
     "id": "finanzinstrument",
     "term": "Finanzinstrument",
     "en": "Financial Instrument",
-    "definition": "Ein Finanzinstrument ist ein handelbares Finanzprodukt, über das Geld vom Geldgeber zum Geldnehmer fließt. Ausgegeben wird es von Staaten, Unternehmen und Finanzeinrichtungen. OpenStax unterscheidet kurzfristige Instrumente (unter einem Jahr) und langfristige; die langfristigen teilt es in Schuldtitel und Beteiligungen.",
+    "definition": "Ein Finanzinstrument ist ein handelbares Finanzprodukt, über das Geld vom Geldgeber zum Geldnehmer fließt. Ausgegeben wird es von Staaten, Unternehmen und Finanzeinrichtungen. Man unterscheidet kurzfristige Instrumente (unter einem Jahr) und langfristige; die langfristigen teilt man in Schuldtitel und Beteiligungen.",
     "short": "Handelbares Finanzprodukt, über das Geld vom Geldgeber zum Geldnehmer fließt.",
     "home": "m01-l03-s1",
     "sources": [
@@ -433,7 +433,7 @@
     "id": "anleihe",
     "term": "Anleihe",
     "en": "Bond",
-    "definition": "Mit einer Anleihe leiht man einem Staat oder einem Unternehmen Geld; sie ist damit [[fremdkapital]]. Ein Vertrag legt fest, wann und wie viel gezahlt wird, und am Ende wird der geliehene Betrag zurückgezahlt. Laut LibreTexts sind Anleihen planbarer und meist sicherer als eine [[aktie]].",
+    "definition": "Mit einer Anleihe leiht man einem Staat oder einem Unternehmen Geld; sie ist damit [[fremdkapital]]. Ein Vertrag legt fest, wann und wie viel gezahlt wird, und am Ende wird der geliehene Betrag zurückgezahlt. Anleihen gelten als planbarer und meist sicherer als eine [[aktie]].",
     "short": "Ein Schuldschein: Du leihst einem Staat oder Unternehmen Geld und bekommst vereinbarte Zahlungen.",
     "home": "m01-l03-s2",
     "sources": [
@@ -461,6 +461,7 @@
       "m01-l03-s2",
       "m01-l13-s1",
       "m01-l14-s1",
+      "m01-l15-s1",
       "m01-l15-s2",
       "m01-l16-s2",
       "m01-l17-s1"
@@ -470,7 +471,7 @@
     "id": "sparen",
     "term": "Sparen",
     "en": "Saving",
-    "definition": "Sparen heißt, Geld sicher für kurz- und mittelfristige Ziele zurückzulegen, etwa für Notfälle, einen Urlaub oder einen geplanten Kauf. Gespartes Geld gibt Sicherheit, weil man Überraschungen ohne Schulden bezahlen kann. Bei kurzfristigen Zielen ist der Erhalt des Geldes am wichtigsten.",
+    "definition": "Sparen heißt, Geld sicher für kurz- und mittelfristige Ziele zurückzulegen, etwa für Notfälle, einen Urlaub oder einen geplanten Kauf. Gespartes Geld gibt Sicherheit, weil man Überraschungen ohne Schulden bezahlen kann. Bei kurzfristigen Zielen ist der Erhalt des Geldes besonders wichtig.",
     "short": "Geld sicher für kurz- und mittelfristige Ziele zurücklegen.",
     "home": "m01-l03-s3",
     "sources": [
@@ -736,8 +737,8 @@
     "id": "zentralbank",
     "term": "Zentralbank",
     "en": "Central Bank",
-    "definition": "Eine Zentralbank ist die oberste Bank eines Landes, sozusagen die Bank der Banken: Sie verleiht Geld an Geschäftsbanken und legt den Zins dafür fest. Die Bücher nennen als Beispiel die US-Notenbank Federal Reserve („Fed“). Sie will laut OpenStax stabile Preise und gemäßigte Zinsen, senkt Zinsen, um eine schwache Wirtschaft anzukurbeln, und hebt sie, wenn die Preise schneller steigen.",
-    "short": "Die Bank der Banken eines Landes, die den Zins für Geld an Geschäftsbanken festlegt (Beispiel: US-Notenbank Fed).",
+    "definition": "Eine Zentralbank ist sozusagen die Bank der Banken: Sie verleiht Geld an Geschäftsbanken und legt den Zins dafür fest. Ein Beispiel ist die US-Notenbank Federal Reserve („Fed“). Zu ihren wichtigsten Zielen gehören stabile Preise und gemäßigte Zinsen. Sie senkt Zinsen, um eine schwache Wirtschaft anzukurbeln, und hebt sie, wenn die Preise schneller steigen.",
+    "short": "Die Bank der Banken: Sie legt den Zins für Geld an Geschäftsbanken fest (Beispiel: US-Notenbank Fed).",
     "home": "m01-l05-s3",
     "sources": [
       {
@@ -816,7 +817,7 @@
     "id": "vpi",
     "term": "Verbraucherpreisindex",
     "en": "Consumer Price Index (CPI)",
-    "definition": "Der Verbraucherpreisindex misst, wie sich die Preise eines festen Warenkorbs verändern. Der Warenkorb enthält Dinge, die ein typischer Haushalt kauft, etwa Lebensmittel, Wohnen, Kleidung und Verkehr. Steigt der Index, gibt es [[inflation]]. Das OpenStax-Buch beschreibt den US-Index, den eine US-Behörde jeden Monat berechnet.",
+    "definition": "Der Verbraucherpreisindex misst, wie sich die Kosten eines festen Warenkorbs verändern. Der Warenkorb enthält Dinge, die eine typische Familie kauft, etwa Lebensmittel, Wohnen, Kleidung und Verkehr. Steigt der Index, gibt es [[inflation]]. In den USA berechnet eine Behörde den Index jeden Monat.",
     "short": "Eine Kennzahl, die die Preisentwicklung eines typischen Warenkorbs misst.",
     "home": "m01-l06-s1",
     "sources": [
@@ -1321,8 +1322,8 @@
     "id": "apr",
     "term": "APR",
     "en": "Annual Percentage Rate",
-    "definition": "APR ist eine in den USA übliche Angabe für den Jahreszins eines [[Kredits|kredit]]. Das US-Lehrbuch LibreTexts beschreibt sie als jährliche Gesamtkosten eines Kredits, einschließlich Zinsen und Gebühren. Es handelt sich um einen US-Begriff; welche Angaben in Deutschland gelten, ist damit nicht beschrieben.",
-    "short": "US-Angabe für die jährlichen Kosten eines Kredits.",
+    "definition": "APR (Annual Percentage Rate) ist eine in den USA übliche Angabe zu einem [[kredit]]: die jährlichen Gesamtkosten des Kredits, einschließlich Zinsen und Gebühren. Es handelt sich um einen US-Begriff; welche Angaben in Deutschland gelten, ist damit nicht beschrieben.",
+    "short": "US-Angabe für die jährlichen Gesamtkosten eines Kredits, inklusive Gebühren.",
     "home": "m01-l12-s3",
     "sources": [
       {
@@ -1525,7 +1526,7 @@
     "id": "marktrisiko",
     "term": "Marktrisiko",
     "en": "Market Risk",
-    "definition": "Das Marktrisiko ist die Gefahr, dass eine Anlage an Wert verliert, weil sich die Wirtschaft oder der ganze Markt bewegt. Auslöser sind Ereignisse, die fast alle Unternehmen treffen, etwa Pandemien, große Unwetter oder Zinsentscheidungen einer [[zentralbank]]. Dieses [[risiko]] lässt sich durch Streuen nicht beseitigen. Hinweis: Im Anleihe-Kapitel verwendet OpenStax „market risk“ auch für das Zinsänderungsrisiko.",
+    "definition": "Das Marktrisiko ist die Gefahr, dass eine Anlage an Wert verliert, weil sich die Wirtschaft oder der ganze Markt bewegt. Auslöser sind Ereignisse, die fast alle Unternehmen treffen, etwa Pandemien, große Unwetter oder Zinsentscheidungen einer [[zentralbank]]. Dieses [[risiko]] lässt sich durch Streuen nicht beseitigen. Hinweis: Dazu gibt es unterschiedliche Definitionen: Manchmal wird auch das Zinsänderungsrisiko von Anleihen „market risk“ genannt.",
     "short": "Das Risiko, dass Bewegungen des ganzen Marktes den Wert einer Anlage ändern.",
     "home": "m01-l14-s2",
     "sources": [
@@ -1559,8 +1560,8 @@
         "q": "openstax",
         "chapter": "10 Bonds and Bond Valuation",
         "section": "10.4 Risks of Interest Rates and Default",
-        "bookPage": 301,
-        "pdfPage": 316
+        "bookPage": 302,
+        "pdfPage": 317
       }
     ],
     "usedIn": [
@@ -1598,7 +1599,7 @@
     "id": "zinsaenderungsrisiko",
     "term": "Zinsänderungsrisiko",
     "en": "Interest Rate Risk",
-    "definition": "Das Zinsänderungsrisiko ist die Gefahr, dass sich der Wert einer [[anleihe]] ändert, weil sich die Zinsen ändern. Steigen die Zinsen, fällt der Wert bereits ausgegebener Anleihen. Laut OpenStax wächst dieses Risiko meist, je länger man eine Anleihe hält; auch Anleihen ohne Ausfall können dadurch im Wert schwanken.",
+    "definition": "Das Zinsänderungsrisiko ist die Gefahr, dass sich der Wert einer [[anleihe]] ändert, weil sich die Zinsen ändern. Steigen die Zinsen, fällt der Wert bereits ausgegebener Anleihen. Dieses Risiko wächst meist, je länger man eine Anleihe hält; auch Anleihen ohne Ausfall können dadurch im Wert schwanken.",
     "short": "Das Risiko, dass steigende Zinsen den Wert vorhandener Anleihen senken.",
     "home": "m01-l14-s2",
     "sources": [
@@ -1632,7 +1633,7 @@
     "id": "ausfallrisiko",
     "term": "Ausfallrisiko",
     "en": "Default Risk / Credit Risk",
-    "definition": "Das Ausfallrisiko ist die Gefahr, dass ein Schuldner zu spät oder gar nicht zahlt, zum Beispiel ein Unternehmen, das eine [[anleihe]] ausgegeben hat. US-Staatsanleihen gelten laut OpenStax als praktisch frei davon, die meisten Unternehmensanleihen nicht. Für ein höheres Ausfallrisiko verlangen Anleger einen höheren Ertrag.",
+    "definition": "Das Ausfallrisiko ist die Gefahr, dass ein Schuldner zu spät oder gar nicht zahlt, zum Beispiel ein Unternehmen, das eine [[anleihe]] ausgegeben hat. US-Staatsanleihen gelten als praktisch frei davon, die meisten Unternehmensanleihen nicht. Für ein höheres Ausfallrisiko verlangen Anleger einen höheren Ertrag.",
     "short": "Das Risiko, dass ein Schuldner seine Zahlungen nicht oder zu spät leistet.",
     "home": "m01-l14-s2",
     "sources": [
@@ -1674,7 +1675,7 @@
     "id": "liquiditaetsrisiko",
     "term": "Liquiditätsrisiko",
     "en": "Liquidity Risk",
-    "definition": "Das Liquiditätsrisiko ist die Gefahr, dass du eine Anlage nicht schnell oder nur schwer verkaufen kannst. Es geht also um fehlende [[liquiditaet]]. Laut OpenStax verlangen Anleger für schwer verkäufliche Anlagen einen höheren Ertrag als Ausgleich.",
+    "definition": "Das Liquiditätsrisiko ist die Gefahr, dass du eine Anlage nicht schnell oder nur schwer verkaufen kannst. Es geht also um fehlende [[liquiditaet]]. Für schwer verkäufliche Anlagen verlangen Anleger einen höheren Ertrag als Ausgleich.",
     "short": "Das Risiko, eine Anlage nicht schnell zu Geld machen zu können.",
     "home": "m01-l14-s2",
     "sources": [
@@ -1874,7 +1875,7 @@
     "id": "kupon",
     "term": "Kupon",
     "en": "Coupon",
-    "definition": "Der Kupon ist die regelmäßige Zinszahlung einer [[anleihe]]. Er berechnet sich als [[nennwert]] × Kuponsatz. Der Kuponsatz wird immer pro Jahr angegeben und bleibt meist über die ganze [[laufzeit]] gleich; bei halbjährlicher Zahlung teilt man ihn durch 2.",
+    "definition": "Der Kupon ist die regelmäßige Zinszahlung einer [[anleihe]]. Er berechnet sich als [[nennwert]] × Kuponsatz. Der Kuponsatz wird immer pro Jahr angegeben und bleibt meist über die ganze [[laufzeit]] gleich; bei halbjährlicher Zahlung teilt man ihn durch 2, bei vierteljährlicher durch 4.",
     "short": "Regelmäßige Zinszahlung einer Anleihe: Nennwert × Kuponsatz.",
     "home": "m01-l16-s2",
     "sources": [
@@ -2061,7 +2062,7 @@
     "id": "geldmarkt",
     "term": "Geldmarkt",
     "en": "Money Market",
-    "definition": "Der Geldmarkt ist der Teil des [[Finanzmarkts|finanzmarkt]] für sehr kurzfristige Anlagen mit einer [[laufzeit]] unter einem Jahr. Seine Kennzeichen sind geringes [[risiko]] und hohe [[liquiditaet]], dafür meist eine niedrige [[rendite]]. Privatanleger nutzen ihn meist über Geldmarktfonds.",
+    "definition": "Der Geldmarkt ist der Teil des [[Finanzmarkts|finanzmarkt]] für sehr kurzfristige Anlagen mit einer [[laufzeit]] unter einem Jahr. Seine Kennzeichen sind geringes [[risiko]] und hohe [[liquiditaet]], dafür meist eine niedrige [[rendite]]. Weil dort oft sehr große Beträge gehandelt werden, nutzen Privatanleger ihn über Geldmarktfonds oder bestimmte ETFs.",
     "short": "Markt für sehr kurzfristige, sichere und liquide Anlagen.",
     "home": "m01-l17-s3",
     "sources": [
@@ -2090,6 +2091,13 @@
         "chapter": "12 Investment Basics: Stocks, Bonds, Mutual Funds, and Money Markets",
         "section": "12.4 Chapter 12 Summary",
         "pdfPage": 125
+      },
+      {
+        "q": "openstax",
+        "chapter": "12 Historical Performance of US Markets",
+        "section": "12.1 Overview of US Financial Markets",
+        "bookPage": 355,
+        "pdfPage": 370
       }
     ],
     "usedIn": [
@@ -2100,7 +2108,7 @@
     "id": "sachwerte",
     "term": "Sachwerte",
     "en": "Real Assets",
-    "definition": "Sachwerte sind greifbare Anlagen wie Immobilien, Gold oder Rohstoffe. Sie bilden eine eigene [[anlageklasse]]. Laut dem Zweitbuch können sie die [[diversifikation]] verbessern und vor [[inflation]] schützen.",
+    "definition": "Sachwerte sind greifbare Anlagen wie Immobilien, Gold oder Rohstoffe. Sie bilden eine eigene [[anlageklasse]]. Sie können die [[diversifikation]] verbessern und vor [[inflation]] schützen.",
     "short": "Greifbare Anlagen wie Immobilien, Gold oder Rohstoffe.",
     "home": "m01-l17-s3",
     "sources": [

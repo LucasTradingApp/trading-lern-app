@@ -8,7 +8,7 @@
    "blocks": [
     {
      "type": "text",
-     "text": "Stell dir vor, jemand bietet dir 1.000 € an: entweder heute oder in fünf Jahren. Die meisten nehmen das Geld sofort. Dahinter steckt eine der wichtigsten Ideen der Finanzwelt, der [[zeitwert-des-geldes]] (Time Value of Money, kurz TVM). **Ein Euro heute ist mehr wert als ein Euro in der Zukunft.**\n\nDie beiden Bücher nennen dafür mehrere Gründe:\n- **Zinsen:** Geld, das du heute hast, kannst du sparen oder anlegen. Es bringt [[zinsen|zins]] und ist später mehr.\n- **Inflation:** Steigen die Preise, kaufst du mit demselben Betrag später weniger. Die [[kaufkraft]] sinkt.\n- **Unsicherheit:** Ein Versprechen, später zu zahlen, kann platzen. Geld in der Hand ist sicher.\n- **Ungeduld:** OpenStax nennt zusätzlich, dass Menschen von Natur aus lieber jetzt als später kaufen.\n\nWer auf Geld verzichtet und es erst später bekommt, will dafür also einen Ausgleich: mehr Geld in der Zukunft. Genau diese Rolle spielt der [[zins]].\n\nOpenStax betont außerdem: Je länger das Geld angelegt ist und je höher der [[zinssatz]], desto stärker wächst es. **Zeit und Zinssatz** sind die beiden Stellschrauben, die dir in den nächsten Lektionen immer wieder begegnen."
+     "text": "Stell dir vor, jemand bietet dir 1.000 € an: entweder heute oder in fünf Jahren. Die meisten nehmen das Geld sofort. Dahinter steckt eine der wichtigsten Ideen der Finanzwelt, der [[zeitwert-des-geldes]] (Time Value of Money, kurz TVM). **Ein Euro heute ist mehr wert als ein Euro in der Zukunft.**\n\nDafür gibt es mehrere Gründe:\n- **Zinsen:** Geld, das du heute hast, kannst du sparen oder anlegen. Es bringt [[zinsen|zins]] und ist später mehr.\n- **Inflation:** Steigen die Preise, kaufst du mit demselben Betrag später weniger. Die [[kaufkraft]] sinkt.\n- **Unsicherheit:** Ein Versprechen, später zu zahlen, kann platzen. Geld in der Hand ist sicher.\n- **Ungeduld:** Menschen kaufen von Natur aus lieber jetzt als später.\n\nWer auf Geld verzichtet und es erst später bekommt, will dafür also einen Ausgleich: mehr Geld in der Zukunft. Genau diese Rolle spielt der [[zins]].\n\nAußerdem gilt: Je länger das Geld angelegt ist und je höher der [[zinssatz]], desto stärker wächst es. **Zeit und Zinssatz** sind die beiden Stellschrauben, die dir in den nächsten Lektionen immer wieder begegnen."
     },
     {
      "type": "box",
@@ -55,15 +55,15 @@
     {
      "id": "m01-l08-s1-a1",
      "type": "mc",
-     "question": "Was besagt der Zeitwert des Geldes?",
+     "question": "Dir werden 500 € angeboten: heute oder in drei Jahren. Du brauchst das Geld sowieso erst in drei Jahren. Welcher Grund spricht trotzdem dafür, es heute zu nehmen?",
      "options": [
-      "Geld verliert jedes Jahr genau 2 % an Wert.",
-      "Ein Euro heute ist mehr wert als ein Euro in der Zukunft.",
-      "Geld ist zu jedem Zeitpunkt gleich viel wert.",
-      "Ein Euro in der Zukunft ist mehr wert als ein Euro heute."
+      "Du kannst es bis dahin anlegen, sodass es Zinsen bringt.",
+      "In drei Jahren sind 500 € mehr wert als heute.",
+      "Eine spätere Zahlung ist sicherer als Geld in der Hand.",
+      "Bis dahin steigt die Kaufkraft der 500 €."
      ],
-     "answer": 1,
-     "explanation": "Der Zeitwert des Geldes sagt: Geld, das du heute hast, ist mehr wert, weil es Zinsen bringen kann und spätere Zahlungen unsicher sind. Eine feste Zahl wie 2 % gehört nicht zur Definition.",
+     "answer": 0,
+     "explanation": "Auch wenn du das Geld erst später brauchst, kann es in der Zwischenzeit Zinsen bringen. Spätere Zahlungen sind unsicherer, und bei Inflation sinkt die Kaufkraft, statt zu steigen.",
      "sources": [
       {
        "q": "openstax",
@@ -83,20 +83,20 @@
     {
      "id": "m01-l08-s1-a2",
      "type": "multi",
-     "question": "Welche Gründe nennen die Bücher dafür, dass Geld heute mehr wert ist? (Mehrere richtig)",
+     "question": "Eine Freundin will dir 1.000 € erst in fünf Jahren zurückgeben statt heute. Welche Nachteile hast du dadurch? (Mehrere richtig)",
      "options": [
-      "Heutiges Geld kann Zinsen bringen.",
-      "Inflation senkt die Kaufkraft späteren Geldes.",
-      "Spätere Zahlungen sind unsicher.",
-      "Geldscheine werden mit der Zeit gedruckt und daher wertlos.",
-      "Zinsen sind in der Zukunft immer null."
+      "Dir entgehen die Zinsen, die das Geld in diesen fünf Jahren bringen könnte.",
+      "Steigen die Preise, kaufst du in fünf Jahren mit den 1.000 € weniger als heute.",
+      "Das Versprechen könnte platzen, und du bekommst das Geld gar nicht.",
+      "Die 1.000 € in fünf Jahren bringen dir bis dahin selbst Zinsen.",
+      "Die Kaufkraft der 1.000 € steigt in dieser Zeit."
      ],
      "answers": [
       0,
       1,
       2
      ],
-     "explanation": "Zinsen, Inflation und Unsicherheit sind die Gründe aus beiden Büchern. Die anderen beiden Aussagen stehen nirgends und stimmen so nicht.",
+     "explanation": "Zinsen, Inflation und Unsicherheit sind Gründe für den Zeitwert des Geldes. Geld, das du erst später bekommst, kann vorher keine Zinsen für dich bringen, und Inflation senkt die Kaufkraft.",
      "sources": [
       {
        "q": "openstax",
@@ -116,46 +116,42 @@
     {
      "id": "m01-l08-s1-a3",
      "type": "tf",
-     "statement": "Inflation sorgt dafür, dass ein Betrag in der Zukunft mehr kaufen kann als heute.",
-     "answer": false,
-     "explanation": "Inflation heißt steigende Preise. Mit demselben Betrag kannst du später also weniger kaufen, nicht mehr.",
+     "statement": "Der Zins ist ein Ausgleich dafür, dass jemand auf Geld verzichtet und es erst später bekommt.",
+     "answer": true,
+     "explanation": "Wer auf Geld verzichtet, will dafür mehr Geld in der Zukunft. Diesen Ausgleich liefert der Zins.",
      "sources": [
-      {
-       "q": "libretexts",
-       "chapter": "6 Applying Time Value of Money Concepts",
-       "section": "6.1 Time Value of Money (TVM): Present and Future Value Concepts",
-       "pdfPage": 48
-      },
       {
        "q": "openstax",
        "chapter": "7 Time Value of Money I: Single Payment Value",
-       "section": "7.1 Now versus Later Concepts",
-       "bookPage": 192,
-       "pdfPage": 207
+       "section": "7 Why It Matters",
+       "bookPage": 191,
+       "pdfPage": 206
       }
      ]
     },
     {
      "id": "m01-l08-s1-a4",
      "type": "gap",
-     "text": "Je {0} das Geld angelegt ist und je {1} der Zinssatz, desto stärker wächst es.",
+     "text": "Anna legt 1.000 € für 10 Jahre zu 3 % an, Ben legt 1.000 € für 5 Jahre zu 3 % an. Am Ende hat {0} mehr Geld, weil {1}.",
      "gaps": [
       {
        "options": [
-        "kürzer",
-        "länger"
+        "Anna",
+        "Ben",
+        "keiner von beiden"
        ],
-       "answer": 1
+       "answer": 0
       },
       {
        "options": [
-        "niedriger",
-        "höher"
+        "das Geld länger angelegt ist",
+        "der Zinssatz höher ist",
+        "der Anfangsbetrag größer ist"
        ],
-       "answer": 1
+       "answer": 0
       }
      ],
-     "explanation": "Mehr Zeit und ein höherer Zinssatz lassen Geld stärker wachsen. Das sind die beiden Stellschrauben des Zeitwerts.",
+     "explanation": "Betrag und Zinssatz sind gleich, nur die Zeit unterscheidet sich. Je länger das Geld angelegt ist, desto stärker wächst es.",
      "sources": [
       {
        "q": "openstax",
@@ -172,12 +168,12 @@
      "question": "Welche Aussage stimmt NICHT?",
      "options": [
       "Wer auf Geld verzichtet, möchte dafür einen Ausgleich.",
-      "Der Zins ist ein Ausgleich dafür, dass man Geld erst später bekommt.",
-      "Ein Zahlungsversprechen für später ist genauso sicher wie Geld in der Hand.",
-      "Menschen kaufen laut OpenStax lieber jetzt als später."
+      "Zeit und Zinssatz bestimmen, wie stark angelegtes Geld wächst.",
+      "Bei steigenden Preisen sinkt die Kaufkraft eines festen Betrags.",
+      "Ein Euro in fünf Jahren ist mehr wert als ein Euro heute, weil er bis dahin Zinsen bringt."
      ],
-     "answer": 2,
-     "explanation": "Ein Versprechen, später zu zahlen, kann platzen. Deshalb ist Geld in der Hand sicherer, und genau das ist einer der Gründe für den Zeitwert des Geldes.",
+     "answer": 3,
+     "explanation": "Es ist umgekehrt: Der Euro, den du heute hast, kann Zinsen bringen. Deshalb ist ein Euro heute mehr wert als ein Euro in fünf Jahren.",
      "sources": [
       {
        "q": "openstax",
@@ -185,6 +181,19 @@
        "section": "7 Why It Matters",
        "bookPage": 191,
        "pdfPage": 206
+      },
+      {
+       "q": "openstax",
+       "chapter": "7 Time Value of Money I: Single Payment Value",
+       "section": "7.1 Now versus Later Concepts",
+       "bookPage": 192,
+       "pdfPage": 207
+      },
+      {
+       "q": "libretexts",
+       "chapter": "6 Applying Time Value of Money Concepts",
+       "section": "6.1 Time Value of Money (TVM): Present and Future Value Concepts",
+       "pdfPage": 48
       }
      ]
     }
@@ -196,7 +205,7 @@
    "blocks": [
     {
      "type": "text",
-     "text": "Jede Entscheidung hat einen Preis, der auf keinem Kassenzettel steht. Wenn du dich für eine Möglichkeit entscheidest, gibst du die anderen auf. Den Wert der Möglichkeit, auf die du verzichtest, nennt man [[opportunitaetskosten]] (Opportunity Cost).\n\nOpenStax erklärt das am Beispiel Studium: Wer vier Jahre studiert, verzichtet in dieser Zeit auf ein Gehalt und auf Berufserfahrung. Das sind die Opportunitätskosten des Studiums. Man hofft natürlich, dass sich der Verzicht später durch ein höheres Einkommen lohnt.\n\nBeim Geld ist es genauso. Lässt du 1.000 € einfach liegen, verzichtest du auf die [[zinsen|zins]], die sie auf einem Sparkonto bringen könnten. **Auch Nichtstun hat Opportunitätskosten.** Legst du Geld für einen Hauskauf auf ein Sparkonto, verzichtest du vielleicht auf eine Anlage, die mehr einbringen würde.\n\nOpenStax nennt noch ein Beispiel aus den USA: Wer Schulden auf einer Kreditkarte mit 24 % Zinsen pro Jahr hat, fährt meist besser, wenn er zuerst diese Schulden abbaut, statt Geld anzulegen. Die Zinsen auf die Schulden sind höher als das, was eine Anlage voraussichtlich einbringt.\n\nLibreTexts fasst es so zusammen: Wer auf Geld wartet, dem entgeht etwas. Der [[zeitwert-des-geldes]] hilft, solche Möglichkeiten fair zu vergleichen."
+     "text": "Jede Entscheidung hat einen Preis, der auf keinem Kassenzettel steht. Wenn du dich für eine Möglichkeit entscheidest, gibst du die anderen auf. Den Wert der Möglichkeit, auf die du verzichtest, nennt man [[opportunitaetskosten]] (Opportunity Cost).\n\nEin Beispiel ist das Studium: Wer vier Jahre studiert, verzichtet in dieser Zeit auf ein Gehalt und auf Berufserfahrung. Das sind die Opportunitätskosten des Studiums. Man hofft natürlich, dass sich der Verzicht später durch ein höheres Einkommen lohnt.\n\nBeim Geld ist es genauso. Lässt du 1.000 € einfach liegen, verzichtest du auf die [[zinsen|zins]], die sie auf einem Sparkonto bringen könnten. **Auch Nichtstun hat Opportunitätskosten.** Legst du Geld für einen Hauskauf auf ein Sparkonto, verzichtest du vielleicht auf eine Anlage, die mehr einbringen würde.\n\nEin Beispiel aus den USA: Wer Schulden auf einer Kreditkarte mit 24 % Zinsen pro Jahr hat, fährt meist besser, wenn er zuerst diese Schulden abbaut, statt Geld anzulegen. Die Zinsen auf die Schulden sind höher als das, was eine Anlage voraussichtlich einbringt.\n\nKurz gesagt: Wer auf Geld wartet, dem entgeht etwas. Der [[zeitwert-des-geldes]] hilft, solche Möglichkeiten fair zu vergleichen."
     },
     {
      "type": "box",
@@ -235,15 +244,15 @@
     {
      "id": "m01-l08-s2-a1",
      "type": "mc",
-     "question": "Jemand studiert vier Jahre, statt direkt zu arbeiten. Was sind laut OpenStax die Opportunitätskosten?",
+     "question": "Tom hat 3.000 € gespart. Er bezahlt damit eine Reise, statt das Geld auf ein Sparkonto mit Zinsen zu legen. Was sind seine Opportunitätskosten?",
      "options": [
-      "Die Studiengebühren, die auf der Rechnung stehen",
-      "Die Bücher, die man fürs Studium kauft",
-      "Der Kaffee in der Mensa",
-      "Das entgangene Gehalt und die entgangene Berufserfahrung"
+      "Die Zinsen, die das Geld auf dem Sparkonto gebracht hätte",
+      "Der Preis der Reise, der auf der Rechnung steht",
+      "Nichts, weil er das Geld nicht verloren, sondern ausgegeben hat",
+      "Die Kosten, die ihm auf der Reise noch entstehen"
      ],
-     "answer": 3,
-     "explanation": "Opportunitätskosten sind das, worauf man verzichtet. Wer studiert, verzichtet auf vier Jahre Gehalt und Berufserfahrung.",
+     "answer": 0,
+     "explanation": "Opportunitätskosten sind der Wert der Möglichkeit, auf die man verzichtet. Tom verzichtet auf die Zinsen vom Sparkonto. Der Reisepreis steht auf der Rechnung, Opportunitätskosten stehen auf keinem Kassenzettel.",
      "sources": [
       {
        "q": "openstax",
@@ -251,15 +260,21 @@
        "section": "7.4 Applications of TVM in Finance",
        "bookPage": 221,
        "pdfPage": 236
+      },
+      {
+       "q": "libretexts",
+       "chapter": "6 Applying Time Value of Money Concepts",
+       "section": "6.4 Chapter 6 Summary (Key Terms)",
+       "pdfPage": 57
       }
      ]
     },
     {
      "id": "m01-l08-s2-a2",
      "type": "tf",
-     "statement": "Wer sein Geld einfach liegen lässt und nichts tut, hat keine Opportunitätskosten.",
+     "statement": "Wer 1.000 € bar zu Hause liegen lässt und gar nichts damit macht, hat keine Opportunitätskosten.",
      "answer": false,
-     "explanation": "Auch Nichtstun ist eine Entscheidung. Man verzichtet zum Beispiel auf die Zinsen, die das Geld bringen könnte.",
+     "explanation": "Auch Nichtstun ist eine Entscheidung. Man verzichtet zum Beispiel auf die Zinsen, die das Geld auf einem Sparkonto bringen könnte.",
      "sources": [
       {
        "q": "openstax",
@@ -284,7 +299,7 @@
        "right": "Gehalt und Berufserfahrung"
       },
       {
-       "left": "Geld auf dem Sparkonto lassen",
+       "left": "Geld für einen Hauskauf auf dem Sparkonto lassen",
        "right": "Eine Anlage, die vielleicht mehr bringt"
       },
       {
@@ -306,26 +321,48 @@
     {
      "id": "m01-l08-s2-a4",
      "type": "gap",
-     "text": "Opportunitätskosten sind der Wert der Möglichkeit, auf die du {0}. Sie entstehen {1}.",
+     "text": "Jemand hat Kreditkartenschulden mit 24 % Zinsen pro Jahr. Eine Anlage würde voraussichtlich weniger bringen. Meist ist es besser, zuerst {0}. Wer stattdessen anlegt, verzichtet auf {1}.",
      "gaps": [
       {
        "options": [
-        "verzichtest",
-        "bestehst",
-        "hoffst"
+        "die Schulden abzubauen",
+        "Geld anzulegen",
+        "das Geld bar aufzubewahren"
        ],
        "answer": 0
       },
       {
        "options": [
-        "nur beim Kaufen",
-        "bei jeder Entscheidung",
-        "nur bei Schulden"
+        "die gesparten Schuldzinsen",
+        "die Zinsen der Anlage",
+        "gar nichts"
        ],
-       "answer": 1
+       "answer": 0
       }
      ],
-     "explanation": "Jede Wahl schließt andere Möglichkeiten aus. Deshalb gibt es Opportunitätskosten bei jeder Entscheidung, nicht nur beim Kaufen.",
+     "explanation": "Die Schuldzinsen sind höher als der erwartete Zuwachs der Anlage. Wer trotzdem anlegt, verzichtet darauf, sich diese hohen Zinsen zu sparen. Das sind seine Opportunitätskosten.",
+     "sources": [
+      {
+       "q": "openstax",
+       "chapter": "7 Time Value of Money I: Single Payment Value",
+       "section": "7.4 Applications of TVM in Finance",
+       "bookPage": 221,
+       "pdfPage": 236
+      }
+     ]
+    },
+    {
+     "id": "m01-l08-s2-a5",
+     "type": "error",
+     "question": "Welche Aussage über Opportunitätskosten stimmt NICHT?",
+     "options": [
+      "Sie stehen auf keinem Kassenzettel.",
+      "Beim Studium gehören das entgangene Gehalt und die entgangene Berufserfahrung dazu.",
+      "Sie entstehen nur, wenn man Geld ausgibt, nicht beim Sparen.",
+      "Wer Geld für einen Hauskauf auf ein Sparkonto legt, kann Opportunitätskosten haben."
+     ],
+     "answer": 2,
+     "explanation": "Opportunitätskosten entstehen bei jeder Entscheidung. Auch wer spart, verzichtet vielleicht auf eine Anlage, die mehr einbringen würde.",
      "sources": [
       {
        "q": "openstax",
@@ -341,28 +378,6 @@
        "pdfPage": 57
       }
      ]
-    },
-    {
-     "id": "m01-l08-s2-a5",
-     "type": "error",
-     "question": "Welche Aussage über das Kreditkarten-Beispiel aus OpenStax stimmt NICHT?",
-     "options": [
-      "Das Beispiel stammt aus den USA.",
-      "Die Schulden kosten 24 % Zinsen pro Jahr.",
-      "Laut Buch sollte man trotz der Schulden zuerst Geld anlegen.",
-      "Schulden abbauen kann mehr bringen als eine Anlage."
-     ],
-     "answer": 2,
-     "explanation": "Das Buch rät, zuerst die teuren Schulden abzubauen. Die 24 % Zinsen sind meist höher als das, was eine Anlage einbringt.",
-     "sources": [
-      {
-       "q": "openstax",
-       "chapter": "7 Time Value of Money I: Single Payment Value",
-       "section": "7.4 Applications of TVM in Finance",
-       "bookPage": 221,
-       "pdfPage": 236
-      }
-     ]
     }
    ],
    "id": "m01-l08-s2"
@@ -372,7 +387,7 @@
    "blocks": [
     {
      "type": "text",
-     "text": "Um Geld zu verschiedenen Zeitpunkten zu vergleichen, brauchst du zwei Begriffe.\n\nDer [[barwert]] (Present Value, PV) ist der Wert eines Betrags **heute**. Das kann Geld sein, das du jetzt hast. Es kann aber auch eine spätere Zahlung sein, umgerechnet in heutiges Geld.\n\nDer [[endwert]] (Future Value, FV) ist der Betrag, auf den Geld bis zu einem späteren Zeitpunkt anwächst, wenn es Zinsen bringt.\n\nOpenStax rechnet ein einfaches Beispiel: Du legst 1.000 $ für ein Jahr zu 4 % an. Dafür bekommst du 40 $ Zinsen und hast nach einem Jahr 1.040 $. Die 1.000 $ sind der Barwert, die 1.040 $ der Endwert. **Bei 4 % sind 1.040 $ in einem Jahr genauso viel wert wie 1.000 $ heute.**\n\nVom Barwert zum Endwert geht es in die Zukunft: Du rechnest die Zinsen dazu. Vom Endwert zurück zum Barwert führt die umgekehrte Rechnung. Wie die genau geht, lernst du in Lektion 11.\n\nLibreTexts nennt typische Fragen, die du damit beantworten kannst: Wie viel muss ich heute sparen, um ein Ziel zu erreichen? Wie viel wird mein Geld wert sein, wenn ich jetzt anfange?"
+     "text": "Um Geld zu verschiedenen Zeitpunkten zu vergleichen, brauchst du zwei Begriffe.\n\nDer [[barwert]] (Present Value, PV) ist der Wert eines Betrags **heute**. Das kann Geld sein, das du jetzt hast. Es kann aber auch eine spätere Zahlung sein, umgerechnet in heutiges Geld.\n\nDer [[endwert]] (Future Value, FV) ist der Betrag, auf den Geld bis zu einem späteren Zeitpunkt anwächst, wenn es Zinsen bringt.\n\nEin einfaches Beispiel in US-Dollar: Du legst 1.000 $ für ein Jahr zu 4 % an. Dafür bekommst du 40 $ Zinsen und hast nach einem Jahr 1.040 $. Die 1.000 $ sind der Barwert, die 1.040 $ der Endwert. **Bei 4 % sind 1.040 $ in einem Jahr genauso viel wert wie 1.000 $ heute.**\n\nVom Barwert zum Endwert geht es in die Zukunft: Du rechnest die Zinsen dazu. Vom Endwert zurück zum Barwert führt die umgekehrte Rechnung. Wie die genau geht, lernst du in Lektion 11.\n\nMit Barwert und Endwert kannst du typische Fragen beantworten: Wie viel muss ich heute sparen, um ein Ziel zu erreichen? Wie viel wird mein Geld wert sein, wenn ich jetzt anfange?"
     },
     {
      "type": "box",
@@ -417,32 +432,57 @@
     {
      "id": "m01-l08-s3-a1",
      "type": "match",
-     "question": "Ordne die Begriffe richtig zu.",
+     "question": "Du legst 800 € für ein Jahr zu 5 % an. Ordne jeden Betrag dem passenden Begriff zu.",
      "pairs": [
       {
-       "left": "Barwert (PV)",
-       "right": "Wert eines Betrags heute"
+       "left": "800 €",
+       "right": "Barwert"
       },
       {
-       "left": "Endwert (FV)",
-       "right": "Wert, auf den Geld bis später anwächst"
+       "left": "840 €",
+       "right": "Endwert"
       },
       {
-       "left": "Zinssatz (r)",
-       "right": "Prozentsatz, mit dem das Geld pro Jahr wächst"
+       "left": "40 €",
+       "right": "Zinsen nach einem Jahr"
       },
       {
-       "left": "Anzahl Perioden (n)",
-       "right": "Wie viele Jahre das Geld angelegt ist"
+       "left": "5 %",
+       "right": "Zinssatz"
       }
      ],
-     "explanation": "Barwert und Endwert beschreiben denselben Betrag zu zwei Zeitpunkten. Zinssatz und Anzahl der Perioden bestimmen, wie stark er dazwischen wächst.",
+     "explanation": "800 € sind der Wert heute, also der Barwert. 800 € × 0,05 = 40 € Zinsen, damit wächst das Geld auf den Endwert von 840 €.",
      "sources": [
+      {
+       "q": "openstax",
+       "chapter": "7 Time Value of Money I: Single Payment Value",
+       "section": "7.2 Time Value of Money (TVM) Basics",
+       "bookPage": 193,
+       "pdfPage": 208
+      },
       {
        "q": "libretexts",
        "chapter": "6 Applying Time Value of Money Concepts",
        "section": "6.1 Time Value of Money (TVM): Present and Future Value Concepts",
        "pdfPage": 48
+      }
+     ]
+    },
+    {
+     "id": "m01-l08-s3-a2",
+     "type": "calc",
+     "question": "Angebot A: Du bekommst heute 3.000 € und legst sie für ein Jahr zu 4 % an. Angebot B: Du bekommst in einem Jahr 3.100 €. Um wie viele Euro ist A nach einem Jahr mehr wert als B?",
+     "answer": 20,
+     "unit": "€",
+     "tolerance": 0.01,
+     "explanation": "Endwert von A: 3.000 € × (1 + 0,04) = 3.120 €. Das sind 20 € mehr als die 3.100 € von B. Vergleichen kann man nur Beträge zum selben Zeitpunkt.",
+     "sources": [
+      {
+       "q": "openstax",
+       "chapter": "7 Time Value of Money I: Single Payment Value",
+       "section": "7.2 Time Value of Money (TVM) Basics",
+       "bookPage": 193,
+       "pdfPage": 208
       },
       {
        "q": "libretexts",
@@ -453,36 +493,18 @@
      ]
     },
     {
-     "id": "m01-l08-s3-a2",
-     "type": "calc",
-     "question": "Du legst 2.000 € für ein Jahr zu 5 % an. Wie hoch ist der Endwert nach einem Jahr?",
-     "answer": 2100,
-     "unit": "€",
-     "tolerance": 0.01,
-     "explanation": "Endwert = 2.000 € × (1 + 0,05) = 2.100 €. Die 100 € sind die Zinsen eines Jahres.",
-     "sources": [
-      {
-       "q": "openstax",
-       "chapter": "7 Time Value of Money I: Single Payment Value",
-       "section": "7.2 Time Value of Money (TVM) Basics",
-       "bookPage": 193,
-       "pdfPage": 208
-      }
-     ]
-    },
-    {
      "id": "m01-l08-s3-a3",
      "type": "case",
      "lena": true,
-     "question": "Lena hat heute 5.000 €. Bei 3 % (Beispielzahl) werden daraus in einem Jahr 5.150 €. Welche Aussage stimmt?",
+     "question": "Angenommen, Lena hätte die Wahl: 5.000 € heute oder 5.100 € in einem Jahr. Bei 3 % (Beispielzahl) würden 5.000 € in einem Jahr zu 5.150 €. Was ist mehr wert?",
      "options": [
-      "5.000 € sind der Endwert, 5.150 € der Barwert.",
-      "5.000 € sind der Barwert, 5.150 € der Endwert.",
-      "Beide Beträge sind Barwerte.",
-      "Die 150 € sind der Barwert."
+      "Die 5.000 € heute, denn ihr Endwert nach einem Jahr ist 5.150 €.",
+      "Die 5.100 € in einem Jahr, denn sie sind mehr als der Barwert von 5.000 €.",
+      "Beides ist gleich viel wert, denn der Barwert ist in beiden Fällen 5.000 €.",
+      "Die 5.000 € heute, denn ihr Endwert nach einem Jahr ist 5.300 €."
      ],
-     "answer": 1,
-     "explanation": "Der Barwert ist der Wert heute (5.000 €), der Endwert der Wert nach einem Jahr mit Zinsen (5.150 €).",
+     "answer": 0,
+     "explanation": "Man muss Beträge zum selben Zeitpunkt vergleichen. Nach einem Jahr hat Lena mit den 5.000 € heute 5.150 €, also mehr als die angebotenen 5.100 €.",
      "sources": [
       {
        "q": "openstax",
@@ -524,16 +546,22 @@
     {
      "id": "m01-l08-s3-a5",
      "type": "mc",
-     "question": "Laut OpenStax: Bei 4 % Zins sind 1.040 $ in einem Jahr gleich viel wert wie …",
+     "question": "Eine Zahlung, die du erst in einigen Jahren bekommst, wird in heutiges Geld umgerechnet. Welcher Begriff beschreibt das Ergebnis?",
      "options": [
-      "1.040 $ heute",
-      "960 $ heute",
-      "1.000 $ heute",
-      "1.080 $ heute"
+      "Barwert",
+      "Endwert",
+      "Zinssatz",
+      "Opportunitätskosten"
      ],
-     "answer": 2,
-     "explanation": "1.000 $ heute wachsen bei 4 % in einem Jahr auf 1.040 $. Also entsprechen 1.040 $ in einem Jahr 1.000 $ heute.",
+     "answer": 0,
+     "explanation": "Der Barwert ist der Wert heute. Das kann Geld sein, das du schon hast, aber auch eine spätere Zahlung, umgerechnet in heutiges Geld.",
      "sources": [
+      {
+       "q": "libretexts",
+       "chapter": "6 Applying Time Value of Money Concepts",
+       "section": "6.1 Time Value of Money (TVM): Present and Future Value Concepts",
+       "pdfPage": 48
+      },
       {
        "q": "openstax",
        "chapter": "7 Time Value of Money I: Single Payment Value",

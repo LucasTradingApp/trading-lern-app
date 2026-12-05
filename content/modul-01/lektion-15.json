@@ -9,7 +9,7 @@
    "blocks": [
     {
      "type": "text",
-     "text": "OpenStax nennt [[rendite]] und [[risiko]] die „zwei R“ der Finanzwelt (Risk and Return). Das eine ohne das andere zu betrachten, ergibt keinen Sinn.\n\nDer Grund: Die meisten Menschen gehen nicht gern Risiko ein. Sie wählen eine unsichere Anlage nur, wenn sie dafür **im Durchschnitt mehr erwarten dürfen** als bei einer sicheren. Daraus folgt der [[risiko-rendite]] (Risk-Return Trade-off): **Anlagen mit der Chance auf höhere Rendite haben in der Regel auch höheres Risiko. Sichere Anlagen bringen meist weniger.**\n\nOpenStax zeigt das mit US-Zahlen von 1928 bis 2020. [[Aktien|aktie]] großer US-Unternehmen brachten im Durchschnitt 11,64 % pro Jahr, kurzfristige US-Staatspapiere (Treasury Bills) nur 3,36 %. Dafür hatten die Aktien 25 Jahre mit einem Minus, die Staatspapiere kein einziges. Das Mehr an Rendite kann man als Belohnung dafür sehen, dass man das Risiko trägt.\n\nAchtung, ein häufiger Denkfehler: Der Zusammenhang beschreibt **eine Chance, keine Garantie**. Mehr Risiko heißt nicht automatisch mehr Rendite. Es heißt: Das Ergebnis kann besser, aber auch deutlich schlechter ausfallen."
+     "text": "[[rendite]] und [[risiko]] gelten als die „zwei R“ der Finanzwelt (Risk and Return). Das eine ohne das andere zu betrachten, ergibt keinen Sinn.\n\nDer Grund: Die meisten Menschen gehen nicht gern Risiko ein. Sie wählen eine unsichere Anlage nur, wenn sie dafür **im Durchschnitt mehr erwarten dürfen** als bei einer sicheren. Daraus folgt der [[risiko-rendite]] (Risk-Return Trade-off): **Anlagen mit der Chance auf höhere Rendite haben in der Regel auch höheres Risiko. Sichere Anlagen bringen meist weniger.**\n\nAllgemein gilt: [[Aktien|aktie]] können langfristig stärker wachsen, schwanken kurzfristig aber stark. [[Anleihen|anleihe]] bringen meist weniger, sind dafür stabiler. Sehr sichere, kurzfristige Anlagen bringen nur kleine Erträge.\n\nEin Beispiel aus den USA, 1928 bis 2020: Aktien großer US-Unternehmen brachten im Durchschnitt 11,64 % pro Jahr, kurzfristige US-Staatspapiere (Treasury Bills) nur 3,36 %. Dafür hatten die Aktien 25 Jahre mit einem Minus, die Staatspapiere kein einziges. Das Mehr an Rendite kann man als Belohnung dafür sehen, dass man das Risiko trägt.\n\nAchtung, ein häufiger Denkfehler: Der Zusammenhang beschreibt **eine Chance, keine Garantie**. Mehr Risiko heißt nicht automatisch mehr Rendite. Es heißt: Das Ergebnis kann besser, aber auch deutlich schlechter ausfallen."
     },
     {
      "type": "box",
@@ -63,13 +63,13 @@
      "type": "mc",
      "question": "Was besagt der Risiko-Rendite-Zusammenhang?",
      "options": [
-      "Höheres Risiko garantiert eine höhere Rendite.",
-      "Sichere Anlagen bringen immer am meisten.",
       "Die Chance auf höhere Rendite gibt es in der Regel nur mit höherem Risiko.",
-      "Rendite und Risiko haben nichts miteinander zu tun."
+      "Wer höheres Risiko eingeht, bekommt dafür garantiert eine höhere Rendite.",
+      "Sichere Anlagen bringen meist die höchste Rendite.",
+      "Rendite und Risiko lassen sich unabhängig voneinander beurteilen."
      ],
-     "answer": 2,
-     "explanation": "Beide Bücher beschreiben einen Tausch: Wer auf mehr Rendite hofft, muss mehr Unsicherheit tragen. Eine Garantie für mehr Rendite gibt es nicht.",
+     "answer": 0,
+     "explanation": "Wer auf mehr Rendite hofft, muss mehr Unsicherheit tragen. Der Zusammenhang beschreibt eine Chance, keine Garantie.",
      "sources": [
       {
        "q": "libretexts",
@@ -88,9 +88,27 @@
     {
      "id": "m01-l15-s1-a2",
      "type": "tf",
-     "statement": "Wer mehr Risiko eingeht, bekommt sicher eine höhere Rendite.",
+     "statement": "Kurzfristige US-Staatspapiere hatten von 1928 bis 2020 kein einziges Jahr mit Minus. Also brachten sie in diesem Zeitraum auch die höchste durchschnittliche Rendite.",
      "answer": false,
-     "explanation": "Mehr Risiko bringt nur die Chance auf mehr Rendite. Das Ergebnis kann auch schlechter ausfallen, US-Aktien hatten zum Beispiel 25 Jahre mit Minus.",
+     "explanation": "Der erste Teil stimmt, der Schluss nicht: Die sicheren Staatspapiere brachten im Durchschnitt nur 3,36 %, Aktien großer US-Unternehmen 11,64 %. Mehr Sicherheit ging mit weniger Rendite einher.",
+     "sources": [
+      {
+       "q": "openstax",
+       "chapter": "15 How to Think about Investing",
+       "section": "15.3 The Capital Asset Pricing Model (CAPM)",
+       "bookPage": 462,
+       "pdfPage": 477
+      }
+     ]
+    },
+    {
+     "id": "m01-l15-s1-a3",
+     "type": "calc",
+     "question": "Von 1928 bis 2020 sind es 93 Jahre. In wie viel Prozent dieser Jahre lagen Aktien großer US-Unternehmen im Minus? Runde auf eine Nachkommastelle.",
+     "answer": 26.9,
+     "unit": "%",
+     "tolerance": 0.1,
+     "explanation": "Die Aktien hatten 25 Jahre mit Minus: 25 ÷ 93 ≈ 0,269 = 26,9 %. Das ist etwa jedes vierte Jahr, der Preis für die höhere Durchschnittsrendite.",
      "sources": [
       {
        "q": "openstax",
@@ -100,28 +118,11 @@
        "pdfPage": 477
       },
       {
-       "q": "libretexts",
-       "chapter": "13 Risk, Return, and Asset Allocation",
-       "section": "13.1 The Relationship Between Risk and Return in Personal Finance",
-       "pdfPage": 128
-      }
-     ]
-    },
-    {
-     "id": "m01-l15-s1-a3",
-     "type": "calc",
-     "question": "Von 1928 bis 2020 brachten Aktien großer US-Unternehmen im Durchschnitt 11,64 % pro Jahr, kurzfristige US-Staatspapiere 3,36 %. Um wie viele Prozentpunkte lagen die Aktien im Durchschnitt höher?",
-     "answer": 8.28,
-     "unit": "Prozentpunkte",
-     "tolerance": 0.01,
-     "explanation": "11,64 − 3,36 = 8,28 Prozentpunkte. Dieses Mehr ist die Belohnung dafür, das höhere Risiko der Aktien zu tragen.",
-     "sources": [
-      {
        "q": "openstax",
-       "chapter": "15 How to Think about Investing",
-       "section": "15.3 The Capital Asset Pricing Model (CAPM)",
-       "bookPage": 462,
-       "pdfPage": 477
+       "chapter": "12 Historical Performance of US Markets",
+       "section": "12 Summary (12.4 Historical Picture of Returns to Stocks)",
+       "bookPage": 376,
+       "pdfPage": 391
       }
      ]
     },
@@ -131,12 +132,12 @@
      "question": "Welche Aussage stimmt nicht?",
      "options": [
       "Menschen nehmen Risiko meist nur gegen die Aussicht auf mehr Rendite in Kauf.",
-      "Kurzfristige US-Staatspapiere hatten von 1928 bis 2020 laut OpenStax kein Jahr mit Minus.",
-      "Sichere Anlagen bringen meist weniger Rendite.",
-      "Aktien großer US-Unternehmen hatten von 1928 bis 2020 kein einziges Jahr mit Minus."
+      "Mehr Risiko heißt: Das Ergebnis kann besser, aber auch deutlich schlechter ausfallen.",
+      "Anleihen bringen meist weniger als Aktien, sind dafür stabiler.",
+      "Aktien großer US-Unternehmen hatten von 1928 bis 2020 weniger Jahre mit Minus als kurzfristige US-Staatspapiere."
      ],
      "answer": 3,
-     "explanation": "Laut OpenStax gab es in diesem Zeitraum 25 Jahre, in denen US-Aktien im Minus lagen. Die anderen Aussagen stimmen.",
+     "explanation": "Die Aktien hatten in diesem Zeitraum 25 Jahre mit Minus, die kurzfristigen Staatspapiere kein einziges. Die anderen Aussagen stimmen.",
      "sources": [
       {
        "q": "openstax",
@@ -151,13 +152,19 @@
        "section": "20.1 The Importance of Risk Management",
        "bookPage": 601,
        "pdfPage": 616
+      },
+      {
+       "q": "libretexts",
+       "chapter": "13 Risk, Return, and Asset Allocation",
+       "section": "13.1 The Relationship Between Risk and Return in Personal Finance",
+       "pdfPage": 128
       }
      ]
     },
     {
      "id": "m01-l15-s1-a5",
      "type": "match",
-     "question": "Ordne zu, wie LibreTexts die Anlagen beschreibt.",
+     "question": "Ordne jeder Anlage ihre typische Beschreibung zu.",
      "pairs": [
       {
        "left": "Aktien",
@@ -196,7 +203,7 @@
    "blocks": [
     {
      "type": "text",
-     "text": "Um Anlagen zu vergleichen, fasst man ähnliche Anlagen zu Gruppen zusammen. So eine Gruppe heißt [[anlageklasse]] (Asset Class). Die Anlagen darin haben ähnliche Eigenschaften und verhalten sich am Markt ähnlich. Beispiele sind [[Aktien|aktie]] und [[Anleihen|anleihe]].\n\n**Achtung: Alle Zahlen hier sind US-Daten aus dem OpenStax-Buch.** Sie beschreiben die Vergangenheit in den USA und sind keine Vorhersage. Es sind einfache Durchschnitte pro Jahr, vor Abzug der Inflation."
+     "text": "Um Anlagen zu vergleichen, fasst man ähnliche Anlagen zu Gruppen zusammen. So eine Gruppe heißt [[anlageklasse]] (Asset Class). Die Anlagen darin haben ähnliche Eigenschaften und verhalten sich am Markt ähnlich. Beispiele sind [[Aktien|aktie]] und [[Anleihen|anleihe]].\n\n**Achtung: Alle Zahlen hier sind US-Daten.** Sie beschreiben die Vergangenheit in den USA und sind keine Vorhersage. Es sind einfache Durchschnitte pro Jahr, vor Abzug der Inflation."
     },
     {
      "type": "chart",
@@ -222,11 +229,11 @@
       }
      ],
      "unit": "%",
-     "caption": "US-Daten aus OpenStax, Tabelle 12.4 (einfache Durchschnitte, nicht um Inflation bereinigt). Keine Prognose."
+     "caption": "US-Daten 1981–2020 (einfache Durchschnitte, nicht um Inflation bereinigt). Keine Prognose."
     },
     {
      "type": "text",
-     "text": "Das Bild passt zum Risiko-Rendite-Zusammenhang: **Aktien brachten im Durchschnitt am meisten, schwankten aber auch am stärksten.** Laut OpenStax lagen US-Aktien in etwa jedem vierten Jahr im Minus. Kurzfristige Staatspapiere brachten wenig, hatten aber nie ein Minus.\n\nAuch „sichere“ Staatsanleihen schwanken: Von 1980 bis 1999 lagen langfristige US-Staatsanleihen zwischen +32,81 % (1982) und −8,25 % (1999). Kein Schuldner fiel aus, der Grund waren Zinsänderungen. Unternehmensanleihen mittlerer Qualität (Baa) brachten mehr als Staatsanleihen, weil Anleger für ihr [[ausfallrisiko]] einen Aufschlag verlangen."
+     "text": "Das Bild passt zum Risiko-Rendite-Zusammenhang: **Aktien brachten im Durchschnitt am meisten, schwankten aber auch am stärksten.** Über die lange Sicht (US-Daten ab 1928) lagen Aktien in etwa jedem vierten Jahr im Minus. Kurzfristige Staatspapiere brachten wenig, hatten aber nie ein Minus.\n\nAuch „sichere“ Staatsanleihen schwanken: Von 1980 bis 1999 lagen langfristige US-Staatsanleihen zwischen +32,81 % (1982) und −8,25 % (1999). Kein Schuldner fiel aus, der Grund waren Zinsänderungen: Fielen die Zinsen, stieg der Wert der Anleihen, stiegen sie, fiel er. Unternehmensanleihen mittlerer Qualität (Baa) brachten mehr als Staatsanleihen, weil Anleger für ihr [[ausfallrisiko]] einen Aufschlag verlangen."
     },
     {
      "type": "box",
@@ -314,13 +321,13 @@
       ]
      },
      "options": [
-      "Staatsanleihen sind am stärksten gewachsen.",
-      "Alle Anlagen sind etwa gleich stark gewachsen.",
-      "Die Preise sind stärker gestiegen als alle Anlagen.",
-      "Aktien sind am stärksten gewachsen, aber auch Staatsanleihen lagen über der Inflation."
+      "Aktien wuchsen am stärksten, und auch die Staatsanleihen lagen deutlich über der Inflation.",
+      "Unternehmensanleihen (Baa) wuchsen stärker als Aktien.",
+      "Die Staatsanleihen wuchsen weniger stark als die Preise.",
+      "Aktien wuchsen etwa doppelt so stark wie Unternehmensanleihen (Baa)."
      ],
-     "answer": 3,
-     "explanation": "Aktien liegen mit Abstand vorn, Staatsanleihen deutlich über dem Inflationswert von 1.497 $. Die Zahlen stammen aus OpenStax, Abbildung 12.14, und sind US-Vergangenheitswerte.",
+     "answer": 0,
+     "explanation": "Aktien liegen mit Abstand vorn, mehr als zehnmal so hoch wie die Unternehmensanleihen. Auch die Staatsanleihen (8.921 $) liegen klar über dem Inflationswert von 1.497 $. Es sind US-Vergangenheitswerte, keine Prognose.",
      "sources": [
       {
        "q": "openstax",
@@ -348,7 +355,7 @@
       "10-jährige US-Staatsanleihen",
       "Kurzfristige US-Staatspapiere (T-Bills)"
      ],
-     "explanation": "Laut OpenStax, Tabelle 12.4: 12,64 %, 10,34 %, 8,21 % und 3,94 %. Mehr Risiko ging mit mehr Rendite einher.",
+     "explanation": "Im Diagramm: 12,64 %, 10,34 %, 8,21 % und 3,94 %. Mehr Risiko ging mit mehr Rendite einher.",
      "sources": [
       {
        "q": "openstax",
@@ -362,11 +369,11 @@
     {
      "id": "m01-l15-s2-a3",
      "type": "calc",
-     "question": "1981–2020 brachten Aktien großer US-Unternehmen im Durchschnitt 12,64 % pro Jahr, die Inflation lag bei 2,93 %. Um wie viele Prozentpunkte lagen die Aktien grob über der Inflation? Ziehe einfach ab, wie beim Realzins.",
-     "answer": 9.71,
+     "question": "Kurzfristige US-Staatspapiere brachten 1981–2020 im Durchschnitt 3,94 % pro Jahr, die Inflation lag bei 2,93 %. Um wie viele Prozentpunkte lagen sie grob über der Inflation? Ziehe einfach ab, wie beim Realzins.",
+     "answer": 1.01,
      "unit": "Prozentpunkte",
      "tolerance": 0.01,
-     "explanation": "12,64 − 2,93 = 9,71 Prozentpunkte. Das ist eine Näherung für den Zuwachs an Kaufkraft, wie du sie vom Realzins kennst.",
+     "explanation": "3,94 − 2,93 = 1,01 Prozentpunkte. Die sicherste Anlage hat die Kaufkraft also nur knapp vermehrt: wenig Risiko, wenig Rendite.",
      "sources": [
       {
        "q": "openstax",
@@ -396,14 +403,14 @@
     {
      "id": "m01-l15-s2-a5",
      "type": "mc",
-     "question": "Warum brachten Unternehmensanleihen (Baa) laut OpenStax mehr als US-Staatsanleihen?",
+     "question": "Warum brachten Unternehmensanleihen (Baa) mehr als US-Staatsanleihen?",
      "options": [
+      "Weil Anleger für ihr Ausfallrisiko einen Aufschlag verlangen",
       "Weil sie sich leichter verkaufen lassen",
-      "Weil Anleger für das Ausfallrisiko einen Aufschlag verlangen",
-      "Weil die US-Notenbank sie garantiert",
-      "Weil sie keine Zinsen zahlen"
+      "Weil ihr Wert nicht von Zinsänderungen abhängt",
+      "Weil sie praktisch frei von Ausfallrisiko sind"
      ],
-     "answer": 1,
+     "answer": 0,
      "explanation": "Baa-Anleihen sind nicht frei von Ausfallrisiko. Für dieses zusätzliche Risiko verlangen Anleger mehr Rendite.",
      "sources": [
       {
@@ -418,7 +425,7 @@
     {
      "id": "m01-l15-s2-a6",
      "type": "gap",
-     "text": "Eine {0} ist eine Gruppe von Anlagen mit ähnlichen Eigenschaften. Die Zahlen in diesem Abschnitt stammen aus {1} und sind {2} Vorhersage.",
+     "text": "Eine {0} fasst Anlagen mit ähnlichen Eigenschaften zusammen. Die Durchschnitte im Diagramm sind {1} Inflation berechnet und beschreiben {2}.",
      "gaps": [
       {
        "options": [
@@ -430,22 +437,22 @@
       },
       {
        "options": [
-        "Europa",
-        "den USA",
-        "Asien"
+        "nach Abzug der",
+        "vor Abzug der",
+        "ohne Daten zur"
        ],
        "answer": 1
       },
       {
        "options": [
-        "eine sichere",
-        "eine garantierte",
-        "keine"
+        "die erwartete Zukunft in den USA",
+        "weltweite Durchschnitte",
+        "die Vergangenheit in den USA"
        ],
        "answer": 2
       }
      ],
-     "explanation": "LibreTexts beschreibt Anlageklassen als Gruppen ähnlicher Anlagen. Die Zahlen sind US-Vergangenheitswerte aus OpenStax, keine Vorhersage für die Zukunft.",
+     "explanation": "Anlageklassen sind Gruppen ähnlicher Anlagen. Die Zahlen sind einfache US-Durchschnitte aus der Vergangenheit, nicht um Inflation bereinigt und keine Vorhersage.",
      "sources": [
       {
        "q": "libretexts",
@@ -470,7 +477,7 @@
    "blocks": [
     {
      "type": "text",
-     "text": "Wer sein ganzes Geld in eine einzige [[aktie]] steckt, hängt komplett von dieser einen Firma ab. Die Lösung heißt [[diversifikation]] (Diversification): **Du verteilst dein Geld auf verschiedene Anlagen.** Alle Anlagen, die eine Person besitzt, nennt man zusammen ihr [[portfolio]] (Portfolio).\n\nDas Bild dazu: Leg nicht alle Eier in einen Korb. Fällt ein Korb herunter, sind nur die Eier darin kaputt, nicht alle.\n\nWarum hilft das? Anlagen haben ihre guten und schlechten Jahre nicht immer gleichzeitig. 2011 verlor die Aktie der US-Fluggesellschaft 35,79 %, die eines US-Ölkonzerns gewann 18,67 %. Wer je zur Hälfte beide hatte, lag nur bei −8,56 %. **Gewinne der einen Anlage gleichen Verluste der anderen teilweise aus.**\n\nOpenStax nennt zwei Grenzen:\n- Bewegen sich zwei Anlagen meist gleich, etwa zwei Fluggesellschaften, sinkt das Risiko kaum.\n- Ereignisse, die den ganzen Markt treffen, etwa Pandemien oder Zinsänderungen, lassen sich nicht wegverteilen. Das [[marktrisiko]] bleibt.\n\nLaut LibreTexts kann man über [[Anlageklassen|anlageklasse]], Branchen und Länder streuen."
+     "text": "Wer sein ganzes Geld in eine einzige [[aktie]] steckt, hängt komplett von dieser einen Firma ab. Die Lösung heißt [[diversifikation]] (Diversification): **Du verteilst dein Geld auf verschiedene Anlagen.** Alle Anlagen, die eine Person besitzt, nennt man zusammen ihr [[portfolio]] (Portfolio).\n\nDas Bild dazu: Leg nicht alle Eier in einen Korb. Fällt ein Korb herunter, sind nur die Eier darin kaputt, nicht alle.\n\nWarum hilft das? Anlagen haben ihre guten und schlechten Jahre nicht immer gleichzeitig. 2011 verlor die Aktie einer US-Fluggesellschaft 35,79 %, die eines US-Ölkonzerns gewann 18,67 %. Wer je zur Hälfte beide hatte, lag nur bei −8,56 %. **Gewinne der einen Anlage gleichen Verluste der anderen teilweise aus.**\n\nDiversifikation hat zwei Grenzen:\n- Bewegen sich zwei Anlagen meist gleich, etwa zwei Fluggesellschaften, sinkt das Risiko kaum.\n- Ereignisse, die den ganzen Markt treffen, etwa Pandemien oder Zinsänderungen, lassen sich nicht wegverteilen. Das [[marktrisiko]] bleibt.\n\nStreuen kann man über [[Anlageklassen|anlageklasse]], Branchen und Länder."
     },
     {
      "type": "box",
@@ -529,11 +536,11 @@
     {
      "id": "m01-l15-s3-a1",
      "type": "calc",
-     "question": "Du hast je die Hälfte deines Geldes in Aktie A und Aktie B. In einem Jahr bringt A +80,53 % und B −6,06 %. Welche Rendite hat dein Portfolio in diesem Jahr? Runde auf zwei Nachkommastellen.",
-     "answer": 37.24,
-     "unit": "%",
+     "question": "Du legst 2.000 € an, je zur Hälfte in Aktie A und Aktie B. Im ersten Jahr bringt A +20 %, B −12 %. Wie viele Euro ist dein Portfolio am Jahresende wert?",
+     "answer": 2080,
+     "unit": "€",
      "tolerance": 0.01,
-     "explanation": "Bei je 50 % zählt der Mittelwert: (80,53 + (−6,06)) ÷ 2 = 74,47 ÷ 2 ≈ 37,24 %. Der Verlust von B wird durch A mehr als ausgeglichen (Zahlen aus OpenStax, Tabelle 15.7).",
+     "explanation": "Je 1.000 € pro Aktie: A wird zu 1.000 € × 1,20 = 1.200 €, B zu 1.000 € × 0,88 = 880 €. Zusammen 2.080 €: Der Gewinn von A gleicht den Verlust von B mehr als aus.",
      "sources": [
       {
        "q": "openstax",
@@ -549,13 +556,13 @@
      "type": "mc",
      "question": "Was bedeutet Diversifikation?",
      "options": [
-      "Alles Geld in die beste Aktie stecken",
-      "Nur Bargeld halten",
-      "Anlagen möglichst oft kaufen und verkaufen",
-      "Geld auf verschiedene Anlagen verteilen"
+      "Geld auf verschiedene Anlagen verteilen, damit nicht alles von einer abhängt",
+      "Geld auf mehrere Aktien derselben Branche verteilen, damit jedes Risiko verschwindet",
+      "Alles Geld in die Anlage mit der höchsten Durchschnittsrendite stecken",
+      "Anlagen möglichst oft kaufen und verkaufen"
      ],
-     "answer": 3,
-     "explanation": "Diversifikation heißt Streuen: Dein Ergebnis hängt dann nicht mehr von einer einzigen Anlage ab.",
+     "answer": 0,
+     "explanation": "Diversifikation heißt Streuen: Dein Ergebnis hängt dann nicht mehr von einer einzigen Anlage ab. Aktien derselben Branche streuen dagegen kaum, und ganz verschwindet das Risiko nie.",
      "sources": [
       {
        "q": "openstax",
@@ -575,9 +582,32 @@
     {
      "id": "m01-l15-s3-a3",
      "type": "tf",
-     "statement": "Mit genug Diversifikation lässt sich jedes Risiko vollständig beseitigen.",
+     "statement": "Wer Aktien von zwei verschiedenen Fluggesellschaften besitzt, senkt sein Risiko dadurch deutlich.",
      "answer": false,
-     "explanation": "Laut OpenStax bleibt ein Rest: Ereignisse, die den ganzen Markt treffen, lassen sich nicht wegverteilen. Das Marktrisiko bleibt.",
+     "explanation": "Zwei Fluggesellschaften bewegen sich meist gleich, weil sie von denselben Dingen abhängen. Darum sinkt das Risiko dadurch kaum.",
+     "sources": [
+      {
+       "q": "openstax",
+       "chapter": "15 How to Think about Investing",
+       "section": "15.2 Risk and Return to Multiple Assets",
+       "bookPage": 460,
+       "pdfPage": 475
+      }
+     ]
+    },
+    {
+     "id": "m01-l15-s3-a4",
+     "type": "case",
+     "lena": true,
+     "question": "Lena überlegt, ihre 5.000 € später auf Aktien mehrerer US-Fluggesellschaften zu verteilen. Was ist davon zu halten?",
+     "options": [
+      "Das streut kaum, weil sich Anlagen derselben Branche meist gleich bewegen.",
+      "Das ist gut gestreut, weil es mehrere verschiedene Aktien sind.",
+      "Das beseitigt zusätzlich auch das Marktrisiko.",
+      "Das garantiert ihr eine höhere Rendite als eine einzelne Aktie."
+     ],
+     "answer": 0,
+     "explanation": "Mehrere Aktien allein reichen nicht: Fluggesellschaften haben ihre guten und schlechten Jahre meist gleichzeitig. Besser streut man über Anlageklassen, Branchen und Länder, und das Marktrisiko bleibt trotzdem.",
      "sources": [
       {
        "q": "openstax",
@@ -592,29 +622,6 @@
        "section": "15.2 Risk and Return to Multiple Assets",
        "bookPage": 461,
        "pdfPage": 476
-      }
-     ]
-    },
-    {
-     "id": "m01-l15-s3-a4",
-     "type": "case",
-     "lena": true,
-     "question": "Warum sollte Lena ihre 5.000 € später nicht auf eine einzige Anlage setzen?",
-     "options": [
-      "Weil eine einzelne Anlage verboten ist",
-      "Weil Diversifikation eine hohe Rendite garantiert",
-      "Weil dann ihr Ergebnis ganz von dieser einen Anlage abhängt",
-      "Weil eine einzelne Anlage nie schwankt"
-     ],
-     "answer": 2,
-     "explanation": "Mit nur einer Anlage trifft ein Fehlschlag das ganze Geld. Streuen verringert dieses Risiko, garantiert aber keine Rendite.",
-     "sources": [
-      {
-       "q": "openstax",
-       "chapter": "15 How to Think about Investing",
-       "section": "15.2 Risk and Return to Multiple Assets",
-       "bookPage": 458,
-       "pdfPage": 473
       },
       {
        "q": "libretexts",
@@ -631,16 +638,16 @@
      "options": [
       "Gewinne einer Anlage können Verluste einer anderen teilweise ausgleichen.",
       "Zwei Aktien aus derselben Branche senken das Risiko meist nur wenig.",
-      "Die Folgen einer Pandemie lassen sich vollständig wegverteilen.",
+      "Die Folgen einer Pandemie lassen sich durch Streuen vollständig ausgleichen.",
       "Man kann über Anlageklassen, Branchen und Länder streuen.",
-      "Diversifikation garantiert, dass man nie Geld verliert."
+      "Wer auf zwei Aktien streut, kann in keinem Jahr ein Minus haben."
      ],
      "answers": [
       0,
       1,
       3
      ],
-     "explanation": "Streuen gleicht Schwankungen teilweise aus, wirkt bei ähnlichen Anlagen aber kaum. Marktweite Ereignisse bleiben, und eine Garantie gegen Verluste gibt es nicht.",
+     "explanation": "Streuen gleicht Schwankungen teilweise aus, wirkt bei ähnlichen Anlagen aber kaum. Marktweite Ereignisse bleiben, und auch die Hälfte-Hälfte-Mischung im Beispiel lag 2011 noch bei −8,56 %.",
      "sources": [
       {
        "q": "openstax",

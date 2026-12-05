@@ -16,6 +16,7 @@ content/
 
 ## Text-Auszeichnung (in allen Textfeldern)
 - `**fett**` für Kernaussagen
+- `!!Text!!` färbt Text pink (Verluste, „Schlechtes“). Minuswerte wie „−150 €“ oder „-2 %“ färbt die App automatisch pink; Rechenzeichen zwischen zwei Werten nicht.
 - `[[glossar-id]]` zeigt den Begriff so, wie er im Glossar heißt, türkis und antippbar
 - `[[angezeigter Text|glossar-id]]` zeigt eigenen Text (z. B. Mehrzahl), verlinkt aber auf den Glossareintrag
 - Leerzeile = neuer Absatz; Zeilen mit `- ` am Anfang = Aufzählung
@@ -67,7 +68,7 @@ content/
 | `multi` | Mehrfachauswahl | `question`, `options`, `answers` [Indizes] |
 | `tf` | Wahr/Falsch | `statement`, `answer` (true/false) |
 | `gap` | Lückentext mit Auswahl | `text` mit `{0}`, `{1}` …, `gaps` [`{options:[..], answer: Index}`] |
-| `match` | Zuordnen | `question`, `pairs` [`{left, right}`] (3–4 Paare) |
+| `match` | Zuordnen | `question`, `pairs` [`{left, right}`] (3–6 Paare, je nachdem, was inhaltlich passt) |
 | `order` | Reihenfolge | `question`, `items` [..] in **richtiger** Reihenfolge (App mischt) |
 | `calc` | Rechnen | `question`, `answer` (Zahl), `unit`, `tolerance` (Standard 0,01) |
 | `error` | Fehler finden | `question` (z. B. „Welche Aussage stimmt nicht?“), `options`, `answer` (Index der falschen Aussage) |
@@ -85,3 +86,21 @@ content/
 
 ## Prüfen
 `python3 tools/pruefen.py` prüft alles (Quellen, Aufgaben, Glossar, Vorgriffe) und erzeugt `docs/pruefliste.md`, `docs/begriffe.md`, `usedIn` im Glossar, die Karteikarten und die Offline-Liste in `sw.js`.
+
+## Modultest (`modultest.json`)
+```json
+{ "id": "m01-test", "title": "Modultest Modul 1", "intro": "…", "tasks": [ { …Aufgabe…, "ref": "m01-l04-s2" } ] }
+```
+- `ref` = Abschnitt, auf dem die Aufgabe beruht. Er wird bei falscher Antwort zum Nachlesen verlinkt.
+
+## Regeln für Texte und Aufgaben (ab 0.3.0)
+- **Keine Quellennamen im Lesetext** („Laut OpenStax …“). Wissen wird als Tatsache formuliert, die Herkunft steht nur hinter „Wo steht das?“. Bei Widerspruch: „Dazu gibt es unterschiedliche Definitionen: …“. `tools/pruefen.py` meldet Quellennamen als Fehler.
+- **Rückblick-Boxen** nur auf **frühere Lektionen** (wird geprüft).
+- **Rechenaufgaben** nie mit denselben Zahlen oder derselben Fragestellung wie die Beispielrechnung im Text (das Prüfskript warnt, wenn das Ergebnis schon im Text steht).
+- `explanation` nie auf Positionen beziehen („Antwort B“), denn im Bereich „Aufgaben wiederholen“ werden die Antworten gemischt.
+
+## Speicherstand (localStorage `tla-state-v3`)
+- `lessons[lektionsId].res[aufgabenId]` bzw. `tests[modulId].res[…]` = `{ s, n, first, v }`
+  - `s`: `r` richtig (auf Anhieb) · `o` offen (falsch, noch nicht nachgeholt) · `n` nachgeholt (zählt als richtig)
+  - `n`: Zahl der Versuche · `first`: erster Versuch `{ok, v}` (für ein späteres Statistik-Dashboard)
+- `act`: Lernzeit in Sekunden pro Tag (`d`) und pro Stunde der letzten 48 Stunden (`h`), gelöste Aufgaben pro Tag (`sd`) und Stunde (`sh`)

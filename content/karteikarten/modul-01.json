@@ -576,7 +576,7 @@
     {
       "id": "k-zentralbank",
       "front": "Zentralbank (Central Bank)",
-      "back": "Die Bank der Banken eines Landes, die den Zins für Geld an Geschäftsbanken festlegt (Beispiel: US-Notenbank Fed).",
+      "back": "Die Bank der Banken: Sie legt den Zins für Geld an Geschäftsbanken fest (Beispiel: US-Notenbank Fed).",
       "sources": [
         {
           "q": "openstax",
@@ -1028,7 +1028,7 @@
     {
       "id": "k-apr",
       "front": "APR (Annual Percentage Rate)",
-      "back": "US-Angabe für die jährlichen Kosten eines Kredits.",
+      "back": "US-Angabe für die jährlichen Gesamtkosten eines Kredits, inklusive Gebühren.",
       "sources": [
         {
           "q": "libretexts",
@@ -1215,8 +1215,8 @@
           "q": "openstax",
           "chapter": "10 Bonds and Bond Valuation",
           "section": "10.4 Risks of Interest Rates and Default",
-          "bookPage": 301,
-          "pdfPage": 316
+          "bookPage": 302,
+          "pdfPage": 317
         }
       ],
       "term": "marktrisiko"
@@ -1653,6 +1653,13 @@
           "chapter": "12 Investment Basics: Stocks, Bonds, Mutual Funds, and Money Markets",
           "section": "12.4 Chapter 12 Summary",
           "pdfPage": 125
+        },
+        {
+          "q": "openstax",
+          "chapter": "12 Historical Performance of US Markets",
+          "section": "12.1 Overview of US Financial Markets",
+          "bookPage": 355,
+          "pdfPage": 370
         }
       ],
       "term": "geldmarkt"

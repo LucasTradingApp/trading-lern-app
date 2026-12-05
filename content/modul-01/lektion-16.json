@@ -15,7 +15,7 @@
     },
     {
      "type": "text",
-     "text": "Mit einer Aktie gehört dir ein kleiner Teil eines Unternehmens. Wie viel dir das einbringt, steht aber **nirgends fest**: Kein Vertrag verspricht dir bestimmte Zahlungen zu bestimmten Terminen. Es gibt auch keinen Tag, an dem das Unternehmen dir dein Geld zurückzahlt.\n\nVerdienen kannst du auf zwei Wegen:\n- **[[dividende]]**: Manche Unternehmen schütten einen Teil ihres Gewinns aus. Nicht alle tun das, und die Unternehmensführung kann die Höhe ändern.\n- **[[kursgewinn]]**: Steigt der Preis der Aktie, kannst du sie teurer verkaufen, als du sie gekauft hast. Der Preis kann aber auch fallen.\n\nDas Hauptbuch nennt als Vorteile: mögliche hohe Erträge, gute Handelbarkeit (Aktien lassen sich relativ leicht kaufen und verkaufen) und viele öffentliche Informationen über Unternehmen. Die Nachteile: Das [[risiko]] ist höher als bei Anleihen, der richtige Zeitpunkt für Kauf und Verkauf ist schwer zu treffen, und Dividenden sind unsicher.\n\n**Aktien bieten Wachstumschancen, aber keine Garantie.** Das Zweitbuch sieht sie vor allem für lange Zeiträume und für Menschen mit höherer [[risikotoleranz]]."
+     "text": "Mit einer Aktie gehört dir ein kleiner Teil eines Unternehmens. Wie viel dir das einbringt, steht aber **nirgends fest**: Kein Vertrag verspricht dir bestimmte Zahlungen zu bestimmten Terminen. Es gibt auch keinen Tag, an dem das Unternehmen dir dein Geld zurückzahlt.\n\nVerdienen kannst du auf zwei Wegen:\n- **[[dividende]]**: Manche Unternehmen schütten einen Teil ihres Gewinns aus. Nicht alle tun das, und die Unternehmensführung kann die Höhe ändern.\n- **[[kursgewinn]]**: Steigt der Preis der Aktie, kannst du sie teurer verkaufen, als du sie gekauft hast. Der Preis kann aber auch fallen.\n\nAls Vorteile von Aktien gelten: mögliche hohe Erträge, gute Handelbarkeit (Aktien lassen sich relativ leicht kaufen und verkaufen) und viele öffentliche Informationen über Unternehmen. Die Nachteile: Das [[risiko]] ist höher als bei Anleihen, der richtige Zeitpunkt für Kauf und Verkauf ist schwer zu treffen, und Dividenden sind unsicher.\n\n**Aktien bieten Wachstumschancen, aber keine Garantie.** Sie passen vor allem zu langen Zeiträumen, etwa zur Altersvorsorge, und zu Menschen mit höherer [[risikotoleranz]]."
     },
     {
      "type": "box",
@@ -73,31 +73,15 @@
     {
      "id": "m01-l16-s1-a1",
      "type": "mc",
-     "question": "Was verspricht dir eine Aktie fest?",
+     "question": "Ein Unternehmen hat im letzten Jahr eine Dividende gezahlt. Was gilt für dieses Jahr?",
      "options": [
-      "Eine jährliche Dividende in fester Höhe",
-      "Einen festen Zins pro Jahr",
-      "Gar keine bestimmten Zahlungen, die Erträge sind unsicher",
-      "Die Rückzahlung des Kaufpreises nach einer festen Zeit"
+      "Es muss mindestens dieselbe Dividende zahlen, weil sie im Aktienvertrag festgelegt ist.",
+      "Die Dividende ist nicht garantiert: Die Unternehmensführung kann ihre Höhe ändern.",
+      "Die Dividende steigt automatisch, wenn der Aktienpreis gestiegen ist.",
+      "Es zahlt die Dividende nur dann nicht, wenn es pleite ist."
      ],
-     "answer": 2,
-     "explanation": "Bei Aktien gibt es keinen Vertrag über Höhe und Termin von Zahlungen. Dividenden sind freiwillig, und der Verkaufspreis ist offen.",
-     "sources": [
-      {
-       "q": "openstax",
-       "chapter": "11 Stocks and Stock Valuation",
-       "section": "11 Why It Matters (Kapiteleinleitung)",
-       "bookPage": 319,
-       "pdfPage": 334
-      }
-     ]
-    },
-    {
-     "id": "m01-l16-s1-a2",
-     "type": "tf",
-     "statement": "Jedes Unternehmen zahlt den Besitzern seiner Aktien eine Dividende.",
-     "answer": false,
-     "explanation": "Nur manche Unternehmen zahlen Dividenden. Ob und wie viel, entscheidet die Unternehmensführung.",
+     "answer": 1,
+     "explanation": "Bei Aktien gibt es keinen Vertrag über Höhe und Termin von Zahlungen. Ob und wie viel Dividende fließt, entscheidet die Unternehmensführung jedes Mal neu.",
      "sources": [
       {
        "q": "openstax",
@@ -116,12 +100,28 @@
      ]
     },
     {
+     "id": "m01-l16-s1-a2",
+     "type": "tf",
+     "statement": "Dass der richtige Zeitpunkt für Kauf und Verkauf schwer zu treffen ist, zählt zu den Nachteilen von Aktien.",
+     "answer": true,
+     "explanation": "Neben dem höheren Risiko und unsicheren Dividenden ist das schwierige Timing ein Nachteil: Wer zum falschen Zeitpunkt kauft oder verkauft, kann Verluste machen.",
+     "sources": [
+      {
+       "q": "openstax",
+       "chapter": "11 Stocks and Stock Valuation",
+       "section": "11 Why It Matters (Kapiteleinleitung)",
+       "bookPage": 320,
+       "pdfPage": 335
+      }
+     ]
+    },
+    {
      "id": "m01-l16-s1-a3",
      "type": "multi",
-     "question": "Welche Vorteile von Aktien nennt das Hauptbuch?",
+     "question": "Welche Punkte zählen zu den Vorteilen von Aktien?",
      "options": [
       "Mögliche hohe Erträge aus Dividenden und Kursgewinnen",
-      "Ein garantierter Rückzahlungsbetrag",
+      "Dividenden, mit denen man fest planen kann",
       "Gute Handelbarkeit: relativ leicht zu kaufen und zu verkaufen",
       "Ein geringeres Risiko als bei Anleihen",
       "Viele öffentlich verfügbare Informationen über Unternehmen"
@@ -131,7 +131,7 @@
       2,
       4
      ],
-     "explanation": "Hohe mögliche Erträge, gute Handelbarkeit und viele Informationen sind die genannten Vorteile. Eine Rückzahlungsgarantie gibt es nicht, und das Risiko ist höher als bei Anleihen.",
+     "explanation": "Hohe mögliche Erträge, gute Handelbarkeit und viele Informationen sind Vorteile. Dividenden sind dagegen unsicher, und das Risiko ist höher als bei Anleihen: Beides zählt zu den Nachteilen.",
      "sources": [
       {
        "q": "openstax",
@@ -147,13 +147,13 @@
      "type": "error",
      "question": "Welche Aussage über Aktien stimmt nicht?",
      "options": [
-      "Eine Aktie hat einen festen Tag, an dem das Unternehmen sie zurückzahlt.",
+      "Eine Aktie hat einen festen Tag, an dem das Unternehmen dir den Kaufpreis zurückzahlt.",
       "Eine Aktie macht dich zum Miteigentümer eines Unternehmens.",
-      "Erträge können aus Dividende und Kursgewinn kommen.",
-      "Das Risiko ist höher als bei Anleihen."
+      "Manche Unternehmen zahlen überhaupt keine Dividende.",
+      "Der Preis einer Aktie kann nach dem Kauf auch fallen."
      ],
      "answer": 0,
-     "explanation": "Aktien haben keinen Rückzahlungstag. Wer sein Geld zurück will, muss die Aktie verkaufen, zu dem Preis, der dann gilt.",
+     "explanation": "Aktien haben keinen Rückzahlungstag. Wer sein Geld zurück will, muss die Aktie verkaufen, und zwar zu dem Preis, der dann gilt.",
      "sources": [
       {
        "q": "openstax",
@@ -176,19 +176,67 @@
      "lena": true,
      "question": "Lena liest, dass Aktien vor allem zu langen Zeiträumen passen. Was folgt daraus für sie?",
      "options": [
-      "Sie sollte ihren Notgroschen in Aktien stecken.",
-      "Aktien sind für sie ungeeignet, weil sie nur kurzfristige Ziele hat.",
-      "Sie muss sofort Aktien kaufen, weil Aktien sicher steigen.",
+      "Aktien passen zu ihrem Zeithorizont, also kann sie das Risiko außer Acht lassen.",
+      "Aktien sind für sie ungeeignet, weil ihr Zeithorizont dafür zu kurz ist.",
+      "Sie sollte auch ihren Notgroschen in Aktien stecken, weil er dort mehr bringen kann.",
       "Aktien könnten zu ihrem langen Zeithorizont passen, sie muss aber auch prüfen, ob sie Schwankungen aushält."
      ],
      "answer": 3,
-     "explanation": "Lenas Zeithorizont ist lang, das passt laut Zweitbuch zu Aktien. Entscheidend ist aber auch ihre Risikotoleranz, denn Aktien steigen nicht sicher.",
+     "explanation": "Lenas Zeithorizont von 10 Jahren und mehr passt zu Aktien. Aktien passen aber auch nur zu Menschen mit höherer Risikotoleranz, deshalb muss sie beides prüfen.",
      "sources": [
       {
        "q": "libretexts",
        "chapter": "12 Investment Basics: Stocks, Bonds, Mutual Funds, and Money Markets",
        "section": "12.3 How to Choose Between Different Types of Investments Based on Goals",
        "pdfPage": 122
+      },
+      {
+       "q": "openstax",
+       "chapter": "11 Stocks and Stock Valuation",
+       "section": "11 Why It Matters (Kapiteleinleitung)",
+       "bookPage": 320,
+       "pdfPage": 335
+      }
+     ]
+    },
+    {
+     "id": "m01-l16-s1-a6",
+     "type": "gap",
+     "text": "Mit einer Aktie verdienst du über die {0}, die manche Unternehmen ausschütten, und über einen {1}, wenn du teurer verkaufst, als du gekauft hast. Ein Tag, an dem das Unternehmen dir dein Geld zurückzahlt, ist {2}.",
+     "gaps": [
+      {
+       "options": [
+        "Dividende",
+        "Zinszahlung",
+        "Sparrate"
+       ],
+       "answer": 0
+      },
+      {
+       "options": [
+        "Zinseszins",
+        "Kursgewinn",
+        "Barwert"
+       ],
+       "answer": 1
+      },
+      {
+       "options": [
+        "im Aktienvertrag festgelegt",
+        "nach zehn Jahren üblich",
+        "nicht vorgesehen"
+       ],
+       "answer": 2
+      }
+     ],
+     "explanation": "Erträge aus Aktien kommen aus Dividende und Kursgewinn. Einen Rückzahlungstag gibt es nicht, das Geld bekommst du nur über einen Verkauf zurück.",
+     "sources": [
+      {
+       "q": "openstax",
+       "chapter": "11 Stocks and Stock Valuation",
+       "section": "11 Why It Matters (Kapiteleinleitung)",
+       "bookPage": 319,
+       "pdfPage": 334
       },
       {
        "q": "openstax",
@@ -213,12 +261,12 @@
     },
     {
      "type": "text",
-     "text": "Wer eine Anleihe ausgibt und sich damit Geld leiht, heißt **[[emittent]]** (Issuer). Typische Emittenten sind Staaten, Städte und Unternehmen. Das Hauptbuch nennt als Beispiele US-Staatsanleihen, Anleihen von US-Städten und Unternehmensanleihen.\n\nDrei Begriffe beschreiben jede Anleihe:\n- **[[nennwert]]** (Face Value, Par Value): der Betrag, den der Emittent am Ende zurückzahlt.\n- **[[kupon]]** (Coupon): die regelmäßige Zinszahlung. Der Kuponsatz wird immer pro Jahr angegeben und bleibt meist gleich.\n- **[[laufzeit]]** (Maturity): die Zeit bis zum Fälligkeitstag. Dann zahlt der Emittent den letzten Kupon und den Nennwert.\n\nWeil Höhe und Termine der Zahlungen vorher feststehen, heißen Anleihen auch **festverzinsliche Anlagen** (Fixed Income). Beide Bücher sehen sie als weniger riskant als Aktien. Sicher sind sie trotzdem nicht. Unternehmen gelten als riskantere Emittenten als Staaten, weil sie keine Steuern erheben können, um ihre Schulden zu bezahlen."
+     "text": "Wer eine Anleihe ausgibt und sich damit Geld leiht, heißt **[[emittent]]** (Issuer). Typische Emittenten sind Staaten, Städte und Unternehmen. Beispiele aus den USA sind US-Staatsanleihen, Anleihen von US-Städten und Unternehmensanleihen.\n\nDrei Begriffe beschreiben jede Anleihe:\n- **[[nennwert]]** (Face Value, Par Value): der Betrag, den der Emittent am Ende zurückzahlt.\n- **[[kupon]]** (Coupon): die regelmäßige Zinszahlung. Der Kuponsatz wird immer pro Jahr angegeben und bleibt meist gleich.\n- **[[laufzeit]]** (Maturity): die Zeit bis zum Fälligkeitstag. Dann zahlt der Emittent den letzten Kupon und den Nennwert.\n\nWeil Höhe und Termine der Zahlungen vorher feststehen, heißen Anleihen auch **festverzinsliche Anlagen** (Fixed Income). Sie gelten als weniger riskant als Aktien. Sicher sind sie trotzdem nicht. Unternehmen gelten als riskantere Emittenten als Staaten, weil sie keine Steuern erheben können, um ihre Schulden zu bezahlen."
     },
     {
      "type": "box",
      "kind": "beispiel",
-     "text": "Nennwert 1.000 €, Kuponsatz 3 %, Laufzeit 5 Jahre, Zahlung jährlich.\n\n**Kupon = Nennwert × Kuponsatz** = 1.000 € × 0,03 = 30 € pro Jahr.\n\nIn 5 Jahren: 5 × 30 € = 150 € Kupons, am Ende zusätzlich 1.000 € Nennwert, zusammen 1.150 €.\n\nZahlt die Anleihe halbjährlich, teilst du den Kuponsatz durch 2: 15 € alle sechs Monate."
+     "text": "Nennwert 1.000 €, Kuponsatz 3 %, Laufzeit 5 Jahre, Zahlung jährlich.\n\n**Kupon = Nennwert × Kuponsatz** = 1.000 € × 0,03 = 30 € pro Jahr.\n\nIn 5 Jahren: 5 × 30 € = 150 € Kupons, am Ende zusätzlich 1.000 € Nennwert, zusammen 1.150 €.\n\nZahlt die Anleihe halbjährlich, teilst du den Kuponsatz durch 2: 15 € alle sechs Monate. Bei vierteljährlicher Zahlung teilst du ihn durch 4."
     },
     {
      "type": "box",
@@ -273,11 +321,11 @@
     {
      "id": "m01-l16-s2-a1",
      "type": "calc",
-     "question": "Eine Anleihe hat einen Nennwert von 2.000 € und einen Kuponsatz von 4 %. Der Kupon wird einmal im Jahr gezahlt. Wie hoch ist ein Kupon?",
-     "answer": 80,
+     "question": "Eine Anleihe hat einen Nennwert von 4.000 € und einen Kuponsatz von 3,5 %. Der Kupon wird vierteljährlich gezahlt. Wie hoch ist eine einzelne Zahlung?",
+     "answer": 35,
      "unit": "€",
      "tolerance": 0.01,
-     "explanation": "Kupon = Nennwert × Kuponsatz = 2.000 € × 0,04 = 80 €.",
+     "explanation": "Der Kuponsatz ist ein Jahreswert: 4.000 € × 0,035 = 140 € pro Jahr. Bei vierteljährlicher Zahlung teilst du durch 4: 35 € pro Zahlung.",
      "sources": [
       {
        "q": "openstax",
@@ -285,17 +333,24 @@
        "section": "10.1 Characteristics of Bonds",
        "bookPage": 284,
        "pdfPage": 299
+      },
+      {
+       "q": "openstax",
+       "chapter": "10 Bonds and Bond Valuation",
+       "section": "10.1 Characteristics of Bonds",
+       "bookPage": 285,
+       "pdfPage": 300
       }
      ]
     },
     {
      "id": "m01-l16-s2-a2",
      "type": "calc",
-     "question": "Dieselbe Anleihe (2.000 €, 4 %) zahlt ihren Kupon halbjährlich. Wie hoch ist eine einzelne Zahlung?",
-     "answer": 40,
+     "question": "Nennwert 2.000 €, Kuponsatz 2,5 %, Laufzeit 6 Jahre, jährliche Zahlung. Wie viel Geld erhältst du allein am Fälligkeitstag?",
+     "answer": 2050,
      "unit": "€",
      "tolerance": 0.01,
-     "explanation": "Der Kuponsatz ist ein Jahreswert. Bei halbjährlicher Zahlung teilst du ihn durch 2: 2.000 € × 0,04 ÷ 2 = 40 €.",
+     "explanation": "Am Fälligkeitstag zahlt der Emittent den letzten Kupon und den Nennwert: 2.000 € × 0,025 = 50 €, dazu 2.000 €, zusammen 2.050 €.",
      "sources": [
       {
        "q": "openstax",
@@ -315,26 +370,24 @@
     },
     {
      "id": "m01-l16-s2-a3",
-     "type": "calc",
-     "question": "Nennwert 500 €, Kuponsatz 2 %, Laufzeit 4 Jahre, jährliche Zahlung. Wie viel erhältst du insgesamt (alle Kupons plus Nennwert)?",
-     "answer": 540,
-     "unit": "€",
-     "tolerance": 0.01,
-     "explanation": "Kupon pro Jahr: 500 € × 0,02 = 10 €. Vier Kupons ergeben 40 €, dazu kommt am Ende der Nennwert von 500 €: zusammen 540 €.",
+     "type": "tf",
+     "statement": "Zahlt eine Anleihe ihren Kupon halbjährlich, wird auch der Kuponsatz als Wert für ein halbes Jahr angegeben.",
+     "answer": false,
+     "explanation": "Der Kuponsatz wird immer pro Jahr angegeben, auch bei halbjährlicher Zahlung. Für die einzelne Zahlung teilst du ihn deshalb durch 2.",
      "sources": [
+      {
+       "q": "openstax",
+       "chapter": "10 Bonds and Bond Valuation",
+       "section": "10.1 Characteristics of Bonds",
+       "bookPage": 284,
+       "pdfPage": 299
+      },
       {
        "q": "openstax",
        "chapter": "10 Bonds and Bond Valuation",
        "section": "10.1 Characteristics of Bonds",
        "bookPage": 285,
        "pdfPage": 300
-      },
-      {
-       "q": "openstax",
-       "chapter": "10 Bonds and Bond Valuation",
-       "section": "10.1 Characteristics of Bonds",
-       "bookPage": 287,
-       "pdfPage": 302
       }
      ]
     },
@@ -352,6 +405,10 @@
        "right": "regelmäßige Zinszahlung"
       },
       {
+       "left": "Kuponsatz",
+       "right": "Zinssatz pro Jahr, aus dem der Kupon berechnet wird"
+      },
+      {
        "left": "Laufzeit",
        "right": "Zeit bis zum Fälligkeitstag"
       },
@@ -360,7 +417,7 @@
        "right": "wer die Anleihe ausgibt und sich Geld leiht"
       }
      ],
-     "explanation": "Diese vier Begriffe beschreiben jede Anleihe: wer sich Geld leiht, wie viel zurückkommt, welche Zinsen gezahlt werden und wie lange das dauert.",
+     "explanation": "Diese Begriffe beschreiben jede Anleihe: wer sich Geld leiht, wie viel am Ende zurückkommt, welche Zinsen nach welchem Satz gezahlt werden und wie lange das dauert.",
      "sources": [
       {
        "q": "openstax",
@@ -387,9 +444,9 @@
     {
      "id": "m01-l16-s2-a5",
      "type": "order",
-     "question": "Bringe die Zahlungen einer Anleihe mit 5 Jahren Laufzeit und jährlichem Kupon in die zeitliche Reihenfolge (aus Sicht der Anlegerin).",
+     "question": "Bringe die Zahlungen einer neu ausgegebenen Anleihe mit 5 Jahren Laufzeit und jährlichem Kupon in die zeitliche Reihenfolge (aus Sicht der Anlegerin).",
      "items": [
-      "Sie zahlt dem Emittenten den Kaufpreis.",
+      "Sie zahlt dem Emittenten bei der Ausgabe den Kaufpreis.",
       "Nach einem Jahr erhält sie den ersten Kupon.",
       "In den Jahren 2 bis 4 erhält sie weitere Kupons.",
       "Am Fälligkeitstag erhält sie den letzten Kupon und den Nennwert."
@@ -414,10 +471,16 @@
     },
     {
      "id": "m01-l16-s2-a6",
-     "type": "tf",
-     "statement": "Unternehmensanleihen gelten als riskanter als Staatsanleihen, weil Unternehmen keine Steuern erheben können, um ihre Schulden zu bezahlen.",
-     "answer": true,
-     "explanation": "Genau so begründet es das Hauptbuch. Wie riskant eine Unternehmensanleihe ist, hängt davon ab, wie zahlungsfähig das Unternehmen ist.",
+     "type": "mc",
+     "question": "Ein Staat und ein Unternehmen geben je eine Anleihe aus. Warum gilt die Anleihe des Unternehmens als riskanter?",
+     "options": [
+      "Weil Unternehmen keine Steuern erheben können, um ihre Schulden zu bezahlen",
+      "Weil Unternehmensanleihen keinen Nennwert haben",
+      "Weil Unternehmen den Kuponsatz jedes Jahr neu festlegen",
+      "Weil Unternehmensanleihen keinen Fälligkeitstag haben"
+     ],
+     "answer": 0,
+     "explanation": "Ein Staat kann zur Not Steuern erheben, ein Unternehmen nicht. Nennwert, Kupon und Fälligkeitstag hat auch eine Unternehmensanleihe.",
      "sources": [
       {
        "q": "openstax",
@@ -436,7 +499,7 @@
    "blocks": [
     {
      "type": "text",
-     "text": "Anleihen werden oft vor dem Ende ihrer [[laufzeit]] an andere Anleger weiterverkauft. Ihr Preis ändert sich dabei. Die wichtigste Regel: **Steigen die Zinsen, fallen die Preise bestehender Anleihen, und umgekehrt.** Das Hauptbuch vergleicht das mit einer Wippe.\n\nWarum? Der Preis einer Anleihe ist der [[barwert]] aller künftigen Zahlungen, also aller Kupons und des Nennwerts. Zum [[abzinsen]] nimmt man den [[zinssatz]], den der Markt gerade für vergleichbare Anleihen verlangt. Steigt dieser Marktzins, wird stärker abgezinst, und der Preis sinkt. Anschaulich: Neue Anleihen zahlen jetzt höhere Kupons. Eine alte Anleihe mit niedrigem [[kupon]] kauft dir nur jemand ab, wenn sie billiger ist.\n\nBehältst du die Anleihe bis zum Fälligkeitstag, bekommst du trotzdem den vollen [[nennwert]] (sofern der Emittent zahlt). Der Preisrückgang trifft dich vor allem, wenn du vorher verkaufst.\n\nLaut Hauptbuch gilt außerdem: Je niedriger der Kupon, desto stärker reagiert der Preis. Eine Ausnahme sind Anleihen mit variablem Zins (Floater): Ihr Kupon passt sich an."
+     "text": "Anleihen können vor dem Ende ihrer [[laufzeit]] an andere Anleger weiterverkauft werden. Ihr Preis ändert sich dabei. Die wichtigste Regel: **Steigen die Zinsen, fallen die Preise bestehender Anleihen, und umgekehrt.** Man spricht auch vom Wippen-Effekt: Geht die eine Seite hoch, geht die andere runter.\n\nWarum? Der Preis einer Anleihe ist der [[barwert]] aller künftigen Zahlungen, also aller Kupons und des Nennwerts. Zum [[abzinsen]] nimmt man den [[zinssatz]], den der Markt gerade für vergleichbare Anleihen verlangt. Steigt dieser Marktzins, wird stärker abgezinst, und der Preis sinkt. Anschaulich: Neue Anleihen zahlen jetzt höhere Kupons. Eine alte Anleihe mit niedrigem [[kupon]] kauft dir nur jemand ab, wenn sie billiger ist.\n\nBehältst du die Anleihe bis zum Fälligkeitstag, bekommst du trotzdem den vollen [[nennwert]] (sofern der Emittent zahlt). Der Preisrückgang trifft dich vor allem, wenn du vorher verkaufst.\n\nAußerdem gilt: Je niedriger der Kupon, desto stärker reagiert der Preis. Eine Ausnahme von der Wippen-Regel sind Anleihen mit variablem Zins (Floater): Ihr Kupon passt sich an."
     },
     {
      "type": "box",
@@ -543,13 +606,13 @@
      },
      "question": "Die Tabelle zeigt den Preis einer Anleihe (1 Jahr Restlaufzeit, Nennwert 1.000 €, Kupon 3 %) bei verschiedenen Marktzinsen. Was liest du ab?",
      "options": [
-      "Der Preis bleibt immer beim Nennwert von 1.000 €.",
-      "Je höher der Marktzins, desto niedriger der Preis.",
-      "Je höher der Marktzins, desto höher der Preis.",
-      "Der Preis hängt nicht vom Marktzins ab."
+      "Liegt der Marktzins über dem Kupon, liegt der Preis unter dem Nennwert.",
+      "Liegt der Marktzins über dem Kupon, liegt der Preis über dem Nennwert.",
+      "Der Preis entspricht nur bei 1 % Marktzins dem Nennwert.",
+      "Steigt der Marktzins von 1 % auf 5 %, steigt der Preis um fast 40 €."
      ],
-     "answer": 1,
-     "explanation": "Von 1 % bis 5 % Marktzins fällt der Preis von 1.019,80 € auf 980,95 €. Das ist die Wippe zwischen Zins und Anleihepreis.",
+     "answer": 0,
+     "explanation": "Bei 3 % Marktzins, also genau dem Kupon, kostet die Anleihe 1.000 €. Bei 5 % sind es nur 980,95 €: Der Preis fällt unter den Nennwert, weil stärker abgezinst wird.",
      "sources": [
       {
        "q": "openstax",
@@ -570,11 +633,11 @@
     {
      "id": "m01-l16-s3-a2",
      "type": "calc",
-     "question": "Eine Anleihe hat noch 1 Jahr Laufzeit, Nennwert 1.000 €, Kupon 3 %. Sie zahlt also in einem Jahr 1.030 €. Der Marktzins steigt auf 4 %. Wie hoch ist ihr Preis heute? (auf Cent runden)",
-     "answer": 990.38,
+     "question": "Eine Anleihe hat noch 1 Jahr Laufzeit, Nennwert 1.000 €, Kupon 4 %. Der Marktzins steigt von 4 % auf 6 %. Um wie viel Euro fällt ihr Preis heute? (auf Cent runden)",
+     "answer": 18.87,
      "unit": "€",
      "tolerance": 0.01,
-     "explanation": "Preis = 1.030 € ÷ 1,04 = 990,38 €. Weil der Marktzins über dem Kupon liegt, ist der Preis kleiner als der Nennwert.",
+     "explanation": "In einem Jahr zahlt sie 1.040 €. Bei 4 %: 1.040 € ÷ 1,04 = 1.000,00 €. Bei 6 %: 1.040 € ÷ 1,06 = 981,13 €. Der Preis fällt also um 18,87 €.",
      "sources": [
       {
        "q": "openstax",
@@ -582,17 +645,24 @@
        "section": "10.2 Bond Valuation",
        "bookPage": 291,
        "pdfPage": 306
+      },
+      {
+       "q": "openstax",
+       "chapter": "10 Bonds and Bond Valuation",
+       "section": "10.1 Characteristics of Bonds",
+       "bookPage": 287,
+       "pdfPage": 302
       }
      ]
     },
     {
      "id": "m01-l16-s3-a3",
      "type": "calc",
-     "question": "Eine andere Anleihe hat noch 1 Jahr Laufzeit, Nennwert 1.000 €, Kupon 2 %. Der Marktzins liegt bei 1 %. Wie hoch ist ihr Preis heute? (auf Cent runden)",
-     "answer": 1009.9,
+     "question": "Eine andere Anleihe hat noch 1 Jahr Laufzeit, Nennwert 2.000 €, Kupon 2,5 %. Der Marktzins liegt bei 1,5 %. Wie hoch ist ihr Preis heute? (auf Cent runden)",
+     "answer": 2019.7,
      "unit": "€",
      "tolerance": 0.01,
-     "explanation": "In einem Jahr kommen 1.000 € + 20 € = 1.020 €. Abgezinst: 1.020 € ÷ 1,01 = 1.009,90 €. Der Kupon liegt über dem Marktzins, deshalb ist der Preis höher als der Nennwert.",
+     "explanation": "In einem Jahr kommen 2.000 € + 50 € = 2.050 €. Abgezinst: 2.050 € ÷ 1,015 = 2.019,70 €. Der Kupon liegt über dem Marktzins, deshalb ist der Preis höher als der Nennwert.",
      "sources": [
       {
        "q": "openstax",
@@ -606,12 +676,12 @@
     {
      "id": "m01-l16-s3-a4",
      "type": "mc",
-     "question": "Warum fällt der Preis einer älteren Anleihe, wenn die Zinsen steigen?",
+     "question": "Die Zinsen am Markt steigen. Was passiert mit einer älteren Anleihe mit festem Kupon?",
      "options": [
-      "Weil der Emittent den Kupon nachträglich senkt",
-      "Weil der Nennwert sinkt",
-      "Weil die Laufzeit länger wird",
-      "Weil neue Anleihen jetzt höhere Kupons zahlen und die alte nur billiger einen Käufer findet"
+      "Der Emittent senkt ihren Kupon, deshalb fällt ihr Preis.",
+      "Ihr Nennwert sinkt, deshalb fällt ihr Preis.",
+      "Ihr Preis steigt, weil Zinsen jetzt mehr wert sind.",
+      "Ihr Preis fällt, weil neue Anleihen höhere Kupons zahlen und sie nur billiger einen Käufer findet."
      ],
      "answer": 3,
      "explanation": "Kupon, Nennwert und Laufzeit der alten Anleihe bleiben gleich. Ihr Preis sinkt, weil ihre Zahlungen mit dem höheren Marktzins stärker abgezinst werden.",
@@ -635,7 +705,7 @@
     {
      "id": "m01-l16-s3-a5",
      "type": "tf",
-     "statement": "Wer eine Anleihe bis zum Fälligkeitstag behält, bekommt trotz gestiegener Zinsen den vollen Nennwert zurück, sofern der Emittent zahlt.",
+     "statement": "Jemand hat eine Anleihe gekauft, danach sind die Zinsen gestiegen. Behält er sie bis zum Fälligkeitstag, bekommt er trotzdem den vollen Nennwert zurück, sofern der Emittent zahlt.",
      "answer": true,
      "explanation": "Am Fälligkeitstag zahlt der Emittent den Nennwert. Der niedrigere Preis spielt vor allem eine Rolle, wenn man vorher verkauft.",
      "sources": [
@@ -660,13 +730,13 @@
      "type": "error",
      "question": "Welche Aussage stimmt nicht?",
      "options": [
-      "Steigende Zinsen senken die Preise bestehender Anleihen.",
-      "Fallende Zinsen erhöhen die Preise bestehender Anleihen.",
-      "Je höher der Kupon, desto stärker reagiert der Preis auf Zinsänderungen.",
-      "Bei Anleihen mit variablem Zins passt sich der Kupon an den Marktzins an."
+      "Fallende Zinsen erhöhen die Preise bestehender Anleihen mit festem Kupon.",
+      "Bei einem Floater passt sich der Kupon an, deshalb gilt die Wippen-Regel für ihn nicht.",
+      "Eine Anleihe mit 6 % Kupon reagiert auf eine Zinsänderung stärker als eine mit 1 % Kupon.",
+      "Wer eine Anleihe vor dem Fälligkeitstag verkauft, bekommt dafür den aktuellen Preis, nicht unbedingt den Nennwert."
      ],
      "answer": 2,
-     "explanation": "Es ist umgekehrt: Je niedriger der Kupon, desto stärker ändert sich der Preis, wenn sich die Zinsen bewegen.",
+     "explanation": "Es ist umgekehrt: Je niedriger der Kupon, desto stärker ändert sich der Preis. Die Anleihe mit 1 % Kupon reagiert also stärker.",
      "sources": [
       {
        "q": "openstax",

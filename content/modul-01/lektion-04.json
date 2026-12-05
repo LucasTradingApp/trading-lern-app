@@ -9,7 +9,7 @@
       "blocks": [
         {
           "type": "text",
-          "text": "Stell dir vor, deine Waschmaschine geht kaputt und du brauchst heute 500 €. Dann zählt nicht nur, wie viel du besitzt, sondern **wie schnell du an dein Geld kommst**. Genau das beschreibt die [[liquiditaet]] (Liquidity).\n\nLibreTexts definiert Liquidität als **wie schnell und einfach sich etwas in Bargeld umwandeln lässt, ohne deutlich an Wert zu verlieren**. OpenStax sagt bei kurzfristigen Finanzinstrumenten dasselbe: Sie lassen sich sehr schnell und nahe am aktuellen Marktwert verkaufen.\n\nBeide Teile sind wichtig: **schnell** und **ohne großen Verlust**. Ein Haus kannst du vielleicht in einer Woche verkaufen, aber nur mit großem Preisnachlass. Dann ist es nicht wirklich liquide.\n\nBeispiele aus LibreTexts:\n- sehr liquide: Bargeld, Girokonto, Sparkonto\n- weniger liquide: Immobilien, wertvolle Gegenstände, deren Verkauf Zeit braucht, und Konten für die Altersvorsorge, bei denen eine frühe Auszahlung Strafgebühren kostet (das Buch denkt dabei an US-Konten)\n\nAuch Unternehmen achten auf Liquidität. OpenStax beschreibt eine Rangfolge: Bargeld ist am liquidesten. Danach kommen offene Rechnungen von Kunden, die meist in 30 bis 45 Tagen bezahlt werden. Dann folgen Waren im Lager, denn sie müssen erst verkauft werden. Grundstücke und Gebäude sind am schwersten zu Geld zu machen.\n\n**Warum ist das wichtig?** Notfälle verlangen oft sofort Geld. Wer genug liquide Mittel hat, kann schnell reagieren."
+          "text": "Stell dir vor, deine Waschmaschine geht kaputt und du brauchst heute 500 €. Dann zählt nicht nur, wie viel du besitzt, sondern **wie schnell du an dein Geld kommst**. Genau das beschreibt die [[liquiditaet]] (Liquidity).\n\nLiquidität bedeutet, **wie schnell und einfach sich etwas in Bargeld umwandeln lässt, ohne deutlich an Wert zu verlieren**. Das passt zu den kurzfristigen Finanzinstrumenten aus Lektion 3: Sie lassen sich sehr schnell und nahe am aktuellen Marktwert verkaufen.\n\nBeide Teile sind wichtig: **schnell** und **ohne großen Verlust**. Ein Haus kannst du vielleicht in einer Woche verkaufen, aber nur mit großem Preisnachlass. Dann ist es nicht wirklich liquide.\n\nBeispiele:\n- sehr liquide: Bargeld, Girokonto, Sparkonto\n- weniger liquide: Immobilien, wertvolle Gegenstände, deren Verkauf Zeit braucht, und Konten für die Altersvorsorge, bei denen eine frühe Auszahlung Strafgebühren kostet (ein Beispiel aus den USA)\n\nAuch Unternehmen achten auf Liquidität. Dort gibt es eine Rangfolge: Bargeld ist am liquidesten. Danach kommen offene Rechnungen von Kunden, die meist in 30 bis 45 Tagen bezahlt werden. Dann folgen Waren im Lager, denn sie müssen erst verkauft werden. Grundstücke und Gebäude sind am schwersten zu Geld zu machen.\n\n**Warum ist das wichtig?** Notfälle verlangen oft sofort Geld. Wer genug liquide Mittel hat, kann schnell reagieren."
         },
         {
           "type": "box",
@@ -43,7 +43,7 @@
         {
           "id": "m01-l04-s1-a1",
           "type": "order",
-          "question": "Bringe diese Vermögenswerte eines Unternehmens nach OpenStax in die richtige Reihenfolge: vom liquidesten zum am wenigsten liquiden.",
+          "question": "Bringe diese Vermögenswerte eines Unternehmens in die richtige Reihenfolge: vom liquidesten zum am wenigsten liquiden.",
           "items": [
             "Bargeld",
             "Offene Rechnungen von Kunden",
@@ -64,20 +64,20 @@
         {
           "id": "m01-l04-s1-a2",
           "type": "multi",
-          "question": "Was zählt LibreTexts zu den sehr liquiden Mitteln? Wähle alle passenden Antworten.",
+          "question": "Paul braucht morgen 800 € für eine dringende Reparatur. Welche seiner Mittel helfen ihm schnell und ohne großen Verlust? Wähle alle passenden Antworten.",
           "options": [
-            "Eine Immobilie",
-            "Bargeld",
+            "Guthaben auf dem Girokonto",
+            "Ein Konto für die Altersvorsorge, bei dem eine frühe Auszahlung Strafgebühren kostet",
             "Guthaben auf dem Sparkonto",
-            "Ein wertvolles Gemälde",
-            "Guthaben auf dem Girokonto"
+            "Eine Sammlung wertvoller Uhren",
+            "Bargeld zu Hause"
           ],
           "answers": [
-            1,
+            0,
             2,
             4
           ],
-          "explanation": "Bargeld, Girokonto und Sparkonto sind sofort verfügbar. Immobilien und wertvolle Gegenstände brauchen Zeit, bis sie verkauft sind.",
+          "explanation": "Bargeld, Girokonto und Sparkonto sind sehr liquide. Wertvolle Gegenstände brauchen Zeit, bis sie verkauft sind, und beim Altersvorsorgekonto kostet die frühe Auszahlung Geld.",
           "sources": [
             {
               "q": "libretexts",
@@ -89,10 +89,16 @@
         },
         {
           "id": "m01-l04-s1-a3",
-          "type": "tf",
-          "statement": "Etwas ist liquide, sobald man es überhaupt verkaufen kann, egal zu welchem Preis.",
-          "answer": false,
-          "explanation": "Zur Liquidität gehören zwei Dinge: schnell und ohne deutlichen Wertverlust. Ein Notverkauf mit großem Preisnachlass ist nicht liquide.",
+          "type": "error",
+          "question": "Welche Aussage stimmt NICHT?",
+          "options": [
+            "Bargeld ist liquider als offene Rechnungen von Kunden.",
+            "Ein Haus, das schnell nur mit großem Preisnachlass verkauft werden kann, ist nicht wirklich liquide.",
+            "Etwas ist liquide, sobald man es überhaupt verkaufen kann, egal zu welchem Preis.",
+            "Notfälle verlangen oft sofort Geld."
+          ],
+          "answer": 2,
+          "explanation": "Zur Liquidität gehören zwei Dinge: schnell und ohne deutlichen Wertverlust. Ein Notverkauf mit großem Preisnachlass erfüllt nur das erste.",
           "sources": [
             {
               "q": "libretexts",
@@ -129,15 +135,15 @@
         {
           "id": "m01-l04-s1-a5",
           "type": "mc",
-          "question": "Warum sind Waren im Lager laut OpenStax weniger liquide als offene Rechnungen von Kunden?",
+          "question": "Warum sind Waren im Lager weniger liquide als offene Rechnungen von Kunden?",
           "options": [
-            "Weil Waren im Lager nichts wert sind",
             "Weil die Waren erst noch verkauft werden müssen, bevor Geld fließt",
-            "Weil Kunden ihre Rechnungen nie bezahlen",
-            "Weil Waren immer teurer werden"
+            "Weil offene Rechnungen schon Bargeld sind",
+            "Weil Waren im Lager schwerer zu verkaufen sind als Grundstücke",
+            "Weil Kunden ihre Rechnungen immer sofort bar bezahlen"
           ],
-          "answer": 1,
-          "explanation": "Bei offenen Rechnungen ist schon verkauft, das Geld kommt meist in 30 bis 45 Tagen. Waren im Lager müssen dagegen erst einen Käufer finden.",
+          "answer": 0,
+          "explanation": "Bei offenen Rechnungen ist schon verkauft, das Geld kommt meist in 30 bis 45 Tagen. Waren im Lager müssen dagegen erst einen Käufer finden. Grundstücke sind noch schwerer zu Geld zu machen.",
           "sources": [
             {
               "q": "openstax",
@@ -156,7 +162,7 @@
       "blocks": [
         {
           "type": "text",
-          "text": "Ein [[notgroschen]] (Emergency Fund) ist **Geld, das du nur für unerwartete Ausgaben zurücklegst**. LibreTexts nennt als Beispiele Arztrechnungen, Autoreparaturen, Jobverlust oder weniger Arbeitsstunden und dringende Reparaturen an der Wohnung. Der Notgroschen schützt dich davor, in so einer Lage **teure Schulden machen** zu müssen.\n\nWie groß sollte er sein? Viele Fachleute empfehlen laut LibreTexts **drei bis sechs Monate der notwendigen Lebenshaltungskosten**. Wer wenig Einkommen hat, etwa im Studium, kann mit einem kleineren Betrag anfangen. Auch im Beispiel von OpenStax will eine junge Berufstätige als erstes Ziel einen Notgroschen aufbauen. Er soll ihre Ausgaben für **sechs Monate** decken, falls sie krank wird. Das liegt innerhalb der Spanne von LibreTexts.\n\nUm die Größe zu planen, musst du deinen [[cashflow]] (Cash Flow) kennen: **die Bewegung von Geld zu dir hin und von dir weg in einem Zeitraum**, meist in einem Monat. Einnahmen sind zum Beispiel Lohn oder Nebenjob. Ausgaben sind Miete, Strom, Essen, Fahrten und Raten für Schulden.\n- Sind die Einnahmen größer als die Ausgaben, ist der Cashflow **positiv**.\n- Gibst du mehr aus, als du einnimmst, ist er **negativ**. Auf Dauer führt das zu Schulden.\n\nZwei Regeln gehören dazu: Der Notgroschen muss **liquide** sein, denn im Notfall brauchst du das Geld sofort. Und er gehört laut LibreTexts **getrennt von dem Geld, das du investierst**."
+          "text": "Ein [[notgroschen]] (Emergency Fund) ist **Geld, das du nur für unerwartete Ausgaben zurücklegst**. Beispiele sind Arztrechnungen, Autoreparaturen, Jobverlust oder weniger Arbeitsstunden und dringende Reparaturen an der Wohnung. Der Notgroschen schützt dich davor, in so einer Lage **teure Schulden machen** zu müssen.\n\nWie groß sollte er sein? Viele Fachleute empfehlen **drei bis sechs Monate der notwendigen Lebenshaltungskosten**. Wer wenig Einkommen hat, etwa im Studium, kann mit einem kleineren Betrag anfangen. Ein Beispiel: Eine junge Berufstätige will als erstes Ziel einen Notgroschen aufbauen. Er soll ihre Ausgaben für **sechs Monate** decken, falls sie krank wird. Das liegt innerhalb der empfohlenen Spanne.\n\nUm die Größe zu planen, musst du deinen [[cashflow]] (Cash Flow) kennen: **die Bewegung von Geld zu dir hin und von dir weg in einem Zeitraum**, meist in einem Monat. Einnahmen sind zum Beispiel Lohn oder Nebenjob. Ausgaben sind Miete, Strom, Essen, Fahrten und Raten für Schulden.\n- Sind die Einnahmen größer als die Ausgaben, ist der Cashflow **positiv**.\n- Gibst du mehr aus, als du einnimmst, ist er **negativ**. Auf Dauer führt das zu Schulden.\n\nZwei Regeln gehören dazu: Der Notgroschen muss **liquide** sein, denn im Notfall brauchst du das Geld sofort. Und er gehört **getrennt von dem Geld, das du investierst**."
         },
         {
           "type": "box",
@@ -196,11 +202,11 @@
         {
           "id": "m01-l04-s2-a1",
           "type": "calc",
-          "question": "Jonas hat notwendige Ausgaben von 1.500 € im Monat. Wie groß sollte sein Notgroschen nach der Untergrenze der Empfehlung aus LibreTexts mindestens sein?",
-          "answer": 4500,
+          "question": "Jonas hat notwendige Ausgaben von 1.500 € im Monat. Für Notfälle hat er schon 2.700 € zurückgelegt. Wie viel Euro fehlen ihm noch bis zur Untergrenze der Empfehlung?",
+          "answer": 1800,
           "unit": "€",
           "tolerance": 0.01,
-          "explanation": "Die Untergrenze sind drei Monate: 3 × 1.500 € = 4.500 €. Die Obergrenze wären 6 × 1.500 € = 9.000 €.",
+          "explanation": "Die Untergrenze sind drei Monate: 3 × 1.500 € = 4.500 €. Davon hat Jonas 2.700 €, es fehlen also 4.500 € − 2.700 € = 1.800 €.",
           "sources": [
             {
               "q": "libretexts",
@@ -213,11 +219,11 @@
         {
           "id": "m01-l04-s2-a2",
           "type": "calc",
-          "question": "Mia hat im Monat 2.000 € Einnahmen und 2.150 € Ausgaben. Wie hoch ist ihr Cashflow in diesem Monat? (Ein Minus eingeben, wenn er negativ ist.)",
-          "answer": -150,
+          "question": "Mia verdient 1.900 € im Monat und bekommt 250 € aus einem Nebenjob. Sie zahlt 800 € Miete, 400 € für Essen, 150 € für Fahrten, 300 € Raten für Schulden und 600 € für Sonstiges. Wie hoch ist ihr Cashflow in diesem Monat? (Ein Minus eingeben, wenn er negativ ist.)",
+          "answer": -100,
           "unit": "€",
           "tolerance": 0.01,
-          "explanation": "2.000 € − 2.150 € = −150 €. Der Cashflow ist negativ, Mia gibt mehr aus, als sie einnimmt.",
+          "explanation": "Einnahmen: 1.900 € + 250 € = 2.150 €. Ausgaben: 800 € + 400 € + 150 € + 300 € + 600 € = 2.250 €. Cashflow: 2.150 € − 2.250 € = −100 €, er ist also negativ.",
           "sources": [
             {
               "q": "libretexts",
@@ -230,7 +236,7 @@
         {
           "id": "m01-l04-s2-a3",
           "type": "gap",
-          "text": "Viele Fachleute empfehlen einen Notgroschen für {0} Monate der notwendigen Ausgaben. Das Geld sollte {1} sein.",
+          "text": "Viele Fachleute empfehlen einen Notgroschen für {0} Monate der notwendigen Ausgaben. Das Geld sollte {1} sein und getrennt von dem Geld liegen, das du {2}.",
           "gaps": [
             {
               "options": [
@@ -247,9 +253,17 @@
                 "schwer verkäuflich"
               ],
               "answer": 0
+            },
+            {
+              "options": [
+                "investierst",
+                "jeden Monat ausgibst",
+                "von der Bank leihst"
+              ],
+              "answer": 0
             }
           ],
-          "explanation": "LibreTexts nennt drei bis sechs Monate. Weil Notfälle sofort Geld verlangen, muss der Notgroschen liquide sein.",
+          "explanation": "Empfohlen werden drei bis sechs Monate. Weil Notfälle sofort Geld verlangen, muss der Notgroschen liquide sein, und er gehört getrennt vom investierten Geld.",
           "sources": [
             {
               "q": "libretexts",
@@ -262,6 +276,12 @@
               "chapter": "9 Short-Term Money Management and Credit Markets",
               "section": "9.1 Managing Day-to-Day Finances: Cash Flow, Emergency Funds, and Liquidity",
               "pdfPage": 82
+            },
+            {
+              "q": "libretexts",
+              "chapter": "13 Risk, Return, and Asset Allocation",
+              "section": "13.1 The Relationship Between Risk and Return in Personal Finance",
+              "pdfPage": 129
             }
           ]
         },
@@ -270,7 +290,7 @@
           "type": "tf",
           "statement": "Ein Notgroschen ist für geplante Ausgaben gedacht, zum Beispiel für den nächsten Urlaub.",
           "answer": false,
-          "explanation": "Der Notgroschen ist nur für unerwartete Ausgaben da, etwa Reparaturen oder Jobverlust. Für geplante Ausgaben legt man getrennt Geld zurück.",
+          "explanation": "Der Notgroschen ist nur für unerwartete Ausgaben da, etwa Arztrechnungen, Reparaturen oder Jobverlust. Für geplante Ausgaben legt man getrennt Geld zurück.",
           "sources": [
             {
               "q": "libretexts",
@@ -287,40 +307,78 @@
           "table": {
             "head": [
               "Monat",
-              "Einnahmen",
+              "Lohn",
+              "Nebenjob",
               "Ausgaben"
             ],
             "rows": [
               [
                 "Januar",
-                "2.000 €",
-                "1.800 €"
-              ],
-              [
-                "März",
-                "2.000 €",
-                "1.950 €"
+                "1.800 €",
+                "0 €",
+                "1.750 €"
               ],
               [
                 "Februar",
-                "2.000 €",
-                "2.300 €"
+                "1.800 €",
+                "200 €",
+                "2.100 €"
+              ],
+              [
+                "März",
+                "1.800 €",
+                "300 €",
+                "2.050 €"
               ]
             ]
           },
           "options": [
             "Januar",
+            "Februar",
             "März",
-            "Februar"
+            "In keinem Monat"
           ],
-          "answer": 2,
-          "explanation": "Im Februar sind die Ausgaben (2.300 €) größer als die Einnahmen (2.000 €), der Cashflow beträgt −300 €. In den anderen Monaten ist er positiv.",
+          "answer": 1,
+          "explanation": "Zu den Einnahmen zählt auch der Nebenjob. Im Februar stehen 2.000 € Einnahmen 2.100 € Ausgaben gegenüber, also −100 €. Im Januar (+50 €) und im März (+50 €) ist der Cashflow positiv.",
           "sources": [
             {
               "q": "libretexts",
               "chapter": "9 Short-Term Money Management and Credit Markets",
               "section": "9.1 Managing Day-to-Day Finances: Cash Flow, Emergency Funds, and Liquidity",
               "pdfPage": 81
+            }
+          ]
+        },
+        {
+          "id": "m01-l04-s2-a6",
+          "type": "mc",
+          "question": "Sara verliert unerwartet ihren Nebenjob und kann die Miete im nächsten Monat nicht ganz bezahlen. Was passt am besten zu dieser Lektion?",
+          "options": [
+            "Sie nimmt Geld aus ihrem Notgroschen, der liquide und getrennt vom investierten Geld liegt.",
+            "Sie nimmt Geld aus ihrem Notgroschen, den sie in einer Wohnung angelegt hat, damit er wächst.",
+            "Sie verkauft einen Teil ihres investierten Geldes, denn dafür ist es gedacht.",
+            "Sie leiht sich Geld, denn ein Notgroschen ist nur für Reparaturen gedacht."
+          ],
+          "answer": 0,
+          "explanation": "Jobverlust oder weniger Arbeitsstunden sind typische Fälle für den Notgroschen. Er muss liquide sein, damit Sara sofort zahlen kann, und getrennt liegen, damit sie ihr investiertes Geld nicht anrühren muss.",
+          "sources": [
+            {
+              "q": "libretexts",
+              "chapter": "9 Short-Term Money Management and Credit Markets",
+              "section": "9.1 Managing Day-to-Day Finances: Cash Flow, Emergency Funds, and Liquidity",
+              "pdfPage": 81
+            },
+            {
+              "q": "libretexts",
+              "chapter": "9 Short-Term Money Management and Credit Markets",
+              "section": "9.1 Managing Day-to-Day Finances: Cash Flow, Emergency Funds, and Liquidity",
+              "pdfPage": 82
+            },
+            {
+              "q": "libretexts",
+              "chapter": "13 Risk, Return, and Asset Allocation",
+              "section": "13.1 The Relationship Between Risk and Return in Personal Finance",
+              "pdfPage": 129
             }
           ]
         }
@@ -332,14 +390,14 @@
       "blocks": [
         {
           "type": "text",
-          "text": "Zeit für einen Check. In Lektion 1 hast du erfahren, dass Lena neben ihren 5.000 € noch **3.600 €** für Notfälle hat. Jetzt hat dieses Geld einen Namen: Es ist ihr Notgroschen. Lena prüft ihn mit drei Fragen aus dieser Lektion.\n\n**1. Ist er groß genug?** Lenas notwendige Ausgaben liegen bei 1.200 € im Monat. 3.600 € ÷ 1.200 € = 3. Der Notgroschen reicht also für **drei Monate**. Das ist genau die Untergrenze der Empfehlung von drei bis sechs Monaten aus LibreTexts. Für sechs Monate, wie im Beispiel von OpenStax, bräuchte sie 6 × 1.200 € = 7.200 €.\n\n**2. Ist er liquide?** Das Geld liegt auf einem Sparkonto. LibreTexts zählt Sparkonten zu den sehr liquiden Mitteln. Lena käme im Notfall also schnell und ohne Verlust an ihr Geld.\n\n**3. Ist er getrennt?** Ja. Der Notgroschen liegt getrennt von den 5.000 €. Das ist wichtig, denn LibreTexts empfiehlt, die Reserve für Notfälle **außerhalb** des investierten Geldes zu halten. Passiert etwas Unerwartetes, muss Lena ihre 5.000 € nicht anrühren.\n\n**Ergebnis:** Lenas Notgroschen erfüllt die Mindestempfehlung. Ob sie ihn irgendwann auf sechs Monate aufstockt, bleibt ihre Entscheidung. Die Bücher nennen eine Spanne, keinen festen Wert.",
+          "text": "Zeit für einen Check. In Lektion 1 hast du erfahren, dass Lena neben ihren 5.000 € noch **3.600 €** für Notfälle hat. Jetzt hat dieses Geld einen Namen: Es ist ihr Notgroschen. Lena prüft ihn mit drei Fragen aus dieser Lektion.\n\n**1. Ist er groß genug?** Lenas notwendige Ausgaben liegen bei 1.200 € im Monat. 3.600 € ÷ 1.200 € = 3. Der Notgroschen reicht also für **drei Monate**. Das ist genau die Untergrenze der Empfehlung von drei bis sechs Monaten. Für sechs Monate, wie im Beispiel der jungen Berufstätigen, bräuchte sie doppelt so viel.\n\n**2. Ist er liquide?** Das Geld liegt auf einem Sparkonto. Sparkonten zählen zu den sehr liquiden Mitteln. Lena käme im Notfall also schnell und ohne Verlust an ihr Geld.\n\n**3. Ist er getrennt?** Ja. Der Notgroschen liegt getrennt von den 5.000 €. Das ist wichtig, denn die Reserve für Notfälle soll **außerhalb** des investierten Geldes liegen. Passiert etwas Unerwartetes, muss Lena ihre 5.000 € nicht anrühren.\n\n**Ergebnis:** Lenas Notgroschen erfüllt die Mindestempfehlung. Ob sie ihn irgendwann auf sechs Monate aufstockt, bleibt ihre Entscheidung. Empfohlen wird eine Spanne, kein fester Wert.",
           "lena": true
         },
         {
           "type": "box",
           "kind": "lena",
           "title": "Lenas Zahlen",
-          "text": "Notgroschen: 3.600 € = 3 × 1.200 € Grundausgaben, auf einem Sparkonto. Getrennt davon: 5.000 €, die Lena mehrere Jahre nicht braucht. In Modul 1 legt Lena davon noch nichts an."
+          "text": "Notgroschen: 3.600 € = 3 × 1.200 € Grundausgaben, auf einem Sparkonto. Getrennt davon: 5.000 €, die Lena bis zu ihrem 38. Geburtstag nicht anrühren will. In Modul 1 legt Lena davon noch nichts an."
         },
         {
           "type": "box",
@@ -380,11 +438,11 @@
         {
           "id": "m01-l04-s3-a1",
           "type": "calc",
-          "question": "Für wie viele Monate reicht Lenas Notgroschen von 3.600 €, wenn ihre notwendigen Ausgaben 1.200 € im Monat betragen?",
-          "answer": 3,
+          "question": "Angenommen, Lenas notwendige Ausgaben stiegen auf 1.440 € im Monat. Für wie viele Monate würde ihr Notgroschen von 3.600 € dann reichen?",
+          "answer": 2.5,
           "unit": "Monate",
-          "tolerance": 0,
-          "explanation": "3.600 € ÷ 1.200 € = 3 Monate. Das ist die Untergrenze der Empfehlung aus LibreTexts.",
+          "tolerance": 0.01,
+          "explanation": "3.600 € ÷ 1.440 € = 2,5 Monate. Damit läge Lena unter der Untergrenze von drei Monaten.",
           "sources": [
             {
               "q": "libretexts",
@@ -398,19 +456,12 @@
         {
           "id": "m01-l04-s3-a2",
           "type": "calc",
-          "question": "Wie groß müsste Lenas Notgroschen sein, damit er wie im Beispiel von OpenStax sechs Monate reicht?",
-          "answer": 7200,
+          "question": "Angenommen, Lenas notwendige Ausgaben stiegen auf 1.300 € im Monat. Wie viel Euro müsste sie ihrem Notgroschen von 3.600 € dann hinzufügen, um wieder genau die Untergrenze der Empfehlung zu erreichen?",
+          "answer": 300,
           "unit": "€",
           "tolerance": 0.01,
-          "explanation": "6 × 1.200 € = 7.200 €. Das entspricht der Obergrenze der Spanne aus LibreTexts.",
+          "explanation": "Die Untergrenze wären dann 3 × 1.300 € = 3.900 €. Es fehlten 3.900 € − 3.600 € = 300 €.",
           "sources": [
-            {
-              "q": "openstax",
-              "chapter": "15 How to Think about Investing",
-              "section": "Why It Matters",
-              "bookPage": 449,
-              "pdfPage": 464
-            },
             {
               "q": "libretexts",
               "chapter": "9 Short-Term Money Management and Credit Markets",
@@ -423,16 +474,15 @@
         {
           "id": "m01-l04-s3-a3",
           "type": "case",
-          "lena": true,
-          "question": "Wo liegt Lenas Notgroschen innerhalb der Empfehlung aus LibreTexts?",
+          "question": "Lena überlegt, 1.000 € aus ihrem Notgroschen zu ihren 5.000 € zu legen. Was spricht aus Sicht dieser Lektion dagegen?",
           "options": [
-            "Unter der Empfehlung",
-            "Genau an der Untergrenze",
-            "Genau an der Obergrenze",
-            "Weit über der Empfehlung"
+            "Ihr Notgroschen läge dann unter der Untergrenze von drei Monatsausgaben.",
+            "Die 5.000 € wären dann weniger liquide.",
+            "Auf einem Sparkonto dürfen höchstens 2.600 € liegen.",
+            "Nichts, denn die Empfehlung nennt keine Untergrenze."
           ],
-          "answer": 1,
-          "explanation": "Drei Monate sind genau die Untergrenze der Spanne von drei bis sechs Monaten. Lena erfüllt die Mindestempfehlung.",
+          "answer": 0,
+          "explanation": "Mit 2.600 € würde der Notgroschen nur noch gut zwei Monate zu je 1.200 € decken. Empfohlen sind aber mindestens drei Monate.",
           "sources": [
             {
               "q": "libretexts",
@@ -440,21 +490,21 @@
               "section": "9.1 Managing Day-to-Day Finances: Cash Flow, Emergency Funds, and Liquidity",
               "pdfPage": 81
             }
-          ]
+          ],
+          "lena": true
         },
         {
           "id": "m01-l04-s3-a4",
           "type": "case",
-          "lena": true,
           "question": "Warum ist es gut, dass Lenas Notgroschen getrennt von ihren 5.000 € liegt?",
           "options": [
+            "Weil Lena bei einem Notfall das Geld für ihr langfristiges Ziel nicht anrühren muss",
             "Weil getrenntes Geld automatisch mehr wird",
-            "Weil die Bank es so vorschreibt",
-            "Weil Lena bei einem Notfall ihr Geld für langfristige Ziele nicht anrühren muss",
-            "Weil sie die 5.000 € schon nächsten Monat braucht"
+            "Weil die 5.000 € liquider sind als ein Sparkonto",
+            "Weil Lena die 5.000 € schon bald braucht"
           ],
-          "answer": 2,
-          "explanation": "LibreTexts empfiehlt, die Reserve für Notfälle außerhalb des investierten Geldes zu halten. So bleibt Lenas langfristiges Ziel ungestört.",
+          "answer": 0,
+          "explanation": "Die Reserve für Notfälle soll außerhalb des investierten Geldes liegen. So bleibt Lenas langfristiges Ziel ungestört, wenn etwas Unerwartetes passiert.",
           "sources": [
             {
               "q": "libretexts",
@@ -462,22 +512,24 @@
               "section": "13.1 The Relationship Between Risk and Return in Personal Finance",
               "pdfPage": 129
             }
-          ]
+          ],
+          "lena": true
         },
         {
           "id": "m01-l04-s3-a5",
           "type": "tf",
-          "statement": "Ein Sparkonto zählt laut LibreTexts zu den weniger liquiden Mitteln.",
+          "statement": "Lenas Notgroschen erfüllt die Empfehlung erst, wenn sie ihn auf sechs Monatsausgaben aufstockt.",
           "answer": false,
-          "explanation": "LibreTexts nennt Sparkonten ausdrücklich bei den sehr liquiden Mitteln, zusammen mit Bargeld und Girokonto.",
+          "explanation": "Empfohlen ist eine Spanne von drei bis sechs Monaten. Mit drei Monaten erfüllt Lena bereits die Mindestempfehlung, das Aufstocken ist ihre Entscheidung.",
           "sources": [
             {
               "q": "libretexts",
               "chapter": "9 Short-Term Money Management and Credit Markets",
               "section": "9.1 Managing Day-to-Day Finances: Cash Flow, Emergency Funds, and Liquidity",
-              "pdfPage": 82
+              "pdfPage": 81
             }
-          ]
+          ],
+          "lena": true
         },
         {
           "id": "m01-l04-s3-a6",
@@ -495,9 +547,13 @@
             {
               "left": "Ist er getrennt?",
               "right": "Ja, er liegt getrennt von den 5.000 €."
+            },
+            {
+              "left": "Was bräuchte sie für sechs Monate?",
+              "right": "doppelt so viel wie heute"
             }
           ],
-          "explanation": "Lenas Notgroschen besteht alle drei Prüfungen: Größe, Liquidität und Trennung vom Geld für langfristige Ziele.",
+          "explanation": "Lenas Notgroschen besteht alle drei Prüfungen: Größe, Liquidität und Trennung vom Geld für langfristige Ziele. Für sechs statt drei Monate bräuchte sie den doppelten Betrag.",
           "sources": [
             {
               "q": "libretexts",

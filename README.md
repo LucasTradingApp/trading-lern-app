@@ -1,12 +1,13 @@
-# Trading-Lern-App · Version 0.2.0
+# Trading-Lern-App · Version 0.3.0
 
 ## Ziel der App
 Mit der App lernt man Trading **und** Investieren vom absoluten Laien bis zum Wissensstand eines Profis, ausschließlich auf Basis geprüfter Quellen, und übt das Wissen danach ohne echtes Geld. Die App ist keine Anlageberatung, gibt keine Kauf- oder Verkaufssignale und verspricht keine Gewinne.
 
-## Was drin ist (0.2.0)
+## Was drin ist (0.3.0)
+- **Navigation unten:** Start · Lernen · Üben · Karteikarten. Die **Startseite** zeigt den Lernfortschritt (türkis = richtig, pink = offen, grau = unbearbeitet), ein Lern-Dashboard (Lernzeit bzw. gelöste Aufgaben für 24 Std., Woche, Monat, Jahr), die Karte „Aufgaben offen“ und führt zu Glossar, Info und Einstellungen.
 - **Lernpfad mit 8 Modulen** (alle frei wählbar, nichts gesperrt). Modul 1 „Finanz-Grundlagen“ ist fertig, Modul 2–8 sind als „kommt bald“ sichtbar.
-- **Modul 1:** 17 Lektionen mit je 3 Abschnitten, etwa 5 Stunden Lernzeit. Jede Lektion ist ein Lesetext zum Runterscrollen. Nach jedem Abschnitt kommen 4–6 Aufgaben aus 10 Aufgabentypen. Beantwortete Aufgabenblöcke klappen ein. Dazu gibt es Modulstart, Modulende mit Brücke zu Modul 2 und einen Modultest mit 20 Aufgaben.
-- **Karteikarten** (Stapel pro Modul + Gesamtstapel), **Glossar** mit Heimat-Lektion und Fundstellen, **Über & Quellen**.
+- **Modul 1:** 17 Lektionen mit je 3 Abschnitten, etwa 5 Stunden Lernzeit. Jede Lektion ist ein Lesetext zum Runterscrollen. Nach jedem Abschnitt kommen 4–6 Aufgaben aus 10 Aufgabentypen. Jede Aufgabe wird einmal beantwortet. Falsche Antworten landen in **„Aufgaben wiederholen“** oben auf der Modulseite und können dort beliebig oft neu versucht werden. Beantwortete Aufgabenblöcke klappen ein. Dazu gibt es Modulstart, Modulende mit Brücke zu Modul 2 und einen Modultest mit 20 Aufgaben.
+- **Karteikarten** (Stapel pro Modul + Gesamtstapel), **Glossar** mit Heimat-Lektion und Fundstellen, **Info** (Quellen) und **Einstellungen**.
 - **Fallbeispiel „Lena“** (erfunden, 28 Jahre, 5.000 €). Es lässt sich abschalten: in `content/module.json` `"fallbeispiel": false` setzen.
 
 ## Quellen
@@ -48,8 +49,8 @@ Danach im Browser `http://localhost:8000` öffnen.
 1. JSON-Dateien in `content/` bearbeiten oder neu anlegen. Das Format steht in `docs/inhaltsformat.md`, der Aufbau in `docs/modul-vorlage.md`.
 2. Für ein neues Modul `status` in `content/module.json` auf `"available"` setzen.
 3. `python3 tools/pruefen.py` ausführen. Das Skript meldet fehlende Quellen, Vorgriffe und Fehler und aktualisiert alle abgeleiteten Dateien.
-4. Bei einer neuen Version in `sw.js` den Namen `CACHE` erhöhen und in `js/app.js` `version` und `date` anpassen.
+4. Bei einer neuen Version: in `sw.js` den Namen `CACHE` erhöhen, in `js/app.js` `version` und `date` anpassen und in `index.html` die Endung `?v=…` hinter `css/style.css` und `js/app.js` auf die neue Nummer setzen (damit Handys sicher die neuen Dateien laden).
 
 ## Fortschritt
-Der Fortschritt wird nur auf dem Gerät gespeichert (`localStorage`, Schlüssel `tla-state-v2`), automatisch nach jeder Antwort und beim Scrollen. Für ein späteres Statistik-Dashboard speichert die App zusätzlich das Ergebnis des **ersten Versuchs** je Aufgabe; angezeigt wird es noch nicht.
-Zurücksetzen über ⓘ → „Fortschritt zurücksetzen“.
+Der Fortschritt wird nur auf dem Gerät gespeichert (`localStorage`, Schlüssel `tla-state-v3`), automatisch nach jeder Antwort und beim Scrollen. Status je Aufgabe: unbearbeitet · richtig · offen · nachgeholt. Im Hintergrund speichert die App zusätzlich das Ergebnis des **ersten Versuchs** und die **Zahl der Versuche** je Aufgabe sowie die aktive Lernzeit (zählt nur, solange die App benutzt wird; nach 2 Minuten ohne Eingabe pausiert sie).
+Zurücksetzen über Start → Einstellungen → „Fortschritt zurücksetzen“.

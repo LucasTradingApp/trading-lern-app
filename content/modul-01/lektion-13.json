@@ -9,7 +9,7 @@
    "blocks": [
     {
      "type": "text",
-     "text": "Wenn du Geld anlegst, willst du dafür etwas bekommen. Dieses Ergebnis heißt [[rendite]] (Return). OpenStax nennt sie den Nutzen oder Gewinn, den du von einer Geldanlage erwartest. **Sie ist die Belohnung fürs [[investieren]] und der Grund, warum man überhaupt investiert.** LibreTexts betont: Eine Rendite kann ein Gewinn sein, aber auch ein Verlust.\n\nDie Rendite hat zwei Quellen:\n\n- [[kursgewinn]] (Capital Gain): Der Preis deiner Anlage steigt. Du kaufst etwa eine [[aktie]] für 100 € und sie ist später 120 € wert. Fällt der Preis, entsteht ein Kursverlust (Capital Loss).\n- [[laufender-ertrag]] (Income): Zahlungen, die du erhältst, während dir die Anlage gehört. Bei Aktien ist das die [[dividende]], eine Zahlung aus dem Gewinn des Unternehmens an die Aktionäre. Bei einer [[anleihe]] sind es Zinsen.\n\nZusammen ergeben beide den Gesamtertrag in Euro:\n\n**Gesamtertrag = Kursgewinn + laufender Ertrag**\n\nOpenStax zeigt ein Beispiel, in dem der Preis einer Aktie im Jahr leicht gesunken ist. Weil die Dividende höher war als der Kursverlust, blieb der Gesamtertrag trotzdem positiv."
+     "text": "Wenn du Geld anlegst, willst du dafür etwas bekommen. Dieses Ergebnis heißt [[rendite]] (Return). Gemeint ist der Nutzen oder Gewinn, den du von einer Geldanlage erwartest. **Sie ist die Belohnung fürs [[investieren]] und der Grund, warum man überhaupt investiert.** Wichtig: Eine Rendite kann ein Gewinn sein, aber auch ein Verlust.\n\nDie Rendite hat zwei Quellen:\n\n- [[kursgewinn]] (Capital Gain): Der Preis deiner Anlage steigt. Du kaufst etwa eine [[aktie]] für 100 € und sie ist später 120 € wert. Fällt der Preis, entsteht ein Kursverlust (Capital Loss).\n- [[laufender-ertrag]] (Income): Zahlungen, die du erhältst, während dir die Anlage gehört. Bei Aktien ist das die [[dividende]], eine Zahlung aus dem Gewinn des Unternehmens an die Aktionäre. Bei einer [[anleihe]] sind es Zinsen.\n\nZusammen ergeben beide den Gesamtertrag in Euro:\n\n**Gesamtertrag = Kursgewinn + laufender Ertrag**\n\nEin Beispiel aus den USA: Der Preis einer Aktie ist in einem Jahr leicht gesunken. Weil die Dividende höher war als der Kursverlust, blieb der Gesamtertrag trotzdem positiv."
     },
     {
      "type": "box",
@@ -100,18 +100,18 @@
     {
      "id": "m01-l13-s1-a2",
      "type": "multi",
-     "question": "Was zählt zum laufenden Ertrag? (mehrere Antworten)",
+     "question": "Du besitzt ein Jahr lang eine Aktie und eine Anleihe. Was davon zählt zum laufenden Ertrag? (mehrere Antworten)",
      "options": [
-      "Dividende einer Aktie",
-      "Zinsen einer Anleihe",
-      "Steigender Preis einer Aktie",
-      "Der Betrag, den du beim Kauf bezahlst"
+      "Die Dividende, die die Aktie auszahlt",
+      "Die Zinsen, die die Anleihe zahlt",
+      "Der gestiegene Preis der Aktie",
+      "Der gesunkene Preis der Anleihe"
      ],
      "answers": [
       0,
       1
      ],
-     "explanation": "Laufende Erträge sind Zahlungen während der Besitzzeit, also Dividenden und Zinsen. Ein steigender Preis ist ein Kursgewinn.",
+     "explanation": "Laufender Ertrag sind Zahlungen während der Besitzzeit, also Dividenden und Zinsen. Preisänderungen gehören zum Kursgewinn bzw. Kursverlust.",
      "sources": [
       {
        "q": "libretexts",
@@ -130,15 +130,16 @@
     {
      "id": "m01-l13-s1-a3",
      "type": "tf",
-     "statement": "Eine Rendite kann auch negativ sein.",
-     "answer": true,
-     "explanation": "Fällt der Preis stärker, als laufende Erträge ausgleichen, ist das Ergebnis ein Verlust. LibreTexts beschreibt Rendite ausdrücklich als Gewinn oder Verlust.",
+     "statement": "Sinkt der Preis einer Aktie im Lauf des Jahres, ist der Gesamtertrag in jedem Fall negativ.",
+     "answer": false,
+     "explanation": "Zum Gesamtertrag gehört auch der laufende Ertrag. Ist die Dividende höher als der Kursverlust, bleibt der Gesamtertrag positiv.",
      "sources": [
       {
-       "q": "libretexts",
-       "chapter": "13 Risk, Return, and Asset Allocation",
-       "section": "13.1 The Relationship Between Risk and Return in Personal Finance",
-       "pdfPage": 128
+       "q": "openstax",
+       "chapter": "15 How to Think about Investing",
+       "section": "15.1 Risk and Return to an Individual Asset",
+       "bookPage": 450,
+       "pdfPage": 465
       },
       {
        "q": "openstax",
@@ -146,21 +147,27 @@
        "section": "15.1 Risk and Return to an Individual Asset",
        "bookPage": 451,
        "pdfPage": 466
+      },
+      {
+       "q": "libretexts",
+       "chapter": "13 Risk, Return, and Asset Allocation",
+       "section": "13.1 The Relationship Between Risk and Return in Personal Finance",
+       "pdfPage": 128
       }
      ]
     },
     {
      "id": "m01-l13-s1-a4",
      "type": "mc",
-     "question": "Eine Aktie ist am Jahresende 3 € weniger wert als beim Kauf. Du hast aber 5 € Dividende bekommen. Wie hoch ist dein Gesamtertrag?",
+     "question": "Eine Aktie ist am Jahresende 4 € weniger wert als beim Kauf. Du hast 1,50 € Dividende bekommen. Wie hoch ist dein Gesamtertrag?",
      "options": [
-      "−3 €",
-      "+8 €",
-      "−8 €",
-      "+2 €"
+      "−2,50 €",
+      "+5,50 €",
+      "−5,50 €",
+      "+2,50 €"
      ],
-     "answer": 3,
-     "explanation": "Gesamtertrag = Kursgewinn + laufender Ertrag = −3 € + 5 € = +2 €. Trotz Kursverlust ist das Ergebnis positiv.",
+     "answer": 0,
+     "explanation": "Gesamtertrag = Kursgewinn + laufender Ertrag = −4 € + 1,50 € = −2,50 €. Die Dividende gleicht den Kursverlust hier nur teilweise aus.",
      "sources": [
       {
        "q": "openstax",
@@ -225,7 +232,7 @@
    "blocks": [
     {
      "type": "text",
-     "text": "Ein Ertrag in Euro allein sagt wenig: 20 € Gewinn sind bei 100 € Einsatz viel, bei 10.000 € wenig. Deshalb gibt man die [[rendite]] meist **in Prozent des eingesetzten Betrags** an. So beantwortest du die Frage: **Wie viel bekomme ich für jeden angelegten Euro?** Und du kannst Anlagen unterschiedlicher Größe vergleichen.\n\n**Rendite in % = (Endpreis − Kaufpreis + laufender Ertrag) / Kaufpreis**\n\nDie Rendite lässt sich in zwei Teile zerlegen:\n\n- Dividendenrendite (Dividend Yield) = [[laufender-ertrag]] / Kaufpreis\n- Kursgewinn-Anteil (Capital Gain Yield) = Preisänderung / Kaufpreis\n\nLibreTexts rechnet ein einfaches Beispiel: Kauf für 100 $, Verkauf für 120 $, ergibt 20 $ oder 20 %.\n\nWichtig ist auch der Zeitraum. OpenStax rechnet Renditen, die über einige Monate oder mehrere Jahre entstanden sind, auf ein Jahr um, damit man sie vergleichen kann."
+     "text": "Ein Ertrag in Euro allein sagt wenig: 20 € Gewinn sind bei 100 € Einsatz viel, bei 10.000 € wenig. Deshalb gibt man die [[rendite]] meist **in Prozent des eingesetzten Betrags** an. So beantwortest du die Frage: **Wie viel bekomme ich für jeden angelegten Euro?** Und du kannst Anlagen unterschiedlicher Größe vergleichen.\n\n**Rendite in % = (Endpreis − Kaufpreis + laufender Ertrag) / Kaufpreis**\n\nDie Rendite lässt sich in zwei Teile zerlegen:\n\n- Dividendenrendite (Dividend Yield) = [[laufender-ertrag]] / Kaufpreis\n- Kursgewinn-Anteil (Capital Gain Yield) = Preisänderung / Kaufpreis\n\nEin einfaches Beispiel aus den USA: Kauf für 100 $, Verkauf für 120 $, ergibt 20 $ oder 20 %.\n\nWichtig ist auch der Zeitraum. Renditen, die über einige Monate oder mehrere Jahre entstanden sind, rechnet man auf ein Jahr um, damit man sie vergleichen kann."
     },
     {
      "type": "box",
@@ -266,15 +273,15 @@
      "id": "m01-l13-s2-a1",
      "type": "case",
      "lena": true,
-     "question": "In Lenas Beispiel (Kauf 100 €, Wert 110 €, Ertrag 2 €) beträgt die Rendite 12 %. Wie viele Prozentpunkte davon stammen aus dem laufenden Ertrag?",
+     "question": "Angenommen, die Anlage aus Lenas Rechenbeispiel (Kauf 100 €, laufender Ertrag 2 €) wäre nach einem Jahr nicht 110 €, sondern nur 98 € wert. Wie hoch wäre dann die Rendite?",
      "options": [
-      "10 %",
-      "12 %",
-      "2 %",
-      "1,2 %"
+      "0 %",
+      "−2 %",
+      "4 %",
+      "12 %"
      ],
-     "answer": 2,
-     "explanation": "Dividendenrendite = 2 € / 100 € = 2 %. Die übrigen 10 % stammen aus dem Kursgewinn (10 € / 100 €).",
+     "answer": 0,
+     "explanation": "(98 € − 100 € + 2 €) / 100 € = 0 € / 100 € = 0 %. Der laufende Ertrag gleicht den Kursverlust von 2 € genau aus.",
      "sources": [
       {
        "q": "openstax",
@@ -312,24 +319,18 @@
     {
      "id": "m01-l13-s2-a3",
      "type": "calc",
-     "question": "Eine Anlage kostet 100 €, ist nach einem Jahr nur noch 95 € wert und hat 3 € laufenden Ertrag gezahlt. Wie hoch ist die Rendite in Prozent?",
-     "answer": -2,
+     "question": "Eine Aktie kostet 80 €, ist nach einem Jahr 86 € wert und hat 2 € Dividende gezahlt. Wie hoch ist allein der Kursgewinn-Anteil in Prozent?",
+     "answer": 7.5,
      "unit": "%",
      "tolerance": 0.1,
-     "explanation": "(95 € − 100 € + 3 €) / 100 € = −2 € / 100 € = −2 %. Der laufende Ertrag gleicht den Kursverlust nur teilweise aus.",
+     "explanation": "Kursgewinn-Anteil = Preisänderung / Kaufpreis = 6 € / 80 € = 7,5 %. Die Dividende gehört zur Dividendenrendite (2 € / 80 € = 2,5 %).",
      "sources": [
       {
        "q": "openstax",
        "chapter": "15 How to Think about Investing",
        "section": "15.1 Risk and Return to an Individual Asset",
-       "bookPage": 451,
-       "pdfPage": 466
-      },
-      {
-       "q": "libretexts",
-       "chapter": "13 Risk, Return, and Asset Allocation",
-       "section": "13.1 The Relationship Between Risk and Return in Personal Finance",
-       "pdfPage": 128
+       "bookPage": 450,
+       "pdfPage": 465
       }
      ]
     },
@@ -363,10 +364,10 @@
       "B, weil sie 100 € Gewinn gebracht hat",
       "A, weil sie 18 % Rendite hatte, B nur 10 %",
       "Beide gleich, weil beide gestiegen sind",
-      "B, weil sie mehr gekostet hat"
+      "A, weil sie 15 % Rendite hatte, B nur 10 %"
      ],
      "answer": 1,
-     "explanation": "A: (230 − 200 + 6) / 200 = 36 / 200 = 18 %. B: (1.100 − 1.000) / 1.000 = 10 %. In Euro bringt B mehr, pro angelegtem Euro aber A.",
+     "explanation": "A: (230 € − 200 € + 6 €) / 200 € = 36 € / 200 € = 18 %. B: 100 € / 1.000 € = 10 %. In Euro bringt B mehr, pro angelegtem Euro aber A.",
      "sources": [
       {
        "q": "openstax",
@@ -385,7 +386,7 @@
       "Mit Prozent-Renditen kann man Anlagen unterschiedlicher Größe vergleichen.",
       "Die Rendite in Prozent teilt den Gesamtertrag durch den Endpreis.",
       "Die Dividendenrendite ist der laufende Ertrag geteilt durch den Kaufpreis.",
-      "Zur Rendite gehört auch die Angabe, über welchen Zeitraum sie entstanden ist."
+      "Renditen über einige Monate oder mehrere Jahre rechnet man zum Vergleichen auf ein Jahr um."
      ],
      "answer": 1,
      "explanation": "Man teilt durch den Kaufpreis, also den eingesetzten Betrag, nicht durch den Endpreis.",
@@ -440,7 +441,7 @@
        "75 €"
       ]
      ],
-     "caption": "Beispiel nach OpenStax: 100 € über zwei Jahre"
+     "caption": "Beispiel: 100 € über zwei Jahre"
     },
     {
      "type": "text",
@@ -522,15 +523,15 @@
     {
      "id": "m01-l13-s3-a3",
      "type": "mc",
-     "question": "Welche Frage beantwortet der geometrische Durchschnitt?",
+     "question": "Du willst wissen, wie stark deine Anlage über fünf Jahre tatsächlich pro Jahr gewachsen ist. Welche Angabe brauchst du?",
      "options": [
-      "Was habe ich in einem typischen Jahr bekommen?",
-      "Welches war mein bestes Jahr?",
-      "Wie viel habe ich tatsächlich pro Jahr mit Zinseszins verdient?",
-      "Wie hoch war der laufende Ertrag im letzten Jahr?"
+      "Den geometrischen Durchschnitt",
+      "Den einfachen (arithmetischen) Durchschnitt",
+      "Die Rendite des besten Jahres",
+      "Den Durchschnitt aus erstem und letztem Jahr"
      ],
-     "answer": 2,
-     "explanation": "Der geometrische Durchschnitt zeigt das tatsächliche Wachstum pro Jahr mit Zinseszins. Ein typisches Jahr beschreibt der einfache Durchschnitt.",
+     "answer": 0,
+     "explanation": "Der geometrische Durchschnitt zeigt, was du tatsächlich pro Jahr mit Zinseszins verdient hast. Der einfache Durchschnitt beschreibt nur ein typisches Jahr.",
      "sources": [
       {
        "q": "openstax",
@@ -544,7 +545,7 @@
     {
      "id": "m01-l13-s3-a4",
      "type": "tf",
-     "statement": "Ob zuerst +50 % und dann −50 % oder umgekehrt kommen, ändert das Endergebnis.",
+     "statement": "Ob zuerst +50 % und dann −50 % kommen oder umgekehrt, ändert das Endergebnis.",
      "answer": false,
      "explanation": "In beiden Fällen werden aus 100 € am Ende 75 €. Die Reihenfolge der Renditen spielt für das Ergebnis keine Rolle.",
      "sources": [
@@ -613,7 +614,7 @@
       "Aus dem Produkt die n-te Wurzel ziehen (n = Zahl der Jahre)",
       "Davon 1 abziehen und als Prozent schreiben"
      ],
-     "explanation": "So rechnet OpenStax: Produkt aller (1 + Rendite), hoch 1/n, minus 1. Das Ergebnis ist das durchschnittliche Wachstum pro Jahr.",
+     "explanation": "Die Formel lautet: Produkt aller (1 + Rendite), hoch 1/n, minus 1. Das Ergebnis ist das durchschnittliche Wachstum pro Jahr mit Zinseszins.",
      "sources": [
       {
        "q": "openstax",

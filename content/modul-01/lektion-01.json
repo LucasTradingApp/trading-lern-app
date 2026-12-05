@@ -1,7 +1,7 @@
 {
   "id": "m01-l01",
   "title": "Was sind Finanzen?",
-  "summary": "Finanzen beschreiben, wie Geld verwaltet, bewegt und beschafft wird, und mit klaren SMART-Zielen und einem passenden Zeithorizont wird aus einem Wunsch wie Lenas ein Plan.",
+  "summary": "Finanzen beschreiben, wie Geld verwaltet, bewegt und beschafft wird, und mit klaren SMART-Zielen, einer festen Frist und einem passenden Zeithorizont wird aus einem Wunsch wie Lenas ein Plan.",
   "sections": [
     {
       "id": "m01-l01-s1",
@@ -9,7 +9,7 @@
       "blocks": [
         {
           "type": "text",
-          "text": "Geld begleitet dich jeden Tag: Du bekommst Lohn, zahlst Miete, kaufst ein und legst vielleicht etwas für später zurück. Genau darum geht es bei [[finanzen]] (Finance). Das Lehrbuch von OpenStax beschreibt Finanzen als **die Lehre davon, wie Geld verwaltet, bewegt und beschafft wird**. Im Kern fragt man: Woher kommt das Geld, und wofür wird es verwendet?\n\nFinanzen gibt es auf zwei Ebenen:\n- **Im Alltag** entscheidest du über Einnahmen, Ausgaben, Rücklagen und Schulden.\n- **In Unternehmen** planen Fachleute, wie viel Geld die Firma kurzfristig braucht, in welche großen Projekte sie es steckt und wie sie sich langfristig Geld beschafft. OpenStax erzählt dazu von einem Familienbetrieb für Werbeschilder, der nur wachsen konnte, weil er rechtzeitig einen Finanzierungsplan hatte.\n\nFür dich als Privatperson zählt vor allem die [[finanzplanung]] (Personal Financial Planning). Das zweite Lehrbuch (LibreTexts) versteht darunter einen **fortlaufenden Prozess**: Du ordnest dein Geld, planst damit und überprüfst regelmäßig, ob du deinen Zielen näherkommst. Ein solcher Plan ist nie ganz fertig. Er ändert sich, wenn sich dein Leben ändert, etwa durch einen neuen Job, eine Ausbildung oder eine Familie.\n\nWarum lohnt sich das? Ohne Plan bestimmen oft kurzfristiger Druck, Werbung oder fehlendes Wissen, was mit deinem Geld passiert. Mit Plan triffst du **bewusste Entscheidungen statt spontaner Reaktionen**. Laut LibreTexts hilft Planung außerdem, Notfälle besser zu überstehen, Geldsorgen zu verringern und zu hohe Schulden zu vermeiden."
+          "text": "Geld begleitet dich jeden Tag: Du bekommst Lohn, zahlst Miete, kaufst ein und legst vielleicht etwas für später zurück. Genau darum geht es bei [[finanzen]] (Finance). Finanzen sind **die Lehre davon, wie Geld verwaltet, bewegt und beschafft wird**. Im Kern fragt man: Woher kommt das Geld, und wofür wird es verwendet?\n\nFinanzen gibt es auf zwei Ebenen:\n- **Im Alltag** entscheidest du über Einnahmen, Ausgaben, Rücklagen und Schulden.\n- **In Unternehmen** planen Fachleute, wie viel Geld die Firma kurzfristig braucht, in welche großen Projekte sie es steckt und wie sie sich langfristig Geld beschafft. Ein Beispiel aus den USA: Ein Familienbetrieb für Werbeschilder konnte nur deshalb wachsen, weil er rechtzeitig einen Finanzierungsplan hatte.\n\nFür dich als Privatperson zählt vor allem die [[finanzplanung]] (Personal Financial Planning). Sie ist ein **fortlaufender Prozess**: Du ordnest dein Geld, planst damit und überprüfst regelmäßig, ob du deinen Zielen näherkommst. Ein solcher Plan ist nie ganz fertig. Er ändert sich, wenn sich dein Leben ändert, etwa durch einen neuen Job, eine Ausbildung oder eine Familie.\n\nWarum lohnt sich das? Ohne Plan bestimmen oft kurzfristiger Druck, Werbung oder fehlendes Wissen, was mit deinem Geld passiert. Mit Plan triffst du **bewusste Entscheidungen statt spontaner Reaktionen**. Planung hilft außerdem, Notfälle besser zu überstehen, Geldsorgen zu verringern und zu hohe Schulden zu vermeiden."
         },
         {
           "type": "box",
@@ -43,15 +43,15 @@
         {
           "id": "m01-l01-s1-a1",
           "type": "mc",
-          "question": "Wie beschreibt OpenStax den Begriff „Finanzen“?",
+          "question": "Welche Beschreibung von Finanzen ist vollständig?",
           "options": [
-            "Als die Kunst, möglichst schnell reich zu werden",
-            "Als die Lehre davon, wie Geld verwaltet, bewegt und beschafft wird",
-            "Als ein anderes Wort für Buchhaltung",
-            "Als die Lehre vom Münzen- und Scheinedrucken"
+            "Die Lehre davon, wie Geld verwaltet, bewegt und beschafft wird",
+            "Die Lehre davon, wie Geld verwaltet und gespart wird",
+            "Die Lehre davon, wie Unternehmen sich Geld beschaffen",
+            "Die Lehre davon, wie Geld gedruckt und verteilt wird"
           ],
-          "answer": 1,
-          "explanation": "OpenStax definiert Finanzen über drei Tätigkeiten: Geld verwalten, bewegen und beschaffen. Reich werden oder Geld drucken gehören nicht zur Definition.",
+          "answer": 0,
+          "explanation": "Finanzen umfassen drei Tätigkeiten: Geld verwalten, bewegen und beschaffen. Sie betreffen Privatpersonen ebenso wie Unternehmen, deshalb ist eine Beschreibung nur für Firmen zu eng.",
           "sources": [
             {
               "q": "openstax",
@@ -65,9 +65,9 @@
         {
           "id": "m01-l01-s1-a2",
           "type": "tf",
-          "statement": "Persönliche Finanzplanung macht man einmal, danach ist der Plan für immer fertig.",
+          "statement": "Anna hat vor zwei Jahren einen Finanzplan gemacht. Jetzt beginnt sie eine Ausbildung. Ihr Plan muss trotzdem nicht angepasst werden, denn er ist ja schon fertig.",
           "answer": false,
-          "explanation": "LibreTexts beschreibt die Finanzplanung als fortlaufenden Prozess. Ändert sich dein Leben, etwa durch einen neuen Job, muss auch der Plan angepasst werden.",
+          "explanation": "Persönliche Finanzplanung ist ein fortlaufender Prozess. Ändert sich das Leben, etwa durch eine Ausbildung, wird der Plan angepasst.",
           "sources": [
             {
               "q": "libretexts",
@@ -80,20 +80,20 @@
         {
           "id": "m01-l01-s1-a3",
           "type": "multi",
-          "question": "Wobei hilft persönliche Finanzplanung laut LibreTexts? Wähle alle passenden Antworten.",
+          "question": "Wobei hilft persönliche Finanzplanung? Wähle alle passenden Antworten.",
           "options": [
             "Notfälle besser zu überstehen",
-            "Sicher reich zu werden",
+            "Einen Gewinn sicher zu garantieren",
             "Geldsorgen zu verringern",
             "Zu hohe Schulden zu vermeiden",
-            "Nie wieder Ausgaben zu haben"
+            "Ausgaben dauerhaft auf null zu senken"
           ],
           "answers": [
             0,
             2,
             3
           ],
-          "explanation": "Das Buch nennt unter anderem Vorbereitung auf Notfälle, weniger finanziellen Stress und das Vermeiden zu hoher Schulden. Ein Plan garantiert aber keinen Reichtum und schafft Ausgaben nicht ab.",
+          "explanation": "Planung hilft bei Notfällen, verringert Geldsorgen und schützt vor zu hohen Schulden. Einen sicheren Gewinn kann kein Plan garantieren, und Ausgaben gibt es immer.",
           "sources": [
             {
               "q": "libretexts",
@@ -106,16 +106,8 @@
         {
           "id": "m01-l01-s1-a4",
           "type": "gap",
-          "text": "Finanzplanung ist ein {0} Prozess. Ohne Plan bestimmen oft {1} Druck und Werbung, was mit deinem Geld passiert.",
+          "text": "Ohne Plan bestimmen oft {0} Druck, Werbung oder fehlendes Wissen, was mit deinem Geld passiert. Mit Plan triffst du {1} Entscheidungen.",
           "gaps": [
-            {
-              "options": [
-                "einmaliger",
-                "fortlaufender",
-                "zufälliger"
-              ],
-              "answer": 1
-            },
             {
               "options": [
                 "kurzfristiger",
@@ -123,9 +115,17 @@
                 "staatlicher"
               ],
               "answer": 0
+            },
+            {
+              "options": [
+                "bewusste",
+                "spontane",
+                "einmalige"
+              ],
+              "answer": 0
             }
           ],
-          "explanation": "Planung begleitet dich dauerhaft. Fehlt ein Plan, entscheiden laut LibreTexts oft kurzfristiger Druck, Werbung oder fehlendes Wissen.",
+          "explanation": "Fehlt ein Plan, reagierst du oft nur auf kurzfristigen Druck oder Werbung. Ein Plan macht daraus bewusste Entscheidungen.",
           "sources": [
             {
               "q": "libretexts",
@@ -138,22 +138,26 @@
         {
           "id": "m01-l01-s1-a5",
           "type": "match",
-          "question": "Ordne jedem Beispiel die passende Ebene oder den passenden Begriff zu.",
+          "question": "Ordne jedem Beispiel die passende Aufgabe zu.",
           "pairs": [
             {
-              "left": "Du vergleichst deine Einnahmen und Ausgaben im Monat",
-              "right": "Finanzen im Alltag"
+              "left": "Ein Betrieb rechnet aus, wie viel Geld er in den nächsten Wochen für laufende Rechnungen braucht",
+              "right": "Unternehmen: kurzfristiger Geldbedarf"
             },
             {
-              "left": "Eine Firma überlegt, wie sie eine neue Werkhalle bezahlt",
-              "right": "Finanzen im Unternehmen"
+              "left": "Ein Betrieb überlegt, ob er sein Geld in eine neue große Maschine steckt",
+              "right": "Unternehmen: Auswahl großer Projekte"
             },
             {
-              "left": "Du ordnest, planst und überprüfst dein Geld immer wieder",
+              "left": "Ein Betrieb überlegt, wie er sich für die nächsten Jahre Geld beschafft",
+              "right": "Unternehmen: langfristige Geldbeschaffung"
+            },
+            {
+              "left": "Du prüfst jedes Jahr, ob du deinen Zielen näherkommst, und passt deinen Plan an",
               "right": "Persönliche Finanzplanung"
             }
           ],
-          "explanation": "Finanzen gibt es im privaten Alltag und in Unternehmen. Das regelmäßige Ordnen, Planen und Überprüfen des eigenen Geldes nennt LibreTexts persönliche Finanzplanung.",
+          "explanation": "In Unternehmen geht es um den kurzfristigen Geldbedarf, die Auswahl großer Projekte und die langfristige Geldbeschaffung. Das regelmäßige Ordnen, Planen und Überprüfen des eigenen Geldes ist persönliche Finanzplanung.",
           "sources": [
             {
               "q": "openstax",
@@ -178,13 +182,13 @@
       "blocks": [
         {
           "type": "text",
-          "text": "Ein [[finanzziel]] (Financial Goal) ist **ein konkretes Ergebnis, das du mit deinem Geld erreichen willst**. Ziele geben dir eine Richtung: Sie helfen dir zu entscheiden, wofür du dein Einkommen verwendest.\n\nWichtig ist dabei der [[zeithorizont]] (Time Horizon): **die Zeitspanne, bis du das Geld brauchst**. LibreTexts teilt Ziele so ein:\n- kurzfristig: innerhalb eines Jahres (z. B. eine Reserve für Notfälle aufbauen)\n- mittelfristig: in einem bis fünf Jahren (z. B. ein Auto kaufen)\n- langfristig: in mehr als fünf Jahren (z. B. Altersvorsorge oder eine eigene Wohnung)\n\nDie Grenzen sind nicht fest. An anderer Stelle nennt dasselbe Buch 1 bis 3 Jahre für kurzfristig und mehr als 10 Jahre für langfristig. OpenStax nennt keine Jahreszahlen, betont aber: **Bei kurzfristigen Zielen ist es besonders wichtig, dass das eingesetzte Geld erhalten bleibt.** Bei langfristigen Zielen bleibt mehr Zeit, um Rückschläge auszugleichen.\n\nDamit ein Ziel wirklich hilft, empfiehlt LibreTexts die SMART-Regel. Ein [[smart-ziel]] (SMART Goal) ist:\n- **S**pecific (spezifisch): klar und genau beschrieben\n- **M**easurable (messbar): der Fortschritt lässt sich verfolgen\n- **A**chievable (erreichbar): realistisch mit deinen Mitteln\n- **R**elevant (bedeutsam): passt zu deinen Werten und Prioritäten\n- **T**ime-bound (terminiert): hat eine Frist\n\nSo wird aus einem vagen Vorsatz wie „mehr Geld zurücklegen“ ein Plan, mit dem du arbeiten kannst."
+          "text": "Ein [[finanzziel]] (Financial Goal) ist **ein konkretes Ergebnis, das du mit deinem Geld erreichen willst**. Ziele geben dir eine Richtung: Sie helfen dir zu entscheiden, wofür du dein Einkommen verwendest.\n\nWichtig ist dabei der [[zeithorizont]] (Time Horizon): **die Zeitspanne, bis du das Geld brauchst**. Eine verbreitete Einteilung:\n- kurzfristig: innerhalb eines Jahres (z. B. eine Reserve für Notfälle aufbauen)\n- mittelfristig: in einem bis fünf Jahren (z. B. ein Auto kaufen)\n- langfristig: in mehr als fünf Jahren (z. B. Altersvorsorge oder eine eigene Wohnung)\n\nDie Grenzen sind nicht fest, dazu gibt es unterschiedliche Definitionen. Eine zweite Einteilung nennt 1 bis unter 3 Jahre kurzfristig, 3 bis unter 10 Jahre mittelfristig und **10 Jahre und mehr** langfristig. Für beide gilt: **Bei kurzfristigen Zielen ist es besonders wichtig, dass das eingesetzte Geld erhalten bleibt.** Bei langfristigen Zielen bleibt mehr Zeit, um Rückschläge auszugleichen.\n\nDamit ein Ziel wirklich hilft, wird oft die SMART-Regel empfohlen. Ein [[smart-ziel]] (SMART Goal) ist:\n- **S**pecific (spezifisch): klar und genau beschrieben\n- **M**easurable (messbar): der Fortschritt lässt sich verfolgen\n- **A**chievable (erreichbar): realistisch mit deinen Mitteln\n- **R**elevant (bedeutsam): passt zu deinen Werten und Prioritäten\n- **T**ime-bound (terminiert): hat eine Frist, also einen festen Zeitpunkt, bis wann das Ziel erreicht sein soll\n\nSo wird aus einem vagen Vorsatz wie „mehr Geld zurücklegen“ ein Plan, mit dem du arbeiten kannst."
         },
         {
           "type": "box",
           "kind": "beispiel",
           "title": "Vom Wunsch zum SMART-Ziel",
-          "text": "Vage: „Ich will mehr Geld zurücklegen.“\nSMART (Beispiel aus LibreTexts, in Euro): „Ich lege in drei Monaten 500 € zurück.“\nPro Monat sind das 500 € ÷ 3 ≈ 166,67 €. So wird aus dem Ziel ein konkreter Monatsschritt."
+          "text": "Vage: „Ich will mehr Geld zurücklegen.“\nSMART: „Ich lege in drei Monaten 500 € zurück.“\nPro Monat sind das 500 € ÷ 3 ≈ 166,67 €. So wird aus dem Ziel ein konkreter Monatsschritt."
         }
       ],
       "sources": [
@@ -220,11 +224,12 @@
           "type": "order",
           "question": "Bringe diese Ziele nach ihrem Zeithorizont in die richtige Reihenfolge: vom kürzesten zum längsten.",
           "items": [
-            "Reserve für Notfälle in 6 Monaten aufbauen",
-            "In 3 Jahren ein Auto kaufen",
-            "In 30 Jahren für das Alter vorgesorgt haben"
+            "Geld für eine Reparatur in 2 Monaten",
+            "Reserve für Notfälle in 10 Monaten",
+            "Ein Auto in 4 Jahren",
+            "Altersvorsorge in 30 Jahren"
           ],
-          "explanation": "6 Monate sind kurzfristig, 3 Jahre mittelfristig und 30 Jahre langfristig. Diese Einteilung gilt nach beiden Varianten, die LibreTexts nennt.",
+          "explanation": "Maßgeblich ist, wann das Geld gebraucht wird: 2 und 10 Monate sind kurzfristig, 4 Jahre mittelfristig, 30 Jahre langfristig.",
           "sources": [
             {
               "q": "libretexts",
@@ -252,11 +257,15 @@
               "right": "realistisch mit den eigenen Mitteln"
             },
             {
+              "left": "R – Relevant",
+              "right": "passt zu den eigenen Werten und Prioritäten"
+            },
+            {
               "left": "T – Time-bound",
-              "right": "hat eine Frist"
+              "right": "hat eine Frist mit festem Endpunkt"
             }
           ],
-          "explanation": "Die SMART-Regel macht aus vagen Wünschen überprüfbare Ziele. Jeder Buchstabe steht für eine Eigenschaft, die ein gutes Ziel haben soll.",
+          "explanation": "Jeder der fünf Buchstaben steht für eine Eigenschaft, die ein gutes Ziel haben soll. Erst alle fünf zusammen machen aus einem vagen Wunsch ein überprüfbares Ziel.",
           "sources": [
             {
               "q": "libretexts",
@@ -269,11 +278,11 @@
         {
           "id": "m01-l01-s2-a3",
           "type": "calc",
-          "question": "Dein Ziel: In 3 Monaten willst du 500 € zurücklegen. Wie viel musst du pro Monat zurücklegen, wenn jeder Monat gleich viel bekommt? (Auf Cent runden)",
-          "answer": 166.67,
+          "question": "Dein Ziel: In 8 Monaten willst du 1.000 € zurücklegen. Nach 3 Monaten hast du schon 450 € geschafft. Wie viel Euro musst du in jedem der restlichen Monate zurücklegen, wenn jeder Monat gleich viel bekommt?",
+          "answer": 110,
           "unit": "€",
           "tolerance": 0.01,
-          "explanation": "500 € ÷ 3 = 166,666… € ≈ 166,67 €. Ein messbares Ziel lässt sich so in kleine, überprüfbare Schritte zerlegen.",
+          "explanation": "Es fehlen 1.000 € − 450 € = 550 €, und es bleiben 8 − 3 = 5 Monate. 550 € ÷ 5 = 110 € pro Monat. Weil das Ziel messbar ist, lässt sich der Fortschritt so verfolgen.",
           "sources": [
             {
               "q": "libretexts",
@@ -288,13 +297,13 @@
           "type": "error",
           "question": "Welche Aussage stimmt NICHT?",
           "options": [
-            "Ein SMART-Ziel hat eine Frist.",
-            "„Mehr Geld zurücklegen“ ist bereits ein SMART-Ziel.",
-            "Der Zeithorizont ist die Zeitspanne, bis du das Geld brauchst.",
-            "Bei kurzfristigen Zielen ist der Erhalt des eingesetzten Geldes besonders wichtig."
+            "Ein Finanzziel ist ein konkretes Ergebnis, das du mit deinem Geld erreichen willst.",
+            "„Mehr Geld zurücklegen“ ist noch kein SMART-Ziel.",
+            "Bei kurzfristigen Zielen ist es besonders wichtig, dass das eingesetzte Geld erhalten bleibt.",
+            "Bei langfristigen Zielen bleibt weniger Zeit, um Rückschläge auszugleichen."
           ],
-          "answer": 1,
-          "explanation": "„Mehr Geld zurücklegen“ nennt LibreTexts als Beispiel für einen vagen Vorsatz: Es fehlen Betrag und Frist. Die anderen Aussagen stimmen.",
+          "answer": 3,
+          "explanation": "Es ist umgekehrt: Gerade bei langfristigen Zielen bleibt mehr Zeit, Rückschläge auszugleichen. „Mehr Geld zurücklegen“ ist ein vager Vorsatz, weil Betrag und Frist fehlen.",
           "sources": [
             {
               "q": "libretexts",
@@ -314,7 +323,7 @@
         {
           "id": "m01-l01-s2-a5",
           "type": "read",
-          "question": "Welches Ziel ist nach der Einteilung in LibreTexts (Kapitel 1.2) mittelfristig?",
+          "question": "Im Text stehen zwei Einteilungen nach dem Zeithorizont. Welches Ziel ist nach beiden Einteilungen mittelfristig?",
           "table": {
             "head": [
               "Ziel",
@@ -322,32 +331,64 @@
             ],
             "rows": [
               [
-                "Urlaub",
-                "8 Monaten"
+                "Laptop",
+                "2 Jahren"
               ],
               [
-                "Wohnung kaufen",
-                "12 Jahren"
-              ],
-              [
-                "Neues Auto",
+                "Auto",
                 "4 Jahren"
+              ],
+              [
+                "Wohnung",
+                "7 Jahren"
+              ],
+              [
+                "Altersvorsorge",
+                "25 Jahren"
               ]
             ]
           },
           "options": [
-            "Urlaub",
-            "Wohnung kaufen",
-            "Neues Auto"
+            "Laptop",
+            "Auto",
+            "Wohnung",
+            "Altersvorsorge"
           ],
-          "answer": 2,
-          "explanation": "Mittelfristig heißt in Kapitel 1.2: in einem bis fünf Jahren. 4 Jahre liegen in diesem Bereich, 8 Monate sind kurzfristig, 12 Jahre langfristig.",
+          "answer": 1,
+          "explanation": "4 Jahre liegen in beiden mittleren Bereichen (1 bis 5 Jahre und 3 bis 10 Jahre). Der Laptop wäre nach der zweiten Einteilung kurzfristig, die Wohnung nach der ersten langfristig.",
           "sources": [
             {
               "q": "libretexts",
               "chapter": "1 Introduction to Personal Financial Planning",
               "section": "1.2 Financial Decision-Making and Goal Setting",
               "pdfPage": 10
+            },
+            {
+              "q": "libretexts",
+              "chapter": "12 Investment Basics — Stocks, Bonds, Mutual Funds, and Money Markets",
+              "section": "12.1 Introduction to Investment Vehicles and Asset Classes",
+              "pdfPage": 117
+            }
+          ]
+        },
+        {
+          "id": "m01-l01-s2-a6",
+          "type": "tf",
+          "statement": "Ein Ziel, für das du das Geld in genau 10 Jahren brauchst, ist nach beiden Einteilungen aus dem Text langfristig.",
+          "answer": true,
+          "explanation": "Die eine Einteilung nennt alles über fünf Jahre langfristig, die andere 10 Jahre und mehr. Genau 10 Jahre erfüllen also beide Bedingungen.",
+          "sources": [
+            {
+              "q": "libretexts",
+              "chapter": "1 Introduction to Personal Financial Planning",
+              "section": "1.2 Financial Decision-Making and Goal Setting",
+              "pdfPage": 10
+            },
+            {
+              "q": "libretexts",
+              "chapter": "12 Investment Basics — Stocks, Bonds, Mutual Funds, and Money Markets",
+              "section": "12.1 Introduction to Investment Vehicles and Asset Classes",
+              "pdfPage": 117
             }
           ]
         }
@@ -359,20 +400,14 @@
       "blocks": [
         {
           "type": "text",
-          "text": "Ab jetzt begleitet dich Lena durch die App. Sie ist erfunden, ihre Zahlen bleiben aber in allen Modulen gleich. So kannst du jeden neuen Begriff an einem festen Beispiel ausprobieren.\n\nLena ist 28 Jahre alt, angestellt und hat ein festes Einkommen. Sie hat **5.000 €** zurückgelegt, die sie **mehrere Jahre nicht braucht**. Getrennt davon hat sie **3.600 €** als Reserve für Notfälle auf einem eigenen Konto. Das entspricht drei Monaten ihrer Grundausgaben von je 1.200 €. Die 5.000 € sind also zusätzliches Geld.\n\nLena geht so vor, wie LibreTexts es empfiehlt: erst die Ziele, dann die Entscheidungen.\n- Kurzfristig: kein Ziel, denn für Notfälle ist schon gesorgt.\n- Mittelfristig: kein Ziel.\n- Langfristig: **Vermögen aufbauen, mit einem Zeithorizont von 10 Jahren und mehr.**\n\nNach beiden Einteilungen aus Abschnitt 2 ist das eindeutig ein langfristiges Ziel. Laut LibreTexts profitieren gerade langfristige Pläne davon, früh anzufangen und dranzubleiben.\n\nDamit aus dem Wunsch ein Plan wird, formuliert Lena ein SMART-Ziel. Dabei denkt sie auch an ihre echten Umstände. LibreTexts erinnert daran, dass Einkommen, Lebenshaltungskosten oder Familie jede Planung begrenzen. **Ein guter Plan ist realistisch und anpassbar, nicht perfekt.**",
+          "text": "Ab jetzt begleitet dich Lena durch die App. Sie ist erfunden, ihre Zahlen bleiben aber in allen Modulen gleich. So kannst du jeden neuen Begriff an einem festen Beispiel ausprobieren.\n\nLena ist 28 Jahre alt, angestellt und hat ein festes Einkommen. Sie hat **5.000 €** zurückgelegt, die sie **mehrere Jahre nicht braucht**. Getrennt davon hat sie **3.600 €** als Reserve für Notfälle auf einem eigenen Konto. Das entspricht drei Monaten ihrer Grundausgaben von je 1.200 €. Die 5.000 € sind also zusätzliches Geld.\n\nLena geht der Reihe nach vor: erst die Ziele, dann die Entscheidungen.\n- Kurzfristig: kein Ziel, denn für Notfälle ist schon gesorgt.\n- Mittelfristig: kein Ziel.\n- Langfristig: **Vermögen aufbauen, mit einem Zeithorizont von 10 Jahren und mehr.**\n\nNach beiden Einteilungen aus Abschnitt 2 ist das ein langfristiges Ziel. Gerade langfristige Pläne profitieren davon, früh anzufangen und dranzubleiben.\n\nDamit aus dem Wunsch ein Plan wird, formuliert Lena ein SMART-Ziel. Dabei merkt sie: „10 Jahre und mehr“ ist noch keine Frist. „Mindestens“ nennt nur eine Untergrenze, aber keinen Endpunkt. Deshalb legt sie einen **festen Endpunkt** fest: ihren 38. Geburtstag. Außerdem denkt sie an ihre echten Umstände, denn Einkommen, Lebenshaltungskosten oder Familie begrenzen jede Planung. **Ein guter Plan ist realistisch und anpassbar, nicht perfekt.**",
           "lena": true
         },
         {
           "type": "box",
           "kind": "lena",
           "title": "Lenas SMART-Ziel",
-          "text": "„Ich lasse meine 5.000 € mindestens 10 Jahre lang unangetastet, also bis ich 38 bin. Am Ende soll daraus mehr geworden sein als 5.000 €. Bevor ich etwas damit mache, lerne ich in Modul 1 die Grundlagen.“\n\nIn Modul 1 legt Lena noch nichts an. Alle Prozentsätze, mit denen sie später rechnet, sind **Beispielzahlen**, keine Prognose."
-        },
-        {
-          "type": "box",
-          "kind": "rueckblick",
-          "text": "Zeithorizont und SMART-Regel hast du in Abschnitt 2 kennengelernt.",
-          "link": "m01-l01-s2"
+          "text": "„Ich lasse meine 5.000 € bis zu meinem 38. Geburtstag unangetastet. Dann soll daraus mehr geworden sein als 5.000 €. Bevor ich etwas damit mache, lerne ich in Modul 1 die Grundlagen.“\n\nIn Modul 1 legt Lena noch nichts an. Alle Prozentsätze, mit denen sie später rechnet, sind **Beispielzahlen**, keine Prognose."
         }
       ],
       "sources": [
@@ -395,6 +430,12 @@
           "pdfPage": 13
         },
         {
+          "q": "libretexts",
+          "chapter": "12 Investment Basics — Stocks, Bonds, Mutual Funds, and Money Markets",
+          "section": "12.1 Introduction to Investment Vehicles and Asset Classes",
+          "pdfPage": 117
+        },
+        {
           "q": "openstax",
           "chapter": "1 Introduction to Finance",
           "section": "1.8 Concepts of Time and Value",
@@ -406,15 +447,37 @@
         {
           "id": "m01-l01-s3-a1",
           "type": "case",
-          "lena": true,
-          "question": "Welcher Zeithorizont passt zu Lenas Ziel, mit ihren 5.000 € Vermögen aufzubauen?",
+          "question": "Lena will ihr Ziel SMART formulieren. Welche Fassung erfüllt das T (Time-bound)?",
           "options": [
-            "Langfristig",
-            "Kurzfristig",
-            "Mittelfristig"
+            "„Ich lasse meine 5.000 € mindestens 10 Jahre liegen.“",
+            "„Ich lasse meine 5.000 € bis zu meinem 38. Geburtstag liegen.“",
+            "„Ich lasse meine 5.000 € langfristig liegen.“",
+            "„Ich lasse meine 5.000 € liegen, bis es sich gelohnt hat.“"
+          ],
+          "answer": 1,
+          "explanation": "Terminiert heißt: eine Frist mit festem Endpunkt. „Mindestens 10 Jahre“ ist nur eine Untergrenze, „langfristig“ und „bis es sich gelohnt hat“ nennen gar keinen Zeitpunkt.",
+          "sources": [
+            {
+              "q": "libretexts",
+              "chapter": "1 Introduction to Personal Financial Planning",
+              "section": "1.2 Financial Decision-Making and Goal Setting",
+              "pdfPage": 10
+            }
+          ],
+          "lena": true
+        },
+        {
+          "id": "m01-l01-s3-a2",
+          "type": "case",
+          "question": "Lena ist heute 28. Ihr Ziel endet an ihrem 38. Geburtstag. Wie ordnen die beiden Einteilungen aus Abschnitt 2 dieses Ziel ein?",
+          "options": [
+            "Beide als langfristig",
+            "Die eine als langfristig, die andere als mittelfristig",
+            "Beide als mittelfristig",
+            "Die eine als mittelfristig, die andere als kurzfristig"
           ],
           "answer": 0,
-          "explanation": "Lena plant mit 10 Jahren und mehr. Das ist sowohl nach der Grenze „mehr als fünf Jahre“ als auch nach „mehr als 10 Jahre“ in LibreTexts langfristig.",
+          "explanation": "Bis zum 38. Geburtstag sind es 10 Jahre. Das ist mehr als fünf Jahre und erfüllt auch „10 Jahre und mehr“, also ist das Ziel nach beiden Einteilungen langfristig.",
           "sources": [
             {
               "q": "libretexts",
@@ -428,16 +491,17 @@
               "section": "12.1 Introduction to Investment Vehicles and Asset Classes",
               "pdfPage": 117
             }
-          ]
+          ],
+          "lena": true
         },
         {
-          "id": "m01-l01-s3-a2",
+          "id": "m01-l01-s3-a3",
           "type": "calc",
-          "question": "Lena ist heute 28. Wie alt ist sie, wenn ihr Zeitraum von 10 Jahren endet?",
-          "answer": 38,
-          "unit": "Jahre",
-          "tolerance": 0,
-          "explanation": "28 + 10 = 38. Die Frist macht Lenas Ziel terminiert, also zum T in SMART.",
+          "question": "Lena ist heute 28 und lässt ihre 5.000 € bis zu ihrem 38. Geburtstag unangetastet. Wie viele Monate sind das?",
+          "answer": 120,
+          "unit": "Monate",
+          "tolerance": 0.5,
+          "explanation": "Vom 28. bis zum 38. Geburtstag sind es 10 Jahre, also 10 × 12 = 120 Monate.",
           "sources": [
             {
               "q": "libretexts",
@@ -449,40 +513,22 @@
           "lena": true
         },
         {
-          "id": "m01-l01-s3-a3",
-          "type": "calc",
-          "question": "Lenas Reserve für Notfälle deckt 3 Monate ihrer Grundausgaben von je 1.200 €. Wie groß ist die Reserve?",
-          "answer": 3600,
-          "unit": "€",
-          "tolerance": 0.01,
-          "explanation": "3 × 1.200 € = 3.600 €. Dieses Geld liegt getrennt von ihren 5.000 €.",
-          "sources": [
-            {
-              "q": "libretexts",
-              "chapter": "1 Introduction to Personal Financial Planning",
-              "section": "1.3 Key Components of a Personal Financial Plan",
-              "pdfPage": 12
-            }
-          ],
-          "lena": true
-        },
-        {
           "id": "m01-l01-s3-a4",
           "type": "multi",
-          "question": "Welche Teile von Lenas Ziel machen es zu einem SMART-Ziel? Wähle alle passenden Antworten.",
+          "question": "Was macht Lenas Ziel zu einem SMART-Ziel? Wähle alle passenden Antworten.",
           "options": [
-            "Die Frist: mindestens 10 Jahre, also bis 38",
-            "„Irgendwann reich werden“",
-            "Das prüfbare Ergebnis: mehr als 5.000 €",
+            "Der feste Endpunkt: ihr 38. Geburtstag",
+            "Die Angabe „10 Jahre und mehr“",
+            "Das prüfbare Ergebnis: am Ende mehr als 5.000 €",
             "Es passt zu ihrem Wunsch, Vermögen aufzubauen",
-            "Sie legt das Geld sofort irgendwo an"
+            "Sie legt die 5.000 € sofort irgendwo an"
           ],
           "answers": [
             0,
             2,
             3
           ],
-          "explanation": "Frist (T), Messbarkeit (M) und Bedeutung für Lena (R) machen das Ziel SMART. „Irgendwann reich werden“ steht nicht in ihrem Ziel, und anlegen will Lena in Modul 1 noch nichts.",
+          "explanation": "Der 38. Geburtstag ist die Frist (T), „mehr als 5.000 €“ lässt sich prüfen (M), und das Ziel passt zu ihrem Wunsch (R). „10 Jahre und mehr“ nennt nur eine Untergrenze, keinen Endpunkt, und angelegt wird in Modul 1 noch nichts.",
           "sources": [
             {
               "q": "libretexts",
@@ -496,15 +542,54 @@
         {
           "id": "m01-l01-s3-a5",
           "type": "tf",
-          "statement": "Lenas 5.000 € und ihre 3.600 € Reserve für Notfälle sind dasselbe Geld.",
+          "statement": "Wenn Lenas Auto unerwartet repariert werden muss, nimmt sie das Geld dafür aus ihren 5.000 €.",
           "answer": false,
-          "explanation": "Die 3.600 € liegen getrennt auf einem eigenen Konto. Die 5.000 € kommen zusätzlich dazu und werden mehrere Jahre nicht gebraucht.",
+          "explanation": "Für Notfälle hat Lena die 3.600 € auf einem eigenen Konto. Die 5.000 € sind zusätzliches Geld, das sie bis zu ihrem 38. Geburtstag nicht anrühren will.",
           "sources": [
             {
               "q": "libretexts",
               "chapter": "1 Introduction to Personal Financial Planning",
               "section": "1.3 Key Components of a Personal Financial Plan",
               "pdfPage": 12
+            }
+          ],
+          "lena": true
+        },
+        {
+          "id": "m01-l01-s3-a6",
+          "type": "gap",
+          "text": "Lenas Reserve für Notfälle deckt {0} Monate ihrer Grundausgaben. Ein kurzfristiges Ziel hat sie nicht, weil {1}.",
+          "gaps": [
+            {
+              "options": [
+                "drei",
+                "sechs",
+                "zehn"
+              ],
+              "answer": 0
+            },
+            {
+              "options": [
+                "für Notfälle schon gesorgt ist",
+                "sie gar kein Geld zurückgelegt hat",
+                "kurzfristige Ziele nicht SMART sein können"
+              ],
+              "answer": 0
+            }
+          ],
+          "explanation": "3.600 € entsprechen drei Monaten zu je 1.200 €. Weil diese Reserve schon steht, braucht Lena kein eigenes kurzfristiges Ziel.",
+          "sources": [
+            {
+              "q": "libretexts",
+              "chapter": "1 Introduction to Personal Financial Planning",
+              "section": "1.3 Key Components of a Personal Financial Plan",
+              "pdfPage": 12
+            },
+            {
+              "q": "libretexts",
+              "chapter": "1 Introduction to Personal Financial Planning",
+              "section": "1.2 Financial Decision-Making and Goal Setting",
+              "pdfPage": 10
             }
           ],
           "lena": true
