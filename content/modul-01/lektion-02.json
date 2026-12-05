@@ -1,275 +1,639 @@
 {
   "id": "m01-l02",
-  "title": "Finanzinstrumente",
-  "summary": "Finanzinstrumente lassen sich nach ihrer Laufzeit in Geldmarktpapiere wie T-Bills und Commercial Paper sowie Kapitalmarktpapiere wie Bonds und Aktien einteilen.",
-  "cards": [
+  "title": "Märkte und Marktteilnehmer",
+  "summary": "Auf Finanzmärkten fließt Geld von denen, die es übrig haben, direkt oder über Vermittler wie Banken zu Unternehmen und Staat, und dabei machen Haushalte wie du genauso mit wie Profis.",
+  "sections": [
     {
-      "id": "m01-l02-01",
-      "type": "info",
-      "title": "Der Geldmarkt",
-      "text": "Der [[Geldmarkt|money-market]] ist der Markt für kurzfristige, risikoarme und hochliquide Wertpapiere.\n\n- **Kurzfristig**: Laufzeit unter einem Jahr, manchmal nur über Nacht.\n- **Risikoarm**: Ein Zahlungsausfall des Emittenten ist sehr unwahrscheinlich – selten, aber nicht unmöglich.\n- **Hochliquide**: Die Papiere lassen sich am Sekundärmarkt schnell und nahe am aktuellen Marktwert verkaufen.",
-      "source": {
-        "chapter": "1 Introduction to Finance",
-        "section": "1.7 Financial Instruments",
-        "bookPage": 25,
-        "pdfPage": 40
-      }
-    },
-    {
-      "id": "m01-l02-02",
-      "type": "info",
-      "title": "Gleichartige Papiere",
-      "text": "Geldmarktpapiere sind homogen: Innerhalb einer Emission ist jedes Papier gleich. Kauft man z. B. 13-Wochen-T-Bills aus der ersten Januarwoche, ist jedes Bill identisch mit jedem anderen dieser Ausgabe.\n\nAnders bei Sachwerten wie Auto oder Haus: Dort hat jedes Stück eigene Merkmale und eine eigene Qualität.",
-      "source": {
-        "chapter": "1 Introduction to Finance",
-        "section": "1.7 Financial Instruments",
-        "bookPage": 26,
-        "pdfPage": 41
-      }
-    },
-    {
-      "id": "m01-l02-03",
-      "type": "tf",
-      "statement": "Geldmarktpapiere haben typischerweise Laufzeiten von mehr als einem Jahr.",
-      "answer": false,
-      "explanation": "Falsch. Geldmarktpapiere sind kurzfristig – ihre Laufzeit liegt unter einem Jahr, manchmal nur über Nacht.",
-      "source": {
-        "chapter": "1 Introduction to Finance",
-        "section": "1.7 Financial Instruments",
-        "bookPage": 25,
-        "pdfPage": 40
-      }
-    },
-    {
-      "id": "m01-l02-04",
-      "type": "info",
-      "title": "Wer am Geldmarkt handelt",
-      "text": "Am Geldmarkt geben Finanzinstitute, Unternehmen und Staaten Papiere aus, wenn sie kurzfristig Geld leihen oder anlegen wollen. Die meisten Geschäfte sind sehr groß, typischerweise über 100.000 $.\n\nDas Beispielunternehmen des Buchs war für den direkten Handel viel zu klein – seine Kreditzinsen wurden aber trotzdem von Veränderungen am Geldmarkt beeinflusst. T-Bills gibt es schon ab 10.000 $.",
-      "source": {
-        "chapter": "1 Introduction to Finance",
-        "section": "1.7 Financial Instruments",
-        "bookPage": 26,
-        "pdfPage": 41
-      }
-    },
-    {
-      "id": "m01-l02-05",
-      "type": "info",
-      "title": "Treasury Bills (T-Bills)",
-      "text": "[[T-Bills|treasury-bill]] sind kurzfristige Schuldtitel der US-Bundesregierung, die wöchentlich versteigert werden. Sie haben sehr kurze Laufzeiten, einen breiten Sekundärmarkt und gelten als frei von Ausfallrisiko.\n\nZudem sind sie von bundesstaatlichen und lokalen Einkommensteuern befreit. Deshalb tragen sie einige der niedrigsten effektiven Zinsen aller öffentlich gehandelten Schuldpapiere.",
-      "source": {
-        "chapter": "1 Introduction to Finance",
-        "section": "1.7 Financial Instruments",
-        "bookPage": 26,
-        "pdfPage": 41
-      }
-    },
-    {
-      "id": "m01-l02-06",
-      "type": "tf",
-      "statement": "T-Bills gelten als frei von Ausfallrisiko und haben einen breiten Sekundärmarkt.",
-      "answer": true,
-      "explanation": "Richtig. Deshalb gehören ihre Zinsen zu den niedrigsten bei öffentlich gehandelten Schuldpapieren.",
-      "source": {
-        "chapter": "1 Introduction to Finance",
-        "section": "1.7 Financial Instruments",
-        "bookPage": 26,
-        "pdfPage": 41
-      }
-    },
-    {
-      "id": "m01-l02-07",
-      "type": "info",
-      "title": "Commercial Paper",
-      "text": "[[Commercial Paper|commercial-paper]] (CP) ist ein kurzfristiges, unbesichertes Schuldpapier von Unternehmen und Finanzinstituten, Laufzeit 1 bis 270 Tage. Nur Firmen mit sehr gutem Rating können es ausgeben.\n\nCP hat meist einen Mindestnennwert von 100.000 $ und wird mit Abschlag verkauft; zurückgezahlt wird der Nennwert. Einen robusten Sekundärmarkt gibt es nicht – Käufer halten es meist bis zur Fälligkeit.",
-      "source": {
-        "chapter": "1 Introduction to Finance",
-        "section": "1.7 Financial Instruments",
-        "bookPage": 26,
-        "pdfPage": 41
-      }
-    },
-    {
-      "id": "m01-l02-08",
-      "type": "info",
-      "title": "Negotiable Certificates of Deposit",
-      "text": "[[NCDs|negotiable-certificate-of-deposit]] sind sehr große Festgeldanlagen bei Finanzinstituten – ab 100.000 $, typisch sind 1.000.000 $ bei 2 Wochen bis 6 Monaten Laufzeit.\n\nAnders als ein normales Festgeld (CD) ist das Kapital nicht durch die Einlagensicherung geschützt. Dafür kann man NCDs vor Fälligkeit an einem breiten Sekundärmarkt verkaufen, statt eine Strafgebühr zu zahlen.",
-      "source": {
-        "chapter": "1 Introduction to Finance",
-        "section": "1.7 Financial Instruments",
-        "bookPage": 26,
-        "pdfPage": 41
-      }
-    },
-    {
-      "id": "m01-l02-09",
-      "type": "info",
-      "title": "Federal Funds",
-      "text": "Am Markt für [[Federal Funds|federal-funds]] leihen sich Banken untereinander sofort verfügbares Geld – traditionell über Nacht.\n\nDen Zins handeln die Teilnehmer aus. Die US-Notenbank (Federal Reserve) setzt aber faktisch die Zielspanne, indem sie das verfügbare Geldangebot steuert. Viele Kredit- und Anlagezinsen der Wirtschaft hängen direkt vom Federal Funds Rate ab.",
-      "source": {
-        "chapter": "1 Introduction to Finance",
-        "section": "1.7 Financial Instruments",
-        "bookPage": 27,
-        "pdfPage": 42
-      }
-    },
-    {
-      "id": "m01-l02-10",
-      "type": "match",
-      "question": "Ordne die Geldmarktpapiere zu.",
-      "pairs": [
+      "id": "m01-l02-s1",
+      "title": "Was ist ein Finanzmarkt?",
+      "blocks": [
         {
-          "left": "T-Bill",
-          "right": "Kurzfristiger Schuldtitel der US-Regierung, wöchentlich versteigert"
+          "type": "text",
+          "text": "Auf einem Wochenmarkt treffen sich Leute, die Gemüse verkaufen, und Leute, die Gemüse kaufen wollen. Ein [[finanzmarkt]] (Financial Market) funktioniert ähnlich, nur geht es um Geld und um Ansprüche auf Geld. **Auf Finanzmärkten treffen sich die, die Geld übrig haben, und die, die Geld brauchen.** Gehandelt werden zum Beispiel Anteile an Firmen und Schuldscheine von Staaten und Unternehmen. Diese Grundtypen lernst du in Lektion 3 genauer kennen.\n\nOpenStax unterscheidet zwei Arten von Märkten:\n- Auf dem **Primärmarkt** (Primary Market) wird etwas zum ersten Mal ausgegeben. Das Geld der Käufer fließt direkt an die Firma oder den Staat.\n- Auf dem **Sekundärmarkt** (Secondary Market) wird später weiterverkauft. Das Geld fließt dann vom Käufer zum bisherigen Besitzer. Die Firma selbst bekommt nichts.\n\nDas Buch vergleicht das mit Autos: Neuwagen und Gebrauchtwagen. Der weitaus größte Teil des Handels ist „gebraucht“.\n\nEin bekannter Ort für diesen Handel ist die [[boerse]] (Exchange). **An einer Börse werden Anteile an Firmen organisiert gekauft und verkauft.** Dadurch lässt sich Eigentum an einer Firma leicht an andere weitergeben. Als Beispiel nennt OpenStax die zwei größten Börsen der Welt, die beide in den USA stehen.\n\nAuch LibreTexts zählt Finanzmärkte zu den wirtschaftlichen Einrichtungen, die beeinflussen, wie Menschen mit Geld umgehen und Vermögen aufbauen. **Finanzmärkte sind also kein Thema nur für Profis. Sie betreffen auch dein eigenes Geld.**"
         },
         {
-          "left": "Commercial Paper",
-          "right": "Unbesichertes Unternehmenspapier mit 1 bis 270 Tagen Laufzeit"
-        },
-        {
-          "left": "NCD",
-          "right": "Sehr großes, handelbares Festgeld ohne Einlagensicherung"
-        },
-        {
-          "left": "Federal Funds",
-          "right": "Übernacht-Kredite zwischen Banken"
+          "type": "box",
+          "kind": "ausblick",
+          "text": "Wie der Handel an der Börse genau abläuft und was er kostet: Mehr dazu in Modul 2."
         }
       ],
-      "explanation": "Alle vier gehören zum Geldmarkt, unterscheiden sich aber bei Emittent, Laufzeit und Handelbarkeit.",
-      "source": {
-        "chapter": "1 Introduction to Finance",
-        "section": "1.7 Financial Instruments",
-        "bookPage": 26,
-        "pdfPage": 41
-      }
-    },
-    {
-      "id": "m01-l02-11",
-      "type": "info",
-      "title": "Der Kapitalmarkt",
-      "text": "Der [[Kapitalmarkt|capital-market]] ist der Markt für längerfristige Finanzinstrumente. Gegenüber dem Geldmarkt sind die Laufzeiten länger, das Ausfallrisiko schwankt stärker (von niedrig bis hoch), und Liquidität sowie Gleichartigkeit der Papiere sind weniger sicher.\n\nGrob unterscheidet man Schuldpapiere, die an Bondmärkten gehandelt werden, und Aktien, die an Aktienmärkten gehandelt werden.",
-      "source": {
-        "chapter": "1 Introduction to Finance",
-        "section": "1.7 Financial Instruments",
-        "bookPage": 27,
-        "pdfPage": 42
-      }
-    },
-    {
-      "id": "m01-l02-12",
-      "type": "info",
-      "title": "Treasury Notes und Treasury Bonds",
-      "text": "Mit [[Treasury Notes|treasury-note]] (2 bis 10 Jahre Laufzeit) und [[Treasury Bonds|treasury-bond]] (20 oder 30 Jahre) finanziert sich die US-Regierung langfristig.\n\nBeide zahlen halbjährlich Kupon-Zinsen und am Ende den Nennwert zurück. Die Zahlungen sind bei Ausgabe fest – der Preis am Sekundärmarkt ändert sich aber, wenn sich die Zinsen ändern.",
-      "source": {
-        "chapter": "1 Introduction to Finance",
-        "section": "1.7 Financial Instruments",
-        "bookPage": 27,
-        "pdfPage": 42
-      }
-    },
-    {
-      "id": "m01-l02-13",
-      "type": "mc",
-      "question": "Welche Laufzeit haben Treasury Notes laut Buch?",
-      "options": [
-        "Unter einem Jahr",
-        "2 bis 10 Jahre",
-        "20 oder 30 Jahre",
-        "1 bis 270 Tage"
-      ],
-      "answer": 1,
-      "explanation": "Treasury Notes laufen 2 bis 10 Jahre. Unter einem Jahr sind T-Bills, 20 oder 30 Jahre Treasury Bonds, 1 bis 270 Tage Commercial Paper.",
-      "source": {
-        "chapter": "1 Introduction to Finance",
-        "section": "1.7 Financial Instruments",
-        "bookPage": 27,
-        "pdfPage": 42
-      }
-    },
-    {
-      "id": "m01-l02-14",
-      "type": "info",
-      "title": "Municipal Bonds und Unternehmensanleihen",
-      "text": "Bundesstaaten und Gemeinden geben [[Municipal Bonds|municipal-bond]] („Munis“) aus. Sie haben ein Rating nach ihrem Ausfallrisiko; ihre Zinsen sind immer von der US-Bundessteuer befreit.\n\nAuch Unternehmen leihen sich langfristig Geld über [[Bonds|bond]]. Der Anleihevertrag heißt [[Indenture|indenture]]. Weil die Verträge nicht einheitlich sind, braucht der Handel mit gebrauchten Bonds meist einen Broker, Dealer oder eine Investmentgesellschaft.",
-      "source": {
-        "chapter": "1 Introduction to Finance",
-        "section": "1.7 Financial Instruments",
-        "bookPage": 27,
-        "pdfPage": 42
-      }
-    },
-    {
-      "id": "m01-l02-15",
-      "type": "info",
-      "title": "Aktien: Eigentum mit unsicheren Zahlungen",
-      "text": "[[Aktien|stock]] verkörpern Eigentum an einem Unternehmen. Sie sind schwerer zu bewerten als Bonds: Bei Bonds legt ein Vertrag alle Zahlungen fest.\n\nBei Aktien garantiert kein Vertrag die Höhe der Dividenden, den Zeitpunkt oder den späteren Verkaufspreis. Deshalb sind die Zahlungsströme aus Aktien unsicherer und riskanter als die aus Bonds.",
-      "source": {
-        "chapter": "1 Introduction to Finance",
-        "section": "1.7 Financial Instruments",
-        "bookPage": 27,
-        "pdfPage": 42
-      }
-    },
-    {
-      "id": "m01-l02-16",
-      "type": "mc",
-      "question": "Warum sind die Zahlungsströme aus Aktien laut Buch riskanter als die aus Bonds?",
-      "options": [
-        "Weil Aktien nur außerbörslich gehandelt werden können",
-        "Weil Aktien immer eine höhere Dividende zahlen müssen",
-        "Weil kein Vertrag Dividendenhöhe, Zeitpunkt oder Verkaufspreis garantiert",
-        "Weil Aktien eine feste Laufzeit von 30 Jahren haben"
-      ],
-      "answer": 2,
-      "explanation": "Bei Bonds legt ein Vertrag alle Zahlungen fest, bei Aktien nicht – daher sind ihre Zahlungsströme unsicherer.",
-      "source": {
-        "chapter": "1 Introduction to Finance",
-        "section": "1.7 Financial Instruments",
-        "bookPage": 27,
-        "pdfPage": 42
-      }
-    },
-    {
-      "id": "m01-l02-17",
-      "type": "info",
-      "title": "Wo Aktien gehandelt werden",
-      "text": "Das Eigentum an Unternehmen lässt sich leicht übertragen, wenn ihre Aktien an einer organisierten Börse oder am [[OTC-Markt|otc-market]] gehandelt werden.\n\nDer meiste Handel betrifft bereits ausgegebene Aktien. Die zwei größten Börsen der Welt sind die New York Stock Exchange (NYSE) und die NASDAQ – beide in den USA.",
-      "source": {
-        "chapter": "1 Introduction to Finance",
-        "section": "1.7 Financial Instruments",
-        "bookPage": 28,
-        "pdfPage": 43
-      }
-    },
-    {
-      "id": "m01-l02-18",
-      "type": "match",
-      "question": "Ordne die Kapitalmarktinstrumente zu.",
-      "pairs": [
+      "sources": [
         {
-          "left": "Treasury Bond",
-          "right": "US-Staatsanleihe mit 20 oder 30 Jahren Laufzeit"
+          "q": "openstax",
+          "chapter": "1 Introduction to Finance",
+          "section": "1.5 Markets and Participants",
+          "bookPage": 21,
+          "pdfPage": 36
         },
         {
-          "left": "Municipal Bond",
-          "right": "Anleihe von Bundesstaat oder Gemeinde, Zinsen bundessteuerfrei"
+          "q": "openstax",
+          "chapter": "1 Introduction to Finance",
+          "section": "1.7 Financial Instruments",
+          "bookPage": 28,
+          "pdfPage": 43
         },
         {
-          "left": "Indenture",
-          "right": "Vertrag eines Bonds mit allen Zahlungsregeln"
+          "q": "openstax",
+          "chapter": "1 Introduction to Finance",
+          "section": "1.1 What Is Finance?",
+          "bookPage": 10,
+          "pdfPage": 25
         },
         {
-          "left": "Aktie",
-          "right": "Eigentumsanteil ohne vertraglich garantierte Zahlungen"
+          "q": "libretexts",
+          "chapter": "1 Introduction to Personal Financial Planning",
+          "section": "1.4 Social, Political, and Economic Institutions in Financial Decisions",
+          "pdfPage": 14
+        },
+        {
+          "q": "libretexts",
+          "chapter": "12 Investment Basics — Stocks, Bonds, Mutual Funds, and Money Markets",
+          "section": "Chapter 12 Introduction",
+          "pdfPage": 115
         }
       ],
-      "explanation": "Bonds sind Schuldpapiere mit vertraglich festgelegten Zahlungen; Aktien verkörpern Eigentum.",
-      "source": {
-        "chapter": "1 Introduction to Finance",
-        "section": "1.7 Financial Instruments",
-        "bookPage": 27,
-        "pdfPage": 42
-      }
+      "tasks": [
+        {
+          "id": "m01-l02-s1-a1",
+          "type": "mc",
+          "question": "Was passiert auf einem Finanzmarkt?",
+          "options": [
+            "Dort werden nur Lebensmittel gehandelt.",
+            "Dort druckt der Staat neues Geld.",
+            "Dort treffen sich die, die Geld übrig haben, und die, die Geld brauchen.",
+            "Dort bekommt jeder Geld geschenkt."
+          ],
+          "answer": 2,
+          "explanation": "Ein Finanzmarkt bringt Geldgeber und Geldsuchende zusammen. Gehandelt werden Geld und Ansprüche auf Geld, etwa Firmenanteile und Schuldscheine.",
+          "sources": [
+            {
+              "q": "openstax",
+              "chapter": "1 Introduction to Finance",
+              "section": "1.5 Markets and Participants",
+              "bookPage": 21,
+              "pdfPage": 36
+            },
+            {
+              "q": "libretexts",
+              "chapter": "12 Investment Basics — Stocks, Bonds, Mutual Funds, and Money Markets",
+              "section": "Chapter 12 Introduction",
+              "pdfPage": 115
+            }
+          ]
+        },
+        {
+          "id": "m01-l02-s1-a2",
+          "type": "match",
+          "question": "Ordne jedem Begriff die passende Beschreibung zu.",
+          "pairs": [
+            {
+              "left": "Primärmarkt",
+              "right": "wie ein Neuwagen: etwas wird zum ersten Mal verkauft"
+            },
+            {
+              "left": "Sekundärmarkt",
+              "right": "wie ein Gebrauchtwagen: etwas wird weiterverkauft"
+            },
+            {
+              "left": "Börse",
+              "right": "organisierter Ort für den Handel mit Firmenanteilen"
+            }
+          ],
+          "explanation": "OpenStax vergleicht Primär- und Sekundärmarkt mit Neu- und Gebrauchtwagen. Die Börse ist ein organisierter Handelsplatz für Anteile an Firmen.",
+          "sources": [
+            {
+              "q": "openstax",
+              "chapter": "1 Introduction to Finance",
+              "section": "1.5 Markets and Participants",
+              "bookPage": 21,
+              "pdfPage": 36
+            },
+            {
+              "q": "openstax",
+              "chapter": "1 Introduction to Finance",
+              "section": "1.7 Financial Instruments",
+              "bookPage": 28,
+              "pdfPage": 43
+            }
+          ]
+        },
+        {
+          "id": "m01-l02-s1-a3",
+          "type": "tf",
+          "statement": "Wenn Firmenanteile auf dem Sekundärmarkt den Besitzer wechseln, bekommt die Firma das Geld.",
+          "answer": false,
+          "explanation": "Auf dem Sekundärmarkt fließt das Geld vom Käufer zum bisherigen Besitzer. Nur beim ersten Verkauf auf dem Primärmarkt geht das Geld direkt an die Firma.",
+          "sources": [
+            {
+              "q": "openstax",
+              "chapter": "1 Introduction to Finance",
+              "section": "1.5 Markets and Participants",
+              "bookPage": 21,
+              "pdfPage": 36
+            }
+          ]
+        },
+        {
+          "id": "m01-l02-s1-a4",
+          "type": "gap",
+          "text": "Auf Finanzmärkten treffen sich Menschen, die Geld {0} haben, und Menschen, die Geld {1}.",
+          "gaps": [
+            {
+              "options": [
+                "übrig",
+                "verloren",
+                "gefälscht"
+              ],
+              "answer": 0
+            },
+            {
+              "options": [
+                "verschenken",
+                "brauchen",
+                "drucken"
+              ],
+              "answer": 1
+            }
+          ],
+          "explanation": "Der Kern jedes Finanzmarkts: Geld wandert von denen, die es gerade nicht brauchen, zu denen, die es für Projekte brauchen.",
+          "sources": [
+            {
+              "q": "openstax",
+              "chapter": "1 Introduction to Finance",
+              "section": "1.5 Markets and Participants",
+              "bookPage": 21,
+              "pdfPage": 36
+            },
+            {
+              "q": "libretexts",
+              "chapter": "12 Investment Basics — Stocks, Bonds, Mutual Funds, and Money Markets",
+              "section": "Chapter 12 Introduction",
+              "pdfPage": 115
+            }
+          ]
+        },
+        {
+          "id": "m01-l02-s1-a5",
+          "type": "error",
+          "question": "Welche Aussage stimmt NICHT?",
+          "options": [
+            "Finanzmärkte betreffen nur Profis, nicht dein eigenes Geld.",
+            "Der weitaus größte Teil des Handels findet mit „gebrauchten“ Anteilen statt.",
+            "An einer Börse werden Firmenanteile organisiert gehandelt.",
+            "Auf dem Primärmarkt fließt das Geld direkt an die Firma."
+          ],
+          "answer": 0,
+          "explanation": "LibreTexts zählt Finanzmärkte zu den Einrichtungen, die beeinflussen, wie jeder Mensch mit Geld umgeht. Die übrigen Aussagen stimmen laut OpenStax.",
+          "sources": [
+            {
+              "q": "libretexts",
+              "chapter": "1 Introduction to Personal Financial Planning",
+              "section": "1.4 Social, Political, and Economic Institutions in Financial Decisions",
+              "pdfPage": 14
+            },
+            {
+              "q": "openstax",
+              "chapter": "1 Introduction to Finance",
+              "section": "1.5 Markets and Participants",
+              "bookPage": 21,
+              "pdfPage": 36
+            },
+            {
+              "q": "openstax",
+              "chapter": "1 Introduction to Finance",
+              "section": "1.7 Financial Instruments",
+              "bookPage": 28,
+              "pdfPage": 43
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "m01-l02-s2",
+      "title": "Wer macht mit: Haushalte, Unternehmen, Staat, Vermittler",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Alle, die auf Finanzmärkten Geld anbieten oder suchen, sind [[marktteilnehmer]] (Market Participants). OpenStax betont: Dazu gehören Fachleute, aber auch **„du und ich“**. Aus beiden Büchern lassen sich vier Gruppen ablesen:\n- **Haushalte:** Menschen wie du, die Geld zurücklegen, Rechnungen bezahlen oder sich Geld leihen.\n- **Unternehmen:** Sie brauchen Geld für Wachstum und geben dafür neue Anteile oder Schuldscheine aus.\n- **Staat:** Auch Regierungen leihen sich Geld. In den USA verkauft das Finanzministerium dafür jede Woche Schuldscheine in Milliardenhöhe. Auch Bundesstaaten und Gemeinden leihen sich dort Geld.\n- **Vermittler:** Sie bringen die anderen Gruppen zusammen.\n\nWer Geld zur Verfügung stellt, damit es mit der Zeit mehr wert wird, ist ein [[investor]] (Investor). Das kann eine Privatperson sein oder eine große Einrichtung. Für Firmen sind Investoren so wichtig, dass große Unternehmen eigene Abteilungen haben, die sie informieren.\n\nEin [[finanzintermediaer]] (Financial Intermediary) ist ein Vermittler, der **Geld von den einen annimmt und es anderen zur Verfügung stellt**. Das bekannteste Beispiel ist die [[bank]] (Bank): **Sie nimmt Einlagen ihrer Kunden an und verleiht Geld an andere.** LibreTexts nennt weitere Aufgaben von Banken: Geld sicher aufbewahren, Zahlungen abwickeln (Karte, Überweisung, Lohneingang) und Konten zum Zurücklegen anbieten.\n\nLaut OpenStax machen Vermittler Geldgeschäfte **einfacher, schneller und sicherer**. Sie bringen Geld, Fachwissen und Netzwerke mit, die einzelne Menschen nicht haben. Es gibt noch weitere Vermittler, die Käufer und Verkäufer zusammenbringen. Sie lernst du in Modul 2 kennen."
+        },
+        {
+          "type": "box",
+          "kind": "merke",
+          "text": "**Marktteilnehmer** sind Haushalte, Unternehmen, Staat und Vermittler. Banken sind **Finanzintermediäre**: Sie nehmen Geld an und geben es weiter."
+        }
+      ],
+      "sources": [
+        {
+          "q": "openstax",
+          "chapter": "1 Introduction to Finance",
+          "section": "1.5 Markets and Participants",
+          "bookPage": 21,
+          "pdfPage": 36
+        },
+        {
+          "q": "openstax",
+          "chapter": "1 Introduction to Finance",
+          "section": "1.5 Markets and Participants",
+          "bookPage": 22,
+          "pdfPage": 37
+        },
+        {
+          "q": "openstax",
+          "chapter": "1 Introduction to Finance",
+          "section": "1.7 Financial Instruments",
+          "bookPage": 27,
+          "pdfPage": 42
+        },
+        {
+          "q": "openstax",
+          "chapter": "2 Corporate Structure and Governance",
+          "section": "2.5 Interacting with Investors, Intermediaries, and Other Market Participants",
+          "bookPage": 54,
+          "pdfPage": 69
+        },
+        {
+          "q": "libretexts",
+          "chapter": "8 Banking, Interest Rates, and Financial Services",
+          "section": "8.1 The Role of Banks and Financial Institutions in Personal Finance",
+          "pdfPage": 70
+        },
+        {
+          "q": "libretexts",
+          "chapter": "8 Banking, Interest Rates, and Financial Services",
+          "section": "8.1 The Role of Banks and Financial Institutions in Personal Finance",
+          "pdfPage": 71
+        }
+      ],
+      "tasks": [
+        {
+          "id": "m01-l02-s2-a1",
+          "type": "match",
+          "question": "Ordne jedem Marktteilnehmer ein typisches Beispiel zu.",
+          "pairs": [
+            {
+              "left": "Haushalt",
+              "right": "Eine Angestellte legt jeden Monat etwas Geld auf ein Konto."
+            },
+            {
+              "left": "Unternehmen",
+              "right": "Eine Firma gibt neue Anteile aus, um zu wachsen."
+            },
+            {
+              "left": "Staat",
+              "right": "Das US-Finanzministerium verkauft jede Woche Schuldscheine."
+            },
+            {
+              "left": "Finanzintermediär",
+              "right": "Eine Bank nimmt Einlagen an und verleiht Geld weiter."
+            }
+          ],
+          "explanation": "Haushalte, Unternehmen und Staat bieten oder suchen Geld. Finanzintermediäre wie Banken stehen dazwischen und vermitteln.",
+          "sources": [
+            {
+              "q": "openstax",
+              "chapter": "1 Introduction to Finance",
+              "section": "1.5 Markets and Participants",
+              "bookPage": 21,
+              "pdfPage": 36
+            },
+            {
+              "q": "openstax",
+              "chapter": "1 Introduction to Finance",
+              "section": "1.5 Markets and Participants",
+              "bookPage": 22,
+              "pdfPage": 37
+            },
+            {
+              "q": "libretexts",
+              "chapter": "8 Banking, Interest Rates, and Financial Services",
+              "section": "8.1 The Role of Banks and Financial Institutions in Personal Finance",
+              "pdfPage": 70
+            }
+          ]
+        },
+        {
+          "id": "m01-l02-s2-a2",
+          "type": "multi",
+          "question": "Welche Aufgaben von Banken nennt LibreTexts? Wähle alle passenden Antworten.",
+          "options": [
+            "Einen Gewinn für jeden Kunden garantieren",
+            "Geld sicher aufbewahren",
+            "Zahlungen abwickeln, z. B. per Karte oder Überweisung",
+            "Die Preise aller Firmenanteile festlegen",
+            "Konten zum Zurücklegen anbieten"
+          ],
+          "answers": [
+            1,
+            2,
+            4
+          ],
+          "explanation": "LibreTexts nennt sichere Aufbewahrung, Zahlungsdienste und Angebote zum Zurücklegen. Gewinne garantieren oder Preise festlegen gehört nicht zu den Aufgaben von Banken.",
+          "sources": [
+            {
+              "q": "libretexts",
+              "chapter": "8 Banking, Interest Rates, and Financial Services",
+              "section": "8.1 The Role of Banks and Financial Institutions in Personal Finance",
+              "pdfPage": 70
+            },
+            {
+              "q": "libretexts",
+              "chapter": "8 Banking, Interest Rates, and Financial Services",
+              "section": "8.1 The Role of Banks and Financial Institutions in Personal Finance",
+              "pdfPage": 71
+            }
+          ]
+        },
+        {
+          "id": "m01-l02-s2-a3",
+          "type": "mc",
+          "question": "Was ist ein Finanzintermediär?",
+          "options": [
+            "Eine Person, die nur ihr eigenes Geld verwaltet",
+            "Ein Vermittler, der Geld von den einen annimmt und es anderen zur Verfügung stellt",
+            "Eine Behörde, die Münzen prägt",
+            "Ein Unternehmen, das nur Schuldscheine ausgibt"
+          ],
+          "answer": 1,
+          "explanation": "OpenStax beschreibt Finanzintermediäre wie Banken als Vermittler: Eine Bank nimmt Einlagen von Kunden an und verleiht Geld an andere.",
+          "sources": [
+            {
+              "q": "openstax",
+              "chapter": "1 Introduction to Finance",
+              "section": "1.5 Markets and Participants",
+              "bookPage": 22,
+              "pdfPage": 37
+            }
+          ]
+        },
+        {
+          "id": "m01-l02-s2-a4",
+          "type": "tf",
+          "statement": "Laut OpenStax sind nur Fachleute Marktteilnehmer, Privatpersonen gehören nicht dazu.",
+          "answer": false,
+          "explanation": "OpenStax zählt ausdrücklich auch „du und ich“ zu den Marktteilnehmern. Privatpersonen machen als Haushalte mit.",
+          "sources": [
+            {
+              "q": "openstax",
+              "chapter": "1 Introduction to Finance",
+              "section": "1.5 Markets and Participants",
+              "bookPage": 21,
+              "pdfPage": 36
+            }
+          ]
+        },
+        {
+          "id": "m01-l02-s2-a5",
+          "type": "gap",
+          "text": "Laut OpenStax machen Vermittler Geldgeschäfte einfacher, {0} und {1}.",
+          "gaps": [
+            {
+              "options": [
+                "langsamer",
+                "schneller",
+                "teurer"
+              ],
+              "answer": 1
+            },
+            {
+              "options": [
+                "sicherer",
+                "seltener",
+                "unübersichtlicher"
+              ],
+              "answer": 0
+            }
+          ],
+          "explanation": "Vermittler bringen Geld, Fachwissen und Netzwerke mit. Dadurch werden Geschäfte einfacher, schneller und sicherer.",
+          "sources": [
+            {
+              "q": "openstax",
+              "chapter": "1 Introduction to Finance",
+              "section": "1.5 Markets and Participants",
+              "bookPage": 21,
+              "pdfPage": 36
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "m01-l02-s3",
+      "title": "Wie Geld zu Unternehmen und Staaten fließt",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Jetzt fügen wir die Teile zusammen. Auf der einen Seite stehen Menschen, die mehr Geld haben, als sie gerade brauchen. Auf der anderen Seite stehen Unternehmen und der Staat, die Geld für Projekte brauchen. **Finanzmärkte und Vermittler sorgen dafür, dass Geld von der einen zur anderen Seite fließt.** LibreTexts sagt: Alle Finanzeinrichtungen tragen zum Geldfluss in der Wirtschaft bei.\n\nDafür gibt es zwei Wege:\n- **Direkt über den Markt:** Eine Firma gibt neue Anteile oder Schuldscheine aus. Investoren kaufen sie auf dem Primärmarkt, und das Geld geht direkt an die Firma. Wird später weiterverkauft, wechselt das Geld nur zwischen den Investoren.\n- **Über einen Vermittler:** Du zahlst Geld bei einer Bank ein. Die Bank verleiht Geld weiter, zum Beispiel an jemanden, der ein Haus kauft. Dein Anspruch richtet sich an die Bank, nicht an den, der sich das Geld geliehen hat. Zahlt dieser nicht zurück, bist du laut OpenStax davon nicht direkt betroffen.\n\nWarum der Umweg über Vermittler? Ohne sie müsstest du selbst eine Firma finden, prüfen und ihr dein Geld geben. Laut OpenStax **senken Vermittler die Kosten**, sammeln Informationen und helfen so, Missbrauch und Betrug zu verhindern. Manchmal kommen Geldgeber und Geldnehmer aber auch ohne Vermittler zusammen.\n\nFür Privatleute heißt das laut LibreTexts: Wer Geld auf Finanzmärkten einsetzt, kann es mit der Zeit wachsen lassen."
+        },
+        {
+          "type": "box",
+          "kind": "merke",
+          "text": "Geld fließt entweder **direkt** über den Markt (Primärmarkt) oder **indirekt** über Vermittler wie Banken zu Unternehmen und Staat."
+        },
+        {
+          "type": "box",
+          "kind": "rueckblick",
+          "text": "Primär- und Sekundärmarkt hast du in Abschnitt 1 kennengelernt.",
+          "link": "m01-l02-s1"
+        }
+      ],
+      "sources": [
+        {
+          "q": "openstax",
+          "chapter": "1 Introduction to Finance",
+          "section": "1.5 Markets and Participants",
+          "bookPage": 21,
+          "pdfPage": 36
+        },
+        {
+          "q": "openstax",
+          "chapter": "1 Introduction to Finance",
+          "section": "1.5 Markets and Participants",
+          "bookPage": 22,
+          "pdfPage": 37
+        },
+        {
+          "q": "openstax",
+          "chapter": "1 Introduction to Finance",
+          "section": "1.5 Markets and Participants",
+          "bookPage": 23,
+          "pdfPage": 38
+        },
+        {
+          "q": "libretexts",
+          "chapter": "8 Banking, Interest Rates, and Financial Services",
+          "section": "8.1 The Role of Banks and Financial Institutions in Personal Finance",
+          "pdfPage": 70
+        },
+        {
+          "q": "libretexts",
+          "chapter": "12 Investment Basics — Stocks, Bonds, Mutual Funds, and Money Markets",
+          "section": "Chapter 12 Introduction",
+          "pdfPage": 115
+        }
+      ],
+      "tasks": [
+        {
+          "id": "m01-l02-s3-a1",
+          "type": "order",
+          "question": "Bringe den direkten Weg des Geldes in die richtige Reihenfolge.",
+          "items": [
+            "Eine Firma braucht Geld für ein neues Projekt.",
+            "Die Firma gibt neue Anteile aus.",
+            "Investoren kaufen die Anteile auf dem Primärmarkt.",
+            "Das Geld fließt an die Firma.",
+            "Später verkaufen Investoren die Anteile untereinander weiter."
+          ],
+          "explanation": "Erst braucht die Firma Geld, dann gibt sie Anteile aus, die Investoren auf dem Primärmarkt kaufen. Der spätere Weiterverkauf findet auf dem Sekundärmarkt statt.",
+          "sources": [
+            {
+              "q": "openstax",
+              "chapter": "1 Introduction to Finance",
+              "section": "1.5 Markets and Participants",
+              "bookPage": 21,
+              "pdfPage": 36
+            }
+          ]
+        },
+        {
+          "id": "m01-l02-s3-a2",
+          "type": "mc",
+          "question": "Du zahlst Geld bei einer Bank ein. Die Bank verleiht Geld an jemanden, der ein Haus kauft. An wen richtet sich dein Anspruch?",
+          "options": [
+            "An die Person, die das Haus kauft",
+            "An den Staat",
+            "An die Bank",
+            "An niemanden"
+          ],
+          "answer": 2,
+          "explanation": "Die Bank steht als Vermittler dazwischen. Laut OpenStax bist du nicht direkt betroffen, wenn jemand sein bei der Bank geliehenes Geld nicht zurückzahlt.",
+          "sources": [
+            {
+              "q": "openstax",
+              "chapter": "1 Introduction to Finance",
+              "section": "1.5 Markets and Participants",
+              "bookPage": 22,
+              "pdfPage": 37
+            },
+            {
+              "q": "openstax",
+              "chapter": "1 Introduction to Finance",
+              "section": "1.5 Markets and Participants",
+              "bookPage": 23,
+              "pdfPage": 38
+            }
+          ]
+        },
+        {
+          "id": "m01-l02-s3-a3",
+          "type": "calc",
+          "question": "Eine Firma gibt auf dem Primärmarkt 10.000 neue Anteile zu je 20 € aus. Wie viel Geld fließt an die Firma?",
+          "answer": 200000,
+          "unit": "€",
+          "tolerance": 0.01,
+          "explanation": "10.000 × 20 € = 200.000 €. Beim ersten Verkauf fließt das Geld direkt an die Firma.",
+          "sources": [
+            {
+              "q": "openstax",
+              "chapter": "1 Introduction to Finance",
+              "section": "1.5 Markets and Participants",
+              "bookPage": 21,
+              "pdfPage": 36
+            }
+          ]
+        },
+        {
+          "id": "m01-l02-s3-a4",
+          "type": "calc",
+          "question": "Ein Jahr später verkauft ein Investor 2.000 dieser Anteile zu je 25 € an einen anderen Investor. Wie viel Geld bekommt die Firma aus diesem Verkauf?",
+          "answer": 0,
+          "unit": "€",
+          "tolerance": 0.01,
+          "explanation": "Das ist ein Verkauf auf dem Sekundärmarkt. Die 50.000 € fließen vom Käufer zum Verkäufer, die Firma bekommt nichts.",
+          "sources": [
+            {
+              "q": "openstax",
+              "chapter": "1 Introduction to Finance",
+              "section": "1.5 Markets and Participants",
+              "bookPage": 21,
+              "pdfPage": 36
+            }
+          ]
+        },
+        {
+          "id": "m01-l02-s3-a5",
+          "type": "read",
+          "question": "In welcher Zeile handelt es sich um einen Verkauf auf dem Sekundärmarkt?",
+          "table": {
+            "head": [
+              "Zeile",
+              "Vorgang",
+              "Wer bekommt das Geld?"
+            ],
+            "rows": [
+              [
+                "1",
+                "Firma gibt neue Anteile aus",
+                "die Firma"
+              ],
+              [
+                "2",
+                "Investorin A verkauft ihre Anteile an Investor B",
+                "Investorin A"
+              ],
+              [
+                "3",
+                "Staat gibt neue Schuldscheine aus",
+                "der Staat"
+              ]
+            ]
+          },
+          "options": [
+            "Zeile 1",
+            "Zeile 2",
+            "Zeile 3"
+          ],
+          "answer": 1,
+          "explanation": "In Zeile 2 wird weiterverkauft, das Geld geht an die bisherige Besitzerin. In den Zeilen 1 und 3 wird etwas neu ausgegeben, das ist der Primärmarkt.",
+          "sources": [
+            {
+              "q": "openstax",
+              "chapter": "1 Introduction to Finance",
+              "section": "1.5 Markets and Participants",
+              "bookPage": 21,
+              "pdfPage": 36
+            }
+          ]
+        },
+        {
+          "id": "m01-l02-s3-a6",
+          "type": "error",
+          "question": "Welche Aussage stimmt NICHT?",
+          "options": [
+            "Vermittler senken laut OpenStax die Kosten von Geldgeschäften.",
+            "Vermittler helfen, Missbrauch und Betrug zu verhindern.",
+            "Alle Finanzeinrichtungen tragen zum Geldfluss in der Wirtschaft bei.",
+            "Ohne Vermittler kann überhaupt kein Geld fließen."
+          ],
+          "answer": 3,
+          "explanation": "OpenStax schreibt, dass Geldgeber und Geldnehmer manchmal auch ohne Vermittler zusammenkommen. Die übrigen Aussagen stehen so in den Büchern.",
+          "sources": [
+            {
+              "q": "openstax",
+              "chapter": "1 Introduction to Finance",
+              "section": "1.5 Markets and Participants",
+              "bookPage": 23,
+              "pdfPage": 38
+            },
+            {
+              "q": "libretexts",
+              "chapter": "8 Banking, Interest Rates, and Financial Services",
+              "section": "8.1 The Role of Banks and Financial Institutions in Personal Finance",
+              "pdfPage": 70
+            }
+          ]
+        }
+      ]
     }
   ]
 }

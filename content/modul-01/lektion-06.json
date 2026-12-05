@@ -1,245 +1,651 @@
 {
   "id": "m01-l06",
-  "title": "Inflation",
-  "summary": "Inflation lässt die Kaufkraft des Geldes sinken, verteilt Vermögen zwischen Kreditgebern, Kreditnehmern und Arbeitnehmern um und trifft nicht alle Güter gleich stark.",
-  "cards": [
+  "title": "Inflation und Kaufkraft",
+  "summary": "Inflation heißt, dass viele Preise allgemein steigen, und deshalb kaufst du mit derselben Summe Geld später weniger als heute.",
+  "sections": [
     {
-      "id": "m01-l06-01",
-      "type": "info",
-      "title": "Warum Inflation für Anleger zählt",
-      "text": "Renditen, die um Preisänderungen bereinigt sind, zeigen Wert und Vermögen besser.\n\nHalten deine Anlageerträge nicht mit den steigenden Preisen Schritt, hast du vielleicht ein **größeres Depot**, aber **weniger Kaufkraft**.",
-      "source": {
-        "chapter": "12 Historical Performance of US Markets",
-        "section": "12.2 Historical Picture of Inflation",
-        "bookPage": 362,
-        "pdfPage": 377
-      }
-    },
-    {
-      "id": "m01-l06-02",
-      "type": "info",
+      "id": "m01-l06-s1",
       "title": "Was ist Inflation?",
-      "text": "[[Inflation|inflation]] liegt vor, wenn Dinge mehr kosten und dein Geld heute **weniger kauft** als gestern.\n\nDie [[Kaufkraft|purchasing-power]] deines Geldes sinkt also.",
-      "source": {
-        "chapter": "12 Historical Performance of US Markets",
-        "section": "12.2 Historical Picture of Inflation",
-        "bookPage": 362,
-        "pdfPage": 377
-      }
-    },
-    {
-      "id": "m01-l06-03",
-      "type": "info",
-      "title": "Das Ziel der Notenbank",
-      "text": "Viele Menschen mögen Inflation nicht und sorgen sich über steigende Preise.\n\nZwei der wichtigsten Ziele der US-Notenbank (Federal Reserve) sind daher **Preisstabilität** und **moderate Zinsen**.",
-      "source": {
-        "chapter": "12 Historical Performance of US Markets",
-        "section": "12.2 Historical Picture of Inflation",
-        "bookPage": 362,
-        "pdfPage": 377
-      }
-    },
-    {
-      "id": "m01-l06-04",
-      "type": "info",
-      "title": "Erwartete Inflation steckt im Zins",
-      "text": "Ökonomen sagen die Inflation im Durchschnitt recht gut voraus.\n\nDie [[erwartete Inflation|expected-inflation]] wird in die Zinsen eingerechnet, die Anleger für Finanzprodukte wie Kredite mit festem Zins oder Anleihen verlangen bzw. zu zahlen bereit sind.",
-      "source": {
-        "chapter": "12 Historical Performance of US Markets",
-        "section": "12.2 Historical Picture of Inflation",
-        "bookPage": 362,
-        "pdfPage": 377
-      }
-    },
-    {
-      "id": "m01-l06-05",
-      "type": "info",
-      "title": "Wenn die Inflation höher ausfällt als erwartet",
-      "text": "Liegt die tatsächliche Inflation über der erwarteten, zahlen Kreditnehmer – etwa bei einer Hypothek – mit **weniger wertvollen Dollar** zurück. Sie profitieren.\n\nKreditgeber erhalten genau diese Dollar und verlieren unerwartet Kaufkraft.",
-      "source": {
-        "chapter": "12 Historical Performance of US Markets",
-        "section": "12.2 Historical Picture of Inflation",
-        "bookPage": 362,
-        "pdfPage": 377
-      }
-    },
-    {
-      "id": "m01-l06-06",
-      "type": "tf",
-      "statement": "Ist die tatsächliche Inflation höher als erwartet, profitiert der Kreditgeber eines Festzinskredits.",
-      "answer": false,
-      "explanation": "Falsch. Der Kreditnehmer profitiert, weil er mit weniger wertvollen Dollar zurückzahlt. Der Kreditgeber verliert Kaufkraft.",
-      "source": {
-        "chapter": "12 Historical Performance of US Markets",
-        "section": "12.2 Historical Picture of Inflation",
-        "bookPage": 362,
-        "pdfPage": 377
-      }
-    },
-    {
-      "id": "m01-l06-07",
-      "type": "info",
-      "title": "Deflation: fallende Preise",
-      "text": "[[Deflation|deflation]] bedeutet fallende Preise. Sie wird mit Rezessionen oder sogar Depressionen in Verbindung gebracht und gilt als **noch ernsteres Problem** als Inflation.\n\nPolitiker befürworten deshalb meist eine moderate Inflation und meiden Preisänderungen von null oder darunter.",
-      "source": {
-        "chapter": "12 Historical Performance of US Markets",
-        "section": "12.2 Historical Picture of Inflation",
-        "bookPage": 362,
-        "pdfPage": 377
-      }
-    },
-    {
-      "id": "m01-l06-08",
-      "type": "mc",
-      "question": "Welche Preisentwicklung befürworten Politiker laut Buch in der Regel?",
-      "options": [
-        "Moderate Inflation",
-        "Deflation",
-        "Preisänderungen von genau null",
-        "Möglichst hohe Inflation"
-      ],
-      "answer": 0,
-      "explanation": "Deflation gilt als noch ernster als Inflation; deshalb wird eine moderate Inflation bevorzugt.",
-      "source": {
-        "chapter": "12 Historical Performance of US Markets",
-        "section": "12.2 Historical Picture of Inflation",
-        "bookPage": 362,
-        "pdfPage": 377
-      }
-    },
-    {
-      "id": "m01-l06-09",
-      "type": "info",
-      "title": "Inflation verteilt Vermögen um",
-      "text": "Inflation verteilt letztlich Vermögen um: Kreditgeber mit Festzins erhalten weniger wertvolle Dollar zurück, Kreditnehmer zahlen mit ihnen.\n\nAuch Arbeitnehmer erhalten weniger wertvolle Dollar – besonders, wenn ihre Lohnerhöhungen den Preisen hinterherhinken.",
-      "source": {
-        "chapter": "12 Historical Performance of US Markets",
-        "section": "12.2 Historical Picture of Inflation",
-        "bookPage": 363,
-        "pdfPage": 378
-      }
-    },
-    {
-      "id": "m01-l06-10",
-      "type": "info",
-      "title": "Ein bisschen Inflation, zu viel Inflation",
-      "text": "Moderate Inflation kann einer konsumgetriebenen Wirtschaft nützen, wenn Verbraucher Geld ausgeben, bevor die Preise steigen.\n\nZu viel Inflation kann jedoch zu hektischen Käufen führen, die Preise weiter treiben und schneller steigen als die Löhne.",
-      "source": {
-        "chapter": "12 Historical Performance of US Markets",
-        "section": "12.2 Historical Picture of Inflation",
-        "bookPage": 363,
-        "pdfPage": 378
-      }
-    },
-    {
-      "id": "m01-l06-11",
-      "type": "info",
-      "title": "Folgen für Zinsen und Wachstum",
-      "text": "Höhere Inflation erhöht die Zinsen für **neue** Kredite. Das kann Investitionen von Unternehmen und das Wirtschaftswachstum bremsen.\n\nAußerdem hebt Inflation das allgemeine Preisniveau – für Menschen mit **festem Einkommen** kann das zur Härte werden.",
-      "source": {
-        "chapter": "12 Historical Performance of US Markets",
-        "section": "12.2 Historical Picture of Inflation",
-        "bookPage": 363,
-        "pdfPage": 378
-      }
-    },
-    {
-      "id": "m01-l06-12",
-      "type": "match",
-      "question": "Ordne zu: Wie trifft Inflation die einzelnen Gruppen?",
-      "pairs": [
+      "blocks": [
         {
-          "left": "Kreditgeber mit Festzins",
-          "right": "erhalten weniger wertvolle Dollar zurück"
+          "type": "text",
+          "text": "Vielleicht erzählen deine Eltern, wie wenig ihr erstes Auto gekostet hat. Heute kostet so etwas viel mehr. Der Grund heißt **[[inflation]]** (Inflation): **ein allgemeiner Anstieg der Preise**.\n\nWichtig ist das Wort „allgemein“. Wenn nur ein einziges Produkt teurer wird, ist das noch keine Inflation. Inflation bedeutet, dass **viele Preise gleichzeitig steigen**: Lebensmittel, Miete, Kleidung und auch Löhne. Das OpenStax-Buch sagt es kurz: Die Dinge kosten mehr, und dein Geld kauft weniger als vorher.\n\nWie misst man das? Statt einen einzelnen Preis zu beobachten, schaut man auf einen ganzen **Warenkorb**. Darin stecken Dinge, die ein typischer Haushalt kauft. In den USA berechnet eine Behörde dafür jeden Monat den **[[vpi]]** (Consumer Price Index, CPI). Der US-Warenkorb hat acht große Gruppen, zum Beispiel Lebensmittel und Getränke, Wohnen, Kleidung, Verkehr und Gesundheit. Steigt der Preis des Warenkorbs, gibt es Inflation.\n\nManchmal hört man auch von einer **Kerninflation**. Dabei lässt man Energie und Lebensmittel weg, weil deren Preise oft nur kurzfristig springen, zum Beispiel nach einer Dürre oder einem Sturm."
         },
         {
-          "left": "Kreditnehmer",
-          "right": "zahlen mit weniger wertvollen Dollar zurück"
-        },
-        {
-          "left": "Arbeitnehmer mit nachhinkenden Löhnen",
-          "right": "erhalten weniger wertvolle Dollar"
-        },
-        {
-          "left": "Menschen mit festem Einkommen",
-          "right": "können durch steigende Preise in Not geraten"
+          "type": "box",
+          "kind": "lena",
+          "title": "Lena und die Preise",
+          "text": "Lena rechnet mit einer Beispiel-Inflation von 2 % pro Jahr. Ein Einkauf, der heute 100 € kostet, kostet nach einem Jahr 100 € × 1,02 = **102 €**. Die 2 % sind eine Beispielzahl zum Rechnen, keine Prognose."
         }
       ],
-      "explanation": "Inflation verteilt Vermögen um – manche gewinnen, andere verlieren.",
-      "source": {
-        "chapter": "12 Historical Performance of US Markets",
-        "section": "12.2 Historical Picture of Inflation",
-        "bookPage": 363,
-        "pdfPage": 378
-      }
-    },
-    {
-      "id": "m01-l06-13",
-      "type": "info",
-      "title": "Nicht alles wird gleich teurer",
-      "text": "Inflation trifft nicht alle Güter gleich. Der [[Verbraucherpreisindex|consumer-price-index]] (CPI) stieg 1980–2020 im Schnitt um **2,90 %** pro Jahr.\n\nStudiengebühren stiegen um 6,49 % jährlich, Mieten um 3,67 %. Gebrauchte Autos und Trucks verteuerten sich nur um 2,12 % pro Jahr.",
-      "source": {
-        "chapter": "12 Historical Performance of US Markets",
-        "section": "12.2 Historical Picture of Inflation",
-        "bookPage": 363,
-        "pdfPage": 378
-      }
-    },
-    {
-      "id": "m01-l06-14",
-      "type": "mc",
-      "question": "Welche Preise stiegen 1980–2020 laut Buch deutlich langsamer als der CPI?",
-      "options": [
-        "Studiengebühren",
-        "Mieten",
-        "Gebrauchte Autos und Trucks",
-        "Alle Güter stiegen gleich schnell"
+      "sources": [
+        {
+          "q": "openstax",
+          "chapter": "3 Economic Foundations: Money and Rates",
+          "section": "3.2 Macroeconomics",
+          "bookPage": 76,
+          "pdfPage": 91
+        },
+        {
+          "q": "openstax",
+          "chapter": "3 Economic Foundations: Money and Rates",
+          "section": "3.2 Macroeconomics",
+          "bookPage": 77,
+          "pdfPage": 92
+        },
+        {
+          "q": "openstax",
+          "chapter": "12 Historical Performance of US Markets",
+          "section": "12.2 Historical Picture of Inflation",
+          "bookPage": 362,
+          "pdfPage": 377
+        },
+        {
+          "q": "libretexts",
+          "chapter": "1 Introduction to Personal Financial Planning",
+          "section": "1.4 Social, Political, and Economic Institutions in Financial Decisions",
+          "pdfPage": 14
+        },
+        {
+          "q": "libretexts",
+          "chapter": "6 Applying Time Value of Money Concepts",
+          "section": "6.1 Time Value of Money (TVM): Present and Future Value Concepts",
+          "pdfPage": 48
+        }
       ],
-      "answer": 2,
-      "explanation": "Gebrauchte Autos und Trucks: 2,12 % pro Jahr gegenüber 2,90 % beim CPI. Studiengebühren und Mieten stiegen schneller.",
-      "source": {
-        "chapter": "12 Historical Performance of US Markets",
-        "section": "12.2 Historical Picture of Inflation",
-        "bookPage": 363,
-        "pdfPage": 378
-      }
+      "tasks": [
+        {
+          "id": "m01-l06-s1-a1",
+          "type": "mc",
+          "question": "Was bedeutet Inflation?",
+          "options": [
+            "Ein einzelnes Produkt wird teurer.",
+            "Die Zinsen auf dem Sparkonto steigen.",
+            "Die Menge an Geld auf deinem Konto sinkt.",
+            "Viele Preise steigen allgemein, und Geld kauft weniger als vorher."
+          ],
+          "answer": 3,
+          "explanation": "Inflation ist ein allgemeiner Anstieg der Preise. Dein Kontostand bleibt gleich, aber du bekommst dafür weniger.",
+          "sources": [
+            {
+              "q": "openstax",
+              "chapter": "3 Economic Foundations: Money and Rates",
+              "section": "3.2 Macroeconomics",
+              "bookPage": 76,
+              "pdfPage": 91
+            },
+            {
+              "q": "openstax",
+              "chapter": "12 Historical Performance of US Markets",
+              "section": "12.2 Historical Picture of Inflation",
+              "bookPage": 362,
+              "pdfPage": 377
+            }
+          ]
+        },
+        {
+          "id": "m01-l06-s1-a2",
+          "type": "tf",
+          "statement": "Wenn nur der Preis für Butter steigt und alles andere gleich bleibt, spricht man von Inflation.",
+          "answer": false,
+          "explanation": "Inflation meint einen allgemeinen Preisanstieg bei vielen Dingen. Ein einzelner teurer werdender Preis reicht dafür nicht.",
+          "sources": [
+            {
+              "q": "openstax",
+              "chapter": "3 Economic Foundations: Money and Rates",
+              "section": "3.2 Macroeconomics",
+              "bookPage": 76,
+              "pdfPage": 91
+            }
+          ]
+        },
+        {
+          "id": "m01-l06-s1-a3",
+          "type": "gap",
+          "text": "Um Inflation zu messen, beobachtet man nicht einen Preis, sondern einen ganzen {0}. In den USA heißt die bekannteste Messgröße {1}.",
+          "gaps": [
+            {
+              "options": [
+                "Warenkorb",
+                "Kontoauszug",
+                "Kreditvertrag"
+              ],
+              "answer": 0
+            },
+            {
+              "options": [
+                "Leitzins",
+                "Verbraucherpreisindex (CPI)",
+                "Sparquote"
+              ],
+              "answer": 1
+            }
+          ],
+          "explanation": "Der Verbraucherpreisindex misst die Kosten eines festen Warenkorbs typischer Einkäufe. Steigt dieser Preis, gibt es Inflation.",
+          "sources": [
+            {
+              "q": "openstax",
+              "chapter": "3 Economic Foundations: Money and Rates",
+              "section": "3.2 Macroeconomics",
+              "bookPage": 77,
+              "pdfPage": 92
+            }
+          ]
+        },
+        {
+          "id": "m01-l06-s1-a4",
+          "type": "multi",
+          "question": "Welche Gruppen gehören laut OpenStax zum Warenkorb des US-Verbraucherpreisindex? (mehrere richtig)",
+          "options": [
+            "Lebensmittel und Getränke",
+            "Wohnen",
+            "Aktienkurse",
+            "Verkehr"
+          ],
+          "answers": [
+            0,
+            1,
+            3
+          ],
+          "explanation": "Der Warenkorb enthält Dinge, die Haushalte kaufen, etwa Lebensmittel, Wohnen und Verkehr. Aktienkurse sind keine Einkäufe des Alltags und gehören nicht dazu.",
+          "sources": [
+            {
+              "q": "openstax",
+              "chapter": "3 Economic Foundations: Money and Rates",
+              "section": "3.2 Macroeconomics",
+              "bookPage": 77,
+              "pdfPage": 92
+            }
+          ]
+        },
+        {
+          "id": "m01-l06-s1-a5",
+          "type": "case",
+          "lena": true,
+          "question": "Lena rechnet mit 2 % Inflation (Beispielzahl). Was kostet ihr Einkauf für heute 100 € nach einem Jahr?",
+          "options": [
+            "98 €",
+            "102 €",
+            "120 €",
+            "100 €"
+          ],
+          "answer": 1,
+          "explanation": "100 € × 1,02 = 102 €. Bei Inflation steigen die Preise, also wird der Einkauf teurer, nicht billiger.",
+          "sources": [
+            {
+              "q": "openstax",
+              "chapter": "3 Economic Foundations: Money and Rates",
+              "section": "3.4 Interest Rates",
+              "bookPage": 87,
+              "pdfPage": 102
+            }
+          ]
+        },
+        {
+          "id": "m01-l06-s1-a6",
+          "type": "calc",
+          "question": "Eine Jacke kostet heute 50 €. Die Preise steigen in einem Jahr um 2 %. Was kostet die Jacke dann?",
+          "answer": 51,
+          "unit": "€",
+          "tolerance": 0.01,
+          "explanation": "50 € × 1,02 = 51 €. Der Preis steigt um 2 % von 50 €, also um 1 €.",
+          "sources": [
+            {
+              "q": "openstax",
+              "chapter": "3 Economic Foundations: Money and Rates",
+              "section": "3.4 Interest Rates",
+              "bookPage": 87,
+              "pdfPage": 102
+            }
+          ]
+        }
+      ]
     },
     {
-      "id": "m01-l06-15",
-      "type": "info",
-      "title": "Der CPI: ein Warenkorb",
-      "text": "Der CPI misst, wie sich die Preise für einen **Warenkorb** aus Gütern und Dienstleistungen in den USA verändert haben. Er umfasst acht große Ausgabenkategorien.\n\nRegionen und Bevölkerungsgruppen können unterschiedliche Inflation erleben – Rentner geben z. B. mehr für Gesundheit aus. Daher gibt es mehrere Inflationsmaße.",
-      "source": {
-        "chapter": "12 Historical Performance of US Markets",
-        "section": "12.2 Historical Picture of Inflation",
-        "bookPage": 363,
-        "pdfPage": 378
-      }
+      "id": "m01-l06-s2",
+      "title": "Kaufkraft: was 100 € in 10 Jahren noch kaufen",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "**[[kaufkraft]]** (Purchasing Power) bedeutet: **Wie viel kannst du für dein Geld kaufen?** Bei [[inflation]] sinkt die Kaufkraft. Ein 100-€-Schein bleibt ein 100-€-Schein. Aber du bekommst dafür später weniger als heute. Beide Bücher betonen das: Inflation verringert, was man mit demselben Geld kaufen kann.\n\nDas wirkt auf Dauer stärker, als man denkt. Jedes Jahr kommen die 2 % auf den **schon gestiegenen** Preis. Die Tabelle zeigt einen Warenkorb, der heute 100 € kostet, bei 2 % Inflation pro Jahr (Beispielzahl, selbst gerechnet)."
+        },
+        {
+          "type": "table",
+          "head": [
+            "Nach … Jahren",
+            "Preis des Warenkorbs",
+            "So viel vom heutigen Warenkorb kaufen 100 € noch"
+          ],
+          "rows": [
+            [
+              "0",
+              "100,00 €",
+              "100 %"
+            ],
+            [
+              "1",
+              "102,00 €",
+              "98 %"
+            ],
+            [
+              "2",
+              "104,04 €",
+              "96 %"
+            ],
+            [
+              "5",
+              "110,41 €",
+              "91 %"
+            ],
+            [
+              "10",
+              "121,90 €",
+              "82 %"
+            ]
+          ],
+          "caption": "Eigene Beispielrechnung: Preis = 100 € × 1,02 hoch Anzahl der Jahre. Die rechte Spalte ist 100 € geteilt durch den Preis."
+        },
+        {
+          "type": "text",
+          "text": "Nach 10 Jahren reichen deine 100 € also nur noch für etwa **82 %** von dem, was du heute dafür bekommst.\n\nEin echtes Beispiel aus den USA nennt OpenStax: Ein Warenkorb, der 1984 100 $ kostete, kostete Ende 2020 etwa 260 $. Das ist ein Anstieg um 160 %, obwohl die Inflation im Durchschnitt nur rund 2,5 % pro Jahr betrug."
+        },
+        {
+          "type": "box",
+          "kind": "merke",
+          "text": "**Inflation nimmt dir kein Geld weg, aber Kaufkraft.** Schon kleine Raten machen über viele Jahre viel aus."
+        }
+      ],
+      "sources": [
+        {
+          "q": "openstax",
+          "chapter": "3 Economic Foundations: Money and Rates",
+          "section": "3.2 Macroeconomics",
+          "bookPage": 77,
+          "pdfPage": 92
+        },
+        {
+          "q": "openstax",
+          "chapter": "12 Historical Performance of US Markets",
+          "section": "12.2 Historical Picture of Inflation",
+          "bookPage": 362,
+          "pdfPage": 377
+        },
+        {
+          "q": "openstax",
+          "chapter": "12 Historical Performance of US Markets",
+          "section": "12.2 Historical Picture of Inflation",
+          "bookPage": 363,
+          "pdfPage": 378
+        },
+        {
+          "q": "libretexts",
+          "chapter": "6 Applying Time Value of Money Concepts",
+          "section": "6.1 Time Value of Money (TVM): Present and Future Value Concepts",
+          "pdfPage": 48
+        },
+        {
+          "q": "libretexts",
+          "chapter": "12 Investment Basics- Stocks, Bonds, Mutual Funds, and Money Markets",
+          "section": "12.2 Basics of Risk and Return: Diversification and Portfolio Building",
+          "pdfPage": 119
+        }
+      ],
+      "tasks": [
+        {
+          "id": "m01-l06-s2-a1",
+          "type": "tf",
+          "statement": "Bei Inflation wird der Betrag auf deinem Konto automatisch kleiner.",
+          "answer": false,
+          "explanation": "Der Betrag bleibt gleich. Was sinkt, ist die Kaufkraft: Du bekommst für dasselbe Geld weniger Waren.",
+          "sources": [
+            {
+              "q": "openstax",
+              "chapter": "3 Economic Foundations: Money and Rates",
+              "section": "3.2 Macroeconomics",
+              "bookPage": 77,
+              "pdfPage": 92
+            },
+            {
+              "q": "libretexts",
+              "chapter": "6 Applying Time Value of Money Concepts",
+              "section": "6.1 Time Value of Money (TVM): Present and Future Value Concepts",
+              "pdfPage": 48
+            }
+          ]
+        },
+        {
+          "id": "m01-l06-s2-a2",
+          "type": "calc",
+          "question": "Ein Warenkorb kostet heute 100 €. Die Preise steigen zwei Jahre lang um je 2 %, jeweils auf den schon gestiegenen Preis. Was kostet der Warenkorb nach zwei Jahren?",
+          "answer": 104.04,
+          "unit": "€",
+          "tolerance": 0.01,
+          "explanation": "Nach einem Jahr: 100 € × 1,02 = 102 €. Nach zwei Jahren: 102 € × 1,02 = 104,04 €. Im zweiten Jahr kommen die 2 % auf 102 €, nicht auf 100 €.",
+          "sources": [
+            {
+              "q": "openstax",
+              "chapter": "12 Historical Performance of US Markets",
+              "section": "12.2 Historical Picture of Inflation",
+              "bookPage": 363,
+              "pdfPage": 378
+            }
+          ]
+        },
+        {
+          "id": "m01-l06-s2-a3",
+          "type": "read",
+          "question": "Lies die Tabelle (Beispiel: 2 % Inflation pro Jahr). Was kostet der Warenkorb nach 10 Jahren?",
+          "table": {
+            "head": [
+              "Nach … Jahren",
+              "Preis des Warenkorbs"
+            ],
+            "rows": [
+              [
+                "0",
+                "100,00 €"
+              ],
+              [
+                "1",
+                "102,00 €"
+              ],
+              [
+                "5",
+                "110,41 €"
+              ],
+              [
+                "10",
+                "121,90 €"
+              ]
+            ]
+          },
+          "options": [
+            "120,00 €",
+            "110,41 €",
+            "102,00 €",
+            "121,90 €"
+          ],
+          "answer": 3,
+          "explanation": "In der Zeile für 10 Jahre steht 121,90 €. Das ist mehr als 120 €, weil die 2 % jedes Jahr auf den schon gestiegenen Preis kommen.",
+          "sources": [
+            {
+              "q": "openstax",
+              "chapter": "12 Historical Performance of US Markets",
+              "section": "12.2 Historical Picture of Inflation",
+              "bookPage": 363,
+              "pdfPage": 378
+            }
+          ]
+        },
+        {
+          "id": "m01-l06-s2-a4",
+          "type": "calc",
+          "question": "Laut OpenStax kostete ein US-Warenkorb 1984 100 $ und Ende 2020 etwa 260 $. Um wie viel Prozent ist der Preis gestiegen?",
+          "answer": 160,
+          "unit": "%",
+          "tolerance": 0.1,
+          "explanation": "Anstieg: 260 $ − 100 $ = 160 $. Bezogen auf 100 $ sind das 160 $ ÷ 100 $ × 100 = 160 %.",
+          "sources": [
+            {
+              "q": "openstax",
+              "chapter": "12 Historical Performance of US Markets",
+              "section": "12.2 Historical Picture of Inflation",
+              "bookPage": 363,
+              "pdfPage": 378
+            }
+          ]
+        },
+        {
+          "id": "m01-l06-s2-a5",
+          "type": "mc",
+          "question": "Was passiert mit der Kaufkraft deines Geldes, wenn die Preise steigen?",
+          "options": [
+            "Sie sinkt, weil du für dasselbe Geld weniger bekommst.",
+            "Sie steigt, weil Waren wertvoller werden.",
+            "Sie bleibt gleich, solange du das Geld nicht ausgibst.",
+            "Sie hängt nur von deinem Kontostand ab."
+          ],
+          "answer": 0,
+          "explanation": "Kaufkraft ist das, was du mit deinem Geld kaufen kannst. Steigen die Preise, reicht dieselbe Summe für weniger, auch wenn das Geld nur auf dem Konto liegt.",
+          "sources": [
+            {
+              "q": "openstax",
+              "chapter": "3 Economic Foundations: Money and Rates",
+              "section": "3.2 Macroeconomics",
+              "bookPage": 77,
+              "pdfPage": 92
+            },
+            {
+              "q": "libretexts",
+              "chapter": "12 Investment Basics- Stocks, Bonds, Mutual Funds, and Money Markets",
+              "section": "12.2 Basics of Risk and Return: Diversification and Portfolio Building",
+              "pdfPage": 119
+            }
+          ]
+        }
+      ]
     },
     {
-      "id": "m01-l06-16",
-      "type": "info",
-      "title": "Kleine Raten, große Wirkung",
-      "text": "Ein Warenkorb, der 1984 100 $ kostete, kostete Ende 2020 etwa **260 $** – ein Anstieg um 160 %.\n\nDie durchschnittliche Inflationsrate lag dabei nur bei 2,55 % pro Jahr, unter dem langfristigen US-Durchschnitt von 3 %. Auch moderate Raten führen also zu deutlich höheren Preisen.",
-      "source": {
-        "chapter": "12 Historical Performance of US Markets",
-        "section": "12.2 Historical Picture of Inflation",
-        "bookPage": 363,
-        "pdfPage": 378
-      }
-    },
-    {
-      "id": "m01-l06-17",
-      "type": "tf",
-      "statement": "Laut Buch führte eine durchschnittliche Inflation von 2,55 % pro Jahr von 1984 bis 2020 nur zu einem geringen Preisanstieg.",
-      "answer": false,
-      "explanation": "Falsch. Der Warenkorb verteuerte sich von 100 $ auf etwa 260 $ – ein Plus von 160 %.",
-      "source": {
-        "chapter": "12 Historical Performance of US Markets",
-        "section": "12.2 Historical Picture of Inflation",
-        "bookPage": 363,
-        "pdfPage": 378
-      }
+      "id": "m01-l06-s3",
+      "title": "Rückblick in die Geschichte: Inflation in den USA",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Das OpenStax-Buch zeigt, wie sich die Inflation **in den USA** entwickelt hat. Es sind US-Daten. Für andere Länder können die Zahlen ganz anders aussehen.\n\n- **Inflation war der Normalfall.** Zwischen 1947 und 2020 stiegen die Preise fast immer. Phasen mit fallenden Preisen gab es nur selten und kurz.\n- **1970er und frühe 1980er Jahre:** Die Inflation lag etwa zehn Jahre lang über 5 %. Nur in dieser Zeit erreichte sie in den USA zweistellige Werte.\n- **Ab Mitte der 1980er:** Danach blieb sie meist unter 5 %.\n\nFallende Preise heißen **Deflation**. Klingt gut, gilt aber laut OpenStax als noch ernsteres Problem, weil sie mit schweren Wirtschaftskrisen verbunden ist.\n\n**Nicht alle Preise steigen gleich schnell.** Von 1980 bis 2020 stieg der US-Verbraucherpreisindex um durchschnittlich 2,90 % pro Jahr. Manche Dinge wurden viel schneller teurer, andere langsamer:"
+        },
+        {
+          "type": "table",
+          "head": [
+            "USA, Preisindex",
+            "1980",
+            "2000",
+            "2020",
+            "Anstieg pro Jahr"
+          ],
+          "rows": [
+            [
+              "Studiengebühren (College)",
+              "70,8",
+              "331,9",
+              "877,3",
+              "6,49 %"
+            ],
+            [
+              "Miete",
+              "80,9",
+              "183,9",
+              "341,5",
+              "3,67 %"
+            ],
+            [
+              "Gebrauchtwagen",
+              "62,3",
+              "155,8",
+              "144,2",
+              "2,12 %"
+            ],
+            [
+              "Verbraucherpreisindex gesamt",
+              "82,4",
+              "172,2",
+              "258,8",
+              "2,90 %"
+            ]
+          ],
+          "caption": "Auswahl aus OpenStax, Tabelle 12.3 (Quelle dort: US Bureau of Labor Statistics). Indexwerte, Basis 1982–1984 = 100."
+        },
+        {
+          "type": "box",
+          "kind": "merke",
+          "text": "**Die Inflation schwankt über die Jahrzehnte, und sie trifft nicht alle Waren gleich.** Wer viel für Miete oder Ausbildung ausgibt, spürt sie stärker."
+        }
+      ],
+      "sources": [
+        {
+          "q": "openstax",
+          "chapter": "3 Economic Foundations: Money and Rates",
+          "section": "3.2 Macroeconomics",
+          "bookPage": 78,
+          "pdfPage": 93
+        },
+        {
+          "q": "openstax",
+          "chapter": "12 Historical Performance of US Markets",
+          "section": "12.2 Historical Picture of Inflation",
+          "bookPage": 362,
+          "pdfPage": 377
+        },
+        {
+          "q": "openstax",
+          "chapter": "12 Historical Performance of US Markets",
+          "section": "12.2 Historical Picture of Inflation",
+          "bookPage": 363,
+          "pdfPage": 378
+        }
+      ],
+      "tasks": [
+        {
+          "id": "m01-l06-s3-a1",
+          "type": "read",
+          "question": "Lies die Tabelle (USA, aus OpenStax Tabelle 12.3). Welcher Preis stieg von 1980 bis 2020 am langsamsten?",
+          "table": {
+            "head": [
+              "USA, Preisindex",
+              "1980",
+              "2020",
+              "Anstieg pro Jahr"
+            ],
+            "rows": [
+              [
+                "Rinderhackfleisch",
+                "104,6",
+                "296,2",
+                "2,64 %"
+              ],
+              [
+                "Butter",
+                "89,4",
+                "248,7",
+                "2,59 %"
+              ],
+              [
+                "Gebrauchtwagen",
+                "62,3",
+                "144,2",
+                "2,12 %"
+              ],
+              [
+                "Verbraucherpreisindex gesamt",
+                "82,4",
+                "258,8",
+                "2,90 %"
+              ]
+            ]
+          },
+          "options": [
+            "Gebrauchtwagen",
+            "Rinderhackfleisch",
+            "Butter",
+            "Verbraucherpreisindex gesamt"
+          ],
+          "answer": 0,
+          "explanation": "Gebrauchtwagen haben mit 2,12 % pro Jahr den kleinsten Anstieg in der Tabelle. Butter und Rinderhack lagen knapp unter dem Gesamtindex von 2,90 %.",
+          "sources": [
+            {
+              "q": "openstax",
+              "chapter": "12 Historical Performance of US Markets",
+              "section": "12.2 Historical Picture of Inflation",
+              "bookPage": 363,
+              "pdfPage": 378
+            }
+          ]
+        },
+        {
+          "id": "m01-l06-s3-a2",
+          "type": "mc",
+          "question": "Wann gab es laut OpenStax in den USA zweistellige Inflationsraten?",
+          "options": [
+            "Ab Mitte der 1980er Jahre",
+            "In den 1970er und frühen 1980er Jahren",
+            "Zwischen 2000 und 2020",
+            "Nie seit 1947"
+          ],
+          "answer": 1,
+          "explanation": "In den 1970er und frühen 1980er Jahren lag die Inflation etwa zehn Jahre über 5 % und erreichte als einzige Phase zweistellige Werte. Ab Mitte der 1980er blieb sie meist unter 5 %.",
+          "sources": [
+            {
+              "q": "openstax",
+              "chapter": "3 Economic Foundations: Money and Rates",
+              "section": "3.2 Macroeconomics",
+              "bookPage": 78,
+              "pdfPage": 93
+            }
+          ]
+        },
+        {
+          "id": "m01-l06-s3-a3",
+          "type": "calc",
+          "question": "Der US-Verbraucherpreisindex lag 2000 bei 172,2 und 2020 bei 258,8. Um wie viel Prozent ist er gestiegen? (eine Nachkommastelle)",
+          "answer": 50.3,
+          "unit": "%",
+          "tolerance": 0.1,
+          "explanation": "Anstieg: 258,8 − 172,2 = 86,6. Geteilt durch den Startwert: 86,6 ÷ 172,2 × 100 ≈ 50,3 %.",
+          "sources": [
+            {
+              "q": "openstax",
+              "chapter": "12 Historical Performance of US Markets",
+              "section": "12.2 Historical Picture of Inflation",
+              "bookPage": 363,
+              "pdfPage": 378
+            }
+          ]
+        },
+        {
+          "id": "m01-l06-s3-a4",
+          "type": "tf",
+          "statement": "Laut OpenStax gilt Deflation, also fallende Preise, als noch ernsteres Problem als Inflation.",
+          "answer": true,
+          "explanation": "Deflation ist mit Wirtschaftskrisen verbunden. Deshalb streben Politiker laut OpenStax eher eine maßvolle Inflation an und meiden Preisrückgänge.",
+          "sources": [
+            {
+              "q": "openstax",
+              "chapter": "12 Historical Performance of US Markets",
+              "section": "12.2 Historical Picture of Inflation",
+              "bookPage": 362,
+              "pdfPage": 377
+            }
+          ]
+        },
+        {
+          "id": "m01-l06-s3-a5",
+          "type": "error",
+          "question": "Welche Aussage über die US-Inflation stimmt laut OpenStax NICHT?",
+          "options": [
+            "Alle Preise stiegen von 1980 bis 2020 genau gleich schnell.",
+            "Seit 1947 waren steigende Preise der Normalfall.",
+            "Phasen mit fallenden Preisen waren kurz.",
+            "Studiengebühren stiegen mehr als doppelt so schnell wie der Gesamtindex."
+          ],
+          "answer": 0,
+          "explanation": "Die Preise stiegen sehr unterschiedlich: Studiengebühren um 6,49 % pro Jahr, Gebrauchtwagen nur um 2,12 %. Die anderen Aussagen stehen so im Buch.",
+          "sources": [
+            {
+              "q": "openstax",
+              "chapter": "3 Economic Foundations: Money and Rates",
+              "section": "3.2 Macroeconomics",
+              "bookPage": 78,
+              "pdfPage": 93
+            },
+            {
+              "q": "openstax",
+              "chapter": "12 Historical Performance of US Markets",
+              "section": "12.2 Historical Picture of Inflation",
+              "bookPage": 363,
+              "pdfPage": 378
+            }
+          ]
+        }
+      ]
     }
   ]
 }

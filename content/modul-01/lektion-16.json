@@ -1,269 +1,690 @@
 {
-  "id": "m01-l16",
-  "title": "Diversifikation, Beta und Sharpe Ratio",
-  "summary": "Diversifikation senkt das firmenspezifische Risiko, das systematische Marktrisiko bleibt und wird über Beta und das CAPM vergütet, während Kennzahlen wie Sharpe Ratio, Treynor Ratio und Jensen's Alpha Rendite ins Verhältnis zum Risiko setzen.",
-  "cards": [
+ "id": "m01-l16",
+ "title": "Aktien und Anleihen",
+ "summary": "Mit einer Aktie wirst du Miteigentümer mit unsicheren Erträgen, mit einer Anleihe Kreditgeber mit festen Kupons, deren Preis fällt, wenn die Zinsen steigen.",
+ "sections": [
+  {
+   "id": "m01-l16-s1",
+   "title": "Aktie: Anteil an einem Unternehmen, Dividende und Kursgewinn",
+   "blocks": [
     {
-      "id": "m01-l16-01",
-      "type": "info",
-      "title": "Nicht alle Eier in einen Korb",
-      "text": "Die meisten Anleger besitzen Aktien mehrerer Firmen – ein [[Portfolio|portfolio]]. Wer 50.000 $ komplett in eine Aktie steckt, hängt allein von deren Rendite ab.\n\nVerteilt man das Geld auf zehn Aktien, betreibt man [[Diversifikation|diversification]]. Geht eine Firma pleite, verliert man nur das dort angelegte Geld, nicht alles.",
-      "source": {
-        "chapter": "15 How to Think about Investing",
-        "section": "15.2 Risk and Return to Multiple Assets",
-        "bookPage": 458,
-        "pdfPage": 473
-      }
+     "type": "box",
+     "kind": "rueckblick",
+     "text": "Eine [[aktie]] ist ein Anteil am [[eigenkapital]] eines Unternehmens. Wer sie besitzt, ist Miteigentümer.",
+     "link": "m01-l03-s2"
     },
     {
-      "id": "m01-l16-02",
-      "type": "info",
-      "title": "Zwei Aktien statt einer",
-      "text": "Im Buchbeispiel hat Delta allein eine Standardabweichung von 51,90 %. Mischt man je zur Hälfte Delta mit Southwest, ExxonMobil oder CVS, sinkt sie auf 49,11 %, 30,43 % bzw. 35,10 %.\n\nGewinne der einen Aktie gleichen Verluste der anderen teilweise aus. Wie stark, hängt von der [[Korrelation|correlation]] ab: +1 heißt perfekt gleichläufig, −1 genau entgegengesetzt.",
-      "source": {
-        "chapter": "15 How to Think about Investing",
-        "section": "15.2 Risk and Return to Multiple Assets",
-        "bookPage": 459,
-        "pdfPage": 474
-      }
+     "type": "text",
+     "text": "Mit einer Aktie gehört dir ein kleiner Teil eines Unternehmens. Wie viel dir das einbringt, steht aber **nirgends fest**: Kein Vertrag verspricht dir bestimmte Zahlungen zu bestimmten Terminen. Es gibt auch keinen Tag, an dem das Unternehmen dir dein Geld zurückzahlt.\n\nVerdienen kannst du auf zwei Wegen:\n- **[[dividende]]**: Manche Unternehmen schütten einen Teil ihres Gewinns aus. Nicht alle tun das, und die Unternehmensführung kann die Höhe ändern.\n- **[[kursgewinn]]**: Steigt der Preis der Aktie, kannst du sie teurer verkaufen, als du sie gekauft hast. Der Preis kann aber auch fallen.\n\nDas Hauptbuch nennt als Vorteile: mögliche hohe Erträge, gute Handelbarkeit (Aktien lassen sich relativ leicht kaufen und verkaufen) und viele öffentliche Informationen über Unternehmen. Die Nachteile: Das [[risiko]] ist höher als bei Anleihen, der richtige Zeitpunkt für Kauf und Verkauf ist schwer zu treffen, und Dividenden sind unsicher.\n\n**Aktien bieten Wachstumschancen, aber keine Garantie.** Das Zweitbuch sieht sie vor allem für lange Zeiträume und für Menschen mit höherer [[risikotoleranz]]."
     },
     {
-      "id": "m01-l16-03",
-      "type": "info",
-      "title": "Korrelation in Zahlen",
-      "text": "Aktien derselben Branche sind stärker korreliert. 2011–2020 lag die Korrelation von Delta mit Southwest (beide Airlines) bei 0,87, mit CVS bei 0,79, mit ExxonMobil nur bei 0,35.\n\nSteigen die Kerosinpreise, leiden Airlines, während ExxonMobil eher profitiert. Je weniger korreliert die Aktien, desto stärker sinkt das Portfolio-Risiko.",
-      "source": {
-        "chapter": "15 How to Think about Investing",
-        "section": "15.2 Risk and Return to Multiple Assets",
-        "bookPage": 460,
-        "pdfPage": 475
-      }
+     "type": "box",
+     "kind": "rueckblick",
+     "text": "Dividende und Kursgewinn zusammen ergeben die [[rendite]] einer Aktie.",
+     "link": "m01-l13-s1"
     },
     {
-      "id": "m01-l16-04",
-      "type": "mc",
-      "question": "Du hältst Delta-Aktien. Welcher Partner hätte laut Buch (2011–2020) das Risiko eines 50/50-Portfolios am stärksten gesenkt?",
-      "options": [
-        "Southwest Airlines (Korrelation 0,87)",
-        "CVS (Korrelation 0,79)",
-        "ExxonMobil (Korrelation 0,35)"
-      ],
-      "answer": 2,
-      "explanation": "Je geringer die Korrelation, desto stärker der Diversifikationseffekt. Delta + ExxonMobil hatte mit 30,43 % die niedrigste Standardabweichung.",
-      "source": {
-        "chapter": "15 How to Think about Investing",
-        "section": "15.2 Risk and Return to Multiple Assets",
-        "bookPage": 460,
-        "pdfPage": 475
-      }
+     "type": "box",
+     "kind": "lena",
+     "text": "Lena kauft noch nichts, sie vergleicht nur. Sie notiert: Aktien passen eher zu langen Zeiträumen, und ihr [[zeithorizont]] liegt bei 10 Jahren und mehr. Ob sie einen Rückgang von 5.000 € auf 4.000 € aushalten würde, hat sie sich schon in Lektion 14 gefragt."
     },
     {
-      "id": "m01-l16-05",
-      "type": "info",
-      "title": "Unsystematisches Risiko",
-      "text": "Je mehr Aktien im Portfolio, desto weniger zählt die Schwankung einer einzelnen. Risiko aus Ereignissen bei einer bestimmten Firma heißt [[firmenspezifisches|firm-specific-risk]] oder unsystematisches Risiko.\n\nBeispiele: eine Produkthaftungsklage, eine neue Erfindung oder aufgedeckte Unregelmäßigkeiten in der Buchhaltung. Diversifikation schützt davor, dass solche Ereignisse dein Vermögen stark treffen.",
-      "source": {
-        "chapter": "15 How to Think about Investing",
-        "section": "15.2 Risk and Return to Multiple Assets",
-        "bookPage": 460,
-        "pdfPage": 475
-      }
-    },
-    {
-      "id": "m01-l16-06",
-      "type": "info",
-      "title": "Systematisches Risiko",
-      "text": "Unter ein bestimmtes Niveau sinkt das Portfolio-Risiko nicht – egal, wie breit gestreut wird. Dieses bleibende Risiko heißt [[systematisches Risiko|systematic-risk]].\n\nEs entsteht durch Ereignisse, die den ganzen Markt treffen: Zinspolitik der Fed, geopolitische Ereignisse, schwere Stürme oder Pandemien. Aktienanleger können es nicht vermeiden und nicht wegdiversifizieren.",
-      "source": {
-        "chapter": "15 How to Think about Investing",
-        "section": "15.2 Risk and Return to Multiple Assets",
-        "bookPage": 461,
-        "pdfPage": 476
-      }
-    },
-    {
-      "id": "m01-l16-07",
-      "type": "info",
-      "title": "Wie viele Aktien braucht man?",
-      "text": "Die Standardabweichung fällt stark, wenn man von einer auf zwei oder drei Aktien geht. Jede weitere Aktie senkt das Risiko dann immer weniger.\n\nEine feste Zahl gibt es nicht: 15 stark korrelierte Aktien streuen schlechter als 10 schwach korrelierte. Laut Buch reicht für Durchschnittsanleger etwa ein Dutzend Aktien für ein einigermaßen diversifiziertes Portfolio.",
-      "source": {
-        "chapter": "15 How to Think about Investing",
-        "section": "15.2 Risk and Return to Multiple Assets",
-        "bookPage": 461,
-        "pdfPage": 476
-      }
-    },
-    {
-      "id": "m01-l16-08",
-      "type": "match",
-      "question": "Ordne zu.",
-      "pairs": [
-        {
-          "left": "Unsystematisches Risiko",
-          "right": "z. B. Produkthaftungsklage gegen eine Firma"
-        },
-        {
-          "left": "Systematisches Risiko",
-          "right": "z. B. Änderung der Geldpolitik der Fed"
-        },
-        {
-          "left": "Diversifikation",
-          "right": "Geld auf viele verschiedene Aktien verteilen"
-        },
-        {
-          "left": "Korrelationskoeffizient",
-          "right": "misst, wie stark sich zwei Aktien gemeinsam bewegen"
-        }
-      ],
-      "explanation": "Diversifikation senkt nur das unsystematische Risiko – und zwar umso mehr, je geringer die Korrelation der Aktien ist. Das systematische Risiko bleibt.",
-      "source": {
-        "chapter": "15 How to Think about Investing",
-        "section": "15.2 Risk and Return to Multiple Assets",
-        "bookPage": 460,
-        "pdfPage": 475
-      }
-    },
-    {
-      "id": "m01-l16-09",
-      "type": "info",
-      "title": "Die Idee des CAPM",
-      "text": "Das [[CAPM|capm]] (Capital Asset Pricing Model) ist eine Finanztheorie: Wer Aktien mit höherem systematischem Risiko hält, sollte dafür mehr Rendite bekommen.\n\nDas CAPM betrachtet nur das systematische Risiko. Denn firmenspezifisches Risiko lässt sich durch Diversifikation beseitigen – dafür gibt es keine Belohnung.",
-      "source": {
-        "chapter": "15 How to Think about Investing",
-        "section": "15.3 The Capital Asset Pricing Model (CAPM)",
-        "bookPage": 461,
-        "pdfPage": 476
-      }
-    },
-    {
-      "id": "m01-l16-10",
-      "type": "info",
-      "title": "Risikofreier Zins und Risikoprämie",
-      "text": "US-Staatspapiere gelten als praktisch risikofrei; ihr Zins dient als [[risikofreier Zins|risk-free-rate]]. Dreimonatige T-Bills brachten 1928–2020 im Schnitt 3,36 % und waren nie negativ.\n\nDer S&P 500 brachte im selben Zeitraum 11,64 %, hatte aber 25 Verlustjahre. Die Differenz ist die Markt-[[Risikoprämie|risk-premium]]: 11,64 % − 3,36 % = 8,28 %.",
-      "source": {
-        "chapter": "15 How to Think about Investing",
-        "section": "15.3 The Capital Asset Pricing Model (CAPM)",
-        "bookPage": 462,
-        "pdfPage": 477
-      }
-    },
-    {
-      "id": "m01-l16-11",
-      "type": "info",
-      "title": "Beta: Wie stark geht eine Aktie mit dem Markt?",
-      "text": "[[Beta|beta]] misst, wie stark sich eine Aktie mit dem Markt bewegt – also ihr systematisches Risiko.\n\n- **Beta = 1:** bewegt sich im Gleichschritt mit dem Markt.\n- **Beta > 1:** stärkere Ausschläge, riskanter als die Durchschnittsaktie (Beta 2: Markt +10 %, Aktie etwa +20 %).\n- **Beta < 1:** schwächere Ausschläge (Beta 0,5: Markt +10 %, Aktie etwa +5 %).",
-      "source": {
-        "chapter": "15 How to Think about Investing",
-        "section": "15.3 The Capital Asset Pricing Model (CAPM)",
-        "bookPage": 463,
-        "pdfPage": 478
-      }
-    },
-    {
-      "id": "m01-l16-12",
-      "type": "calc",
-      "question": "Eine Aktie hat ein Beta von 1,5. Der Markt steigt um 8 %. Um wie viel % steigt die Aktie laut Beta-Logik des Buchs tendenziell?",
-      "answer": 12,
-      "tolerance": 0.05,
-      "unit": "%",
-      "explanation": "Rechenweg: 1,5 × 8 % = 12 %. Mit Beta über 1 schwankt die Aktie stärker als der Markt.",
-      "source": {
-        "chapter": "15 How to Think about Investing",
-        "section": "15.3 The Capital Asset Pricing Model (CAPM)",
-        "bookPage": 463,
-        "pdfPage": 478
-      }
-    },
-    {
-      "id": "m01-l16-13",
-      "type": "info",
-      "title": "Die CAPM-Formel",
-      "text": "Das CAPM berechnet die erwartete Rendite einer Aktie:\n\n**Erwartete Rendite = Rf + Beta × (Rm − Rf)**\n\nRf ist der risikofreie Zins, Rm die erwartete Marktrendite. Delta hat laut Buch ein Beta von 1,39 (Steigung einer Regressionslinie gegen den S&P 500). Damit: 3,36 % + 1,39 × 8,28 % ≈ 14,87 %.",
-      "source": {
-        "chapter": "15 How to Think about Investing",
-        "section": "15.3 The Capital Asset Pricing Model (CAPM)",
-        "bookPage": 464,
-        "pdfPage": 479
-      }
-    },
-    {
-      "id": "m01-l16-14",
-      "type": "calc",
-      "question": "Der risikofreie Zins beträgt 3 %, die erwartete Marktrendite 10 %, das Beta einer Aktie 1,2. Wie hoch ist ihre erwartete Rendite nach dem CAPM in %?",
-      "answer": 11.4,
-      "tolerance": 0.05,
-      "unit": "%",
-      "explanation": "Rechenweg: 3 % + 1,2 × (10 % − 3 %) = 3 % + 8,4 % = 11,4 %.",
-      "source": {
-        "chapter": "15 How to Think about Investing",
-        "section": "15.3 The Capital Asset Pricing Model (CAPM)",
-        "bookPage": 464,
-        "pdfPage": 479
-      }
-    },
-    {
-      "id": "m01-l16-15",
-      "type": "info",
-      "title": "Die Sharpe Ratio",
-      "text": "Eine hohe Rendite sagt ohne Blick aufs Risiko wenig. Die [[Sharpe Ratio|sharpe-ratio]] setzt beides ins Verhältnis:\n\n**Sharpe Ratio = (Rendite des Portfolios − risikofreier Zins) ÷ Standardabweichung des Portfolios**\n\nBuchbeispiel: 20 % Rendite, 3 % risikofreier Zins, 26 % Standardabweichung → 17 ÷ 26 ≈ 0,65. Sie misst Belohnung pro Einheit Risiko.",
-      "source": {
-        "chapter": "15 How to Think about Investing",
-        "section": "15.4 Applications in Performance Measurement",
-        "bookPage": 465,
-        "pdfPage": 480
-      }
-    },
-    {
-      "id": "m01-l16-16",
-      "type": "calc",
-      "question": "Ein Portfolio bringt 12 % Rendite bei einer Standardabweichung von 20 %. Der risikofreie Zins liegt bei 2 %. Wie hoch ist die Sharpe Ratio?",
-      "answer": 0.5,
-      "tolerance": 0.01,
-      "unit": "",
-      "explanation": "Rechenweg: (12 % − 2 %) ÷ 20 % = 10 ÷ 20 = 0,5.",
-      "source": {
-        "chapter": "15 How to Think about Investing",
-        "section": "15.4 Applications in Performance Measurement",
-        "bookPage": 465,
-        "pdfPage": 480
-      }
-    },
-    {
-      "id": "m01-l16-17",
-      "type": "info",
-      "title": "Treynor Ratio und Jensen's Alpha",
-      "text": "Die [[Treynor Ratio|treynor-ratio]] teilt die Risikoprämie durch das Beta statt durch die Standardabweichung – sie betrachtet nur systematisches Risiko. Sharpe und Treynor sind relative Maße: nur im Vergleich mit anderen aussagekräftig.\n\n[[Jensen's Alpha|jensens-alpha]] ist die tatsächliche Rendite minus der laut CAPM erwarteten. Ein positives Alpha bedeutet: mehr Rendite als für das Risiko zu erwarten war.",
-      "source": {
-        "chapter": "15 How to Think about Investing",
-        "section": "15.4 Applications in Performance Measurement",
-        "bookPage": 466,
-        "pdfPage": 481
-      }
-    },
-    {
-      "id": "m01-l16-18",
-      "type": "tf",
-      "statement": "Ein Jensen's Alpha von null bedeutet, dass das Portfolio genau die Rendite gebracht hat, die für sein Risiko (gemessen am Beta) zu erwarten war.",
-      "answer": true,
-      "explanation": "Genau: Alpha = tatsächliche Rendite minus CAPM-Erwartung. Bei null entspricht die Rendite exakt der Erwartung.",
-      "source": {
-        "chapter": "15 How to Think about Investing",
-        "section": "15.4 Applications in Performance Measurement",
-        "bookPage": 466,
-        "pdfPage": 481
-      }
-    },
-    {
-      "id": "m01-l16-19",
-      "type": "info",
-      "title": "Mehr Rendite heißt nicht besser",
-      "text": "Buchbeispiel: Manager A brachte 14 % (Standardabweichung 8 %, Beta 1,2), Managerin B 16 % (10 %, Beta 1,6). Risikofreier Zins 2 %, Markt 11 %.\n\nSharpe Ratio: A 1,5, B 1,4. Laut CAPM hätte B wegen ihres hohen Betas 16,4 % bringen müssen. Alle drei Kennzahlen sprechen für A: B nahm mehr Risiko, wurde dafür aber nicht ausreichend belohnt.",
-      "source": {
-        "chapter": "15 How to Think about Investing",
-        "section": "15.4 Applications in Performance Measurement",
-        "bookPage": 466,
-        "pdfPage": 481
-      }
+     "type": "box",
+     "kind": "ausblick",
+     "text": "Wie man Aktien bewertet, lernst du in Modul 4. Wie der Handel an der [[boerse]] abläuft, zeigt Modul 2."
     }
-  ]
+   ],
+   "sources": [
+    {
+     "q": "openstax",
+     "chapter": "11 Stocks and Stock Valuation",
+     "section": "11 Why It Matters (Kapiteleinleitung)",
+     "bookPage": 319,
+     "pdfPage": 334
+    },
+    {
+     "q": "openstax",
+     "chapter": "11 Stocks and Stock Valuation",
+     "section": "11 Why It Matters (Kapiteleinleitung)",
+     "bookPage": 320,
+     "pdfPage": 335
+    },
+    {
+     "q": "openstax",
+     "chapter": "1 Introduction to Finance",
+     "section": "1.7 Financial Instruments",
+     "bookPage": 27,
+     "pdfPage": 42
+    },
+    {
+     "q": "libretexts",
+     "chapter": "12 Investment Basics: Stocks, Bonds, Mutual Funds, and Money Markets",
+     "section": "12.1 Introduction to Investment Vehicles and Asset Classes",
+     "pdfPage": 116
+    },
+    {
+     "q": "libretexts",
+     "chapter": "12 Investment Basics: Stocks, Bonds, Mutual Funds, and Money Markets",
+     "section": "12.3 How to Choose Between Different Types of Investments Based on Goals",
+     "pdfPage": 122
+    }
+   ],
+   "tasks": [
+    {
+     "id": "m01-l16-s1-a1",
+     "type": "mc",
+     "question": "Was verspricht dir eine Aktie fest?",
+     "options": [
+      "Eine jährliche Dividende in fester Höhe",
+      "Einen festen Zins pro Jahr",
+      "Gar keine bestimmten Zahlungen, die Erträge sind unsicher",
+      "Die Rückzahlung des Kaufpreises nach einer festen Zeit"
+     ],
+     "answer": 2,
+     "explanation": "Bei Aktien gibt es keinen Vertrag über Höhe und Termin von Zahlungen. Dividenden sind freiwillig, und der Verkaufspreis ist offen.",
+     "sources": [
+      {
+       "q": "openstax",
+       "chapter": "11 Stocks and Stock Valuation",
+       "section": "11 Why It Matters (Kapiteleinleitung)",
+       "bookPage": 319,
+       "pdfPage": 334
+      }
+     ]
+    },
+    {
+     "id": "m01-l16-s1-a2",
+     "type": "tf",
+     "statement": "Jedes Unternehmen zahlt den Besitzern seiner Aktien eine Dividende.",
+     "answer": false,
+     "explanation": "Nur manche Unternehmen zahlen Dividenden. Ob und wie viel, entscheidet die Unternehmensführung.",
+     "sources": [
+      {
+       "q": "openstax",
+       "chapter": "11 Stocks and Stock Valuation",
+       "section": "11 Why It Matters (Kapiteleinleitung)",
+       "bookPage": 319,
+       "pdfPage": 334
+      },
+      {
+       "q": "openstax",
+       "chapter": "11 Stocks and Stock Valuation",
+       "section": "11 Why It Matters (Kapiteleinleitung)",
+       "bookPage": 320,
+       "pdfPage": 335
+      }
+     ]
+    },
+    {
+     "id": "m01-l16-s1-a3",
+     "type": "multi",
+     "question": "Welche Vorteile von Aktien nennt das Hauptbuch?",
+     "options": [
+      "Mögliche hohe Erträge aus Dividenden und Kursgewinnen",
+      "Ein garantierter Rückzahlungsbetrag",
+      "Gute Handelbarkeit: relativ leicht zu kaufen und zu verkaufen",
+      "Ein geringeres Risiko als bei Anleihen",
+      "Viele öffentlich verfügbare Informationen über Unternehmen"
+     ],
+     "answers": [
+      0,
+      2,
+      4
+     ],
+     "explanation": "Hohe mögliche Erträge, gute Handelbarkeit und viele Informationen sind die genannten Vorteile. Eine Rückzahlungsgarantie gibt es nicht, und das Risiko ist höher als bei Anleihen.",
+     "sources": [
+      {
+       "q": "openstax",
+       "chapter": "11 Stocks and Stock Valuation",
+       "section": "11 Why It Matters (Kapiteleinleitung)",
+       "bookPage": 320,
+       "pdfPage": 335
+      }
+     ]
+    },
+    {
+     "id": "m01-l16-s1-a4",
+     "type": "error",
+     "question": "Welche Aussage über Aktien stimmt nicht?",
+     "options": [
+      "Eine Aktie hat einen festen Tag, an dem das Unternehmen sie zurückzahlt.",
+      "Eine Aktie macht dich zum Miteigentümer eines Unternehmens.",
+      "Erträge können aus Dividende und Kursgewinn kommen.",
+      "Das Risiko ist höher als bei Anleihen."
+     ],
+     "answer": 0,
+     "explanation": "Aktien haben keinen Rückzahlungstag. Wer sein Geld zurück will, muss die Aktie verkaufen, zu dem Preis, der dann gilt.",
+     "sources": [
+      {
+       "q": "openstax",
+       "chapter": "11 Stocks and Stock Valuation",
+       "section": "11 Why It Matters (Kapiteleinleitung)",
+       "bookPage": 319,
+       "pdfPage": 334
+      },
+      {
+       "q": "libretexts",
+       "chapter": "12 Investment Basics: Stocks, Bonds, Mutual Funds, and Money Markets",
+       "section": "12.1 Introduction to Investment Vehicles and Asset Classes",
+       "pdfPage": 116
+      }
+     ]
+    },
+    {
+     "id": "m01-l16-s1-a5",
+     "type": "case",
+     "lena": true,
+     "question": "Lena liest, dass Aktien vor allem zu langen Zeiträumen passen. Was folgt daraus für sie?",
+     "options": [
+      "Sie sollte ihren Notgroschen in Aktien stecken.",
+      "Aktien sind für sie ungeeignet, weil sie nur kurzfristige Ziele hat.",
+      "Sie muss sofort Aktien kaufen, weil Aktien sicher steigen.",
+      "Aktien könnten zu ihrem langen Zeithorizont passen, sie muss aber auch prüfen, ob sie Schwankungen aushält."
+     ],
+     "answer": 3,
+     "explanation": "Lenas Zeithorizont ist lang, das passt laut Zweitbuch zu Aktien. Entscheidend ist aber auch ihre Risikotoleranz, denn Aktien steigen nicht sicher.",
+     "sources": [
+      {
+       "q": "libretexts",
+       "chapter": "12 Investment Basics: Stocks, Bonds, Mutual Funds, and Money Markets",
+       "section": "12.3 How to Choose Between Different Types of Investments Based on Goals",
+       "pdfPage": 122
+      },
+      {
+       "q": "openstax",
+       "chapter": "11 Stocks and Stock Valuation",
+       "section": "11 Why It Matters (Kapiteleinleitung)",
+       "bookPage": 320,
+       "pdfPage": 335
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "m01-l16-s2",
+   "title": "Anleihe: Kupon, Nennwert, Laufzeit",
+   "blocks": [
+    {
+     "type": "box",
+     "kind": "rueckblick",
+     "text": "Eine [[anleihe]] ist [[fremdkapital]]: Du leihst einem Staat oder Unternehmen Geld.",
+     "link": "m01-l03-s2"
+    },
+    {
+     "type": "text",
+     "text": "Wer eine Anleihe ausgibt und sich damit Geld leiht, heißt **[[emittent]]** (Issuer). Typische Emittenten sind Staaten, Städte und Unternehmen. Das Hauptbuch nennt als Beispiele US-Staatsanleihen, Anleihen von US-Städten und Unternehmensanleihen.\n\nDrei Begriffe beschreiben jede Anleihe:\n- **[[nennwert]]** (Face Value, Par Value): der Betrag, den der Emittent am Ende zurückzahlt.\n- **[[kupon]]** (Coupon): die regelmäßige Zinszahlung. Der Kuponsatz wird immer pro Jahr angegeben und bleibt meist gleich.\n- **[[laufzeit]]** (Maturity): die Zeit bis zum Fälligkeitstag. Dann zahlt der Emittent den letzten Kupon und den Nennwert.\n\nWeil Höhe und Termine der Zahlungen vorher feststehen, heißen Anleihen auch **festverzinsliche Anlagen** (Fixed Income). Beide Bücher sehen sie als weniger riskant als Aktien. Sicher sind sie trotzdem nicht. Unternehmen gelten als riskantere Emittenten als Staaten, weil sie keine Steuern erheben können, um ihre Schulden zu bezahlen."
+    },
+    {
+     "type": "box",
+     "kind": "beispiel",
+     "text": "Nennwert 1.000 €, Kuponsatz 3 %, Laufzeit 5 Jahre, Zahlung jährlich.\n\n**Kupon = Nennwert × Kuponsatz** = 1.000 € × 0,03 = 30 € pro Jahr.\n\nIn 5 Jahren: 5 × 30 € = 150 € Kupons, am Ende zusätzlich 1.000 € Nennwert, zusammen 1.150 €.\n\nZahlt die Anleihe halbjährlich, teilst du den Kuponsatz durch 2: 15 € alle sechs Monate."
+    },
+    {
+     "type": "box",
+     "kind": "rueckblick",
+     "text": "Dass ein Emittent nicht zahlen kann, kennst du als [[ausfallrisiko]].",
+     "link": "m01-l14-s2"
+    }
+   ],
+   "sources": [
+    {
+     "q": "openstax",
+     "chapter": "10 Bonds and Bond Valuation",
+     "section": "10.1 Characteristics of Bonds",
+     "bookPage": 284,
+     "pdfPage": 299
+    },
+    {
+     "q": "openstax",
+     "chapter": "10 Bonds and Bond Valuation",
+     "section": "10.1 Characteristics of Bonds",
+     "bookPage": 285,
+     "pdfPage": 300
+    },
+    {
+     "q": "openstax",
+     "chapter": "10 Bonds and Bond Valuation",
+     "section": "10.1 Characteristics of Bonds",
+     "bookPage": 286,
+     "pdfPage": 301
+    },
+    {
+     "q": "openstax",
+     "chapter": "10 Bonds and Bond Valuation",
+     "section": "10.1 Characteristics of Bonds",
+     "bookPage": 287,
+     "pdfPage": 302
+    },
+    {
+     "q": "libretexts",
+     "chapter": "12 Investment Basics: Stocks, Bonds, Mutual Funds, and Money Markets",
+     "section": "12.1 Introduction to Investment Vehicles and Asset Classes",
+     "pdfPage": 116
+    },
+    {
+     "q": "libretexts",
+     "chapter": "12 Investment Basics: Stocks, Bonds, Mutual Funds, and Money Markets",
+     "section": "12.4 Chapter 12 Summary",
+     "pdfPage": 125
+    }
+   ],
+   "tasks": [
+    {
+     "id": "m01-l16-s2-a1",
+     "type": "calc",
+     "question": "Eine Anleihe hat einen Nennwert von 2.000 € und einen Kuponsatz von 4 %. Der Kupon wird einmal im Jahr gezahlt. Wie hoch ist ein Kupon?",
+     "answer": 80,
+     "unit": "€",
+     "tolerance": 0.01,
+     "explanation": "Kupon = Nennwert × Kuponsatz = 2.000 € × 0,04 = 80 €.",
+     "sources": [
+      {
+       "q": "openstax",
+       "chapter": "10 Bonds and Bond Valuation",
+       "section": "10.1 Characteristics of Bonds",
+       "bookPage": 284,
+       "pdfPage": 299
+      }
+     ]
+    },
+    {
+     "id": "m01-l16-s2-a2",
+     "type": "calc",
+     "question": "Dieselbe Anleihe (2.000 €, 4 %) zahlt ihren Kupon halbjährlich. Wie hoch ist eine einzelne Zahlung?",
+     "answer": 40,
+     "unit": "€",
+     "tolerance": 0.01,
+     "explanation": "Der Kuponsatz ist ein Jahreswert. Bei halbjährlicher Zahlung teilst du ihn durch 2: 2.000 € × 0,04 ÷ 2 = 40 €.",
+     "sources": [
+      {
+       "q": "openstax",
+       "chapter": "10 Bonds and Bond Valuation",
+       "section": "10.1 Characteristics of Bonds",
+       "bookPage": 284,
+       "pdfPage": 299
+      },
+      {
+       "q": "openstax",
+       "chapter": "10 Bonds and Bond Valuation",
+       "section": "10.1 Characteristics of Bonds",
+       "bookPage": 285,
+       "pdfPage": 300
+      }
+     ]
+    },
+    {
+     "id": "m01-l16-s2-a3",
+     "type": "calc",
+     "question": "Nennwert 500 €, Kuponsatz 2 %, Laufzeit 4 Jahre, jährliche Zahlung. Wie viel erhältst du insgesamt (alle Kupons plus Nennwert)?",
+     "answer": 540,
+     "unit": "€",
+     "tolerance": 0.01,
+     "explanation": "Kupon pro Jahr: 500 € × 0,02 = 10 €. Vier Kupons ergeben 40 €, dazu kommt am Ende der Nennwert von 500 €: zusammen 540 €.",
+     "sources": [
+      {
+       "q": "openstax",
+       "chapter": "10 Bonds and Bond Valuation",
+       "section": "10.1 Characteristics of Bonds",
+       "bookPage": 285,
+       "pdfPage": 300
+      },
+      {
+       "q": "openstax",
+       "chapter": "10 Bonds and Bond Valuation",
+       "section": "10.1 Characteristics of Bonds",
+       "bookPage": 287,
+       "pdfPage": 302
+      }
+     ]
+    },
+    {
+     "id": "m01-l16-s2-a4",
+     "type": "match",
+     "question": "Ordne jedem Begriff die passende Beschreibung zu.",
+     "pairs": [
+      {
+       "left": "Nennwert",
+       "right": "Betrag, der am Ende zurückgezahlt wird"
+      },
+      {
+       "left": "Kupon",
+       "right": "regelmäßige Zinszahlung"
+      },
+      {
+       "left": "Laufzeit",
+       "right": "Zeit bis zum Fälligkeitstag"
+      },
+      {
+       "left": "Emittent",
+       "right": "wer die Anleihe ausgibt und sich Geld leiht"
+      }
+     ],
+     "explanation": "Diese vier Begriffe beschreiben jede Anleihe: wer sich Geld leiht, wie viel zurückkommt, welche Zinsen gezahlt werden und wie lange das dauert.",
+     "sources": [
+      {
+       "q": "openstax",
+       "chapter": "10 Bonds and Bond Valuation",
+       "section": "10.1 Characteristics of Bonds",
+       "bookPage": 284,
+       "pdfPage": 299
+      },
+      {
+       "q": "openstax",
+       "chapter": "10 Bonds and Bond Valuation",
+       "section": "10.1 Characteristics of Bonds",
+       "bookPage": 285,
+       "pdfPage": 300
+      },
+      {
+       "q": "libretexts",
+       "chapter": "12 Investment Basics: Stocks, Bonds, Mutual Funds, and Money Markets",
+       "section": "12.4 Chapter 12 Summary",
+       "pdfPage": 125
+      }
+     ]
+    },
+    {
+     "id": "m01-l16-s2-a5",
+     "type": "order",
+     "question": "Bringe die Zahlungen einer Anleihe mit 5 Jahren Laufzeit und jährlichem Kupon in die zeitliche Reihenfolge (aus Sicht der Anlegerin).",
+     "items": [
+      "Sie zahlt dem Emittenten den Kaufpreis.",
+      "Nach einem Jahr erhält sie den ersten Kupon.",
+      "In den Jahren 2 bis 4 erhält sie weitere Kupons.",
+      "Am Fälligkeitstag erhält sie den letzten Kupon und den Nennwert."
+     ],
+     "explanation": "Zuerst fließt Geld zum Emittenten. Danach kommen die Kupons, und am Fälligkeitstag der letzte Kupon zusammen mit dem Nennwert.",
+     "sources": [
+      {
+       "q": "openstax",
+       "chapter": "10 Bonds and Bond Valuation",
+       "section": "10.1 Characteristics of Bonds",
+       "bookPage": 285,
+       "pdfPage": 300
+      },
+      {
+       "q": "openstax",
+       "chapter": "10 Bonds and Bond Valuation",
+       "section": "10.1 Characteristics of Bonds",
+       "bookPage": 287,
+       "pdfPage": 302
+      }
+     ]
+    },
+    {
+     "id": "m01-l16-s2-a6",
+     "type": "tf",
+     "statement": "Unternehmensanleihen gelten als riskanter als Staatsanleihen, weil Unternehmen keine Steuern erheben können, um ihre Schulden zu bezahlen.",
+     "answer": true,
+     "explanation": "Genau so begründet es das Hauptbuch. Wie riskant eine Unternehmensanleihe ist, hängt davon ab, wie zahlungsfähig das Unternehmen ist.",
+     "sources": [
+      {
+       "q": "openstax",
+       "chapter": "10 Bonds and Bond Valuation",
+       "section": "10.1 Characteristics of Bonds",
+       "bookPage": 286,
+       "pdfPage": 301
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "m01-l16-s3",
+   "title": "Warum Anleihekurse fallen, wenn Zinsen steigen",
+   "blocks": [
+    {
+     "type": "text",
+     "text": "Anleihen werden oft vor dem Ende ihrer [[laufzeit]] an andere Anleger weiterverkauft. Ihr Preis ändert sich dabei. Die wichtigste Regel: **Steigen die Zinsen, fallen die Preise bestehender Anleihen, und umgekehrt.** Das Hauptbuch vergleicht das mit einer Wippe.\n\nWarum? Der Preis einer Anleihe ist der [[barwert]] aller künftigen Zahlungen, also aller Kupons und des Nennwerts. Zum [[abzinsen]] nimmt man den [[zinssatz]], den der Markt gerade für vergleichbare Anleihen verlangt. Steigt dieser Marktzins, wird stärker abgezinst, und der Preis sinkt. Anschaulich: Neue Anleihen zahlen jetzt höhere Kupons. Eine alte Anleihe mit niedrigem [[kupon]] kauft dir nur jemand ab, wenn sie billiger ist.\n\nBehältst du die Anleihe bis zum Fälligkeitstag, bekommst du trotzdem den vollen [[nennwert]] (sofern der Emittent zahlt). Der Preisrückgang trifft dich vor allem, wenn du vorher verkaufst.\n\nLaut Hauptbuch gilt außerdem: Je niedriger der Kupon, desto stärker reagiert der Preis. Eine Ausnahme sind Anleihen mit variablem Zins (Floater): Ihr Kupon passt sich an."
+    },
+    {
+     "type": "box",
+     "kind": "beispiel",
+     "text": "Eine Anleihe hat noch 1 Jahr Laufzeit, Nennwert 1.000 €, Kupon 3 %. In einem Jahr zahlt sie 1.030 €.\n\n**Preis heute = 1.030 € ÷ (1 + Marktzins)**\n\nBei 3 % Marktzins: 1.000,00 €. Steigt der Marktzins auf 5 %: 1.030 € ÷ 1,05 = 980,95 €. Fällt er auf 1 %: 1.019,80 €."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Marktzins",
+      "Preis der Anleihe heute"
+     ],
+     "rows": [
+      [
+       "1 %",
+       "1.019,80 €"
+      ],
+      [
+       "3 %",
+       "1.000,00 €"
+      ],
+      [
+       "5 %",
+       "980,95 €"
+      ]
+     ],
+     "caption": "Selbst gerechnet: 1.030 € in einem Jahr, abgezinst mit dem jeweiligen Marktzins."
+    },
+    {
+     "type": "box",
+     "kind": "rueckblick",
+     "text": "Dieses Risiko kennst du schon als [[zinsaenderungsrisiko]].",
+     "link": "m01-l14-s2"
+    },
+    {
+     "type": "box",
+     "kind": "ausblick",
+     "text": "Wie man Preis und Rendite von Anleihen über mehrere Jahre berechnet, lernst du in Modul 4."
+    }
+   ],
+   "sources": [
+    {
+     "q": "openstax",
+     "chapter": "10 Bonds and Bond Valuation",
+     "section": "10.1 Characteristics of Bonds",
+     "bookPage": 287,
+     "pdfPage": 302
+    },
+    {
+     "q": "openstax",
+     "chapter": "10 Bonds and Bond Valuation",
+     "section": "10.1 Characteristics of Bonds",
+     "bookPage": 288,
+     "pdfPage": 303
+    },
+    {
+     "q": "openstax",
+     "chapter": "10 Bonds and Bond Valuation",
+     "section": "10.2 Bond Valuation",
+     "bookPage": 291,
+     "pdfPage": 306
+    },
+    {
+     "q": "openstax",
+     "chapter": "10 Bonds and Bond Valuation",
+     "section": "10.4 Risks of Interest Rates and Default",
+     "bookPage": 302,
+     "pdfPage": 317
+    },
+    {
+     "q": "libretexts",
+     "chapter": "12 Investment Basics: Stocks, Bonds, Mutual Funds, and Money Markets",
+     "section": "12.2 Basics of Risk and Return: Diversification and Portfolio Building",
+     "pdfPage": 119
+    }
+   ],
+   "tasks": [
+    {
+     "id": "m01-l16-s3-a1",
+     "type": "read",
+     "table": {
+      "head": [
+       "Marktzins",
+       "Preis heute"
+      ],
+      "rows": [
+       [
+        "1 %",
+        "1.019,80 €"
+       ],
+       [
+        "2 %",
+        "1.009,80 €"
+       ],
+       [
+        "3 %",
+        "1.000,00 €"
+       ],
+       [
+        "5 %",
+        "980,95 €"
+       ]
+      ]
+     },
+     "question": "Die Tabelle zeigt den Preis einer Anleihe (1 Jahr Restlaufzeit, Nennwert 1.000 €, Kupon 3 %) bei verschiedenen Marktzinsen. Was liest du ab?",
+     "options": [
+      "Der Preis bleibt immer beim Nennwert von 1.000 €.",
+      "Je höher der Marktzins, desto niedriger der Preis.",
+      "Je höher der Marktzins, desto höher der Preis.",
+      "Der Preis hängt nicht vom Marktzins ab."
+     ],
+     "answer": 1,
+     "explanation": "Von 1 % bis 5 % Marktzins fällt der Preis von 1.019,80 € auf 980,95 €. Das ist die Wippe zwischen Zins und Anleihepreis.",
+     "sources": [
+      {
+       "q": "openstax",
+       "chapter": "10 Bonds and Bond Valuation",
+       "section": "10.1 Characteristics of Bonds",
+       "bookPage": 287,
+       "pdfPage": 302
+      },
+      {
+       "q": "openstax",
+       "chapter": "10 Bonds and Bond Valuation",
+       "section": "10.2 Bond Valuation",
+       "bookPage": 291,
+       "pdfPage": 306
+      }
+     ]
+    },
+    {
+     "id": "m01-l16-s3-a2",
+     "type": "calc",
+     "question": "Eine Anleihe hat noch 1 Jahr Laufzeit, Nennwert 1.000 €, Kupon 3 %. Sie zahlt also in einem Jahr 1.030 €. Der Marktzins steigt auf 4 %. Wie hoch ist ihr Preis heute? (auf Cent runden)",
+     "answer": 990.38,
+     "unit": "€",
+     "tolerance": 0.01,
+     "explanation": "Preis = 1.030 € ÷ 1,04 = 990,38 €. Weil der Marktzins über dem Kupon liegt, ist der Preis kleiner als der Nennwert.",
+     "sources": [
+      {
+       "q": "openstax",
+       "chapter": "10 Bonds and Bond Valuation",
+       "section": "10.2 Bond Valuation",
+       "bookPage": 291,
+       "pdfPage": 306
+      }
+     ]
+    },
+    {
+     "id": "m01-l16-s3-a3",
+     "type": "calc",
+     "question": "Eine andere Anleihe hat noch 1 Jahr Laufzeit, Nennwert 1.000 €, Kupon 2 %. Der Marktzins liegt bei 1 %. Wie hoch ist ihr Preis heute? (auf Cent runden)",
+     "answer": 1009.9,
+     "unit": "€",
+     "tolerance": 0.01,
+     "explanation": "In einem Jahr kommen 1.000 € + 20 € = 1.020 €. Abgezinst: 1.020 € ÷ 1,01 = 1.009,90 €. Der Kupon liegt über dem Marktzins, deshalb ist der Preis höher als der Nennwert.",
+     "sources": [
+      {
+       "q": "openstax",
+       "chapter": "10 Bonds and Bond Valuation",
+       "section": "10.2 Bond Valuation",
+       "bookPage": 291,
+       "pdfPage": 306
+      }
+     ]
+    },
+    {
+     "id": "m01-l16-s3-a4",
+     "type": "mc",
+     "question": "Warum fällt der Preis einer älteren Anleihe, wenn die Zinsen steigen?",
+     "options": [
+      "Weil der Emittent den Kupon nachträglich senkt",
+      "Weil der Nennwert sinkt",
+      "Weil die Laufzeit länger wird",
+      "Weil neue Anleihen jetzt höhere Kupons zahlen und die alte nur billiger einen Käufer findet"
+     ],
+     "answer": 3,
+     "explanation": "Kupon, Nennwert und Laufzeit der alten Anleihe bleiben gleich. Ihr Preis sinkt, weil ihre Zahlungen mit dem höheren Marktzins stärker abgezinst werden.",
+     "sources": [
+      {
+       "q": "openstax",
+       "chapter": "10 Bonds and Bond Valuation",
+       "section": "10.1 Characteristics of Bonds",
+       "bookPage": 287,
+       "pdfPage": 302
+      },
+      {
+       "q": "openstax",
+       "chapter": "10 Bonds and Bond Valuation",
+       "section": "10.2 Bond Valuation",
+       "bookPage": 291,
+       "pdfPage": 306
+      }
+     ]
+    },
+    {
+     "id": "m01-l16-s3-a5",
+     "type": "tf",
+     "statement": "Wer eine Anleihe bis zum Fälligkeitstag behält, bekommt trotz gestiegener Zinsen den vollen Nennwert zurück, sofern der Emittent zahlt.",
+     "answer": true,
+     "explanation": "Am Fälligkeitstag zahlt der Emittent den Nennwert. Der niedrigere Preis spielt vor allem eine Rolle, wenn man vorher verkauft.",
+     "sources": [
+      {
+       "q": "openstax",
+       "chapter": "10 Bonds and Bond Valuation",
+       "section": "10.1 Characteristics of Bonds",
+       "bookPage": 285,
+       "pdfPage": 300
+      },
+      {
+       "q": "openstax",
+       "chapter": "10 Bonds and Bond Valuation",
+       "section": "10.4 Risks of Interest Rates and Default",
+       "bookPage": 302,
+       "pdfPage": 317
+      }
+     ]
+    },
+    {
+     "id": "m01-l16-s3-a6",
+     "type": "error",
+     "question": "Welche Aussage stimmt nicht?",
+     "options": [
+      "Steigende Zinsen senken die Preise bestehender Anleihen.",
+      "Fallende Zinsen erhöhen die Preise bestehender Anleihen.",
+      "Je höher der Kupon, desto stärker reagiert der Preis auf Zinsänderungen.",
+      "Bei Anleihen mit variablem Zins passt sich der Kupon an den Marktzins an."
+     ],
+     "answer": 2,
+     "explanation": "Es ist umgekehrt: Je niedriger der Kupon, desto stärker ändert sich der Preis, wenn sich die Zinsen bewegen.",
+     "sources": [
+      {
+       "q": "openstax",
+       "chapter": "10 Bonds and Bond Valuation",
+       "section": "10.1 Characteristics of Bonds",
+       "bookPage": 287,
+       "pdfPage": 302
+      },
+      {
+       "q": "openstax",
+       "chapter": "10 Bonds and Bond Valuation",
+       "section": "10.1 Characteristics of Bonds",
+       "bookPage": 288,
+       "pdfPage": 303
+      }
+     ]
+    }
+   ]
+  }
+ ]
 }

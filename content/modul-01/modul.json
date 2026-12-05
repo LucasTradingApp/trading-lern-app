@@ -1,87 +1,145 @@
 {
   "id": "modul-01",
   "title": "Finanz-Grundlagen",
-  "description": "",
+  "description": "Geld, Märkte, Zinsen, Zeitwert des Geldes, Rendite und Risiko und ein erster Überblick über die Anlageklassen. 17 Lektionen, zusammen etwa 5 Stunden.",
+  "start": {
+    "known": "Nichts – Modul 1 ist der Einstieg. Du brauchst kein Vorwissen, nur die Grundrechenarten und einen Taschenrechner fürs Handy.",
+    "new": "- wie Finanzmärkte Geld von Sparern zu Unternehmen und Staaten bringen\n- was Zinsen und Inflation mit deinem Geld machen\n- warum ein Euro heute mehr wert ist als ein Euro in zehn Jahren (Zinseszins, Barwert)\n- was Rendite und Risiko bedeuten und warum sie zusammengehören\n- welche Anlageklassen es gibt: Aktien, Anleihen, Fonds, ETFs, Geldmarkt und Sachwerte"
+  },
+  "parts": [
+    {
+      "title": "Teil A · Finanzen und Märkte",
+      "lessons": [
+        "m01-l01",
+        "m01-l02",
+        "m01-l03",
+        "m01-l04"
+      ]
+    },
+    {
+      "title": "Teil B · Zinsen und Inflation",
+      "lessons": [
+        "m01-l05",
+        "m01-l06",
+        "m01-l07"
+      ]
+    },
+    {
+      "title": "Teil C · Zeitwert des Geldes",
+      "lessons": [
+        "m01-l08",
+        "m01-l09",
+        "m01-l10",
+        "m01-l11",
+        "m01-l12"
+      ]
+    },
+    {
+      "title": "Teil D · Rendite und Risiko",
+      "lessons": [
+        "m01-l13",
+        "m01-l14",
+        "m01-l15"
+      ]
+    },
+    {
+      "title": "Teil E · Anlageklassen im Überblick",
+      "lessons": [
+        "m01-l16",
+        "m01-l17"
+      ]
+    }
+  ],
   "lessons": [
     {
       "id": "m01-l01",
       "file": "lektion-01.json",
-      "title": "Was ist Finanzwesen? Märkte und Teilnehmer"
+      "title": "Was sind Finanzen?"
     },
     {
       "id": "m01-l02",
       "file": "lektion-02.json",
-      "title": "Finanzinstrumente"
+      "title": "Märkte und Marktteilnehmer"
     },
     {
       "id": "m01-l03",
       "file": "lektion-03.json",
-      "title": "Zeit und Wert"
+      "title": "Finanzinstrumente im Überblick"
     },
     {
       "id": "m01-l04",
       "file": "lektion-04.json",
-      "title": "Zinsen"
+      "title": "Liquidität und Notgroschen"
     },
     {
       "id": "m01-l05",
       "file": "lektion-05.json",
-      "title": "Wechselkurse"
+      "title": "Was ist ein Zins?"
     },
     {
       "id": "m01-l06",
       "file": "lektion-06.json",
-      "title": "Inflation"
+      "title": "Inflation und Kaufkraft"
     },
     {
       "id": "m01-l07",
       "file": "lektion-07.json",
-      "title": "Heute oder später? Zinseszins"
+      "title": "Nominalzins und Realzins"
     },
     {
       "id": "m01-l08",
       "file": "lektion-08.json",
-      "title": "Was ist eine Anleihe?"
+      "title": "Heute oder später?"
     },
     {
       "id": "m01-l09",
       "file": "lektion-09.json",
-      "title": "Rendite und Zinsstrukturkurve"
+      "title": "Einfacher Zins und Zinseszins"
     },
     {
       "id": "m01-l10",
       "file": "lektion-10.json",
-      "title": "Risiken von Anleihen"
+      "title": "Zinseszins in der Praxis"
     },
     {
       "id": "m01-l11",
       "file": "lektion-11.json",
-      "title": "Aktien bewerten mit Kennzahlen"
+      "title": "Abzinsen: der Barwert"
     },
     {
       "id": "m01-l12",
       "file": "lektion-12.json",
-      "title": "Vorzugsaktien und effiziente Märkte"
+      "title": "Regelmäßig sparen und Zinsangaben vergleichen"
     },
     {
       "id": "m01-l13",
       "file": "lektion-13.json",
-      "title": "Überblick über die US-Finanzmärkte"
+      "title": "Was ist Rendite?"
     },
     {
       "id": "m01-l14",
       "file": "lektion-14.json",
-      "title": "Was Anleihen und Aktien historisch gebracht haben"
+      "title": "Was ist Risiko?"
     },
     {
       "id": "m01-l15",
       "file": "lektion-15.json",
-      "title": "Rendite und Risiko einer einzelnen Anlage"
+      "title": "Rendite und Risiko gehören zusammen"
     },
     {
       "id": "m01-l16",
       "file": "lektion-16.json",
-      "title": "Diversifikation, Beta und Sharpe Ratio"
+      "title": "Aktien und Anleihen"
+    },
+    {
+      "id": "m01-l17",
+      "file": "lektion-17.json",
+      "title": "Fonds, ETFs, Geldmarkt und Sachwerte"
     }
-  ]
+  ],
+  "end": {
+    "summary": "Das hast du in Modul 1 gelernt:\n\n- **[[Finanzmärkte|finanzmarkt]]** bringen Geld von denen, die es übrig haben, zu Unternehmen und Staaten, direkt oder über Vermittler wie Banken.\n- **[[Aktien|aktie]]** sind [[eigenkapital]], **[[Anleihen|anleihe]]** [[fremdkapital]]. Vor jeder Anlage steht ein [[notgroschen]], der liquide und getrennt liegt.\n- Der **[[zins]]** ist der Preis für geliehenes Geld. Die **[[inflation]]** senkt die [[kaufkraft]], deshalb zählt am Ende der **[[realzins]]**.\n- Geld hat einen **[[Zeitwert|zeitwert-des-geldes]]**: Mit [[zinseszins]] rechnest du nach vorn ([[endwert]]), mit [[abzinsen]] zurück ([[barwert]]). Der [[effektivzins]] macht Angebote vergleichbar.\n- **[[rendite]]** gibt es nicht ohne **[[risiko]]**. Wie viel Risiko zu dir passt, hängt von [[zeithorizont]] und [[risikotoleranz]] ab. [[diversifikation]] senkt einen Teil des Risikos.\n- Die wichtigsten **[[Anlageklassen|anlageklasse]]** sind Aktien, Anleihen, [[fonds]] und [[ETFs|etf]], [[geldmarkt]] und [[sachwerte]].\n\nLena hat in diesem Modul nur gerechnet und noch nichts gekauft. Ihre 5.000 € und ihr Notgroschen von 3.600 € sind unverändert.",
+    "bridge": "Jetzt weißt du, was Aktien, Anleihen und ETFs sind und warum Rendite immer mit Risiko kommt. Als Nächstes brauchst du die **[[boerse]]** selbst: wie dort gehandelt wird, wer dabei mitwirkt und welche Kosten entstehen. Ohne dieses Wissen könntest du kein Wertpapier kaufen oder verkaufen, auch nicht zum Üben.\n\nGenau das will Lena als Nächstes verstehen."
+  },
+  "test": "modultest.json"
 }

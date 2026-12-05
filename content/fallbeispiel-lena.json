@@ -1,0 +1,11 @@
+{
+  "name": "Lena",
+  "alter": 28,
+  "beruf": "angestellt, festes Einkommen",
+  "startkapital": 5000,
+  "notgroschen": 3600,
+  "grundausgabenMonat": 1200,
+  "zeithorizontJahre": 10,
+  "beispielzahlen": { "sparzins": 3, "inflation": 2, "anlagerendite": 6 },
+  "hinweis": "Erfundene Person. Alle Zahlen sind Beispielzahlen zum Rechnen, keine Prognose und keine Empfehlung. Verlauf: docs/fallbeispiel-lena.md"
+}

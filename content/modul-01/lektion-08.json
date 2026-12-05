@@ -1,286 +1,550 @@
 {
-  "id": "m01-l08",
-  "title": "Was ist eine Anleihe?",
-  "summary": "Eine Anleihe ist ein Kredit an Staat oder Unternehmen, der Coupons und die Rückzahlung des Nennwerts verspricht und dessen Kurs sich entgegengesetzt zu den Zinsen bewegt.",
-  "cards": [
+ "id": "m01-l08",
+ "title": "Heute oder später?",
+ "summary": "Geld hat einen Zeitwert: Ein Euro heute ist mehr wert als ein Euro später, jede Entscheidung hat Opportunitätskosten, und mit Barwert und Endwert kannst du Geld zu verschiedenen Zeitpunkten vergleichen.",
+ "sections": [
+  {
+   "title": "Warum Geld heute mehr wert ist",
+   "blocks": [
     {
-      "id": "m01-l08-01",
-      "type": "info",
-      "title": "Eine Anleihe ist ein Kredit",
-      "text": "Wer einen [[Bond|bond]] (eine Anleihe) kauft, kauft einen künftigen Zahlungsstrom, den der Herausgeber (Emittent) vertraglich verspricht. Du bist der **Kreditgeber**, der Emittent der **Kreditnehmer**.\n\nWeil Bonds einen festgelegten Geldzufluss bringen, heißen sie auch [[Fixed-Income Securities|fixed-income-security]] (festverzinsliche Wertpapiere).",
-      "source": {
-        "chapter": "10 Bonds and Bond Valuation",
-        "section": "10.1 Characteristics of Bonds",
-        "bookPage": 284,
-        "pdfPage": 299
-      }
+     "type": "text",
+     "text": "Stell dir vor, jemand bietet dir 1.000 € an: entweder heute oder in fünf Jahren. Die meisten nehmen das Geld sofort. Dahinter steckt eine der wichtigsten Ideen der Finanzwelt, der [[zeitwert-des-geldes]] (Time Value of Money, kurz TVM). **Ein Euro heute ist mehr wert als ein Euro in der Zukunft.**\n\nDie beiden Bücher nennen dafür mehrere Gründe:\n- **Zinsen:** Geld, das du heute hast, kannst du sparen oder anlegen. Es bringt [[zinsen|zins]] und ist später mehr.\n- **Inflation:** Steigen die Preise, kaufst du mit demselben Betrag später weniger. Die [[kaufkraft]] sinkt.\n- **Unsicherheit:** Ein Versprechen, später zu zahlen, kann platzen. Geld in der Hand ist sicher.\n- **Ungeduld:** OpenStax nennt zusätzlich, dass Menschen von Natur aus lieber jetzt als später kaufen.\n\nWer auf Geld verzichtet und es erst später bekommt, will dafür also einen Ausgleich: mehr Geld in der Zukunft. Genau diese Rolle spielt der [[zins]].\n\nOpenStax betont außerdem: Je länger das Geld angelegt ist und je höher der [[zinssatz]], desto stärker wächst es. **Zeit und Zinssatz** sind die beiden Stellschrauben, die dir in den nächsten Lektionen immer wieder begegnen."
     },
     {
-      "id": "m01-l08-02",
-      "type": "info",
-      "title": "Par Value: der Nennwert",
-      "text": "Jeder Bond nennt seinen [[Par Value|par-value]] (auch Face Value, Nennwert). Das ist der Betrag, den der Emittent am Ende der Laufzeit zurückzahlt.\n\nBeispiel aus dem Buch: ein 1.000-$-Bond von Apple mit 5 % Zinsen, jährlich gezahlt, 20 Jahre Laufzeit. Der Par Value beträgt hier 1.000 $.",
-      "source": {
-        "chapter": "10 Bonds and Bond Valuation",
-        "section": "10.1 Characteristics of Bonds",
-        "bookPage": 284,
-        "pdfPage": 299
-      }
+     "type": "box",
+     "kind": "rueckblick",
+     "text": "Wie Inflation die Kaufkraft deines Geldes schmälert, hast du in Lektion 6 gesehen.",
+     "link": "m01-l06-s2"
     },
     {
-      "id": "m01-l08-03",
-      "type": "info",
-      "title": "Coupon Rate und Coupon Payment",
-      "text": "Die [[Coupon Rate|coupon-rate]] ist der Zinssatz des Bonds – immer **pro Jahr** angegeben. Die regelmäßige Zinszahlung heißt [[Coupon Payment|coupon-payment]]: Nennwert × Coupon Rate, im Beispiel 1.000 $ × 5 % = 50 $.\n\nBei halbjährlichen oder vierteljährlichen Zahlungen teilt man die Coupon Rate durch **2** bzw. **4**.",
-      "source": {
-        "chapter": "10 Bonds and Bond Valuation",
-        "section": "10.1 Characteristics of Bonds",
-        "bookPage": 285,
-        "pdfPage": 300
-      }
-    },
-    {
-      "id": "m01-l08-04",
-      "type": "calc",
-      "question": "Ein Bond hat einen Nennwert von 1.000 $ und eine Coupon Rate von 8 %. Die Coupons werden halbjährlich gezahlt. Wie hoch ist eine einzelne Coupon-Zahlung?",
-      "answer": 40.0,
-      "tolerance": 0.01,
-      "unit": "$",
-      "explanation": "Rechenweg: 8 % ÷ 2 = 4 % pro Halbjahr; 1.000 × 0,04 = 40 $.",
-      "source": {
-        "chapter": "10 Bonds and Bond Valuation",
-        "section": "10.1 Characteristics of Bonds",
-        "bookPage": 285,
-        "pdfPage": 300
-      }
-    },
-    {
-      "id": "m01-l08-05",
-      "type": "info",
-      "title": "Maturity Date: das Laufzeitende",
-      "text": "Das [[Maturity Date|maturity-date]] ist das Fälligkeitsdatum – der Zeitpunkt, an dem die Laufzeit des Bonds endet.\n\nAn diesem Tag zahlt der Emittent den letzten Coupon und den Nennwert zurück. Im Beispiel ist das am Ende der 20 Jahre.",
-      "source": {
-        "chapter": "10 Bonds and Bond Valuation",
-        "section": "10.1 Characteristics of Bonds",
-        "bookPage": 285,
-        "pdfPage": 300
-      }
-    },
-    {
-      "id": "m01-l08-06",
-      "type": "info",
-      "title": "Yield to Maturity (YTM)",
-      "text": "Die [[Yield to Maturity|yield-to-maturity]] (YTM) ist die Rendite, die du erhältst, wenn du den Bond zum heutigen Kurs kaufst und bis zum Laufzeitende hältst.\n\nSie dient zugleich als Abzinsungssatz, um die künftigen Zahlungen des Bonds in heutige Werte umzurechnen.",
-      "source": {
-        "chapter": "10 Bonds and Bond Valuation",
-        "section": "10.1 Characteristics of Bonds",
-        "bookPage": 285,
-        "pdfPage": 300
-      }
-    },
-    {
-      "id": "m01-l08-07",
-      "type": "info",
-      "title": "Kurse in Prozent vom Nennwert",
-      "text": "Bondkurse werden in Prozent vom Nennwert angegeben, bezogen auf 100 $.\n\nBeispiel aus einer Kursliste: Ein Bond notiert bei 112,905. Er kostet also 112,905 $ je 100 $ Nennwert – bei 1.000 $ Nennwert sind das **1.129,05 $**.",
-      "source": {
-        "chapter": "10 Bonds and Bond Valuation",
-        "section": "10.1 Characteristics of Bonds",
-        "bookPage": 285,
-        "pdfPage": 300
-      }
-    },
-    {
-      "id": "m01-l08-08",
-      "type": "calc",
-      "question": "Ein Bond mit 1.000 $ Nennwert notiert bei 98,818 %. Wie viel kostet er in Dollar?",
-      "answer": 988.18,
-      "tolerance": 0.01,
-      "unit": "$",
-      "explanation": "Rechenweg: 1.000 × 0,98818 = 988,18 $",
-      "source": {
-        "chapter": "10 Bonds and Bond Valuation",
-        "section": "10.1 Characteristics of Bonds",
-        "bookPage": 285,
-        "pdfPage": 300
-      }
-    },
-    {
-      "id": "m01-l08-09",
-      "type": "info",
-      "title": "Staats- und Kommunalanleihen",
-      "text": "Am sichersten sind kurzfristige **Treasury Bills** (T-Bills) der US-Regierung – dafür zahlen sie am wenigsten Zinsen. **Treasury Notes** laufen 1 bis 10 Jahre, **Treasury Bonds** 10 bis 30 Jahre.\n\n[[Municipal Bonds|municipal-bond]] („Munis“) geben Städte und Bundesstaaten aus. Sie bringen etwas mehr als T-Bills und sind etwas riskanter.",
-      "source": {
-        "chapter": "10 Bonds and Bond Valuation",
-        "section": "10.1 Characteristics of Bonds",
-        "bookPage": 286,
-        "pdfPage": 301
-      }
-    },
-    {
-      "id": "m01-l08-10",
-      "type": "match",
-      "question": "Ordne die Anleihen zu.",
-      "pairs": [
-        {
-          "left": "Treasury Bill",
-          "right": "kurzfristig, am sichersten, niedrigste Zinsen"
-        },
-        {
-          "left": "Treasury Note",
-          "right": "Laufzeit 1 bis 10 Jahre"
-        },
-        {
-          "left": "Treasury Bond",
-          "right": "Laufzeit 10 bis 30 Jahre"
-        },
-        {
-          "left": "Municipal Bond",
-          "right": "von Städten, Bundesstaaten oder Gemeinden"
-        }
-      ],
-      "explanation": "T-Bills, T-Notes und T-Bonds sind US-Staatsanleihen mit unterschiedlicher Laufzeit; Munis kommen von Kommunen und Bundesstaaten.",
-      "source": {
-        "chapter": "10 Bonds and Bond Valuation",
-        "section": "10.1 Characteristics of Bonds",
-        "bookPage": 286,
-        "pdfPage": 301
-      }
-    },
-    {
-      "id": "m01-l08-11",
-      "type": "info",
-      "title": "Unternehmensanleihen",
-      "text": "[[Corporate Bonds|corporate-bond]] geben Unternehmen aus. Sie sind riskanter als Staatsanleihen, weil Firmen keine Steuern erheben können, um ihre Anleihen zu bezahlen.\n\nRisiko und Rendite hängen von der Kreditwürdigkeit der Firma ab. Die riskantesten und am besten zahlenden heißen [[Junk Bonds|junk-bond]].",
-      "source": {
-        "chapter": "10 Bonds and Bond Valuation",
-        "section": "10.1 Characteristics of Bonds",
-        "bookPage": 286,
-        "pdfPage": 301
-      }
-    },
-    {
-      "id": "m01-l08-12",
-      "type": "info",
-      "title": "Zero-Coupon und Convertible Bonds",
-      "text": "[[Zero-Coupon Bonds|zero-coupon-bond]] zahlen keine Coupons. Sie werden weit unter Nennwert verkauft und zahlen am Ende den vollen Nennwert – die Differenz ist dein Ertrag.\n\n**Convertible Bonds** (Wandelanleihen) können zu bestimmten Zeiten in eine festgelegte Zahl von Aktien umgetauscht werden, meist nach Wahl des Besitzers.",
-      "source": {
-        "chapter": "10 Bonds and Bond Valuation",
-        "section": "10.1 Characteristics of Bonds",
-        "bookPage": 286,
-        "pdfPage": 301
-      }
-    },
-    {
-      "id": "m01-l08-13",
-      "type": "mc",
-      "question": "Warum sind Unternehmensanleihen laut Buch riskanter als Staatsanleihen?",
-      "options": [
-        "Weil sie immer eine kürzere Laufzeit haben",
-        "Weil Unternehmen keine Steuern erheben können, um sie zu bezahlen",
-        "Weil sie nie Coupons zahlen",
-        "Weil sie nicht verkauft werden können"
-      ],
-      "answer": 1,
-      "explanation": "Ein Staat kann Steuern erheben, ein Unternehmen nicht. Die Rückzahlung hängt von seiner Kreditwürdigkeit ab.",
-      "source": {
-        "chapter": "10 Bonds and Bond Valuation",
-        "section": "10.1 Characteristics of Bonds",
-        "bookPage": 286,
-        "pdfPage": 301
-      }
-    },
-    {
-      "id": "m01-l08-14",
-      "type": "info",
-      "title": "Anleihemarkt vs. Aktienmarkt",
-      "text": "Der weltweite Anleihemarkt ist deutlich größer als der Aktienmarkt. Fair ist der Vergleich aber nicht ganz, denn er enthält Staatsanleihen ([[Sovereign Bonds|sovereign-bond]]).\n\nAktienmärkte holen auf: Aktien haben über lange Zeiträume meist mehr Rendite gebracht als Anleihen – trotz höheren Risikos.",
-      "source": {
-        "chapter": "10 Bonds and Bond Valuation",
-        "section": "10.1 Characteristics of Bonds",
-        "bookPage": 287,
-        "pdfPage": 302
-      }
-    },
-    {
-      "id": "m01-l08-15",
-      "type": "info",
-      "title": "Zwei Arten von Zahlungen",
-      "text": "Ein Bond bringt dir zwei Arten von Geldzufluss: die regelmäßigen **Coupon-Zahlungen** (Zinseinkommen) und die Rückzahlung des **Nennwerts** am Laufzeitende.\n\nBeides steht vertraglich fest. Zur Bewertung eines Bonds rechnet man beide Teile getrennt in heutige Werte um und addiert sie.",
-      "source": {
-        "chapter": "10 Bonds and Bond Valuation",
-        "section": "10.1 Characteristics of Bonds",
-        "bookPage": 287,
-        "pdfPage": 302
-      }
-    },
-    {
-      "id": "m01-l08-16",
-      "type": "info",
-      "title": "Die Wippe: Kurs und Zins",
-      "text": "Anleihekurs und Zinsen bewegen sich **entgegengesetzt** – wie auf einer Wippe.\n\nSteigen die Zinsen, sinkt der Wert von Bonds, die zu niedrigeren Zinsen ausgegeben wurden. Fallen die Zinsen, steigt der Wert festverzinslicher Bonds.",
-      "source": {
-        "chapter": "10 Bonds and Bond Valuation",
-        "section": "10.1 Characteristics of Bonds",
-        "bookPage": 287,
-        "pdfPage": 302
-      }
-    },
-    {
-      "id": "m01-l08-17",
-      "type": "tf",
-      "statement": "Steigen die Zinsen, gewinnen bereits ausgegebene festverzinsliche Anleihen an Wert.",
-      "answer": false,
-      "explanation": "Falsch. Anleihekurs und Zins verhalten sich umgekehrt: Steigende Zinsen lassen die Kurse bestehender Festzins-Bonds fallen.",
-      "source": {
-        "chapter": "10 Bonds and Bond Valuation",
-        "section": "10.1 Characteristics of Bonds",
-        "bookPage": 287,
-        "pdfPage": 302
-      }
-    },
-    {
-      "id": "m01-l08-18",
-      "type": "info",
-      "title": "Floater: variabler Zins",
-      "text": "Eine Ausnahme sind [[Floating-Rate Notes|floating-rate-note]] („Floater“). Ihr Zinssatz ist variabel und meist an einen Referenzzins gekoppelt, z. B. den Zins auf US Treasury Notes oder die Federal Funds Rate.\n\nSignalisiert die Wirtschaft Inflation und steigende Zinsen, verlieren Festzins-Bonds an Wert – Floater nicht.",
-      "source": {
-        "chapter": "10 Bonds and Bond Valuation",
-        "section": "10.1 Characteristics of Bonds",
-        "bookPage": 288,
-        "pdfPage": 303
-      }
-    },
-    {
-      "id": "m01-l08-19",
-      "type": "info",
-      "title": "Kleiner Coupon, große Schwankung",
-      "text": "Bonds mit sehr niedriger Coupon Rate heißen **Deep Discount Bonds**. Den größten Abschlag hat der Zero-Coupon Bond mit einem Coupon von null.\n\nFaustregel des Buchs: Je **kleiner** die Coupon Rate, desto **stärker** ändert sich der Kurs, wenn sich die Zinsen bewegen.",
-      "source": {
-        "chapter": "10 Bonds and Bond Valuation",
-        "section": "10.1 Characteristics of Bonds",
-        "bookPage": 288,
-        "pdfPage": 303
-      }
-    },
-    {
-      "id": "m01-l08-20",
-      "type": "mc",
-      "question": "Welcher Bond reagiert laut Buch am stärksten auf Zinsänderungen?",
-      "options": [
-        "Ein Bond mit hoher Coupon Rate",
-        "Ein Floating-Rate Note",
-        "Ein Zero-Coupon Bond",
-        "Ein Bond mit mittlerer Coupon Rate"
-      ],
-      "answer": 2,
-      "explanation": "Je kleiner die Coupon Rate, desto größer die Kursänderung. Der Zero-Coupon Bond hat eine Coupon Rate von null.",
-      "source": {
-        "chapter": "10 Bonds and Bond Valuation",
-        "section": "10.1 Characteristics of Bonds",
-        "bookPage": 288,
-        "pdfPage": 303
-      }
+     "type": "box",
+     "kind": "merke",
+     "text": "**Geld heute ist mehr wert als derselbe Betrag später**, weil es Zinsen bringen kann, weil Inflation die Kaufkraft senkt und weil spätere Zahlungen unsicher sind."
     }
-  ]
+   ],
+   "sources": [
+    {
+     "q": "openstax",
+     "chapter": "7 Time Value of Money I: Single Payment Value",
+     "section": "7 Why It Matters",
+     "bookPage": 191,
+     "pdfPage": 206
+    },
+    {
+     "q": "openstax",
+     "chapter": "7 Time Value of Money I: Single Payment Value",
+     "section": "7.1 Now versus Later Concepts",
+     "bookPage": 192,
+     "pdfPage": 207
+    },
+    {
+     "q": "openstax",
+     "chapter": "7 Time Value of Money I: Single Payment Value",
+     "section": "7.4 Applications of TVM in Finance",
+     "bookPage": 215,
+     "pdfPage": 230
+    },
+    {
+     "q": "libretexts",
+     "chapter": "6 Applying Time Value of Money Concepts",
+     "section": "6.1 Time Value of Money (TVM): Present and Future Value Concepts",
+     "pdfPage": 48
+    }
+   ],
+   "tasks": [
+    {
+     "id": "m01-l08-s1-a1",
+     "type": "mc",
+     "question": "Was besagt der Zeitwert des Geldes?",
+     "options": [
+      "Geld verliert jedes Jahr genau 2 % an Wert.",
+      "Ein Euro heute ist mehr wert als ein Euro in der Zukunft.",
+      "Geld ist zu jedem Zeitpunkt gleich viel wert.",
+      "Ein Euro in der Zukunft ist mehr wert als ein Euro heute."
+     ],
+     "answer": 1,
+     "explanation": "Der Zeitwert des Geldes sagt: Geld, das du heute hast, ist mehr wert, weil es Zinsen bringen kann und spätere Zahlungen unsicher sind. Eine feste Zahl wie 2 % gehört nicht zur Definition.",
+     "sources": [
+      {
+       "q": "openstax",
+       "chapter": "7 Time Value of Money I: Single Payment Value",
+       "section": "7 Why It Matters",
+       "bookPage": 191,
+       "pdfPage": 206
+      },
+      {
+       "q": "libretexts",
+       "chapter": "6 Applying Time Value of Money Concepts",
+       "section": "6.1 Time Value of Money (TVM): Present and Future Value Concepts",
+       "pdfPage": 48
+      }
+     ]
+    },
+    {
+     "id": "m01-l08-s1-a2",
+     "type": "multi",
+     "question": "Welche Gründe nennen die Bücher dafür, dass Geld heute mehr wert ist? (Mehrere richtig)",
+     "options": [
+      "Heutiges Geld kann Zinsen bringen.",
+      "Inflation senkt die Kaufkraft späteren Geldes.",
+      "Spätere Zahlungen sind unsicher.",
+      "Geldscheine werden mit der Zeit gedruckt und daher wertlos.",
+      "Zinsen sind in der Zukunft immer null."
+     ],
+     "answers": [
+      0,
+      1,
+      2
+     ],
+     "explanation": "Zinsen, Inflation und Unsicherheit sind die Gründe aus beiden Büchern. Die anderen beiden Aussagen stehen nirgends und stimmen so nicht.",
+     "sources": [
+      {
+       "q": "openstax",
+       "chapter": "7 Time Value of Money I: Single Payment Value",
+       "section": "7 Why It Matters",
+       "bookPage": 191,
+       "pdfPage": 206
+      },
+      {
+       "q": "libretexts",
+       "chapter": "6 Applying Time Value of Money Concepts",
+       "section": "6.1 Time Value of Money (TVM): Present and Future Value Concepts",
+       "pdfPage": 48
+      }
+     ]
+    },
+    {
+     "id": "m01-l08-s1-a3",
+     "type": "tf",
+     "statement": "Inflation sorgt dafür, dass ein Betrag in der Zukunft mehr kaufen kann als heute.",
+     "answer": false,
+     "explanation": "Inflation heißt steigende Preise. Mit demselben Betrag kannst du später also weniger kaufen, nicht mehr.",
+     "sources": [
+      {
+       "q": "libretexts",
+       "chapter": "6 Applying Time Value of Money Concepts",
+       "section": "6.1 Time Value of Money (TVM): Present and Future Value Concepts",
+       "pdfPage": 48
+      },
+      {
+       "q": "openstax",
+       "chapter": "7 Time Value of Money I: Single Payment Value",
+       "section": "7.1 Now versus Later Concepts",
+       "bookPage": 192,
+       "pdfPage": 207
+      }
+     ]
+    },
+    {
+     "id": "m01-l08-s1-a4",
+     "type": "gap",
+     "text": "Je {0} das Geld angelegt ist und je {1} der Zinssatz, desto stärker wächst es.",
+     "gaps": [
+      {
+       "options": [
+        "kürzer",
+        "länger"
+       ],
+       "answer": 1
+      },
+      {
+       "options": [
+        "niedriger",
+        "höher"
+       ],
+       "answer": 1
+      }
+     ],
+     "explanation": "Mehr Zeit und ein höherer Zinssatz lassen Geld stärker wachsen. Das sind die beiden Stellschrauben des Zeitwerts.",
+     "sources": [
+      {
+       "q": "openstax",
+       "chapter": "7 Time Value of Money I: Single Payment Value",
+       "section": "7.1 Now versus Later Concepts",
+       "bookPage": 192,
+       "pdfPage": 207
+      }
+     ]
+    },
+    {
+     "id": "m01-l08-s1-a5",
+     "type": "error",
+     "question": "Welche Aussage stimmt NICHT?",
+     "options": [
+      "Wer auf Geld verzichtet, möchte dafür einen Ausgleich.",
+      "Der Zins ist ein Ausgleich dafür, dass man Geld erst später bekommt.",
+      "Ein Zahlungsversprechen für später ist genauso sicher wie Geld in der Hand.",
+      "Menschen kaufen laut OpenStax lieber jetzt als später."
+     ],
+     "answer": 2,
+     "explanation": "Ein Versprechen, später zu zahlen, kann platzen. Deshalb ist Geld in der Hand sicherer, und genau das ist einer der Gründe für den Zeitwert des Geldes.",
+     "sources": [
+      {
+       "q": "openstax",
+       "chapter": "7 Time Value of Money I: Single Payment Value",
+       "section": "7 Why It Matters",
+       "bookPage": 191,
+       "pdfPage": 206
+      }
+     ]
+    }
+   ],
+   "id": "m01-l08-s1"
+  },
+  {
+   "title": "Opportunitätskosten",
+   "blocks": [
+    {
+     "type": "text",
+     "text": "Jede Entscheidung hat einen Preis, der auf keinem Kassenzettel steht. Wenn du dich für eine Möglichkeit entscheidest, gibst du die anderen auf. Den Wert der Möglichkeit, auf die du verzichtest, nennt man [[opportunitaetskosten]] (Opportunity Cost).\n\nOpenStax erklärt das am Beispiel Studium: Wer vier Jahre studiert, verzichtet in dieser Zeit auf ein Gehalt und auf Berufserfahrung. Das sind die Opportunitätskosten des Studiums. Man hofft natürlich, dass sich der Verzicht später durch ein höheres Einkommen lohnt.\n\nBeim Geld ist es genauso. Lässt du 1.000 € einfach liegen, verzichtest du auf die [[zinsen|zins]], die sie auf einem Sparkonto bringen könnten. **Auch Nichtstun hat Opportunitätskosten.** Legst du Geld für einen Hauskauf auf ein Sparkonto, verzichtest du vielleicht auf eine Anlage, die mehr einbringen würde.\n\nOpenStax nennt noch ein Beispiel aus den USA: Wer Schulden auf einer Kreditkarte mit 24 % Zinsen pro Jahr hat, fährt meist besser, wenn er zuerst diese Schulden abbaut, statt Geld anzulegen. Die Zinsen auf die Schulden sind höher als das, was eine Anlage voraussichtlich einbringt.\n\nLibreTexts fasst es so zusammen: Wer auf Geld wartet, dem entgeht etwas. Der [[zeitwert-des-geldes]] hilft, solche Möglichkeiten fair zu vergleichen."
+    },
+    {
+     "type": "box",
+     "kind": "rueckblick",
+     "text": "Auch die Wahl zwischen Sparen und Investieren aus Lektion 3 hat Opportunitätskosten.",
+     "link": "m01-l03-s3"
+    },
+    {
+     "type": "box",
+     "kind": "merke",
+     "text": "**Opportunitätskosten sind der Wert der Möglichkeit, auf die du verzichtest.** Sie entstehen bei jeder Entscheidung, auch wenn du gar nichts tust."
+    }
+   ],
+   "sources": [
+    {
+     "q": "openstax",
+     "chapter": "7 Time Value of Money I: Single Payment Value",
+     "section": "7.4 Applications of TVM in Finance",
+     "bookPage": 221,
+     "pdfPage": 236
+    },
+    {
+     "q": "libretexts",
+     "chapter": "6 Applying Time Value of Money Concepts",
+     "section": "6.1 Time Value of Money (TVM): Present and Future Value Concepts",
+     "pdfPage": 48
+    },
+    {
+     "q": "libretexts",
+     "chapter": "6 Applying Time Value of Money Concepts",
+     "section": "6.4 Chapter 6 Summary (Key Terms)",
+     "pdfPage": 57
+    }
+   ],
+   "tasks": [
+    {
+     "id": "m01-l08-s2-a1",
+     "type": "mc",
+     "question": "Jemand studiert vier Jahre, statt direkt zu arbeiten. Was sind laut OpenStax die Opportunitätskosten?",
+     "options": [
+      "Die Studiengebühren, die auf der Rechnung stehen",
+      "Die Bücher, die man fürs Studium kauft",
+      "Der Kaffee in der Mensa",
+      "Das entgangene Gehalt und die entgangene Berufserfahrung"
+     ],
+     "answer": 3,
+     "explanation": "Opportunitätskosten sind das, worauf man verzichtet. Wer studiert, verzichtet auf vier Jahre Gehalt und Berufserfahrung.",
+     "sources": [
+      {
+       "q": "openstax",
+       "chapter": "7 Time Value of Money I: Single Payment Value",
+       "section": "7.4 Applications of TVM in Finance",
+       "bookPage": 221,
+       "pdfPage": 236
+      }
+     ]
+    },
+    {
+     "id": "m01-l08-s2-a2",
+     "type": "tf",
+     "statement": "Wer sein Geld einfach liegen lässt und nichts tut, hat keine Opportunitätskosten.",
+     "answer": false,
+     "explanation": "Auch Nichtstun ist eine Entscheidung. Man verzichtet zum Beispiel auf die Zinsen, die das Geld bringen könnte.",
+     "sources": [
+      {
+       "q": "openstax",
+       "chapter": "7 Time Value of Money I: Single Payment Value",
+       "section": "7.4 Applications of TVM in Finance",
+       "bookPage": 221,
+       "pdfPage": 236
+      }
+     ]
+    },
+    {
+     "id": "m01-l08-s2-a3",
+     "type": "match",
+     "question": "Ordne jeder Entscheidung die Möglichkeit zu, auf die man verzichtet.",
+     "pairs": [
+      {
+       "left": "1.000 € bar zu Hause aufbewahren",
+       "right": "Zinsen auf einem Sparkonto"
+      },
+      {
+       "left": "Vier Jahre studieren",
+       "right": "Gehalt und Berufserfahrung"
+      },
+      {
+       "left": "Geld auf dem Sparkonto lassen",
+       "right": "Eine Anlage, die vielleicht mehr bringt"
+      },
+      {
+       "left": "Teure Schulden behalten und Geld anlegen",
+       "right": "Die gesparten Schuldzinsen"
+      }
+     ],
+     "explanation": "Bei jeder Entscheidung verzichtet man auf eine andere Möglichkeit. Deren Wert sind die Opportunitätskosten.",
+     "sources": [
+      {
+       "q": "openstax",
+       "chapter": "7 Time Value of Money I: Single Payment Value",
+       "section": "7.4 Applications of TVM in Finance",
+       "bookPage": 221,
+       "pdfPage": 236
+      }
+     ]
+    },
+    {
+     "id": "m01-l08-s2-a4",
+     "type": "gap",
+     "text": "Opportunitätskosten sind der Wert der Möglichkeit, auf die du {0}. Sie entstehen {1}.",
+     "gaps": [
+      {
+       "options": [
+        "verzichtest",
+        "bestehst",
+        "hoffst"
+       ],
+       "answer": 0
+      },
+      {
+       "options": [
+        "nur beim Kaufen",
+        "bei jeder Entscheidung",
+        "nur bei Schulden"
+       ],
+       "answer": 1
+      }
+     ],
+     "explanation": "Jede Wahl schließt andere Möglichkeiten aus. Deshalb gibt es Opportunitätskosten bei jeder Entscheidung, nicht nur beim Kaufen.",
+     "sources": [
+      {
+       "q": "openstax",
+       "chapter": "7 Time Value of Money I: Single Payment Value",
+       "section": "7.4 Applications of TVM in Finance",
+       "bookPage": 221,
+       "pdfPage": 236
+      },
+      {
+       "q": "libretexts",
+       "chapter": "6 Applying Time Value of Money Concepts",
+       "section": "6.4 Chapter 6 Summary (Key Terms)",
+       "pdfPage": 57
+      }
+     ]
+    },
+    {
+     "id": "m01-l08-s2-a5",
+     "type": "error",
+     "question": "Welche Aussage über das Kreditkarten-Beispiel aus OpenStax stimmt NICHT?",
+     "options": [
+      "Das Beispiel stammt aus den USA.",
+      "Die Schulden kosten 24 % Zinsen pro Jahr.",
+      "Laut Buch sollte man trotz der Schulden zuerst Geld anlegen.",
+      "Schulden abbauen kann mehr bringen als eine Anlage."
+     ],
+     "answer": 2,
+     "explanation": "Das Buch rät, zuerst die teuren Schulden abzubauen. Die 24 % Zinsen sind meist höher als das, was eine Anlage einbringt.",
+     "sources": [
+      {
+       "q": "openstax",
+       "chapter": "7 Time Value of Money I: Single Payment Value",
+       "section": "7.4 Applications of TVM in Finance",
+       "bookPage": 221,
+       "pdfPage": 236
+      }
+     ]
+    }
+   ],
+   "id": "m01-l08-s2"
+  },
+  {
+   "title": "Barwert und Endwert: Present Value und Future Value",
+   "blocks": [
+    {
+     "type": "text",
+     "text": "Um Geld zu verschiedenen Zeitpunkten zu vergleichen, brauchst du zwei Begriffe.\n\nDer [[barwert]] (Present Value, PV) ist der Wert eines Betrags **heute**. Das kann Geld sein, das du jetzt hast. Es kann aber auch eine spätere Zahlung sein, umgerechnet in heutiges Geld.\n\nDer [[endwert]] (Future Value, FV) ist der Betrag, auf den Geld bis zu einem späteren Zeitpunkt anwächst, wenn es Zinsen bringt.\n\nOpenStax rechnet ein einfaches Beispiel: Du legst 1.000 $ für ein Jahr zu 4 % an. Dafür bekommst du 40 $ Zinsen und hast nach einem Jahr 1.040 $. Die 1.000 $ sind der Barwert, die 1.040 $ der Endwert. **Bei 4 % sind 1.040 $ in einem Jahr genauso viel wert wie 1.000 $ heute.**\n\nVom Barwert zum Endwert geht es in die Zukunft: Du rechnest die Zinsen dazu. Vom Endwert zurück zum Barwert führt die umgekehrte Rechnung. Wie die genau geht, lernst du in Lektion 11.\n\nLibreTexts nennt typische Fragen, die du damit beantworten kannst: Wie viel muss ich heute sparen, um ein Ziel zu erreichen? Wie viel wird mein Geld wert sein, wenn ich jetzt anfange?"
+    },
+    {
+     "type": "box",
+     "kind": "beispiel",
+     "text": "Endwert nach 1 Jahr = Barwert × (1 + Zinssatz)\n1.000 $ × (1 + 0,04) = 1.040 $"
+    },
+    {
+     "type": "box",
+     "kind": "lena",
+     "text": "Lenas 5.000 € sind ihr Barwert heute. Bei einem Sparzins von 3 % (Beispielzahl, keine Prognose) hat sie nach einem Jahr einen Endwert von **5.150 €**: 5.000 € plus 150 € Zinsen, wie schon in Lektion 5."
+    }
+   ],
+   "sources": [
+    {
+     "q": "openstax",
+     "chapter": "7 Time Value of Money I: Single Payment Value",
+     "section": "7.2 Time Value of Money (TVM) Basics",
+     "bookPage": 193,
+     "pdfPage": 208
+    },
+    {
+     "q": "openstax",
+     "chapter": "7 Time Value of Money I: Single Payment Value",
+     "section": "7.1 Now versus Later Concepts",
+     "bookPage": 192,
+     "pdfPage": 207
+    },
+    {
+     "q": "libretexts",
+     "chapter": "6 Applying Time Value of Money Concepts",
+     "section": "6.1 Time Value of Money (TVM): Present and Future Value Concepts",
+     "pdfPage": 48
+    },
+    {
+     "q": "libretexts",
+     "chapter": "6 Applying Time Value of Money Concepts",
+     "section": "6.1 Time Value of Money (TVM): Present and Future Value Concepts",
+     "pdfPage": 49
+    }
+   ],
+   "tasks": [
+    {
+     "id": "m01-l08-s3-a1",
+     "type": "match",
+     "question": "Ordne die Begriffe richtig zu.",
+     "pairs": [
+      {
+       "left": "Barwert (PV)",
+       "right": "Wert eines Betrags heute"
+      },
+      {
+       "left": "Endwert (FV)",
+       "right": "Wert, auf den Geld bis später anwächst"
+      },
+      {
+       "left": "Zinssatz (r)",
+       "right": "Prozentsatz, mit dem das Geld pro Jahr wächst"
+      },
+      {
+       "left": "Anzahl Perioden (n)",
+       "right": "Wie viele Jahre das Geld angelegt ist"
+      }
+     ],
+     "explanation": "Barwert und Endwert beschreiben denselben Betrag zu zwei Zeitpunkten. Zinssatz und Anzahl der Perioden bestimmen, wie stark er dazwischen wächst.",
+     "sources": [
+      {
+       "q": "libretexts",
+       "chapter": "6 Applying Time Value of Money Concepts",
+       "section": "6.1 Time Value of Money (TVM): Present and Future Value Concepts",
+       "pdfPage": 48
+      },
+      {
+       "q": "libretexts",
+       "chapter": "6 Applying Time Value of Money Concepts",
+       "section": "6.1 Time Value of Money (TVM): Present and Future Value Concepts",
+       "pdfPage": 49
+      }
+     ]
+    },
+    {
+     "id": "m01-l08-s3-a2",
+     "type": "calc",
+     "question": "Du legst 2.000 € für ein Jahr zu 5 % an. Wie hoch ist der Endwert nach einem Jahr?",
+     "answer": 2100,
+     "unit": "€",
+     "tolerance": 0.01,
+     "explanation": "Endwert = 2.000 € × (1 + 0,05) = 2.100 €. Die 100 € sind die Zinsen eines Jahres.",
+     "sources": [
+      {
+       "q": "openstax",
+       "chapter": "7 Time Value of Money I: Single Payment Value",
+       "section": "7.2 Time Value of Money (TVM) Basics",
+       "bookPage": 193,
+       "pdfPage": 208
+      }
+     ]
+    },
+    {
+     "id": "m01-l08-s3-a3",
+     "type": "case",
+     "lena": true,
+     "question": "Lena hat heute 5.000 €. Bei 3 % (Beispielzahl) werden daraus in einem Jahr 5.150 €. Welche Aussage stimmt?",
+     "options": [
+      "5.000 € sind der Endwert, 5.150 € der Barwert.",
+      "5.000 € sind der Barwert, 5.150 € der Endwert.",
+      "Beide Beträge sind Barwerte.",
+      "Die 150 € sind der Barwert."
+     ],
+     "answer": 1,
+     "explanation": "Der Barwert ist der Wert heute (5.000 €), der Endwert der Wert nach einem Jahr mit Zinsen (5.150 €).",
+     "sources": [
+      {
+       "q": "openstax",
+       "chapter": "7 Time Value of Money I: Single Payment Value",
+       "section": "7.2 Time Value of Money (TVM) Basics",
+       "bookPage": 193,
+       "pdfPage": 208
+      },
+      {
+       "q": "libretexts",
+       "chapter": "6 Applying Time Value of Money Concepts",
+       "section": "6.1 Time Value of Money (TVM): Present and Future Value Concepts",
+       "pdfPage": 48
+      }
+     ]
+    },
+    {
+     "id": "m01-l08-s3-a4",
+     "type": "tf",
+     "statement": "Bei einem positiven Zinssatz ist der Endwert größer als der Barwert.",
+     "answer": true,
+     "explanation": "Mit Zinsen wächst das Geld. Deshalb liegt der Endwert über dem Barwert, solange der Zinssatz positiv ist.",
+     "sources": [
+      {
+       "q": "openstax",
+       "chapter": "7 Time Value of Money I: Single Payment Value",
+       "section": "7.2 Time Value of Money (TVM) Basics",
+       "bookPage": 193,
+       "pdfPage": 208
+      },
+      {
+       "q": "libretexts",
+       "chapter": "6 Applying Time Value of Money Concepts",
+       "section": "6.1 Time Value of Money (TVM): Present and Future Value Concepts",
+       "pdfPage": 49
+      }
+     ]
+    },
+    {
+     "id": "m01-l08-s3-a5",
+     "type": "mc",
+     "question": "Laut OpenStax: Bei 4 % Zins sind 1.040 $ in einem Jahr gleich viel wert wie …",
+     "options": [
+      "1.040 $ heute",
+      "960 $ heute",
+      "1.000 $ heute",
+      "1.080 $ heute"
+     ],
+     "answer": 2,
+     "explanation": "1.000 $ heute wachsen bei 4 % in einem Jahr auf 1.040 $. Also entsprechen 1.040 $ in einem Jahr 1.000 $ heute.",
+     "sources": [
+      {
+       "q": "openstax",
+       "chapter": "7 Time Value of Money I: Single Payment Value",
+       "section": "7.2 Time Value of Money (TVM) Basics",
+       "bookPage": 193,
+       "pdfPage": 208
+      }
+     ]
+    }
+   ],
+   "id": "m01-l08-s3"
+  }
+ ]
 }

@@ -1,0 +1,757 @@
+{
+ "id": "m01-l17",
+ "title": "Fonds, ETFs, Geldmarkt und Sachwerte",
+ "summary": "Fonds und ETFs bündeln viele Anlagen in einem Produkt, der Geldmarkt steht für Sicherheit und Liquidität, und Sachwerte sind greifbare Werte wie Immobilien oder Rohstoffe.",
+ "sections": [
+  {
+   "id": "m01-l17-s1",
+   "title": "Fonds: viele Anlagen in einem Topf",
+   "blocks": [
+    {
+     "type": "text",
+     "text": "Ein **[[fonds]]** (Mutual Fund) ist wie ein großer gemeinsamer Topf. Eine Fondsgesellschaft sammelt das Geld vieler Anleger ein und kauft davon viele verschiedene Anlagen, zum Beispiel [[Aktien|aktie]] und [[Anleihen|anleihe]]. Wer einzahlt, bekommt Anteile und ist damit am ganzen Topf beteiligt. Die Fondsgesellschaft ist ein [[finanzintermediaer]]: Sie steht zwischen den Anlegern und denen, die das Geld bekommen.\n\nDie Bücher nennen drei Vorteile:\n- **Breite Streuung:** Schon mit einem Anteil steckst du in vielen Anlagen gleichzeitig.\n- **Geringere Kosten:** Weil viele mitmachen, lässt sich ein großes [[portfolio]] günstig kaufen und verwalten.\n- **Kleine Beträge:** Manche Märkte verlangen sehr hohe Mindestsummen. Über einen Fonds können auch Anleger mit wenig Geld teilnehmen.\n\nDas Zweitbuch hält Fonds deshalb für geeignet für Einsteiger und für langfristiges Anlegen.\n\n**Ein Fonds ist so riskant wie das, was in ihm steckt.** Ein Fonds aus Aktien trägt die Risiken von Aktien. Die Streuung mildert Verluste einzelner Anlagen, aber auch ein Fonds trägt [[marktrisiko]]."
+    },
+    {
+     "type": "box",
+     "kind": "rueckblick",
+     "text": "[[diversifikation]] heißt: nicht alles auf eine Karte setzen. Ein Fonds erledigt das in einem Schritt.",
+     "link": "m01-l15-s3"
+    },
+    {
+     "type": "box",
+     "kind": "ausblick",
+     "text": "Welche Arten von Fonds es gibt und wie man sie vergleicht, lernst du in Modul 4."
+    }
+   ],
+   "sources": [
+    {
+     "q": "openstax",
+     "chapter": "1 Introduction to Finance",
+     "section": "1.5 Markets and Participants",
+     "bookPage": 22,
+     "pdfPage": 37
+    },
+    {
+     "q": "openstax",
+     "chapter": "12 Historical Performance of US Markets",
+     "section": "12.1 Overview of US Financial Markets",
+     "bookPage": 355,
+     "pdfPage": 370
+    },
+    {
+     "q": "libretexts",
+     "chapter": "12 Investment Basics: Stocks, Bonds, Mutual Funds, and Money Markets",
+     "section": "12.1 Introduction to Investment Vehicles and Asset Classes",
+     "pdfPage": 116
+    },
+    {
+     "q": "libretexts",
+     "chapter": "12 Investment Basics: Stocks, Bonds, Mutual Funds, and Money Markets",
+     "section": "12.3 How to Choose Between Different Types of Investments Based on Goals",
+     "pdfPage": 123
+    },
+    {
+     "q": "libretexts",
+     "chapter": "12 Investment Basics: Stocks, Bonds, Mutual Funds, and Money Markets",
+     "section": "12.4 Chapter 12 Summary",
+     "pdfPage": 125
+    },
+    {
+     "q": "libretexts",
+     "chapter": "12 Investment Basics: Stocks, Bonds, Mutual Funds, and Money Markets",
+     "section": "12.2 Basics of Risk and Return: Diversification and Portfolio Building",
+     "pdfPage": 119
+    }
+   ],
+   "tasks": [
+    {
+     "id": "m01-l17-s1-a1",
+     "type": "mc",
+     "question": "Was beschreibt einen Fonds am besten?",
+     "options": [
+      "Ein Kredit an ein einzelnes Unternehmen",
+      "Ein Sparkonto mit festem Zins",
+      "Ein gemeinsamer Topf: Das Geld vieler Anleger steckt in vielen verschiedenen Anlagen",
+      "Ein Anteil an genau einer Firma"
+     ],
+     "answer": 2,
+     "explanation": "Ein Fonds bündelt das Geld vieler Anleger und kauft damit viele Anlagen. Jeder Anleger ist am ganzen Topf beteiligt.",
+     "sources": [
+      {
+       "q": "openstax",
+       "chapter": "1 Introduction to Finance",
+       "section": "1.5 Markets and Participants",
+       "bookPage": 22,
+       "pdfPage": 37
+      },
+      {
+       "q": "libretexts",
+       "chapter": "12 Investment Basics: Stocks, Bonds, Mutual Funds, and Money Markets",
+       "section": "12.4 Chapter 12 Summary",
+       "pdfPage": 125
+      }
+     ]
+    },
+    {
+     "id": "m01-l17-s1-a2",
+     "type": "multi",
+     "question": "Welche Vorteile von Fonds nennen die Bücher?",
+     "options": [
+      "Breite Streuung schon mit einem Anteil",
+      "Ein garantierter Gewinn",
+      "Günstigeres Kaufen und Verwalten eines großen Portfolios",
+      "Gar kein Risiko",
+      "Teilnahme auch mit kleinen Beträgen"
+     ],
+     "answers": [
+      0,
+      2,
+      4
+     ],
+     "explanation": "Streuung, niedrigere Kosten und kleine Mindestbeträge sind die genannten Vorteile. Garantien und Risikofreiheit gibt es bei keiner Anlage.",
+     "sources": [
+      {
+       "q": "openstax",
+       "chapter": "1 Introduction to Finance",
+       "section": "1.5 Markets and Participants",
+       "bookPage": 22,
+       "pdfPage": 37
+      },
+      {
+       "q": "openstax",
+       "chapter": "12 Historical Performance of US Markets",
+       "section": "12.1 Overview of US Financial Markets",
+       "bookPage": 355,
+       "pdfPage": 370
+      },
+      {
+       "q": "libretexts",
+       "chapter": "12 Investment Basics: Stocks, Bonds, Mutual Funds, and Money Markets",
+       "section": "12.3 How to Choose Between Different Types of Investments Based on Goals",
+       "pdfPage": 123
+      }
+     ]
+    },
+    {
+     "id": "m01-l17-s1-a3",
+     "type": "tf",
+     "statement": "Ein Fonds aus Aktien ist risikofrei, weil er breit gestreut ist.",
+     "answer": false,
+     "explanation": "Streuung mildert Verluste einzelner Anlagen. Ein Aktienfonds trägt aber weiter die Risiken von Aktien, zum Beispiel das Marktrisiko.",
+     "sources": [
+      {
+       "q": "libretexts",
+       "chapter": "12 Investment Basics: Stocks, Bonds, Mutual Funds, and Money Markets",
+       "section": "12.2 Basics of Risk and Return: Diversification and Portfolio Building",
+       "pdfPage": 119
+      },
+      {
+       "q": "libretexts",
+       "chapter": "12 Investment Basics: Stocks, Bonds, Mutual Funds, and Money Markets",
+       "section": "12.2 Basics of Risk and Return: Diversification and Portfolio Building",
+       "pdfPage": 120
+      }
+     ]
+    },
+    {
+     "id": "m01-l17-s1-a4",
+     "type": "gap",
+     "text": "Die Fondsgesellschaft sammelt das Geld vieler {0} und kauft davon viele verschiedene {1}. Damit ist sie ein {2}.",
+     "gaps": [
+      {
+       "options": [
+        "Emittenten",
+        "Anleger",
+        "Zentralbanken"
+       ],
+       "answer": 1
+      },
+      {
+       "options": [
+        "Anlagen",
+        "Rohstoffe für die eigene Produktion",
+        "Sparbücher für ihre Mitarbeiter"
+       ],
+       "answer": 0
+      },
+      {
+       "options": [
+        "Emittent",
+        "Zentralbank",
+        "Finanzintermediär"
+       ],
+       "answer": 2
+      }
+     ],
+     "explanation": "Die Fondsgesellschaft vermittelt zwischen vielen Anlegern und den Anlagen, in die das Geld fließt. Deshalb zählt das Hauptbuch sie zu den Finanzintermediären.",
+     "sources": [
+      {
+       "q": "openstax",
+       "chapter": "1 Introduction to Finance",
+       "section": "1.5 Markets and Participants",
+       "bookPage": 22,
+       "pdfPage": 37
+      }
+     ]
+    },
+    {
+     "id": "m01-l17-s1-a5",
+     "type": "error",
+     "question": "Welche Aussage über Fonds stimmt nicht?",
+     "options": [
+      "Ein Fonds kann Aktien und Anleihen enthalten.",
+      "Mit einem Fondsanteil hast du nur in ein einzelnes Unternehmen investiert.",
+      "Anleger erhalten Anteile am ganzen Topf.",
+      "Das Zweitbuch hält Fonds für geeignet für Einsteiger."
+     ],
+     "answer": 1,
+     "explanation": "Ein Fondsanteil steht für einen kleinen Teil an allen Anlagen im Fonds, nicht für ein einzelnes Unternehmen.",
+     "sources": [
+      {
+       "q": "openstax",
+       "chapter": "1 Introduction to Finance",
+       "section": "1.5 Markets and Participants",
+       "bookPage": 22,
+       "pdfPage": 37
+      },
+      {
+       "q": "libretexts",
+       "chapter": "12 Investment Basics: Stocks, Bonds, Mutual Funds, and Money Markets",
+       "section": "12.3 How to Choose Between Different Types of Investments Based on Goals",
+       "pdfPage": 123
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "m01-l17-s2",
+   "title": "ETFs: Fonds, die an der Börse gehandelt werden",
+   "blocks": [
+    {
+     "type": "text",
+     "text": "Ein **[[etf]]** (Exchange-Traded Fund, börsengehandelter Fonds) ist ein Fonds, dessen Anteile an der [[boerse]] gehandelt werden, genau wie eine Aktie. Das Hauptbuch beschreibt ihn als **Korb aus vielen Anlagen**. Kaufst du einen ETF-Anteil, besitzt du ein kleines Bündel aller Anlagen in diesem Korb.\n\nDas hat zwei praktische Folgen:\n- **Breite Streuung in einem Schritt:** Mit einem einzigen Kauf oder Verkauf bewegst du die ganze Gruppe von Anlagen.\n- **Handel wie bei einer Aktie:** Du kaufst und verkaufst den Anteil an der Börse wie eine einzelne Aktie.\n\nETFs gibt es mit ganz unterschiedlichem Inhalt. Das Hauptbuch nennt als Beispiel einen ETF, der nur US-Staatsanleihen mit drei bis sieben Jahren Laufzeit enthält. Auch für sehr kurzfristige Anlagen gibt es ETFs.\n\n**Ein ETF ist keine eigene Anlageklasse, sondern eine Verpackung.** Ob er eher sicher oder eher riskant ist, hängt davon ab, was im Korb liegt.\n\nDas Zweitbuch nennt Fonds und ETFs gemeinsam als Weg, breit gestreut und langfristig anzulegen, etwa für die Altersvorsorge."
+    },
+    {
+     "type": "box",
+     "kind": "lena",
+     "text": "Lena vergleicht, sie kauft nichts. In einer Tabelle des Zweitbuchs stehen für sehr lange Ziele (20 Jahre und mehr) Aktien, Fonds und ETFs. Ihr eigener [[zeithorizont]] liegt bei 10 Jahren und mehr. Sie merkt sich: Bevor sie überhaupt etwas kauft, will sie verstehen, wie die Börse funktioniert."
+    },
+    {
+     "type": "box",
+     "kind": "ausblick",
+     "text": "Wie ETFs aufgebaut sind und wie man sie vergleicht, lernst du in Modul 4. Wie der Handel an der Börse abläuft, zeigt Modul 2."
+    }
+   ],
+   "sources": [
+    {
+     "q": "openstax",
+     "chapter": "12 Historical Performance of US Markets",
+     "section": "12.1 Overview of US Financial Markets",
+     "bookPage": 354,
+     "pdfPage": 369
+    },
+    {
+     "q": "openstax",
+     "chapter": "12 Historical Performance of US Markets",
+     "section": "12.1 Overview of US Financial Markets",
+     "bookPage": 356,
+     "pdfPage": 371
+    },
+    {
+     "q": "libretexts",
+     "chapter": "12 Investment Basics: Stocks, Bonds, Mutual Funds, and Money Markets",
+     "section": "12.1 Introduction to Investment Vehicles and Asset Classes",
+     "pdfPage": 116
+    },
+    {
+     "q": "libretexts",
+     "chapter": "12 Investment Basics: Stocks, Bonds, Mutual Funds, and Money Markets",
+     "section": "12.3 How to Choose Between Different Types of Investments Based on Goals",
+     "pdfPage": 123
+    },
+    {
+     "q": "libretexts",
+     "chapter": "12 Investment Basics: Stocks, Bonds, Mutual Funds, and Money Markets",
+     "section": "12.4 Chapter 12 Summary",
+     "pdfPage": 125
+    }
+   ],
+   "tasks": [
+    {
+     "id": "m01-l17-s2-a1",
+     "type": "mc",
+     "question": "Was steckt im Namen „Exchange-Traded Fund“?",
+     "options": [
+      "Die Anteile werden an der Börse gehandelt wie eine Aktie.",
+      "Der Fonds enthält nur eine einzige Aktie.",
+      "Der Fonds zahlt einen festen Kupon.",
+      "Der Fonds tauscht Geld in fremde Währungen."
+     ],
+     "answer": 0,
+     "explanation": "Exchange-Traded heißt „an der Börse gehandelt“. Ein ETF-Anteil wird gekauft und verkauft wie eine einzelne Aktie.",
+     "sources": [
+      {
+       "q": "openstax",
+       "chapter": "12 Historical Performance of US Markets",
+       "section": "12.1 Overview of US Financial Markets",
+       "bookPage": 356,
+       "pdfPage": 371
+      },
+      {
+       "q": "libretexts",
+       "chapter": "12 Investment Basics: Stocks, Bonds, Mutual Funds, and Money Markets",
+       "section": "12.4 Chapter 12 Summary",
+       "pdfPage": 125
+      }
+     ]
+    },
+    {
+     "id": "m01-l17-s2-a2",
+     "type": "tf",
+     "statement": "Ein ETF ist immer risikoarm, weil er ein Fonds ist.",
+     "answer": false,
+     "explanation": "Ein ETF ist nur die Verpackung. Wie riskant er ist, hängt davon ab, welche Anlagen im Korb liegen.",
+     "sources": [
+      {
+       "q": "openstax",
+       "chapter": "12 Historical Performance of US Markets",
+       "section": "12.1 Overview of US Financial Markets",
+       "bookPage": 356,
+       "pdfPage": 371
+      },
+      {
+       "q": "libretexts",
+       "chapter": "12 Investment Basics: Stocks, Bonds, Mutual Funds, and Money Markets",
+       "section": "12.1 Introduction to Investment Vehicles and Asset Classes",
+       "pdfPage": 116
+      }
+     ]
+    },
+    {
+     "id": "m01-l17-s2-a3",
+     "type": "match",
+     "question": "Ordne zu.",
+     "pairs": [
+      {
+       "left": "ETF",
+       "right": "Korb aus vielen Anlagen, an der Börse handelbar"
+      },
+      {
+       "left": "Aktie",
+       "right": "Anteil an einem einzelnen Unternehmen"
+      },
+      {
+       "left": "Anleihe",
+       "right": "Kredit an einen Emittenten mit festen Kupons"
+      },
+      {
+       "left": "Börse",
+       "right": "Ort, an dem ETF-Anteile gekauft und verkauft werden"
+      }
+     ],
+     "explanation": "Ein ETF bündelt viele Anlagen wie Aktien oder Anleihen. Gehandelt wird er an der Börse.",
+     "sources": [
+      {
+       "q": "openstax",
+       "chapter": "12 Historical Performance of US Markets",
+       "section": "12.1 Overview of US Financial Markets",
+       "bookPage": 356,
+       "pdfPage": 371
+      },
+      {
+       "q": "libretexts",
+       "chapter": "12 Investment Basics: Stocks, Bonds, Mutual Funds, and Money Markets",
+       "section": "12.4 Chapter 12 Summary",
+       "pdfPage": 125
+      }
+     ]
+    },
+    {
+     "id": "m01-l17-s2-a4",
+     "type": "case",
+     "lena": true,
+     "question": "Lena liest, dass das Zweitbuch Fonds und ETFs für sehr lange Ziele nennt. Was ist ihr nächster sinnvoller Schritt?",
+     "options": [
+      "Sie kauft sofort einen ETF mit ihrem Notgroschen.",
+      "Sie verzichtet für immer auf ETFs, weil sie riskant sind.",
+      "Sie leiht sich Geld, um mehr ETFs kaufen zu können.",
+      "Sie kauft noch nichts und will zuerst verstehen, wie die Börse funktioniert."
+     ],
+     "answer": 3,
+     "explanation": "ETFs werden an der Börse gehandelt. Ohne zu wissen, wie dieser Handel funktioniert, kann Lena keinen Anteil kaufen. Ihr Notgroschen bleibt ohnehin getrennt.",
+     "sources": [
+      {
+       "q": "libretexts",
+       "chapter": "12 Investment Basics: Stocks, Bonds, Mutual Funds, and Money Markets",
+       "section": "12.3 How to Choose Between Different Types of Investments Based on Goals",
+       "pdfPage": 123
+      },
+      {
+       "q": "openstax",
+       "chapter": "12 Historical Performance of US Markets",
+       "section": "12.1 Overview of US Financial Markets",
+       "bookPage": 356,
+       "pdfPage": 371
+      }
+     ]
+    },
+    {
+     "id": "m01-l17-s2-a5",
+     "type": "error",
+     "question": "Welche Aussage über ETFs stimmt nicht?",
+     "options": [
+      "Ein ETF-Anteil ist ein kleines Bündel aller Anlagen im Korb.",
+      "Mit einem Kauf bewegst du die ganze Gruppe von Anlagen.",
+      "Ein ETF kann nur Aktien enthalten, niemals Anleihen.",
+      "ETFs gelten als bequemer Weg, breit gestreut anzulegen."
+     ],
+     "answer": 2,
+     "explanation": "Das Hauptbuch nennt selbst einen ETF, der nur Staatsanleihen enthält. ETFs gibt es mit ganz unterschiedlichem Inhalt.",
+     "sources": [
+      {
+       "q": "openstax",
+       "chapter": "12 Historical Performance of US Markets",
+       "section": "12.1 Overview of US Financial Markets",
+       "bookPage": 356,
+       "pdfPage": 371
+      }
+     ]
+    },
+    {
+     "id": "m01-l17-s2-a6",
+     "type": "gap",
+     "text": "Ein ETF ist keine eigene Anlageklasse, sondern eine {0}. Ob er riskant ist, hängt davon ab, was im {1} liegt.",
+     "gaps": [
+      {
+       "options": [
+        "Verpackung",
+        "Garantie",
+        "Anleihe"
+       ],
+       "answer": 0
+      },
+      {
+       "options": [
+        "Tresor",
+        "Korb",
+        "Kupon"
+       ],
+       "answer": 1
+      }
+     ],
+     "explanation": "Der ETF selbst ist nur der Korb, in dem Anlagen gebündelt werden. Sein Risiko kommt vom Inhalt.",
+     "sources": [
+      {
+       "q": "openstax",
+       "chapter": "12 Historical Performance of US Markets",
+       "section": "12.1 Overview of US Financial Markets",
+       "bookPage": 356,
+       "pdfPage": 371
+      },
+      {
+       "q": "libretexts",
+       "chapter": "12 Investment Basics: Stocks, Bonds, Mutual Funds, and Money Markets",
+       "section": "12.1 Introduction to Investment Vehicles and Asset Classes",
+       "pdfPage": 116
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "m01-l17-s3",
+   "title": "Geldmarkt, Cash und Sachwerte",
+   "blocks": [
+    {
+     "type": "text",
+     "text": "Neben Aktien und Anleihen gibt es zwei weitere große [[Anlageklassen|anlageklasse]]: Cash mit dem Geldmarkt und Sachwerte.\n\nDer **[[geldmarkt]]** (Money Market) ist der Markt für sehr kurzfristige Anlagen mit Laufzeiten unter einem Jahr, manchmal nur über Nacht. Seine Kennzeichen: **geringes [[risiko]]** und **hohe [[liquiditaet]]**. Als Beispiel nennt das Hauptbuch kurzfristige US-Staatsanleihen (Treasury Bills). Oft geht es um sehr große Beträge. Privatanleger kommen über Geldmarktfonds oder bestimmte ETFs heran. Das Zweitbuch zählt auch Sparprodukte zum Bereich „Cash und Cash-Ähnliches“. Der Preis für die Sicherheit: meist eine **niedrigere [[rendite]]**. Laut Zweitbuch passt dieser Bereich zum [[notgroschen]] und zu kurzfristigen Zielen.\n\n**[[sachwerte]]** (Real Assets) sind greifbare Dinge, zum Beispiel Immobilien, Gold oder Rohstoffe. Laut Zweitbuch können sie die Streuung verbessern und vor [[inflation]] schützen. Das Hauptbuch nennt sie nur kurz als Anlagemöglichkeit."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Anlageklasse",
+      "Beispiele",
+      "Stärke",
+      "Schwäche"
+     ],
+     "rows": [
+      [
+       "Aktien",
+       "Anteile an Unternehmen",
+       "Wachstumschance",
+       "höheres Risiko"
+      ],
+      [
+       "Anleihen",
+       "Staats- und Unternehmensanleihen",
+       "planbare Zinszahlungen",
+       "Zinsänderungs- und Ausfallrisiko"
+      ],
+      [
+       "Cash / Geldmarkt",
+       "Sparprodukte, Geldmarktfonds",
+       "sicher, sehr liquide",
+       "niedrige Rendite"
+      ],
+      [
+       "Sachwerte",
+       "Immobilien, Gold, Rohstoffe",
+       "Streuung, möglicher Inflationsschutz",
+       "in den Büchern kaum beschrieben"
+      ]
+     ],
+     "caption": "Grober Überblick nach beiden Lehrbüchern, keine Empfehlung."
+    },
+    {
+     "type": "box",
+     "kind": "lena",
+     "text": "Lenas Notgroschen von 3.600 € auf dem Sparkonto gehört in den Bereich Cash: sicher und schnell verfügbar. Für ihre 5.000 € mit einem Zeithorizont von 10 Jahren und mehr vergleicht sie die anderen Anlageklassen. Gekauft hat sie noch nichts."
+    },
+    {
+     "type": "box",
+     "kind": "ausblick",
+     "text": "Wie man Anlageklassen sinnvoll mischt, lernst du in Modul 4."
+    }
+   ],
+   "sources": [
+    {
+     "q": "openstax",
+     "chapter": "1 Introduction to Finance",
+     "section": "1.7 Financial Instruments",
+     "bookPage": 25,
+     "pdfPage": 40
+    },
+    {
+     "q": "openstax",
+     "chapter": "12 Historical Performance of US Markets",
+     "section": "12.1 Overview of US Financial Markets",
+     "bookPage": 354,
+     "pdfPage": 369
+    },
+    {
+     "q": "openstax",
+     "chapter": "12 Historical Performance of US Markets",
+     "section": "12.1 Overview of US Financial Markets",
+     "bookPage": 355,
+     "pdfPage": 370
+    },
+    {
+     "q": "openstax",
+     "chapter": "1 Introduction to Finance",
+     "section": "1.1 What Is Finance?",
+     "bookPage": 9,
+     "pdfPage": 24
+    },
+    {
+     "q": "libretexts",
+     "chapter": "12 Investment Basics: Stocks, Bonds, Mutual Funds, and Money Markets",
+     "section": "12.1 Introduction to Investment Vehicles and Asset Classes",
+     "pdfPage": 116
+    },
+    {
+     "q": "libretexts",
+     "chapter": "12 Investment Basics: Stocks, Bonds, Mutual Funds, and Money Markets",
+     "section": "12.3 How to Choose Between Different Types of Investments Based on Goals",
+     "pdfPage": 123
+    }
+   ],
+   "tasks": [
+    {
+     "id": "m01-l17-s3-a1",
+     "type": "read",
+     "table": {
+      "head": [
+       "Anlageklasse",
+       "Risiko",
+       "mögliche Rendite"
+      ],
+      "rows": [
+       [
+        "Cash / Geldmarkt",
+        "niedrig",
+        "niedrig"
+       ],
+       [
+        "Anleihen",
+        "mittel",
+        "mittel"
+       ],
+       [
+        "Aktien",
+        "hoch",
+        "hoch"
+       ]
+      ]
+     },
+     "question": "Du brauchst Geld in wenigen Monaten sicher zurück. Welche Anlageklasse passt laut Tabelle am ehesten?",
+     "options": [
+      "Aktien",
+      "Anleihen",
+      "Cash / Geldmarkt",
+      "Alle passen gleich gut"
+     ],
+     "answer": 2,
+     "explanation": "Für kurze Zeiträume zählt vor allem Sicherheit. Cash und Geldmarkt haben das geringste Risiko, dafür auch die niedrigste mögliche Rendite.",
+     "sources": [
+      {
+       "q": "libretexts",
+       "chapter": "12 Investment Basics: Stocks, Bonds, Mutual Funds, and Money Markets",
+       "section": "12.1 Introduction to Investment Vehicles and Asset Classes",
+       "pdfPage": 116
+      },
+      {
+       "q": "libretexts",
+       "chapter": "12 Investment Basics: Stocks, Bonds, Mutual Funds, and Money Markets",
+       "section": "12.3 How to Choose Between Different Types of Investments Based on Goals",
+       "pdfPage": 123
+      }
+     ]
+    },
+    {
+     "id": "m01-l17-s3-a2",
+     "type": "multi",
+     "question": "Welche Merkmale hat der Geldmarkt laut Hauptbuch?",
+     "options": [
+      "Laufzeiten unter einem Jahr",
+      "Besonders hohe Renditen",
+      "Geringes Risiko",
+      "Laufzeiten von 20 bis 30 Jahren",
+      "Hohe Liquidität"
+     ],
+     "answers": [
+      0,
+      2,
+      4
+     ],
+     "explanation": "Kurz, sicher und leicht verkäuflich: Das sind die Kennzeichen des Geldmarkts. Hohe Renditen gehören nicht dazu.",
+     "sources": [
+      {
+       "q": "openstax",
+       "chapter": "1 Introduction to Finance",
+       "section": "1.7 Financial Instruments",
+       "bookPage": 25,
+       "pdfPage": 40
+      },
+      {
+       "q": "openstax",
+       "chapter": "12 Historical Performance of US Markets",
+       "section": "12.1 Overview of US Financial Markets",
+       "bookPage": 354,
+       "pdfPage": 369
+      }
+     ]
+    },
+    {
+     "id": "m01-l17-s3-a3",
+     "type": "match",
+     "question": "Ordne jeder Anlageklasse ihr Kennzeichen zu.",
+     "pairs": [
+      {
+       "left": "Geldmarkt",
+       "right": "kurzfristig, sicher, sehr liquide"
+      },
+      {
+       "left": "Sachwerte",
+       "right": "greifbare Dinge wie Immobilien oder Gold"
+      },
+      {
+       "left": "Aktien",
+       "right": "Wachstumschance mit höherem Risiko"
+      },
+      {
+       "left": "Anleihen",
+       "right": "planbare Zinszahlungen"
+      }
+     ],
+     "explanation": "Jede Anlageklasse hat ihre eigene Rolle: Sicherheit, Wachstum, planbare Erträge oder greifbare Werte.",
+     "sources": [
+      {
+       "q": "libretexts",
+       "chapter": "12 Investment Basics: Stocks, Bonds, Mutual Funds, and Money Markets",
+       "section": "12.1 Introduction to Investment Vehicles and Asset Classes",
+       "pdfPage": 116
+      },
+      {
+       "q": "openstax",
+       "chapter": "1 Introduction to Finance",
+       "section": "1.7 Financial Instruments",
+       "bookPage": 25,
+       "pdfPage": 40
+      },
+      {
+       "q": "openstax",
+       "chapter": "1 Introduction to Finance",
+       "section": "1.1 What Is Finance?",
+       "bookPage": 9,
+       "pdfPage": 24
+      }
+     ]
+    },
+    {
+     "id": "m01-l17-s3-a4",
+     "type": "case",
+     "lena": true,
+     "question": "Wo gehört Lenas Notgroschen von 3.600 € nach dem Zweitbuch am ehesten hin?",
+     "options": [
+      "In den Bereich Cash, zum Beispiel Sparkonto oder Geldmarkt",
+      "In Aktien, weil sie langfristig wachsen können",
+      "In Sachwerte wie Gold",
+      "In eine Anleihe mit 30 Jahren Laufzeit"
+     ],
+     "answer": 0,
+     "explanation": "Ein Notgroschen muss sicher und schnell verfügbar sein. Dafür nennt das Zweitbuch Sparprodukte und den Geldmarkt.",
+     "sources": [
+      {
+       "q": "libretexts",
+       "chapter": "12 Investment Basics: Stocks, Bonds, Mutual Funds, and Money Markets",
+       "section": "12.3 How to Choose Between Different Types of Investments Based on Goals",
+       "pdfPage": 123
+      }
+     ]
+    },
+    {
+     "id": "m01-l17-s3-a5",
+     "type": "tf",
+     "statement": "Laut Zweitbuch können Sachwerte wie Immobilien oder Rohstoffe vor Inflation schützen.",
+     "answer": true,
+     "explanation": "Das Zweitbuch nennt Streuung und möglichen Inflationsschutz als Rolle der Sachwerte. Das Hauptbuch erwähnt Sachwerte nur kurz.",
+     "sources": [
+      {
+       "q": "libretexts",
+       "chapter": "12 Investment Basics: Stocks, Bonds, Mutual Funds, and Money Markets",
+       "section": "12.1 Introduction to Investment Vehicles and Asset Classes",
+       "pdfPage": 116
+      }
+     ]
+    },
+    {
+     "id": "m01-l17-s3-a6",
+     "type": "order",
+     "question": "Ordne die Anlageklassen nach ihrem typischen Risiko, von niedrig nach hoch.",
+     "items": [
+      "Cash / Geldmarkt",
+      "Anleihen",
+      "Aktien"
+     ],
+     "explanation": "Cash und Geldmarkt gelten als besonders sicher, Anleihen als weniger riskant als Aktien. Aktien haben das höchste Risiko, aber auch die größte Wachstumschance.",
+     "sources": [
+      {
+       "q": "libretexts",
+       "chapter": "12 Investment Basics: Stocks, Bonds, Mutual Funds, and Money Markets",
+       "section": "12.1 Introduction to Investment Vehicles and Asset Classes",
+       "pdfPage": 116
+      },
+      {
+       "q": "openstax",
+       "chapter": "11 Stocks and Stock Valuation",
+       "section": "11 Why It Matters (Kapiteleinleitung)",
+       "bookPage": 320,
+       "pdfPage": 335
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

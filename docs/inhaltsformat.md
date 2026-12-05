@@ -1,100 +1,87 @@
-# Inhaltsformat (JSON)
+# Inhaltsformat (Version 0.2.0)
 
-Alle Lerninhalte liegen in `content/`. Der Code in `js/` enthält **keine** Inhalte.
-Ein neues Modul entsteht nur durch neue JSON-Dateien und einen Eintrag in `content/module.json`.
+Alle Lerninhalte liegen als JSON in `content/`. Der Code (`js/app.js`) enthält keine Lerninhalte.
 
 ```
 content/
-  module.json                 Liste aller Module (Lernpfad)
-  glossar.json                alle Glossareinträge
-  modul-01/
-    modul.json                Titel + Liste der Lektionen dieses Moduls
-    lektion-01.json … lektion-16.json
-  karteikarten/
-    modul-01.json             Karteikarten-Stapel Modul 1
+  module.json                 Lernpfad: 8 Module, Status "available" oder "soon", Schalter "fallbeispiel"
+  quellen.json                Quellenregister
+  glossar.json                alle Begriffe (einzige gültige Definition)
+  fallbeispiel-lena.json      Steckbrief von Lena (nur für die Lena-Boxen)
+  karteikarten/modul-01.json  Karteikarten Modul 1
+  modul-01/modul.json         Modulstart, Teile, Lektionsliste, Modulende (Zusammenfassung, Brücke)
+  modul-01/lektion-01.json …  Lektionen
+  modul-01/modultest.json     Modultest
 ```
-Der Gesamtstapel wird in der App automatisch aus allen Modul-Stapeln gebildet.
 
-## Quellenangabe (`source`) – Pflicht bei JEDER Karte, Aufgabe, Karteikarte, jedem Glossareintrag
+## Text-Auszeichnung (in allen Textfeldern)
+- `**fett**` für Kernaussagen
+- `[[glossar-id]]` zeigt den Begriff so, wie er im Glossar heißt, türkis und antippbar
+- `[[angezeigter Text|glossar-id]]` zeigt eigenen Text (z. B. Mehrzahl), verlinkt aber auf den Glossareintrag
+- Leerzeile = neuer Absatz; Zeilen mit `- ` am Anfang = Aufzählung
 
+## Quellenangabe (`sources`, immer eine Liste)
 ```json
-"source": {
-  "chapter": "10 Bonds and Bond Valuation",
-  "section": "10.1 Characteristics of Bonds",
-  "bookPage": 285,
-  "pdfPage": 300
-}
+{ "q": "openstax", "chapter": "7 Time Value of Money I", "section": "7.2 Time Value of Money (TVM) Basics", "bookPage": 194, "pdfPage": 209 }
+{ "q": "libretexts", "chapter": "6 Applying Time Value of Money Concepts", "section": "6.2 The Role of Compounding and Discounting in Financial Decisions", "pdfPage": 51 }
 ```
-- `bookPage` = Seitenzahl, die im Buch gedruckt ist.
-- `pdfPage` = Seite in `quellen/principles-of-finance-1e-2022.pdf` (immer `bookPage + 15`).
+- `q` = ID aus `quellen.json`
+- openstax: `pdfPage` = `bookPage` + 15 (wird geprüft)
+- libretexts: nur `pdfPage` (Datei `quellen/libretexts-personal-finance/personal-finance-for-college-students.pdf`)
+- Webquellen (ab Modul 2): `{ "q": "bafin", "url": "…", "abruf": "2026-12-05", "title": "…" }`
 
-## Lektion (`content/modul-01/lektion-XX.json`)
-
+## Lektion (`modul-01/lektion-NN.json`)
 ```json
 {
-  "id": "m01-l08",
-  "title": "Was ist eine Anleihe?",
-  "summary": "Genau ein Satz, der die Lektion zusammenfasst.",
-  "cards": [ … ]
+  "id": "m01-l09",
+  "title": "Einfacher Zins und Zinseszins",
+  "summary": "Ein Satz Zusammenfassung für den Abschluss.",
+  "sections": [
+    {
+      "id": "m01-l09-s1",
+      "title": "Einfacher Zins",
+      "blocks": [ … ],
+      "sources": [ … ],
+      "tasks": [ … ]
+    }
+  ]
 }
 ```
 
-### Kartentypen
+### Blöcke (`blocks`)
+| type | Felder | Zweck |
+|---|---|---|
+| `text` | `text` | Fließtext (darf mehrere Absätze enthalten) |
+| `box` | `kind`, `title` (optional), `text`, `link` (nur Rückblick) | `kind`: `merke`, `lena`, `rueckblick`, `beispiel`, `ausblick` |
+| `chart` | `kind` (`line`/`bar`), `title`, `x` (Beschriftungen), `series` [`{name, values}`], `unit`, `caption` | schlichtes, selbst gezeichnetes Diagramm |
+| `table` | `head` [..], `rows` [[..]], `caption` | kleine Tabelle |
 
-**Infokarte** – ein Gedanke, kurz (max. ca. 60 Wörter).
-```json
-{ "id": "m01-l08-01", "type": "info", "title": "Was ist eine Anleihe?",
-  "text": "Ein [[Bond]] ist ein Kredit an …\n\nZweiter Absatz.",
-  "source": { … } }
-```
-Fachbegriffe, die im Glossar stehen, werden mit `[[Glossar-ID]]` oder `[[angezeigter Text|Glossar-ID]]` markiert.
-Sie sind in der App antippbar. Fett: `**Text**`.
+- **Rückblick:** `{"type":"box","kind":"rueckblick","text":"…","link":"m01-l03-s2"}` → Box „Rückblick“ mit Link direkt zum Abschnitt.
+- **Ausblick:** `{"type":"box","kind":"ausblick","text":"Mehr dazu in Modul 4."}`
+- **Fallbeispiel Lena:** Alles mit Lena-Bezug wird markiert, damit es abschaltbar ist: Box `kind: "lena"`, sonst `"lena": true` an Block, Aufgabe oder ganzem Abschnitt. Mit `"fallbeispiel": false` in `module.json` blendet die App all das aus. `tools/pruefen.py` warnt bei unmarkierten Lena-Stellen und listet alle Stellen in der Prüfliste.
 
-**Multiple Choice**
-```json
-{ "id": "m01-l08-05", "type": "mc", "question": "…?",
-  "options": ["A", "B", "C", "D"], "answer": 2,
-  "explanation": "Kurze Erklärung.", "source": { … } }
-```
-`answer` = Index der richtigen Option (0 = erste).
+### Aufgaben (`tasks`), alle mit `id`, `type`, `explanation`, `sources`
+| type | Name | Felder |
+|---|---|---|
+| `mc` | Multiple Choice | `question`, `options` [..], `answer` (Index ab 0) |
+| `multi` | Mehrfachauswahl | `question`, `options`, `answers` [Indizes] |
+| `tf` | Wahr/Falsch | `statement`, `answer` (true/false) |
+| `gap` | Lückentext mit Auswahl | `text` mit `{0}`, `{1}` …, `gaps` [`{options:[..], answer: Index}`] |
+| `match` | Zuordnen | `question`, `pairs` [`{left, right}`] (3–4 Paare) |
+| `order` | Reihenfolge | `question`, `items` [..] in **richtiger** Reihenfolge (App mischt) |
+| `calc` | Rechnen | `question`, `answer` (Zahl), `unit`, `tolerance` (Standard 0,01) |
+| `error` | Fehler finden | `question` (z. B. „Welche Aussage stimmt nicht?“), `options`, `answer` (Index der falschen Aussage) |
+| `case` | Fallfrage Lena | wie `mc`, zusätzlich `"lena": true` |
+| `read` | Grafik/Tabelle ablesen | `table` {`head`,`rows`} oder `chart` (wie Block), dazu `question`, `options`, `answer` |
 
-**Wahr/Falsch**
+## Glossar (`glossar.json`)
 ```json
-{ "id": "…", "type": "tf", "statement": "Aussage.", "answer": true,
-  "explanation": "…", "source": { … } }
+{ "id": "zinseszins", "term": "Zinseszins", "en": "Compound Interest",
+  "definition": "…", "short": "ein Satz für die Karteikarte",
+  "home": "m01-l09-s2", "sources": [ … ], "usedIn": ["m01-l10-s1", …] }
 ```
+- `home` = Abschnitt, in dem der Begriff eingeführt wird (Heimat)
+- `usedIn` trägt `tools/pruefen.py` automatisch ein
 
-**Begriffe zuordnen** (3–4 Paare)
-```json
-{ "id": "…", "type": "match", "question": "Ordne zu.",
-  "pairs": [ { "left": "Broker", "right": "vermittelt Käufer und Verkäufer" }, … ],
-  "explanation": "…", "source": { … } }
-```
-
-**Rechenaufgabe**
-```json
-{ "id": "…", "type": "calc", "question": "…",
-  "answer": 1102.50, "tolerance": 0.5, "unit": "$",
-  "explanation": "Rechenweg: 1.000 × 1,05² = 1.102,50 $", "source": { … } }
-```
-Eingabe mit Komma oder Punkt wird akzeptiert. Richtig, wenn |Eingabe − answer| ≤ tolerance.
-
-## Glossar (`content/glossar.json`)
-```json
-[ { "id": "Bond", "term": "Bond (Anleihe)", "definition": "Ein Satz.", "source": { … } } ]
-```
-`id` ist das, was in `[[…]]` steht. Die Liste wird in der App alphabetisch nach `term` sortiert.
-
-## Karteikarten (`content/karteikarten/modul-01.json`)
-```json
-{ "id": "modul-01", "title": "Modul 1 – Finanz-Grundlagen",
-  "cards": [ { "id": "m01-f001", "front": "Was ist ein Broker?", "back": "Ein Satz.", "source": { … } } ] }
-```
-
-## Modulliste (`content/module.json`)
-```json
-{ "modules": [
-  { "id": "modul-01", "nr": 1, "title": "Finanz-Grundlagen", "status": "available" },
-  { "id": "modul-02", "nr": 2, "title": "Börse & Marktpraxis", "status": "soon" } ] }
-```
-Neues Modul freischalten: `status` auf `"available"` setzen und den Ordner `content/modul-0X/` anlegen.
+## Prüfen
+`python3 tools/pruefen.py` prüft alles (Quellen, Aufgaben, Glossar, Vorgriffe) und erzeugt `docs/pruefliste.md`, `docs/begriffe.md`, `usedIn` im Glossar, die Karteikarten und die Offline-Liste in `sw.js`.

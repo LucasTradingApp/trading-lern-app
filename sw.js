@@ -2,7 +2,7 @@
    Mit Internet werden immer die neuesten Dateien geladen; ohne Internet die gespeicherten.
    Bei einer neuen Version den CACHE-Namen erhöhen, damit alte Speicherstände aufgeräumt werden.
    Die Liste FILES wird von tools/pruefen.py automatisch aktualisiert. */
-const CACHE = 'tla-0.1.0';
+const CACHE = 'tla-0.2.0';
 const FILES = [
   /* FILES-START */
   './',
@@ -10,12 +10,14 @@ const FILES = [
   'css/style.css',
   'js/app.js',
   'manifest.json',
-  'icons/icon.svg',
   'icons/icon-192.png',
   'icons/icon-512.png',
   'icons/icon-maskable-512.png',
+  'icons/icon.svg',
   'content/module.json',
+  'content/quellen.json',
   'content/glossar.json',
+  'content/fallbeispiel-lena.json',
   'content/karteikarten/modul-01.json',
   'content/modul-01/lektion-01.json',
   'content/modul-01/lektion-02.json',
@@ -33,7 +35,9 @@ const FILES = [
   'content/modul-01/lektion-14.json',
   'content/modul-01/lektion-15.json',
   'content/modul-01/lektion-16.json',
+  'content/modul-01/lektion-17.json',
   'content/modul-01/modul.json',
+  'content/modul-01/modultest.json',
   /* FILES-END */
 ];
 

@@ -1,254 +1,701 @@
 {
-  "id": "m01-l03",
-  "title": "Zeit und Wert",
-  "summary": "Wer früh und lange anlegt, profitiert stark vom Zinseszinseffekt, und beim Wert unterscheidet man Buchwert, Marktwert und ökonomischen Wert.",
-  "cards": [
+ "id": "m01-l03",
+ "title": "Finanzinstrumente im Überblick",
+ "summary": "Finanzinstrumente wie Aktien (Eigenkapital) und Anleihen (Fremdkapital) leiten Geld zu Firmen und Staaten, und ob du sparst oder investierst, hängt vor allem von deinem Zeithorizont ab.",
+ "sections": [
+  {
+   "id": "m01-l03-s1",
+   "title": "Was ist ein Finanzinstrument?",
+   "blocks": [
     {
-      "id": "m01-l03-01",
-      "type": "info",
-      "title": "Sofort investieren oder warten?",
-      "text": "Unternehmen entscheiden laufend, wann und wie viel Geld sie leihen oder investieren.\n\nManchmal ist es am besten, so früh wie möglich zu investieren, um Chancen zu nutzen. Manchmal ist es besser, neue Investitionen aufzuschieben, um den Eigentümern Dividenden auszuzahlen.",
-      "source": {
-        "chapter": "1 Introduction to Finance",
-        "section": "1.8 Concepts of Time and Value",
-        "bookPage": 28,
-        "pdfPage": 43
-      }
+     "type": "text",
+     "text": "In Lektion 2 hast du gesehen, dass auf Finanzmärkten Firmenanteile und Schuldscheine gehandelt werden. Der Oberbegriff dafür ist [[finanzinstrument]] (Financial Instrument): **ein handelbares Finanzprodukt, über das Geld vom Geldgeber zum Geldnehmer fließt.** Ausgegeben werden Finanzinstrumente von Staaten, Unternehmen und Finanzeinrichtungen, die Geld brauchen.\n\nOpenStax ordnet Finanzinstrumente nach ihrer Dauer:\n- **Kurzfristige Instrumente** laufen weniger als ein Jahr, manchmal nur über Nacht. Dass der Herausgeber nicht zahlt, ist sehr unwahrscheinlich. Außerdem lassen sie sich schnell und nahe am aktuellen Wert verkaufen. Ein Beispiel aus den USA sind kurzfristige Schuldscheine des Staates (Treasury Bills).\n- **Langfristige Instrumente** laufen länger. Hier ist es je nach Herausgeber mehr oder weniger sicher, dass alles pünktlich zurückgezahlt wird. Ein schneller Verkauf ist nicht immer möglich.\n\nDie langfristigen Instrumente teilt das Buch in zwei große Gruppen: **Schuldtitel**, bei denen Geld verliehen wird, und **Beteiligungen**, bei denen man Miteigentümer wird. Diese Unterscheidung schauen wir uns im nächsten Abschnitt genauer an.\n\nLibreTexts beschreibt dasselbe aus Sicht von Privatleuten. Dort heißen die Produkte Anlageprodukte (Investment Vehicles). Das Buch betont: **Sie unterscheiden sich darin, wie unsicher sie sind, was sie einbringen können, wie schnell man an das Geld kommt und für welchen Zeitraum sie gedacht sind.** Genau diese Fragen begleiten dich durch das ganze Modul."
     },
     {
-      "id": "m01-l03-02",
-      "type": "info",
-      "title": "Der Dow Jones Industrial Average",
-      "text": "Der [[Dow Jones Industrial Average|dow-jones-industrial-average]], auch Dow 30, erschien erstmals am 26. Mai 1896. Er sollte Händlern schnell zeigen, ob der Aktienmarkt an einem Tag gestiegen oder gefallen ist – und um wie viel.\n\nDie 30 enthaltenen Unternehmen haben sich seitdem geändert, doch der Index ist ein durchgehender Maßstab für die Aktienentwicklung über die Zeit.",
-      "source": {
-        "chapter": "1 Introduction to Finance",
-        "section": "1.8 Concepts of Time and Value",
-        "bookPage": 28,
-        "pdfPage": 43
-      }
-    },
-    {
-      "id": "m01-l03-03",
-      "type": "info",
-      "title": "Verzehnfachungen des Dow",
-      "text": "Laut Buch brauchte der Dow von 1906 bis 1972 gut 66 Jahre, um sich von 100 auf 1.000 Punkte zu verzehnfachen.\n\nDie nächste Verzehnfachung von 1.000 auf 10.000 dauerte nur knapp 27 Jahre (1972 bis 1999). Weitere Meilensteine: 20.000 Punkte im Januar 2017, 30.000 Punkte im November 2020.",
-      "source": {
-        "chapter": "1 Introduction to Finance",
-        "section": "1.8 Concepts of Time and Value",
-        "bookPage": 28,
-        "pdfPage": 43
-      }
-    },
-    {
-      "id": "m01-l03-04",
-      "type": "calc",
-      "question": "Der Dow schloss im November 1972 erstmals bei 1.000 Punkten und im November 2020 erstmals bei 30.000 Punkten. Um welchen Faktor ist er in dieser Zeit gestiegen?",
-      "answer": 30,
-      "tolerance": 0.1,
-      "unit": "×",
-      "explanation": "Rechenweg: 30.000 ÷ 1.000 = 30. Der Dow hat sich in dieser Zeit verdreißigfacht.",
-      "source": {
-        "chapter": "1 Introduction to Finance",
-        "section": "1.8 Concepts of Time and Value",
-        "bookPage": 28,
-        "pdfPage": 43
-      }
-    },
-    {
-      "id": "m01-l03-05",
-      "type": "info",
-      "title": "Konsum heute oder später",
-      "text": "Die Wahl zwischen Ausgeben und Sparen ist eine Wahl zwischen Konsum **heute** und Konsum **in der Zukunft**.\n\nBeispiel aus dem Buch: Wer 30 Jahre lang jeden Monat 500 $ anlegt und 10 % pro Jahr verdient, hat insgesamt 180.000 $ eingezahlt – aber ein Portfolio von über 1,13 Millionen $ aufgebaut.",
-      "source": {
-        "chapter": "1 Introduction to Finance",
-        "section": "1.8 Concepts of Time and Value",
-        "bookPage": 29,
-        "pdfPage": 44
-      }
-    },
-    {
-      "id": "m01-l03-06",
-      "type": "calc",
-      "question": "Wie viel Geld zahlt jemand insgesamt ein, der 30 Jahre lang jeden Monat 500 $ anlegt?",
-      "answer": 180000,
-      "tolerance": 0.5,
-      "unit": "$",
-      "explanation": "Rechenweg: 500 $ × 12 Monate × 30 Jahre = 180.000 $. Laut Buch wächst das Portfolio bei 10 % jährlich auf über 1,13 Mio. $.",
-      "source": {
-        "chapter": "1 Introduction to Finance",
-        "section": "1.8 Concepts of Time and Value",
-        "bookPage": 29,
-        "pdfPage": 44
-      }
-    },
-    {
-      "id": "m01-l03-07",
-      "type": "info",
-      "title": "Was Aufschieben riskant macht",
-      "text": "Wer Konsum auf später verschiebt, geht Risiken ein: Gibt es das Gewünschte dann noch? Sind die Preise noch bezahlbar? Kann man die Anschaffung dann noch genießen?\n\nWichtig für die Abwägung sind deshalb die eigenen kurz-, mittel- und langfristigen Ziele.",
-      "source": {
-        "chapter": "1 Introduction to Finance",
-        "section": "1.8 Concepts of Time and Value",
-        "bookPage": 29,
-        "pdfPage": 44
-      }
-    },
-    {
-      "id": "m01-l03-08",
-      "type": "info",
-      "title": "Kurzfristige Ziele",
-      "text": "Beim Sparen für kurzfristige Ziele steht die Sicherheit des eingesetzten [[Kapitals|principal]] im Vordergrund. Der [[Zinseszinseffekt|compounding]] spielt kaum eine Rolle.\n\nKurzfristige Anleger haben meist eine geringe Risikotoleranz und hoffen, die Inflation etwas zu schlagen. Beispiel: ein Sparkonto, auf das man fürs Jahresende Geld zurücklegt.",
-      "source": {
-        "chapter": "1 Introduction to Finance",
-        "section": "1.8 Concepts of Time and Value",
-        "bookPage": 29,
-        "pdfPage": 44
-      }
-    },
-    {
-      "id": "m01-l03-09",
-      "type": "info",
-      "title": "Mittelfristige Ziele",
-      "text": "Mittelfristig spart man etwa für ein neues Auto oder die Anzahlung für ein Haus.\n\nDas Kapital zu erhalten bleibt wichtig, aber es bleibt etwas Zeit, um schlechte Renditen wieder aufzuholen. Mittelfristige Anlagen bringen im Schnitt höhere jährliche Renditen als kurzfristige – haben aber auch mehr Unsicherheit und Risiko.",
-      "source": {
-        "chapter": "1 Introduction to Finance",
-        "section": "1.8 Concepts of Time and Value",
-        "bookPage": 29,
-        "pdfPage": 44
-      }
-    },
-    {
-      "id": "m01-l03-10",
-      "type": "info",
-      "title": "Langfristige Ziele",
-      "text": "Langfristige Anlagen haben zwei Vorteile: genug Zeit, um sich von vorübergehend schlechten Phasen zu erholen, und den Zinseszinseffekt über einen langen Zeitraum.\n\nZugleich haben sie tendenziell ein höheres Risiko und eine höhere erwartete durchschnittliche Jahresrendite.",
-      "source": {
-        "chapter": "1 Introduction to Finance",
-        "section": "1.8 Concepts of Time and Value",
-        "bookPage": 29,
-        "pdfPage": 44
-      }
-    },
-    {
-      "id": "m01-l03-11",
-      "type": "match",
-      "question": "Ordne den Anlagehorizont seinem Merkmal zu.",
-      "pairs": [
-        {
-          "left": "Kurzfristig",
-          "right": "Sicherheit des Kapitals steht im Vordergrund, Zinseszins kaum relevant"
-        },
-        {
-          "left": "Mittelfristig",
-          "right": "Etwas Zeit zum Aufholen, z. B. Sparen für ein Auto"
-        },
-        {
-          "left": "Langfristig",
-          "right": "Genug Zeit zur Erholung und Zinseszins über viele Jahre"
-        }
-      ],
-      "explanation": "Je länger der Horizont, desto mehr Zeit zum Aufholen – und desto höher tendenziell Risiko und erwartete Rendite.",
-      "source": {
-        "chapter": "1 Introduction to Finance",
-        "section": "1.8 Concepts of Time and Value",
-        "bookPage": 29,
-        "pdfPage": 44
-      }
-    },
-    {
-      "id": "m01-l03-12",
-      "type": "info",
-      "title": "Szenario 1: Regelmäßig ab 26",
-      "text": "Das Buch rechnet vier Szenarien mit 10 % durchschnittlicher Jahresrendite.\n\nSzenario 1: Du legst von 26 bis 60 Jahren jedes Jahr 5.000 $ an – insgesamt 175.000 $. Mit 60 hast du voraussichtlich 1.490.634 $, also rund das 8,5-Fache deiner Einzahlungen.",
-      "source": {
-        "chapter": "1 Introduction to Finance",
-        "section": "1.8 Concepts of Time and Value",
-        "bookPage": 29,
-        "pdfPage": 44
-      }
-    },
-    {
-      "id": "m01-l03-13",
-      "type": "calc",
-      "question": "In Szenario 1 werden insgesamt 175.000 $ eingezahlt, mit 60 Jahren beträgt der Wert 1.490.634 $. Das Wievielfache der Einzahlungen ist das? (eine Nachkommastelle)",
-      "answer": 8.5,
-      "tolerance": 0.05,
-      "unit": "×",
-      "explanation": "Rechenweg: 1.490.634 $ ÷ 175.000 $ ≈ 8,52 – also rund das 8,5-Fache.",
-      "source": {
-        "chapter": "1 Introduction to Finance",
-        "section": "1.8 Concepts of Time and Value",
-        "bookPage": 29,
-        "pdfPage": 44
-      }
-    },
-    {
-      "id": "m01-l03-14",
-      "type": "info",
-      "title": "Früher Start schlägt hohe Summen",
-      "text": "Szenario 2: Die Mitbewohnerin legt nur von 19 bis 25 Jahren je 5.000 $ an – insgesamt 35.000 $. Mit 60 hat sie trotzdem 1.466.369 $, fast so viel wie in Szenario 1.\n\nIn Szenario 3 (Alter 14–18) und 4 (Alter 9–13) werden nur 25.000 $ eingezahlt. Ergebnis: 1.838.858 $ bzw. 2.961.500 $. Mehr Zeit bedeutet mehr Zinseszins.",
-      "source": {
-        "chapter": "1 Introduction to Finance",
-        "section": "1.8 Concepts of Time and Value",
-        "bookPage": 30,
-        "pdfPage": 45
-      }
-    },
-    {
-      "id": "m01-l03-15",
-      "type": "mc",
-      "question": "Warum endet Szenario 4 (nur 25.000 $ Einzahlung, Alter 9 bis 13) mit dem höchsten Wert?",
-      "options": [
-        "Weil in Szenario 4 eine höhere Jahresrendite angenommen wird",
-        "Weil das Geld am längsten Zeit hat, durch den Zinseszinseffekt zu wachsen",
-        "Weil in Szenario 4 am meisten Geld eingezahlt wird",
-        "Weil Kinder keine Steuern zahlen"
-      ],
-      "answer": 1,
-      "explanation": "Alle Szenarien rechnen mit 10 %. Der gemeinsame Faktor laut Buch: Mehr Zeit führt zu mehr Zinseszins und damit zu höheren Endwerten.",
-      "source": {
-        "chapter": "1 Introduction to Finance",
-        "section": "1.8 Concepts of Time and Value",
-        "bookPage": 29,
-        "pdfPage": 44
-      }
-    },
-    {
-      "id": "m01-l03-16",
-      "type": "info",
-      "title": "Buchwert und Marktwert",
-      "text": "Buchhalter zeigen Werte in Abschlüssen als [[Buchwerte|book-value]]: Sie bilden ab, was bereits geschehen ist.\n\nFinanzleute sprechen lieber von [[Marktwerten|market-value]]. Diese werden aus den erwarteten künftigen Zahlungsströmen berechnet, abgezinst auf heute. Marktwerte sind die Preise, die Käufer für ein Produkt bezahlen.",
-      "source": {
-        "chapter": "1 Introduction to Finance",
-        "section": "1.8 Concepts of Time and Value",
-        "bookPage": 30,
-        "pdfPage": 45
-      }
-    },
-    {
-      "id": "m01-l03-17",
-      "type": "info",
-      "title": "Ökonomischer Wert",
-      "text": "Der [[ökonomische Wert|economic-value]] ist das, was Käufer tatsächlich zu zahlen **bereit** wären. Ein Kinoticket kostet z. B. 10 $, manche würden für das Erlebnis aber weit mehr zahlen.\n\nMerksatz aus dem Buch: Der Marktwert ist, was du zahlen **musst**; der ökonomische Wert ist, was du zu zahlen **bereit** bist. Er ist in der Regel mindestens so hoch wie der Marktwert.",
-      "source": {
-        "chapter": "1 Introduction to Finance",
-        "section": "1.8 Concepts of Time and Value",
-        "bookPage": 30,
-        "pdfPage": 45
-      }
-    },
-    {
-      "id": "m01-l03-18",
-      "type": "tf",
-      "statement": "Der ökonomische Wert eines Guts ist in der Regel mindestens so hoch wie sein Marktwert.",
-      "answer": true,
-      "explanation": "Richtig. Marktwert ist, was man zahlen muss; ökonomischer Wert ist, was man zu zahlen bereit ist – und der ist im Allgemeinen mindestens so hoch.",
-      "source": {
-        "chapter": "1 Introduction to Finance",
-        "section": "1.8 Concepts of Time and Value",
-        "bookPage": 30,
-        "pdfPage": 45
-      }
+     "type": "box",
+     "kind": "merke",
+     "text": "**Finanzinstrument** = handelbares Finanzprodukt, über das Geld vom Geldgeber zum Geldnehmer fließt. Grobe Einteilung: **kurzfristig** (unter einem Jahr) oder **langfristig**."
     }
-  ]
+   ],
+   "sources": [
+    {
+     "q": "openstax",
+     "chapter": "1 Introduction to Finance",
+     "section": "1.7 Financial Instruments",
+     "bookPage": 25,
+     "pdfPage": 40
+    },
+    {
+     "q": "openstax",
+     "chapter": "1 Introduction to Finance",
+     "section": "1.7 Financial Instruments",
+     "bookPage": 26,
+     "pdfPage": 41
+    },
+    {
+     "q": "openstax",
+     "chapter": "1 Introduction to Finance",
+     "section": "1.7 Financial Instruments",
+     "bookPage": 27,
+     "pdfPage": 42
+    },
+    {
+     "q": "libretexts",
+     "chapter": "12 Investment Basics — Stocks, Bonds, Mutual Funds, and Money Markets",
+     "section": "12.1 Introduction to Investment Vehicles and Asset Classes",
+     "pdfPage": 116
+    }
+   ],
+   "tasks": [
+    {
+     "id": "m01-l03-s1-a1",
+     "type": "mc",
+     "question": "Was ist ein Finanzinstrument?",
+     "options": [
+      "Ein handelbares Finanzprodukt, über das Geld vom Geldgeber zum Geldnehmer fließt",
+      "Ein Gerät, mit dem Banken Geld zählen",
+      "Ein Gesetz, das den Handel an Finanzmärkten regelt",
+      "Ein anderes Wort für Bargeld"
+     ],
+     "answer": 0,
+     "explanation": "Finanzinstrumente sind die Produkte, die auf Finanzmärkten gehandelt werden. Über sie bekommen Staaten und Unternehmen das Geld, das sie brauchen.",
+     "sources": [
+      {
+       "q": "openstax",
+       "chapter": "1 Introduction to Finance",
+       "section": "1.7 Financial Instruments",
+       "bookPage": 25,
+       "pdfPage": 40
+      },
+      {
+       "q": "libretexts",
+       "chapter": "12 Investment Basics — Stocks, Bonds, Mutual Funds, and Money Markets",
+       "section": "12.1 Introduction to Investment Vehicles and Asset Classes",
+       "pdfPage": 116
+      }
+     ]
+    },
+    {
+     "id": "m01-l03-s1-a2",
+     "type": "tf",
+     "statement": "Kurzfristige Finanzinstrumente laufen laut OpenStax weniger als ein Jahr, manchmal nur über Nacht.",
+     "answer": true,
+     "explanation": "OpenStax beschreibt kurzfristige Instrumente genau so: Dauer unter einem Jahr, im Extremfall nur eine Nacht.",
+     "sources": [
+      {
+       "q": "openstax",
+       "chapter": "1 Introduction to Finance",
+       "section": "1.7 Financial Instruments",
+       "bookPage": 25,
+       "pdfPage": 40
+      }
+     ]
+    },
+    {
+     "id": "m01-l03-s1-a3",
+     "type": "multi",
+     "question": "Welche Eigenschaften haben kurzfristige Finanzinstrumente laut OpenStax? Wähle alle passenden Antworten.",
+     "options": [
+      "Sie machen den Käufer zum Miteigentümer einer Firma.",
+      "Sie laufen weniger als ein Jahr.",
+      "Sie laufen mindestens 20 Jahre.",
+      "Ein Zahlungsausfall ist sehr unwahrscheinlich.",
+      "Sie lassen sich schnell und nahe am aktuellen Wert verkaufen."
+     ],
+     "answers": [
+      1,
+      3,
+      4
+     ],
+     "explanation": "Kurz, sehr wahrscheinlich pünktlich bezahlt und schnell verkäuflich: Das sind die drei Merkmale aus OpenStax. Miteigentum gibt es nur bei Beteiligungen, und 20 Jahre wären langfristig.",
+     "sources": [
+      {
+       "q": "openstax",
+       "chapter": "1 Introduction to Finance",
+       "section": "1.7 Financial Instruments",
+       "bookPage": 25,
+       "pdfPage": 40
+      }
+     ]
+    },
+    {
+     "id": "m01-l03-s1-a4",
+     "type": "match",
+     "question": "Ordne jedem Begriff die passende Beschreibung zu.",
+     "pairs": [
+      {
+       "left": "Kurzfristiges Instrument",
+       "right": "läuft weniger als ein Jahr"
+      },
+      {
+       "left": "Langfristiges Instrument",
+       "right": "läuft länger, Rückzahlung je nach Herausgeber unterschiedlich sicher"
+      },
+      {
+       "left": "Schuldtitel",
+       "right": "Geld wird verliehen"
+      },
+      {
+       "left": "Beteiligung",
+       "right": "man wird Miteigentümer"
+      }
+     ],
+     "explanation": "OpenStax teilt Finanzinstrumente zuerst nach der Dauer ein. Die langfristigen trennt das Buch dann in Schuldtitel und Beteiligungen.",
+     "sources": [
+      {
+       "q": "openstax",
+       "chapter": "1 Introduction to Finance",
+       "section": "1.7 Financial Instruments",
+       "bookPage": 25,
+       "pdfPage": 40
+      },
+      {
+       "q": "openstax",
+       "chapter": "1 Introduction to Finance",
+       "section": "1.7 Financial Instruments",
+       "bookPage": 27,
+       "pdfPage": 42
+      }
+     ]
+    },
+    {
+     "id": "m01-l03-s1-a5",
+     "type": "read",
+     "question": "Welche Instrumente aus der Tabelle sind nach OpenStax langfristig?",
+     "table": {
+      "head": [
+       "Instrument",
+       "Dauer"
+      ],
+      "rows": [
+       [
+        "A",
+        "3 Monate"
+       ],
+       [
+        "B",
+        "10 Jahre"
+       ],
+       [
+        "C",
+        "über Nacht"
+       ],
+       [
+        "D",
+        "30 Jahre"
+       ]
+      ]
+     },
+     "options": [
+      "A und C",
+      "nur C",
+      "B und D"
+     ],
+     "answer": 2,
+     "explanation": "Kurzfristig heißt: unter einem Jahr. A und C sind daher kurzfristig, B und D mit 10 und 30 Jahren langfristig.",
+     "sources": [
+      {
+       "q": "openstax",
+       "chapter": "1 Introduction to Finance",
+       "section": "1.7 Financial Instruments",
+       "bookPage": 25,
+       "pdfPage": 40
+      },
+      {
+       "q": "openstax",
+       "chapter": "1 Introduction to Finance",
+       "section": "1.7 Financial Instruments",
+       "bookPage": 27,
+       "pdfPage": 42
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "m01-l03-s2",
+   "title": "Eigenkapital und Fremdkapital: Aktie und Anleihe als Grundtypen",
+   "blocks": [
+    {
+     "type": "text",
+     "text": "Ein Unternehmen kann sich auf zwei Arten langfristig Geld beschaffen. OpenStax nennt die Mischung aus beiden die Kapitalstruktur einer Firma.\n\n[[eigenkapital]] (Equity) ist **Geld, das die Eigentümer in die Firma stecken**. Wer es gibt, wird Miteigentümer. Der Grundtyp dafür ist die [[aktie]] (Stock): **Eine Aktie ist ein Anteil am Eigentum eines Unternehmens.** Was eine Aktie einbringt, legt kein Vertrag fest. Vielleicht zahlt die Firma regelmäßig einen Teil ihres Gewinns an die Eigentümer aus, vielleicht nicht. Auch zu welchem Preis du die Aktie später verkaufen kannst, garantiert niemand. Dafür hast du die Chance, dass ihr Wert steigt.\n\n[[fremdkapital]] (Debt) ist **geliehenes Geld, das zurückgezahlt werden muss**. Der Grundtyp dafür ist die [[anleihe]] (Bond): **Mit einer Anleihe leihst du einem Staat oder einem Unternehmen Geld.** Ein Vertrag legt fest, wann und wie viel gezahlt wird. Am Ende bekommst du den geliehenen Betrag zurück.\n\nDaraus folgt ein wichtiger Unterschied, den beide Bücher betonen: **Die Zahlungen aus Aktien sind unsicherer als die aus Anleihen.** LibreTexts beschreibt Anleihen deshalb als planbarer und meist sicherer als Aktien."
+    },
+    {
+     "type": "table",
+     "head": [
+      "",
+      "Aktie",
+      "Anleihe"
+     ],
+     "rows": [
+      [
+       "Art des Geldes",
+       "Eigenkapital",
+       "Fremdkapital"
+      ],
+      [
+       "Du bist …",
+       "Miteigentümer",
+       "Geldgeber"
+      ],
+      [
+       "Zahlungen an dich",
+       "nicht vertraglich festgelegt",
+       "vertraglich festgelegt"
+      ],
+      [
+       "Am Ende",
+       "kein fester Rückzahlungsbetrag",
+       "geliehener Betrag kommt zurück"
+      ]
+     ],
+     "caption": "Aktie und Anleihe im Vergleich (nach OpenStax 1.7 und LibreTexts 12.1)"
+    },
+    {
+     "type": "box",
+     "kind": "ausblick",
+     "text": "Wie man Aktien und Anleihen bewertet und auswählt: Mehr dazu in Modul 4."
+    }
+   ],
+   "sources": [
+    {
+     "q": "openstax",
+     "chapter": "1 Introduction to Finance",
+     "section": "1.1 What Is Finance?",
+     "bookPage": 9,
+     "pdfPage": 24
+    },
+    {
+     "q": "openstax",
+     "chapter": "1 Introduction to Finance",
+     "section": "1.7 Financial Instruments",
+     "bookPage": 27,
+     "pdfPage": 42
+    },
+    {
+     "q": "openstax",
+     "chapter": "1 Introduction to Finance",
+     "section": "1.7 Financial Instruments",
+     "bookPage": 28,
+     "pdfPage": 43
+    },
+    {
+     "q": "libretexts",
+     "chapter": "12 Investment Basics — Stocks, Bonds, Mutual Funds, and Money Markets",
+     "section": "12.1 Introduction to Investment Vehicles and Asset Classes",
+     "pdfPage": 116
+    },
+    {
+     "q": "libretexts",
+     "chapter": "12 Investment Basics — Stocks, Bonds, Mutual Funds, and Money Markets",
+     "section": "12.4 Chapter 12 Summary",
+     "pdfPage": 125
+    }
+   ],
+   "tasks": [
+    {
+     "id": "m01-l03-s2-a1",
+     "type": "match",
+     "question": "Ordne jedem Begriff die passende Beschreibung zu.",
+     "pairs": [
+      {
+       "left": "Eigenkapital",
+       "right": "Geld, das die Eigentümer in die Firma stecken"
+      },
+      {
+       "left": "Fremdkapital",
+       "right": "geliehenes Geld, das zurückgezahlt werden muss"
+      },
+      {
+       "left": "Aktie",
+       "right": "Anteil am Eigentum eines Unternehmens"
+      },
+      {
+       "left": "Anleihe",
+       "right": "Geld, das du einem Staat oder einer Firma leihst"
+      }
+     ],
+     "explanation": "Eigenkapital kommt von Eigentümern, sein Grundtyp ist die Aktie. Fremdkapital ist geliehen, sein Grundtyp ist die Anleihe.",
+     "sources": [
+      {
+       "q": "openstax",
+       "chapter": "1 Introduction to Finance",
+       "section": "1.7 Financial Instruments",
+       "bookPage": 27,
+       "pdfPage": 42
+      },
+      {
+       "q": "libretexts",
+       "chapter": "12 Investment Basics — Stocks, Bonds, Mutual Funds, and Money Markets",
+       "section": "12.1 Introduction to Investment Vehicles and Asset Classes",
+       "pdfPage": 116
+      }
+     ]
+    },
+    {
+     "id": "m01-l03-s2-a2",
+     "type": "tf",
+     "statement": "Bei einer Aktie ist vertraglich festgelegt, wie viel Geld du jedes Jahr bekommst.",
+     "answer": false,
+     "explanation": "Laut OpenStax garantiert kein Vertrag die Zahlungen aus einer Aktie oder ihren späteren Verkaufspreis. Feste Zahlungen gibt es bei Anleihen.",
+     "sources": [
+      {
+       "q": "openstax",
+       "chapter": "1 Introduction to Finance",
+       "section": "1.7 Financial Instruments",
+       "bookPage": 27,
+       "pdfPage": 42
+      }
+     ]
+    },
+    {
+     "id": "m01-l03-s2-a3",
+     "type": "gap",
+     "text": "Wer eine Aktie kauft, wird {0}. Wer eine Anleihe kauft, wird {1}.",
+     "gaps": [
+      {
+       "options": [
+        "Miteigentümer",
+        "Mitarbeiter",
+        "Kunde"
+       ],
+       "answer": 0
+      },
+      {
+       "options": [
+        "Eigentümer",
+        "Geldgeber",
+        "Chef"
+       ],
+       "answer": 1
+      }
+     ],
+     "explanation": "Eine Aktie ist ein Eigentumsanteil. Mit einer Anleihe leihst du Geld und bist damit Geldgeber, nicht Eigentümer.",
+     "sources": [
+      {
+       "q": "libretexts",
+       "chapter": "12 Investment Basics — Stocks, Bonds, Mutual Funds, and Money Markets",
+       "section": "12.1 Introduction to Investment Vehicles and Asset Classes",
+       "pdfPage": 116
+      },
+      {
+       "q": "libretexts",
+       "chapter": "12 Investment Basics — Stocks, Bonds, Mutual Funds, and Money Markets",
+       "section": "12.4 Chapter 12 Summary",
+       "pdfPage": 125
+      }
+     ]
+    },
+    {
+     "id": "m01-l03-s2-a4",
+     "type": "calc",
+     "question": "Eine Firma braucht 1.000.000 € für eine neue Halle. 600.000 € kommen von den Eigentümern über neue Aktien, den Rest leiht sie sich über Anleihen. Wie viel Fremdkapital nimmt sie auf?",
+     "answer": 400000,
+     "unit": "€",
+     "tolerance": 0.01,
+     "explanation": "1.000.000 € − 600.000 € = 400.000 €. Das geliehene Geld über Anleihen ist Fremdkapital.",
+     "sources": [
+      {
+       "q": "openstax",
+       "chapter": "1 Introduction to Finance",
+       "section": "1.1 What Is Finance?",
+       "bookPage": 9,
+       "pdfPage": 24
+      },
+      {
+       "q": "openstax",
+       "chapter": "1 Introduction to Finance",
+       "section": "1.7 Financial Instruments",
+       "bookPage": 27,
+       "pdfPage": 42
+      }
+     ]
+    },
+    {
+     "id": "m01-l03-s2-a5",
+     "type": "error",
+     "question": "Welche Aussage stimmt NICHT?",
+     "options": [
+      "Eine Aktie ist ein Anteil am Eigentum eines Unternehmens.",
+      "Bei einer Anleihe legt ein Vertrag die Zahlungen fest.",
+      "Eine Anleihe macht dich zum Miteigentümer der Firma.",
+      "Zahlungen aus Aktien sind unsicherer als die aus Anleihen."
+     ],
+     "answer": 2,
+     "explanation": "Mit einer Anleihe leihst du Geld, du wirst nicht Eigentümer. Miteigentümer wird, wer eine Aktie kauft.",
+     "sources": [
+      {
+       "q": "openstax",
+       "chapter": "1 Introduction to Finance",
+       "section": "1.7 Financial Instruments",
+       "bookPage": 27,
+       "pdfPage": 42
+      },
+      {
+       "q": "libretexts",
+       "chapter": "12 Investment Basics — Stocks, Bonds, Mutual Funds, and Money Markets",
+       "section": "12.1 Introduction to Investment Vehicles and Asset Classes",
+       "pdfPage": 116
+      }
+     ]
+    },
+    {
+     "id": "m01-l03-s2-a6",
+     "type": "mc",
+     "question": "Warum gelten die Zahlungen aus Aktien laut OpenStax als unsicherer als die aus Anleihen?",
+     "options": [
+      "Weil Aktien nur kurzfristig laufen",
+      "Weil kein Vertrag Höhe und Zeitpunkt der Zahlungen oder den Verkaufspreis garantiert",
+      "Weil Aktien nur vom Staat ausgegeben werden",
+      "Weil Anleihen nie zurückgezahlt werden"
+     ],
+     "answer": 1,
+     "explanation": "Bei Anleihen regelt ein Vertrag alle Zahlungen. Bei Aktien gibt es so einen Vertrag nicht, deshalb sind ihre Zahlungen schwerer vorherzusagen.",
+     "sources": [
+      {
+       "q": "openstax",
+       "chapter": "1 Introduction to Finance",
+       "section": "1.7 Financial Instruments",
+       "bookPage": 27,
+       "pdfPage": 42
+      },
+      {
+       "q": "openstax",
+       "chapter": "1 Introduction to Finance",
+       "section": "1.7 Financial Instruments",
+       "bookPage": 28,
+       "pdfPage": 43
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "m01-l03-s3",
+   "title": "Sparen oder Investieren?",
+   "blocks": [
+    {
+     "type": "text",
+     "text": "[[sparen]] (Saving) und [[investieren]] (Investing) klingen ähnlich. LibreTexts trennt sie aber klar nach ihrem Zweck.\n\n**Sparen** heißt: Du legst Geld sicher zurück für **kurz- und mittelfristige Ziele**, zum Beispiel eine Reserve für Notfälle, einen Urlaub oder einen geplanten Kauf. Gespartes Geld gibt dir Sicherheit. Du kannst Überraschungen bezahlen, ohne Schulden machen zu müssen.\n\n**Investieren** heißt: Du steckst Geld in Vermögenswerte wie Aktien oder Anleihen, **in der Erwartung, dass es mit der Zeit mehr wird**. Mehr werden kann es auf zwei Wegen: Der Wert steigt, oder die Anlage bringt laufend Zahlungen. Investieren dient vor allem **langfristigen Zielen**. OpenStax beschreibt Investments ähnlich: Produkte und Vorgänge, mit denen man Vermögen schafft und vermehrt.\n\nWas passt, hängt vom Zeithorizont ab. OpenStax erklärt: **Bei kurzfristigen Zielen ist es am wichtigsten, dass das eingesetzte Geld erhalten bleibt.** Bei langfristigen Zielen bleibt genug Zeit, um schwache Phasen auszugleichen. Dafür ist das Ergebnis unsicherer.\n\nIm Grunde ist es eine Entscheidung zwischen **Verbrauch heute und Verbrauch später**, sagt OpenStax. Wer heute verzichtet, kann später mehr haben, weiß aber nicht sicher, wie viel."
+    },
+    {
+     "type": "box",
+     "kind": "merke",
+     "text": "**Sparen** = Geld sicher zurücklegen für kurz- und mittelfristige Ziele. **Investieren** = Geld einsetzen, damit es langfristig mehr wird; das Ergebnis ist dabei unsicherer."
+    },
+    {
+     "type": "box",
+     "kind": "rueckblick",
+     "text": "Kurz-, mittel- und langfristige Ziele hast du in Lektion 1 kennengelernt.",
+     "link": "m01-l01-s2"
+    }
+   ],
+   "sources": [
+    {
+     "q": "libretexts",
+     "chapter": "1 Introduction to Personal Financial Planning",
+     "section": "1.3 Key Components of a Personal Financial Plan",
+     "pdfPage": 12
+    },
+    {
+     "q": "libretexts",
+     "chapter": "12 Investment Basics — Stocks, Bonds, Mutual Funds, and Money Markets",
+     "section": "12.1 Introduction to Investment Vehicles and Asset Classes",
+     "pdfPage": 116
+    },
+    {
+     "q": "libretexts",
+     "chapter": "12 Investment Basics — Stocks, Bonds, Mutual Funds, and Money Markets",
+     "section": "12.4 Chapter 12 Summary",
+     "pdfPage": 125
+    },
+    {
+     "q": "openstax",
+     "chapter": "1 Introduction to Finance",
+     "section": "1.1 What Is Finance?",
+     "bookPage": 9,
+     "pdfPage": 24
+    },
+    {
+     "q": "openstax",
+     "chapter": "1 Introduction to Finance",
+     "section": "1.8 Concepts of Time and Value",
+     "bookPage": 28,
+     "pdfPage": 43
+    },
+    {
+     "q": "openstax",
+     "chapter": "1 Introduction to Finance",
+     "section": "1.8 Concepts of Time and Value",
+     "bookPage": 29,
+     "pdfPage": 44
+    }
+   ],
+   "tasks": [
+    {
+     "id": "m01-l03-s3-a1",
+     "type": "mc",
+     "question": "Wofür ist Sparen laut LibreTexts vor allem gedacht?",
+     "options": [
+      "Nur für die Altersvorsorge in 40 Jahren",
+      "Für den Kauf von Firmenanteilen",
+      "Für kurz- und mittelfristige Ziele wie eine Reserve für Notfälle",
+      "Um möglichst schnell reich zu werden"
+     ],
+     "answer": 2,
+     "explanation": "LibreTexts ordnet das Sparen kurz- und mittelfristigen Bedürfnissen zu, etwa Notfällen, Urlaub oder geplanten Käufen. Langfristige Ziele sind das Feld des Investierens.",
+     "sources": [
+      {
+       "q": "libretexts",
+       "chapter": "1 Introduction to Personal Financial Planning",
+       "section": "1.3 Key Components of a Personal Financial Plan",
+       "pdfPage": 12
+      }
+     ]
+    },
+    {
+     "id": "m01-l03-s3-a2",
+     "type": "multi",
+     "question": "Welche Ziele passen nach LibreTexts eher zum Investieren? Wähle alle passenden Antworten.",
+     "options": [
+      "Altersvorsorge in 30 Jahren",
+      "Urlaub im nächsten Sommer",
+      "Vermögen über 15 Jahre aufbauen",
+      "Reserve für eine plötzliche Reparatur",
+      "Geplanter Kauf in 6 Monaten"
+     ],
+     "answers": [
+      0,
+      2
+     ],
+     "explanation": "Investieren dient langfristigen Zielen. Urlaub, Reparatur-Reserve und ein Kauf in 6 Monaten sind kurzfristig und passen zum Sparen.",
+     "sources": [
+      {
+       "q": "libretexts",
+       "chapter": "1 Introduction to Personal Financial Planning",
+       "section": "1.3 Key Components of a Personal Financial Plan",
+       "pdfPage": 12
+      },
+      {
+       "q": "libretexts",
+       "chapter": "12 Investment Basics — Stocks, Bonds, Mutual Funds, and Money Markets",
+       "section": "12.1 Introduction to Investment Vehicles and Asset Classes",
+       "pdfPage": 116
+      }
+     ]
+    },
+    {
+     "id": "m01-l03-s3-a3",
+     "type": "tf",
+     "statement": "Bei kurzfristigen Zielen ist laut OpenStax am wichtigsten, dass das eingesetzte Geld erhalten bleibt.",
+     "answer": true,
+     "explanation": "Wer das Geld bald braucht, hat keine Zeit, Verluste auszugleichen. Deshalb steht bei kurzfristigen Zielen der Erhalt des Geldes im Vordergrund.",
+     "sources": [
+      {
+       "q": "openstax",
+       "chapter": "1 Introduction to Finance",
+       "section": "1.8 Concepts of Time and Value",
+       "bookPage": 29,
+       "pdfPage": 44
+      }
+     ]
+    },
+    {
+     "id": "m01-l03-s3-a4",
+     "type": "case",
+     "lena": true,
+     "question": "Lena braucht ihre 5.000 € mindestens 10 Jahre lang nicht. Zu welchem Begriff passt dieses Ziel nach LibreTexts eher?",
+     "options": [
+      "Zum Sparen, weil es ein kurzfristiges Ziel ist",
+      "Zum Investieren, weil es ein langfristiges Ziel ist",
+      "Zu keinem von beiden, weil Lena das Geld sofort ausgeben sollte"
+     ],
+     "answer": 1,
+     "explanation": "Lenas Zeithorizont ist langfristig, und dafür sieht LibreTexts das Investieren vor. Lena ordnet das nur ein. Angelegt wird in Modul 1 noch nichts.",
+     "sources": [
+      {
+       "q": "libretexts",
+       "chapter": "12 Investment Basics — Stocks, Bonds, Mutual Funds, and Money Markets",
+       "section": "12.1 Introduction to Investment Vehicles and Asset Classes",
+       "pdfPage": 116
+      },
+      {
+       "q": "libretexts",
+       "chapter": "1 Introduction to Personal Financial Planning",
+       "section": "1.3 Key Components of a Personal Financial Plan",
+       "pdfPage": 12
+      }
+     ]
+    },
+    {
+     "id": "m01-l03-s3-a5",
+     "type": "gap",
+     "text": "Laut OpenStax ist die Wahl zwischen Ausgeben und Zurücklegen eine Wahl zwischen Verbrauch {0} und Verbrauch {1}.",
+     "gaps": [
+      {
+       "options": [
+        "heute",
+        "nie",
+        "gestern"
+       ],
+       "answer": 0
+      },
+      {
+       "options": [
+        "doppelt",
+        "sofort",
+        "später"
+       ],
+       "answer": 2
+      }
+     ],
+     "explanation": "Wer heute verzichtet, verschiebt seinen Verbrauch in die Zukunft. Dafür kann er später mehr haben, aber nicht mit Sicherheit.",
+     "sources": [
+      {
+       "q": "openstax",
+       "chapter": "1 Introduction to Finance",
+       "section": "1.8 Concepts of Time and Value",
+       "bookPage": 28,
+       "pdfPage": 43
+      },
+      {
+       "q": "openstax",
+       "chapter": "1 Introduction to Finance",
+       "section": "1.8 Concepts of Time and Value",
+       "bookPage": 29,
+       "pdfPage": 44
+      }
+     ]
+    },
+    {
+     "id": "m01-l03-s3-a6",
+     "type": "error",
+     "question": "Welche Aussage stimmt NICHT?",
+     "options": [
+      "Investiertes Geld wird sicher mehr.",
+      "Investiertes Geld kann mehr werden, wenn der Wert der Anlage steigt.",
+      "Investiertes Geld kann mehr werden, wenn die Anlage laufend Zahlungen bringt.",
+      "Bei langfristigen Zielen bleibt Zeit, schwache Phasen auszugleichen."
+     ],
+     "answer": 0,
+     "explanation": "Investieren geschieht in der Erwartung, dass das Geld mehr wird, eine Garantie gibt es nicht. Die anderen Aussagen stehen so in LibreTexts und OpenStax.",
+     "sources": [
+      {
+       "q": "libretexts",
+       "chapter": "12 Investment Basics — Stocks, Bonds, Mutual Funds, and Money Markets",
+       "section": "12.1 Introduction to Investment Vehicles and Asset Classes",
+       "pdfPage": 116
+      },
+      {
+       "q": "openstax",
+       "chapter": "1 Introduction to Finance",
+       "section": "1.8 Concepts of Time and Value",
+       "bookPage": 29,
+       "pdfPage": 44
+      }
+     ]
+    }
+   ]
+  }
+ ]
 }

@@ -1,267 +1,676 @@
 {
   "id": "m01-l09",
-  "title": "Rendite und Zinsstrukturkurve",
-  "summary": "Der Kuponzins und die Rendite bestimmen, ob eine Anleihe über oder unter ihrem Nennwert gehandelt wird, und die Yield Curve zeigt die Renditen über verschiedene Laufzeiten als wichtigen Konjunkturindikator.",
-  "cards": [
+  "title": "Einfacher Zins und Zinseszins",
+  "summary": "Beim einfachen Zins gibt es Zinsen nur auf das Anfangskapital, beim Zinseszins auch auf die bisherigen Zinsen, und mit FV = PV × (1 + r)ⁿ rechnest du aus, wie stark Geld dadurch wächst.",
+  "sections": [
     {
-      "id": "m01-l09-01",
-      "type": "info",
-      "title": "Der Kuponzins",
-      "text": "Der [[Kuponzins|coupon-rate]] legt fest, wie hoch die Zinszahlungen (Kupons) einer Anleihe sind. Er wird immer als Jahreszins angegeben, auch wenn öfter gezahlt wird.\n\nBei halbjährlichen Anleihen – der häufigsten Art bei Unternehmen und Staaten – gilt: **Nennwert × Kuponzins ÷ 2** pro Zahlung.",
-      "source": {
-        "chapter": "10 Bonds and Bond Valuation",
-        "section": "10.2 Bond Valuation",
-        "bookPage": 296,
-        "pdfPage": 311
-      }
-    },
-    {
-      "id": "m01-l09-02",
-      "type": "calc",
-      "question": "Eine Anleihe hat einen Nennwert von 1.000 $ und einen Kuponzins von 3 % pro Jahr. Die Kupons werden halbjährlich gezahlt. Wie hoch ist eine einzelne Kuponzahlung?",
-      "answer": 15,
-      "tolerance": 0.01,
-      "unit": "$",
-      "explanation": "Rechenweg: 1.000 $ × 0,03 ÷ 2 = 15 $ pro Halbjahr.",
-      "source": {
-        "chapter": "10 Bonds and Bond Valuation",
-        "section": "10.2 Bond Valuation",
-        "bookPage": 296,
-        "pdfPage": 311
-      }
-    },
-    {
-      "id": "m01-l09-03",
-      "type": "info",
-      "title": "Premium, Discount, Par",
-      "text": "Der Kurs einer Anleihe hängt vom Kuponzins und der Rendite bis Fälligkeit (Yield to Maturity, YTM) ab:\n\n• Kuponzins **über** YTM → Kurs über Nennwert: [[Premium Bond|premium-bond]].\n• Kuponzins **unter** YTM → Kurs unter Nennwert: [[Discount Bond|discount-bond]].\n• Kuponzins **gleich** YTM → Kurs zum Nennwert: [[Par Value Bond|par-value-bond]].",
-      "source": {
-        "chapter": "10 Bonds and Bond Valuation",
-        "section": "10.2 Bond Valuation",
-        "bookPage": 296,
-        "pdfPage": 311
-      }
-    },
-    {
-      "id": "m01-l09-04",
-      "type": "match",
-      "question": "Ordne die Situation dem Anleihetyp zu.",
-      "pairs": [
+      "title": "Einfacher Zins",
+      "blocks": [
         {
-          "left": "Kuponzins liegt über der YTM",
-          "right": "Premium Bond – Kurs über Nennwert"
+          "type": "text",
+          "text": "Wie viele Zinsen bringt ein Betrag in einem Jahr? Die Rechnung ist einfach: Anfangsbetrag mal [[zinssatz]]. Den Anfangsbetrag nennt man auch Kapital (Principal).\n\nOpenStax zeigt das so: 1.000 $ zu 4 % bringen in einem Jahr 1.000 $ × 0,04 = 40 $ Zinsen. LibreTexts rechnet mit 1.000 $ zu 3 %: Nach einem Jahr stehen 1.030 $ auf dem Konto.\n\nBeim [[einfachen Zins|einfacher-zins]] (Simple Interest) gibt es **Zinsen immer nur auf das ursprüngliche Kapital**. Die Zinsen, die schon dazugekommen sind, bringen selbst keine weiteren Zinsen. Deshalb kommt jedes Jahr genau derselbe Betrag dazu. Das Guthaben wächst gleichmäßig, wie eine Treppe mit gleich hohen Stufen.\n\nSo rechnest du:\n- Zinsen = Kapital × Zinssatz × Anzahl der Jahre\n- [[endwert]] = Kapital + Zinsen\n\nOpenStax weist darauf hin: Im ersten Jahr gilt immer der einfache Zins, denn es gibt noch keine alten Zinsen, die selbst etwas bringen könnten. Erst ab dem zweiten Jahr macht es einen Unterschied, ob auch die Zinsen verzinst werden. Das ist das Thema des nächsten Abschnitts."
         },
         {
-          "left": "Kuponzins liegt unter der YTM",
-          "right": "Discount Bond – Kurs unter Nennwert"
+          "type": "box",
+          "kind": "rueckblick",
+          "text": "In Lektion 5 hat Lena schon gerechnet: 5.000 € × 3 % = 150 € Zinsen im ersten Jahr.",
+          "link": "m01-l05-s2",
+          "lena": true
         },
         {
-          "left": "Kuponzins entspricht der YTM",
-          "right": "Par Value Bond – Kurs zum Nennwert"
+          "type": "box",
+          "kind": "lena",
+          "text": "Lena bekommt bei 3 % (Beispielzahl, keine Prognose) jedes Jahr 150 € auf ihre 5.000 €. Mit einfachem Zins hat sie nach 10 Jahren 5.000 € + 10 × 150 € = **6.500,00 €**."
         }
       ],
-      "explanation": "Ist der Kupon attraktiver als die geforderte Rendite, steigt der Kurs über den Nennwert – und umgekehrt.",
-      "source": {
-        "chapter": "10 Bonds and Bond Valuation",
-        "section": "10.2 Bond Valuation",
-        "bookPage": 296,
-        "pdfPage": 311
-      }
-    },
-    {
-      "id": "m01-l09-05",
-      "type": "info",
-      "title": "Zinsen und Kurse laufen gegenläufig",
-      "text": "Steigen die Zinsen bzw. die geforderte [[Rendite|yield-to-maturity]], fallen die Anleihekurse – und umgekehrt. Dieses umgekehrte Verhältnis ist laut Buch ein wichtiges Konzept für Anleger.\n\nWeil Zinsen schwanken und sich über die Zeit stark verändern können, sollte man verstehen, wie sich das auf den Wert von Anleihen auswirkt.",
-      "source": {
-        "chapter": "10 Bonds and Bond Valuation",
-        "section": "10.2 Bond Valuation",
-        "bookPage": 296,
-        "pdfPage": 311
-      }
-    },
-    {
-      "id": "m01-l09-06",
-      "type": "info",
-      "title": "Die Zinsstruktur",
-      "text": "Die erwarteten Renditen verschiedener Anleihen über unterschiedliche Laufzeiten nennt man [[Zinsstruktur|term-structure]] (Term Structure of Interest Rates).\n\nTrägt man diese Renditen gegen ihre Laufzeiten in ein Diagramm ein und verbindet die Punkte, entsteht die [[Yield Curve|yield-curve]] – die grafische Darstellung der Zinsstruktur.",
-      "source": {
-        "chapter": "10 Bonds and Bond Valuation",
-        "section": "10.3 Using the Yield Curve",
-        "bookPage": 297,
-        "pdfPage": 312
-      }
-    },
-    {
-      "id": "m01-l09-07",
-      "type": "info",
-      "title": "So ist die Yield Curve aufgebaut",
-      "text": "Auf der **y-Achse** stehen die Renditen, auf der **x-Achse** die Laufzeiten.\n\nFür eine aussagekräftige Kurve berechnet man die Renditen von Staatsanleihen für jede Restlaufzeit – 1 Jahr, 2 Jahre usw. Die Kurve für Staatsanleihen heißt auch [[risikofreie Zinskurve|risk-free-yield-curve]], weil bei ihnen kein Ausfall erwartet wird.",
-      "source": {
-        "chapter": "10 Bonds and Bond Valuation",
-        "section": "10.3 Using the Yield Curve",
-        "bookPage": 297,
-        "pdfPage": 312
-      }
-    },
-    {
-      "id": "m01-l09-08",
-      "type": "info",
-      "title": "Die normale Yield Curve",
-      "text": "Eine [[normale Yield Curve|normal-yield-curve]] steigt an: Je länger die Laufzeit, desto höher die Rendite.\n\nDer Grund: Mit längerer Laufzeit steigt das Risiko für den Anleger. Unternehmen bieten zudem meist höhere Renditen als der Staat, weil ihre Anleihen ausfallen können.",
-      "source": {
-        "chapter": "10 Bonds and Bond Valuation",
-        "section": "10.3 Using the Yield Curve",
-        "bookPage": 297,
-        "pdfPage": 312
-      }
-    },
-    {
-      "id": "m01-l09-09",
-      "type": "mc",
-      "question": "Was zeigt die Yield Curve auf der x-Achse?",
-      "options": [
-        "Die Renditen der Anleihen",
-        "Die Laufzeiten der Anleihen",
-        "Die Kurse der Anleihen",
-        "Die Ratings der Emittenten"
+      "sources": [
+        {
+          "q": "openstax",
+          "chapter": "7 Time Value of Money I: Single Payment Value",
+          "section": "7.2 Time Value of Money (TVM) Basics",
+          "bookPage": 193,
+          "pdfPage": 208
+        },
+        {
+          "q": "openstax",
+          "chapter": "7 Time Value of Money I: Single Payment Value",
+          "section": "7.2 Time Value of Money (TVM) Basics",
+          "bookPage": 194,
+          "pdfPage": 209
+        },
+        {
+          "q": "libretexts",
+          "chapter": "8 Banking, Interest Rates, and Financial Services",
+          "section": "8.2 Interest Rates and Their Impact on Loans, Savings, and Credit",
+          "pdfPage": 72
+        },
+        {
+          "q": "libretexts",
+          "chapter": "8 Banking, Interest Rates, and Financial Services",
+          "section": "8.4 Chapter 8 Summary (Review Questions)",
+          "pdfPage": 79
+        }
       ],
-      "answer": 1,
-      "explanation": "Die x-Achse zeigt die Laufzeiten, die y-Achse die Renditen.",
-      "source": {
-        "chapter": "10 Bonds and Bond Valuation",
-        "section": "10.3 Using the Yield Curve",
-        "bookPage": 297,
-        "pdfPage": 312
-      }
-    },
-    {
-      "id": "m01-l09-10",
-      "type": "info",
-      "title": "Level und Slope",
-      "text": "Die Form einer Yield Curve hat zwei Elemente:\n\n• **Level**: die Höhe der Renditen auf der y-Achse.\n• **Slope** (Steigung): der Unterschied zwischen kurz- und langfristigen Renditen.\n\nDie Steigung ergibt sich vor allem aus den Erwartungen der Anleger, wohin sich die Zinsen in der Wirtschaft entwickeln.",
-      "source": {
-        "chapter": "10 Bonds and Bond Valuation",
-        "section": "10.3 Using the Yield Curve",
-        "bookPage": 298,
-        "pdfPage": 313
-      }
-    },
-    {
-      "id": "m01-l09-11",
-      "type": "info",
-      "title": "Was eine steigende Kurve verrät",
-      "text": "Eine normale Kurve zeigt: Anleger verlangen für längere Laufzeiten mehr Rendite als Ausgleich für das Zinsänderungsrisiko.\n\nEine **steil** steigende Kurve gilt als Zeichen, dass Anleger hohe Inflation erwarten. Normale Kurven sieht man meist in Phasen wirtschaftlicher Expansion, wenn Wachstum und Inflation zunehmen.",
-      "source": {
-        "chapter": "10 Bonds and Bond Valuation",
-        "section": "10.3 Using the Yield Curve",
-        "bookPage": 298,
-        "pdfPage": 313
-      }
-    },
-    {
-      "id": "m01-l09-12",
-      "type": "tf",
-      "statement": "Normale (ansteigende) Yield Curves treten laut Buch meist in Phasen wirtschaftlicher Expansion auf.",
-      "answer": true,
-      "explanation": "Richtig. In einer wachsenden Wirtschaft ist es wahrscheinlicher, dass die künftigen Zinsen höher sind als die heutigen.",
-      "source": {
-        "chapter": "10 Bonds and Bond Valuation",
-        "section": "10.3 Using the Yield Curve",
-        "bookPage": 298,
-        "pdfPage": 313
-      }
-    },
-    {
-      "id": "m01-l09-13",
-      "type": "info",
-      "title": "Die inverse Yield Curve",
-      "text": "Bei einer [[inversen Yield Curve|inverted-yield-curve]] sind langfristige Renditen niedriger als kurzfristige – die Kurve fällt.\n\nDas gilt als ungewöhnlich. Historisch ging sie oft einem Rückgang der Wirtschaftsaktivität voraus; in den USA wird sie mit einer bevorstehenden Rezession in Verbindung gebracht. Anleger erwarten dann, dass die Zentralbank die Zinsen senkt.",
-      "source": {
-        "chapter": "10 Bonds and Bond Valuation",
-        "section": "10.3 Using the Yield Curve",
-        "bookPage": 299,
-        "pdfPage": 314
-      }
-    },
-    {
-      "id": "m01-l09-14",
-      "type": "mc",
-      "question": "Welche Form der Yield Curve wurde in den USA mit einer bevorstehenden Rezession in Verbindung gebracht?",
-      "options": [
-        "Normale (steigende) Kurve",
-        "Steil steigende Kurve",
-        "Inverse (fallende) Kurve"
+      "tasks": [
+        {
+          "id": "m01-l09-s1-a1",
+          "type": "calc",
+          "question": "Du legst 1.500 € zu 4 % einfachem Zins an. Wie viele Zinsen bekommst du in 3 Jahren insgesamt?",
+          "answer": 180,
+          "unit": "€",
+          "tolerance": 0.01,
+          "explanation": "Zinsen = 1.500 € × 0,04 × 3 = 180 €. Beim einfachen Zins kommen jedes Jahr dieselben 60 € dazu.",
+          "sources": [
+            {
+              "q": "openstax",
+              "chapter": "7 Time Value of Money I: Single Payment Value",
+              "section": "7.2 Time Value of Money (TVM) Basics",
+              "bookPage": 193,
+              "pdfPage": 208
+            }
+          ]
+        },
+        {
+          "id": "m01-l09-s1-a2",
+          "type": "case",
+          "lena": true,
+          "question": "Lena rechnet mit einfachem Zins: 5.000 € zu 3 % (Beispielzahl). Wie viel hat sie nach 10 Jahren?",
+          "options": [
+            "5.150,00 €",
+            "6.719,58 €",
+            "6.500,00 €",
+            "8.000,00 €"
+          ],
+          "answer": 2,
+          "explanation": "Jedes Jahr kommen 150 € dazu: 5.000 € + 10 × 150 € = 6.500,00 €. Die 6.719,58 € gelten für den Zinseszins.",
+          "sources": [
+            {
+              "q": "openstax",
+              "chapter": "7 Time Value of Money I: Single Payment Value",
+              "section": "7.2 Time Value of Money (TVM) Basics",
+              "bookPage": 193,
+              "pdfPage": 208
+            }
+          ]
+        },
+        {
+          "id": "m01-l09-s1-a3",
+          "type": "tf",
+          "statement": "Beim einfachen Zins bringen auch die bereits gutgeschriebenen Zinsen neue Zinsen.",
+          "answer": false,
+          "explanation": "Beim einfachen Zins gibt es Zinsen nur auf das ursprüngliche Kapital. Zinsen auf Zinsen gibt es erst beim Zinseszins.",
+          "sources": [
+            {
+              "q": "openstax",
+              "chapter": "7 Time Value of Money I: Single Payment Value",
+              "section": "7.2 Time Value of Money (TVM) Basics",
+              "bookPage": 194,
+              "pdfPage": 209
+            }
+          ]
+        },
+        {
+          "id": "m01-l09-s1-a4",
+          "type": "gap",
+          "text": "Beim einfachen Zins gilt: Zinsen = {0} × Zinssatz × {1}.",
+          "gaps": [
+            {
+              "options": [
+                "Endwert",
+                "Kapital",
+                "Inflation"
+              ],
+              "answer": 1
+            },
+            {
+              "options": [
+                "Anzahl der Jahre",
+                "Kaufkraft",
+                "Anzahl der Konten"
+              ],
+              "answer": 0
+            }
+          ],
+          "explanation": "Man nimmt das Anfangskapital mal den Zinssatz und mal die Anzahl der Jahre. Der Endwert kommt erst heraus, wenn man die Zinsen zum Kapital addiert.",
+          "sources": [
+            {
+              "q": "openstax",
+              "chapter": "7 Time Value of Money I: Single Payment Value",
+              "section": "7.2 Time Value of Money (TVM) Basics",
+              "bookPage": 193,
+              "pdfPage": 208
+            }
+          ]
+        },
+        {
+          "id": "m01-l09-s1-a5",
+          "type": "mc",
+          "question": "Warum macht es im ersten Jahr keinen Unterschied, ob einfacher Zins oder Zinseszins gilt?",
+          "options": [
+            "Weil es im ersten Jahr noch keine alten Zinsen gibt, die verzinst werden könnten",
+            "Weil im ersten Jahr keine Zinsen gezahlt werden",
+            "Weil der Zinssatz im ersten Jahr immer null ist",
+            "Weil Banken im ersten Jahr nur einfachen Zins kennen"
+          ],
+          "answer": 0,
+          "explanation": "Im ersten Jahr wird nur das Kapital verzinst, weil noch keine Zinsen angefallen sind. Erst ab dem zweiten Jahr können Zinsen selbst Zinsen bringen.",
+          "sources": [
+            {
+              "q": "openstax",
+              "chapter": "7 Time Value of Money I: Single Payment Value",
+              "section": "7.2 Time Value of Money (TVM) Basics",
+              "bookPage": 194,
+              "pdfPage": 209
+            }
+          ]
+        }
       ],
-      "answer": 2,
-      "explanation": "Eine inverse Kurve, bei der kurzfristige Renditen über langfristigen liegen, gilt historisch als Vorbote eines wirtschaftlichen Abschwungs.",
-      "source": {
-        "chapter": "10 Bonds and Bond Valuation",
-        "section": "10.3 Using the Yield Curve",
-        "bookPage": 299,
-        "pdfPage": 314
-      }
+      "id": "m01-l09-s1"
     },
     {
-      "id": "m01-l09-15",
-      "type": "info",
-      "title": "Beispiel: 2018 bis 2020",
-      "text": "Im August 2018 war die US-Yield-Curve normal und stieg an. Im März 2019 kehrte sie sich um: Kurzfristige Anleihen rentierten höher als langfristige. Das weckte Sorgen vor einer Rezession.\n\nDie inverse Form hielt bis ins Jahr 2020 an.",
-      "source": {
-        "chapter": "10 Bonds and Bond Valuation",
-        "section": "10.3 Using the Yield Curve",
-        "bookPage": 299,
-        "pdfPage": 314
-      }
+      "title": "Zinseszins: Zinsen auf Zinsen",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Was passiert, wenn du die Zinsen nicht abhebst, sondern auf dem Konto lässt? Dann bekommst du im nächsten Jahr Zinsen auf das Kapital **und** auf die bisherigen Zinsen. Das nennt man [[zinseszins]] (Compound Interest), oft kurz „Zinsen auf Zinsen“.\n\nOpenStax führt das Beispiel weiter: Die 1.040 $ nach dem ersten Jahr bleiben angelegt. Im zweiten Jahr gibt es 4 % auf 1.040 $, also 41,60 $. Davon sind 40 $ Zinsen auf das Kapital und 1,60 $ Zinsen auf die Zinsen des ersten Jahres. Nach zwei Jahren stehen 1.081,60 $ auf dem Konto. Mit einfachem Zins wären es nur 1.080 $.\n\nDie 1,60 $ wirken klein. Aber **der Zinseszins wird mit jedem Jahr größer**, denn die Zinsen kommen auf einen immer größeren Betrag. Das Geld wächst nicht gleichmäßig, sondern immer schneller.\n\nDer Zeitraum, nach dem Zinsen gutgeschrieben werden und ab dann selbst Zinsen bringen, heißt [[zinsperiode]] (Compounding Period). Steht nichts anderes dabei, ist laut OpenStax eine Zinsperiode ein Jahr. Zinsen können aber auch zum Beispiel vierteljährlich oder monatlich gutgeschrieben werden. Was das ändert, lernst du in Lektion 12.\n\nLibreTexts betont: Weil der Zinseszins Zeit braucht, belohnt er vor allem frühes und langes Sparen."
+        },
+        {
+          "type": "box",
+          "kind": "merke",
+          "text": "**Zinseszins heißt: Auch die Zinsen bringen Zinsen.** Dadurch wächst Geld mit der Zeit immer schneller."
+        }
+      ],
+      "sources": [
+        {
+          "q": "openstax",
+          "chapter": "7 Time Value of Money I: Single Payment Value",
+          "section": "7.2 Time Value of Money (TVM) Basics",
+          "bookPage": 194,
+          "pdfPage": 209
+        },
+        {
+          "q": "openstax",
+          "chapter": "7 Time Value of Money I: Single Payment Value",
+          "section": "7.2 Time Value of Money (TVM) Basics",
+          "bookPage": 195,
+          "pdfPage": 210
+        },
+        {
+          "q": "openstax",
+          "chapter": "7 Time Value of Money I: Single Payment Value",
+          "section": "7.3 Methods for Solving Time Value of Money Problems",
+          "bookPage": 203,
+          "pdfPage": 218
+        },
+        {
+          "q": "openstax",
+          "chapter": "7 Time Value of Money I: Single Payment Value",
+          "section": "7.4 Applications of TVM in Finance",
+          "bookPage": 218,
+          "pdfPage": 233
+        },
+        {
+          "q": "libretexts",
+          "chapter": "6 Applying Time Value of Money Concepts",
+          "section": "6.2 The Role of Compounding and Discounting in Financial Decisions",
+          "pdfPage": 51
+        },
+        {
+          "q": "libretexts",
+          "chapter": "6 Applying Time Value of Money Concepts",
+          "section": "6.4 Chapter 6 Summary (Key Terms)",
+          "pdfPage": 57
+        }
+      ],
+      "tasks": [
+        {
+          "id": "m01-l09-s2-a1",
+          "type": "mc",
+          "question": "Was versteht man unter Zinseszins?",
+          "options": [
+            "Zinsen, die nur im ersten Jahr gezahlt werden",
+            "Zinsen, die man für einen Kredit doppelt zahlt",
+            "Zinsen, die jedes Jahr gleich hoch sind",
+            "Zinsen auf das Kapital und auf die bisherigen Zinsen"
+          ],
+          "answer": 3,
+          "explanation": "Beim Zinseszins werden die gutgeschriebenen Zinsen mitverzinst. Deshalb spricht man von Zinsen auf Zinsen.",
+          "sources": [
+            {
+              "q": "openstax",
+              "chapter": "7 Time Value of Money I: Single Payment Value",
+              "section": "7.2 Time Value of Money (TVM) Basics",
+              "bookPage": 194,
+              "pdfPage": 209
+            },
+            {
+              "q": "libretexts",
+              "chapter": "6 Applying Time Value of Money Concepts",
+              "section": "6.2 The Role of Compounding and Discounting in Financial Decisions",
+              "pdfPage": 51
+            }
+          ]
+        },
+        {
+          "id": "m01-l09-s2-a2",
+          "type": "order",
+          "question": "Bringe die Schritte aus dem OpenStax-Beispiel (1.000 $ zu 4 %) in die richtige Reihenfolge.",
+          "items": [
+            "1.000 $ werden angelegt.",
+            "Nach einem Jahr kommen 40 $ Zinsen dazu: 1.040 $.",
+            "Im zweiten Jahr gibt es 4 % auf 1.040 $, also 41,60 $.",
+            "Nach zwei Jahren stehen 1.081,60 $ auf dem Konto."
+          ],
+          "explanation": "Erst wird das Kapital verzinst, dann der gewachsene Betrag. So entstehen im zweiten Jahr 1,60 $ Zinsen auf die Zinsen.",
+          "sources": [
+            {
+              "q": "openstax",
+              "chapter": "7 Time Value of Money I: Single Payment Value",
+              "section": "7.2 Time Value of Money (TVM) Basics",
+              "bookPage": 193,
+              "pdfPage": 208
+            },
+            {
+              "q": "openstax",
+              "chapter": "7 Time Value of Money I: Single Payment Value",
+              "section": "7.2 Time Value of Money (TVM) Basics",
+              "bookPage": 194,
+              "pdfPage": 209
+            }
+          ]
+        },
+        {
+          "id": "m01-l09-s2-a3",
+          "type": "calc",
+          "question": "500 € werden 2 Jahre zu 10 % mit Zinseszins angelegt. Wie hoch ist der Betrag nach 2 Jahren?",
+          "answer": 605,
+          "unit": "€",
+          "tolerance": 0.01,
+          "explanation": "Jahr 1: 500 € × 1,10 = 550 €. Jahr 2: 550 € × 1,10 = 605 €. Mit einfachem Zins wären es nur 600 €.",
+          "sources": [
+            {
+              "q": "openstax",
+              "chapter": "7 Time Value of Money I: Single Payment Value",
+              "section": "7.2 Time Value of Money (TVM) Basics",
+              "bookPage": 194,
+              "pdfPage": 209
+            }
+          ]
+        },
+        {
+          "id": "m01-l09-s2-a4",
+          "type": "tf",
+          "statement": "Wenn nichts anderes angegeben ist, gilt laut OpenStax eine Zinsperiode von einem Jahr.",
+          "answer": true,
+          "explanation": "OpenStax schreibt: Ist die Zinsperiode nicht genannt, nimmt man an, dass jährlich verzinst wird.",
+          "sources": [
+            {
+              "q": "openstax",
+              "chapter": "7 Time Value of Money I: Single Payment Value",
+              "section": "7.3 Methods for Solving Time Value of Money Problems",
+              "bookPage": 203,
+              "pdfPage": 218
+            }
+          ]
+        },
+        {
+          "id": "m01-l09-s2-a5",
+          "type": "gap",
+          "text": "Beim Zinseszins wächst das Geld {0}, beim einfachen Zins wächst es {1}.",
+          "gaps": [
+            {
+              "options": [
+                "immer schneller",
+                "gleichmäßig",
+                "gar nicht"
+              ],
+              "answer": 0
+            },
+            {
+              "options": [
+                "immer schneller",
+                "gleichmäßig",
+                "rückwärts"
+              ],
+              "answer": 1
+            }
+          ],
+          "explanation": "Beim einfachen Zins kommt jedes Jahr derselbe Betrag dazu. Beim Zinseszins wird der Zuwachs jedes Jahr größer.",
+          "sources": [
+            {
+              "q": "openstax",
+              "chapter": "7 Time Value of Money I: Single Payment Value",
+              "section": "7.2 Time Value of Money (TVM) Basics",
+              "bookPage": 195,
+              "pdfPage": 210
+            },
+            {
+              "q": "libretexts",
+              "chapter": "6 Applying Time Value of Money Concepts",
+              "section": "6.2 The Role of Compounding and Discounting in Financial Decisions",
+              "pdfPage": 51
+            }
+          ]
+        },
+        {
+          "id": "m01-l09-s2-a6",
+          "type": "error",
+          "question": "Welche Aussage über die Zinsperiode stimmt NICHT?",
+          "options": [
+            "Sie ist der Zeitraum, nach dem Zinsen gutgeschrieben werden.",
+            "Zinsen können auch monatlich gutgeschrieben werden.",
+            "Nach jeder Zinsperiode bringen die neuen Zinsen selbst Zinsen.",
+            "Eine Zinsperiode ist immer genau ein Monat."
+          ],
+          "answer": 3,
+          "explanation": "Eine Zinsperiode kann ein Jahr, ein Vierteljahr, ein Monat oder anders lang sein. Ohne Angabe nimmt man ein Jahr an.",
+          "sources": [
+            {
+              "q": "openstax",
+              "chapter": "7 Time Value of Money I: Single Payment Value",
+              "section": "7.3 Methods for Solving Time Value of Money Problems",
+              "bookPage": 203,
+              "pdfPage": 218
+            },
+            {
+              "q": "openstax",
+              "chapter": "7 Time Value of Money I: Single Payment Value",
+              "section": "7.4 Applications of TVM in Finance",
+              "bookPage": 218,
+              "pdfPage": 233
+            }
+          ]
+        }
+      ],
+      "id": "m01-l09-s2"
     },
     {
-      "id": "m01-l09-16",
-      "type": "info",
-      "title": "COVID-19 und die Rezession",
-      "text": "Am 21. Februar 2020 lagen die Renditen fünfjähriger Papiere sogar unter denen von einjährigen und dreimonatigen.\n\nDiese Inversion signalisierte den Beginn einer Rezession in den USA, verstärkt durch die COVID-19-Pandemie. Sie wurde die kürzeste US-Rezession seit Beginn der Aufzeichnungen.",
-      "source": {
-        "chapter": "10 Bonds and Bond Valuation",
-        "section": "10.3 Using the Yield Curve",
-        "bookPage": 300,
-        "pdfPage": 315
-      }
-    },
-    {
-      "id": "m01-l09-17",
-      "type": "info",
-      "title": "Die flache Yield Curve",
-      "text": "Eine [[flache Yield Curve|flat-yield-curve]] entsteht, wenn sich kurz- und langfristige Renditen kaum unterscheiden.\n\nSie hält meist nicht lange an und zeigt sich oft im Übergang zwischen normaler und inverser Form. Auch sehr niedrige Zinsen oder unkonventionelle Geldpolitik können zu einer flachen Kurve führen.",
-      "source": {
-        "chapter": "10 Bonds and Bond Valuation",
-        "section": "10.3 Using the Yield Curve",
-        "bookPage": 300,
-        "pdfPage": 315
-      }
-    },
-    {
-      "id": "m01-l09-18",
-      "type": "tf",
-      "statement": "Eine flache Yield Curve bleibt laut Buch meist über viele Jahre stabil bestehen.",
-      "answer": false,
-      "explanation": "Falsch. Eine flache Kurve ist meist nicht von Dauer und tritt oft im Übergang zwischen normaler und inverser Form auf.",
-      "source": {
-        "chapter": "10 Bonds and Bond Valuation",
-        "section": "10.3 Using the Yield Curve",
-        "bookPage": 300,
-        "pdfPage": 315
-      }
-    },
-    {
-      "id": "m01-l09-19",
-      "type": "info",
-      "title": "Warum die Yield Curve so wichtig ist",
-      "text": "Markttechniker, Broker und Analysten verfolgen die [[Yield Curve|yield-curve]] sehr genau.\n\nSie gilt als wichtiger Konjunkturindikator und spiegelt die Ideen, Einstellungen und Erwartungen von Privatanlegern und großen institutionellen Anlegern am Anleihemarkt wider.",
-      "source": {
-        "chapter": "10 Bonds and Bond Valuation",
-        "section": "10.3 Using the Yield Curve",
-        "bookPage": 301,
-        "pdfPage": 316
-      }
+      "title": "Die Formel FV = PV × (1 + r)ⁿ",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Für den Zinseszins gibt es eine kurze Formel. Sie steht in beiden Büchern:\n\n**FV = PV × (1 + r)ⁿ**\n\n- FV = [[endwert]] (Future Value)\n- PV = [[barwert]] (Present Value), also der Anfangsbetrag\n- r = [[zinssatz]] pro [[zinsperiode]], als Dezimalzahl (3 % = 0,03)\n- n = Anzahl der Zinsperioden\n\nDas „hoch n“ heißt: Man multipliziert n-mal mit (1 + r). Das Guthaben wächst also in jeder Periode um denselben Faktor.\n\nLibreTexts rechnet: 1.000 $ zu 5 % über 10 Jahre ergeben 1.000 $ × 1,05¹⁰ ≈ 1.628,89 $. OpenStax zeigt mit 1.000 $ zu 4 %: nach 10 Jahren rund 1.480 $, nach 50 Jahren sogar rund 7.107 $. **Je länger die Zeit und je höher der Zinssatz, desto größer der Endwert.**"
+        },
+        {
+          "type": "box",
+          "kind": "lena",
+          "text": "Lena rechnet mit 3 % (Beispielzahl, keine Prognose) über 10 Jahre:\nFV = 5.000 € × 1,03¹⁰ ≈ 5.000 € × 1,3439 = **6.719,58 €**\nMit einfachem Zins wären es 6.500,00 €. Der Zinseszins bringt ihr also 219,58 € mehr."
+        },
+        {
+          "type": "chart",
+          "kind": "line",
+          "title": "Lenas 5.000 € bei 3 %: einfacher Zins und Zinseszins",
+          "x": [
+            "0",
+            "1",
+            "2",
+            "3",
+            "4",
+            "5",
+            "6",
+            "7",
+            "8",
+            "9",
+            "10"
+          ],
+          "series": [
+            {
+              "name": "Einfacher Zins",
+              "values": [
+                5000,
+                5150,
+                5300,
+                5450,
+                5600,
+                5750,
+                5900,
+                6050,
+                6200,
+                6350,
+                6500
+              ]
+            },
+            {
+              "name": "Zinseszins",
+              "values": [
+                5000.0,
+                5150.0,
+                5304.5,
+                5463.64,
+                5627.54,
+                5796.37,
+                5970.26,
+                6149.37,
+                6333.85,
+                6523.87,
+                6719.58
+              ]
+            }
+          ],
+          "unit": "€",
+          "caption": "Selbst gerechnet: 5.000 € zu 3 % (Beispielzahl), Jahre 0 bis 10. Einfacher Zins: 5.000 € + Jahre × 150 €. Zinseszins: 5.000 € × 1,03ⁿ.",
+          "lena": true
+        },
+        {
+          "type": "text",
+          "text": "Am Anfang liegen beide Linien fast aufeinander. Mit jedem Jahr öffnet sich die Lücke ein Stück weiter."
+        }
+      ],
+      "sources": [
+        {
+          "q": "openstax",
+          "chapter": "7 Time Value of Money I: Single Payment Value",
+          "section": "7.2 Time Value of Money (TVM) Basics",
+          "bookPage": 194,
+          "pdfPage": 209
+        },
+        {
+          "q": "openstax",
+          "chapter": "7 Time Value of Money I: Single Payment Value",
+          "section": "7.2 Time Value of Money (TVM) Basics",
+          "bookPage": 195,
+          "pdfPage": 210
+        },
+        {
+          "q": "libretexts",
+          "chapter": "6 Applying Time Value of Money Concepts",
+          "section": "6.2 The Role of Compounding and Discounting in Financial Decisions",
+          "pdfPage": 51
+        },
+        {
+          "q": "libretexts",
+          "chapter": "6 Applying Time Value of Money Concepts",
+          "section": "6.1 Time Value of Money (TVM): Present and Future Value Concepts",
+          "pdfPage": 49
+        }
+      ],
+      "tasks": [
+        {
+          "id": "m01-l09-s3-a1",
+          "type": "calc",
+          "question": "Wie viel werden 1.000 € nach 3 Jahren bei 6 % Zinseszins? (Auf Cent runden)",
+          "answer": 1191.02,
+          "unit": "€",
+          "tolerance": 0.01,
+          "explanation": "FV = 1.000 € × 1,06³ = 1.000 € × 1,191016 ≈ 1.191,02 €.",
+          "sources": [
+            {
+              "q": "openstax",
+              "chapter": "7 Time Value of Money I: Single Payment Value",
+              "section": "7.2 Time Value of Money (TVM) Basics",
+              "bookPage": 194,
+              "pdfPage": 209
+            },
+            {
+              "q": "libretexts",
+              "chapter": "6 Applying Time Value of Money Concepts",
+              "section": "6.2 The Role of Compounding and Discounting in Financial Decisions",
+              "pdfPage": 51
+            }
+          ]
+        },
+        {
+          "id": "m01-l09-s3-a2",
+          "type": "calc",
+          "question": "Wie viel werden 2.000 € nach 5 Jahren bei 4 % Zinseszins? (Auf Cent runden)",
+          "answer": 2433.31,
+          "unit": "€",
+          "tolerance": 0.01,
+          "explanation": "FV = 2.000 € × 1,04⁵ = 2.000 € × 1,216653 ≈ 2.433,31 €.",
+          "sources": [
+            {
+              "q": "openstax",
+              "chapter": "7 Time Value of Money I: Single Payment Value",
+              "section": "7.2 Time Value of Money (TVM) Basics",
+              "bookPage": 194,
+              "pdfPage": 209
+            },
+            {
+              "q": "libretexts",
+              "chapter": "6 Applying Time Value of Money Concepts",
+              "section": "6.2 The Role of Compounding and Discounting in Financial Decisions",
+              "pdfPage": 51
+            }
+          ]
+        },
+        {
+          "id": "m01-l09-s3-a3",
+          "type": "read",
+          "question": "Lies ab: Wie groß ist der Unterschied zwischen Zinseszins und einfachem Zins nach 5 Jahren?",
+          "table": {
+            "head": [
+              "Jahr",
+              "Einfacher Zins",
+              "Zinseszins"
+            ],
+            "rows": [
+              [
+                "0",
+                "5.000,00 €",
+                "5.000,00 €"
+              ],
+              [
+                "5",
+                "5.750,00 €",
+                "5.796,37 €"
+              ],
+              [
+                "10",
+                "6.500,00 €",
+                "6.719,58 €"
+              ]
+            ]
+          },
+          "options": [
+            "219,58 €",
+            "46,37 €",
+            "750,00 €",
+            "796,37 €"
+          ],
+          "answer": 1,
+          "explanation": "Nach 5 Jahren: 5.796,37 € − 5.750,00 € = 46,37 €. Nach 10 Jahren ist der Unterschied mit 219,58 € schon fast fünfmal so groß.",
+          "sources": [
+            {
+              "q": "openstax",
+              "chapter": "7 Time Value of Money I: Single Payment Value",
+              "section": "7.2 Time Value of Money (TVM) Basics",
+              "bookPage": 195,
+              "pdfPage": 210
+            }
+          ]
+        },
+        {
+          "id": "m01-l09-s3-a4",
+          "type": "case",
+          "lena": true,
+          "question": "Lena vergleicht nach 10 Jahren bei 3 % (Beispielzahl): Wie viel mehr bringt ihr der Zinseszins als der einfache Zins?",
+          "options": [
+            "150,00 €",
+            "1.500,00 €",
+            "1.719,58 €",
+            "219,58 €"
+          ],
+          "answer": 3,
+          "explanation": "6.719,58 € − 6.500,00 € = 219,58 €. Das sind die Zinsen auf die Zinsen über 10 Jahre.",
+          "sources": [
+            {
+              "q": "openstax",
+              "chapter": "7 Time Value of Money I: Single Payment Value",
+              "section": "7.2 Time Value of Money (TVM) Basics",
+              "bookPage": 194,
+              "pdfPage": 209
+            }
+          ]
+        },
+        {
+          "id": "m01-l09-s3-a5",
+          "type": "match",
+          "question": "Ordne die Zeichen der Formel FV = PV × (1 + r)ⁿ zu.",
+          "pairs": [
+            {
+              "left": "FV",
+              "right": "Endwert"
+            },
+            {
+              "left": "PV",
+              "right": "Barwert (Anfangsbetrag)"
+            },
+            {
+              "left": "r",
+              "right": "Zinssatz pro Zinsperiode"
+            },
+            {
+              "left": "n",
+              "right": "Anzahl der Zinsperioden"
+            }
+          ],
+          "explanation": "Die Formel verbindet Barwert und Endwert über Zinssatz und Anzahl der Perioden.",
+          "sources": [
+            {
+              "q": "openstax",
+              "chapter": "7 Time Value of Money I: Single Payment Value",
+              "section": "7.2 Time Value of Money (TVM) Basics",
+              "bookPage": 194,
+              "pdfPage": 209
+            },
+            {
+              "q": "libretexts",
+              "chapter": "6 Applying Time Value of Money Concepts",
+              "section": "6.2 The Role of Compounding and Discounting in Financial Decisions",
+              "pdfPage": 51
+            }
+          ]
+        },
+        {
+          "id": "m01-l09-s3-a6",
+          "type": "error",
+          "question": "Welche Aussage zur Formel FV = PV × (1 + r)ⁿ stimmt NICHT?",
+          "options": [
+            "3 % setzt man als 0,03 ein.",
+            "Bei 3 % setzt man r = 3 ein, also (1 + 3).",
+            "Je größer n, desto größer der Endwert (bei positivem Zins).",
+            "Je höher r, desto größer der Endwert."
+          ],
+          "answer": 1,
+          "explanation": "In der Formel steht r als Dezimalzahl: 3 % = 0,03, also (1 + 0,03) = 1,03. Mit (1 + 3) käme ein viel zu großer Wert heraus.",
+          "sources": [
+            {
+              "q": "openstax",
+              "chapter": "7 Time Value of Money I: Single Payment Value",
+              "section": "7.2 Time Value of Money (TVM) Basics",
+              "bookPage": 195,
+              "pdfPage": 210
+            },
+            {
+              "q": "libretexts",
+              "chapter": "6 Applying Time Value of Money Concepts",
+              "section": "6.2 The Role of Compounding and Discounting in Financial Decisions",
+              "pdfPage": 51
+            }
+          ]
+        }
+      ],
+      "id": "m01-l09-s3"
     }
   ]
 }

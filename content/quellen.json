@@ -1,0 +1,131 @@
+{
+  "version": 1,
+  "quellen": [
+    {
+      "id": "openstax",
+      "titel": "Principles of Finance",
+      "autor": "Julie Dahlquist, Rainford Knight (Senior Contributing Authors); OpenStax, Rice University",
+      "auflage": "1. Auflage, 2022",
+      "url": "https://openstax.org/details/books/principles-finance",
+      "lizenz": "CC BY 4.0",
+      "lizenzUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "abruf": "2026-12-04",
+      "datei": "quellen/openstax-finance-1e/principles-of-finance-1e-2022.pdf",
+      "fundstelle": "Kapitel, Abschnitt, Buchseite; PDF-Seite = Buchseite + 15",
+      "rolle": "Leitquelle",
+      "module": [
+        1,
+        4,
+        6
+      ],
+      "genutzt": true
+    },
+    {
+      "id": "libretexts",
+      "titel": "Personal Finance for College Students",
+      "autor": "Sarah Maokosy, Fresno City College; LibreTexts",
+      "auflage": "Stand 07.05.2026 (Datum der PDF-Erstellung)",
+      "url": "https://biz.libretexts.org/@go/page/150239",
+      "lizenz": "CC BY 4.0 (alle Inhaltskapitel laut „Detailed Licensing“)",
+      "lizenzUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "abruf": "2026-12-05",
+      "datei": "quellen/libretexts-personal-finance/personal-finance-for-college-students.pdf",
+      "fundstelle": "Kapitel, Abschnitt, PDF-Seite (das Buch zählt Seiten je Abschnitt neu)",
+      "rolle": "Zweitquelle",
+      "module": [
+        1,
+        4,
+        6
+      ],
+      "genutzt": true
+    },
+    {
+      "id": "sec",
+      "titel": "Investor.gov und sec.gov (Texte der U.S. Securities and Exchange Commission)",
+      "autor": "U.S. Securities and Exchange Commission",
+      "auflage": "Webseiten, Stand jeweils beim Abruf",
+      "url": "https://www.investor.gov/",
+      "lizenz": "Werk der US-Regierung, gemeinfrei (Inhalte Dritter ausgenommen)",
+      "lizenzUrl": null,
+      "abruf": null,
+      "rolle": "Zweitquelle",
+      "module": [
+        2,
+        3,
+        4,
+        7
+      ],
+      "hinweis": "Lizenzangabe aus dem Auftrag; Fundstelle der Nutzungsbedingungen wird beim ersten Abruf geprüft und eingetragen.",
+      "genutzt": false
+    },
+    {
+      "id": "cftc",
+      "titel": "CFTC Learning Resources",
+      "autor": "U.S. Commodity Futures Trading Commission",
+      "auflage": "Webseiten, Stand jeweils beim Abruf",
+      "url": "https://www.cftc.gov/LearnAndProtect",
+      "lizenz": "gemeinfrei, Quellenangabe erbeten (Inhalte Dritter ausgenommen)",
+      "lizenzUrl": null,
+      "abruf": null,
+      "rolle": "Zweitquelle",
+      "module": [
+        3,
+        6,
+        7
+      ],
+      "hinweis": "Lizenzangabe aus dem Auftrag; Fundstelle der Nutzungsbedingungen wird beim ersten Abruf geprüft und eingetragen.",
+      "genutzt": false
+    },
+    {
+      "id": "bafin",
+      "titel": "BaFin – Verbraucherseiten",
+      "autor": "Bundesanstalt für Finanzdienstleistungsaufsicht",
+      "auflage": "Webseiten, Stand jeweils beim Abruf",
+      "url": "https://www.bafin.de/DE/Verbraucher/verbraucher_node.html",
+      "lizenz": "Wiedergabe mit Quellenangabe erlaubt (Inhalte Dritter ausgenommen)",
+      "lizenzUrl": null,
+      "abruf": null,
+      "rolle": "Zweitquelle, deutscher Rahmen",
+      "module": [
+        2,
+        3,
+        4,
+        6,
+        7
+      ],
+      "hinweis": "Lizenzangabe aus dem Auftrag; Fundstelle der Nutzungsbedingungen wird beim ersten Abruf geprüft und eingetragen.",
+      "genutzt": false
+    },
+    {
+      "id": "gesetze",
+      "titel": "Einkommensteuergesetz (EStG), Investmentsteuergesetz (InvStG)",
+      "autor": "Bundesministerium der Justiz",
+      "auflage": "jeweils aktuelle Fassung beim Abruf",
+      "url": "https://www.gesetze-im-internet.de/",
+      "lizenz": "amtliche Werke, gemeinfrei (§ 5 UrhG)",
+      "lizenzUrl": "https://www.gesetze-im-internet.de/urhg/__5.html",
+      "abruf": null,
+      "rolle": "Zweitquelle",
+      "module": [
+        6
+      ],
+      "genutzt": false
+    },
+    {
+      "id": "wikipedia",
+      "titel": "Wikipedia (deutsch und englisch)",
+      "autor": "Wikipedia-Autorinnen und -Autoren",
+      "auflage": "Artikelversion beim Abruf",
+      "url": "https://de.wikipedia.org/",
+      "lizenz": "CC BY-SA 4.0",
+      "lizenzUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "abruf": null,
+      "rolle": "Zweitquelle, nur Module 5 und 7",
+      "module": [
+        5,
+        7
+      ],
+      "genutzt": false
+    }
+  ]
+}

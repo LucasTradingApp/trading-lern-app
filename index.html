@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <title>Trading-Lern-App</title>
-  <meta name="description" content="Finanz- und Trading-Grundlagen lernen – mit Infokarten, Aufgaben und Karteikarten.">
+  <meta name="description" content="Trading und Investieren lernen – auf Basis geprüfter Quellen, mit Lesetexten, Aufgaben, Karteikarten und Glossar.">
   <meta name="theme-color" content="#000000">
   <meta name="apple-mobile-web-app-capable" content="yes">
   <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
@@ -16,7 +16,7 @@
   <script>
     // Theme so früh wie möglich setzen (verhindert Aufblitzen)
     try {
-      var s = JSON.parse(localStorage.getItem('tla-state-v1') || '{}');
+      var s = JSON.parse(localStorage.getItem('tla-state-v2') || localStorage.getItem('tla-state-v1') || '{}');
       if (s.theme === 'light') document.documentElement.setAttribute('data-theme', 'light');
     } catch (e) {}
   </script>

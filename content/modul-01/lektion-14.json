@@ -1,258 +1,650 @@
 {
   "id": "m01-l14",
-  "title": "Was Anleihen und Aktien historisch gebracht haben",
-  "summary": "Historisch haben Aktien deutlich mehr Rendite gebracht als Anleihen, Geldmarktpapiere und die Inflation, dafür aber auch stärker geschwankt und häufiger Verlustjahre gehabt.",
-  "cards": [
+  "title": "Was ist Risiko?",
+  "summary": "Risiko heißt, dass das Ergebnis einer Anlage unsicher ist; es hat verschiedene Ursachen wie Markt, Inflation, Zinsen, Ausfall und Liquidität, und wie viel Risiko zu dir passt, hängt von deinem Zeithorizont und deiner Risikotoleranz ab.",
+  "sections": [
     {
-      "id": "m01-l14-01",
-      "type": "info",
-      "title": "Auch sichere Anleihen schwanken",
-      "text": "US-Staatsanleihen (T-Bonds) gehören zu den sichersten Anlagen und dienen in Finanzmodellen oft als risikolose Anlage.\n\nTrotzdem ändert sich ihr Wert, wenn sich die Zinsen ändern. Die [[Gesamtrendite|total-return]] einer Anleihe besteht aus den Zinszahlungen plus der Kursänderung. Steigen die Zinsen, fallen die Kurse bestehender Anleihen.",
-      "source": {
-        "chapter": "12 Historical Performance of US Markets",
-        "section": "12.3 Historical Picture of Returns to Bonds",
-        "bookPage": 366,
-        "pdfPage": 381
-      }
-    },
-    {
-      "id": "m01-l14-02",
-      "type": "info",
-      "title": "T-Bonds 1980 bis 1999",
-      "text": "Als die hohen Zinsen ab Ende 1981 sanken, stiegen die Anleihekurse: 1982 brachten T-Bonds 32,81 % – das beste Jahr dieser 20 Jahre.\n\n1999 erhöhte die Fed die Zinsen, und T-Bonds verloren 8,25 %. Die Spanne lag also bei über 41 Prozentpunkten. Im Schnitt brachten sie 10,21 % pro Jahr, bei einer Inflation von 4,28 %.",
-      "source": {
-        "chapter": "12 Historical Performance of US Markets",
-        "section": "12.3 Historical Picture of Returns to Bonds",
-        "bookPage": 366,
-        "pdfPage": 381
-      }
-    },
-    {
-      "id": "m01-l14-03",
-      "type": "tf",
-      "statement": "Weil T-Bonds praktisch nicht ausfallen, lagen ihre Jahresrenditen von 1980 bis 1999 immer im positiven Bereich.",
-      "answer": false,
-      "explanation": "Kein T-Bond fiel aus, aber 1999 lag die Rendite bei −8,25 %, weil steigende Zinsen die Kurse drückten.",
-      "source": {
-        "chapter": "12 Historical Performance of US Markets",
-        "section": "12.3 Historical Picture of Returns to Bonds",
-        "bookPage": 366,
-        "pdfPage": 381
-      }
-    },
-    {
-      "id": "m01-l14-04",
-      "type": "info",
-      "title": "T-Bonds 2000 bis 2020",
-      "text": "Mit niedrigerer Inflation und weniger schwankenden Zinsen fielen auch die Anleiherenditen: Von 2000 bis 2020 brachten T-Bonds im Schnitt 5,77 % pro Jahr.\n\nAuch die Spanne war kleiner: Das beste Jahr war 2008 mit 20,10 %, das schlechteste 2009 mit −11,12 %.",
-      "source": {
-        "chapter": "12 Historical Performance of US Markets",
-        "section": "12.3 Historical Picture of Returns to Bonds",
-        "bookPage": 367,
-        "pdfPage": 382
-      }
-    },
-    {
-      "id": "m01-l14-05",
-      "type": "info",
-      "title": "Unternehmensanleihen: Prämie für Ausfallrisiko",
-      "text": "Baa-Anleihen (mittlere Bonität) entwickelten sich ähnlich wie T-Bonds. Weil sie aber ausfallen können, verlangen Anleger eine [[Risikoprämie|risk-premium]].\n\nVon 1980 bis 1999 brachten sie im Schnitt 12,07 % pro Jahr, also 1,86 Prozentpunkte mehr als T-Bonds. Von 2000 bis 2020 lag der Vorsprung bei 2,30 Prozentpunkten pro Jahr.",
-      "source": {
-        "chapter": "12 Historical Performance of US Markets",
-        "section": "12.3 Historical Picture of Returns to Bonds",
-        "bookPage": 367,
-        "pdfPage": 382
-      }
-    },
-    {
-      "id": "m01-l14-06",
-      "type": "info",
-      "title": "Kleine Prämie, große Wirkung",
-      "text": "Diese Prämien summieren sich über die Jahre deutlich:\n\n100 $, die 1980 in ein T-Bond-Portfolio flossen, waren Ende 2020 rund **1.931 $** wert – mehr als die Inflation.\n\nDieselben 100 $ in Baa-Anleihen wuchsen im selben Zeitraum auf rund **4.506 $**.",
-      "source": {
-        "chapter": "12 Historical Performance of US Markets",
-        "section": "12.3 Historical Picture of Returns to Bonds",
-        "bookPage": 367,
-        "pdfPage": 382
-      }
-    },
-    {
-      "id": "m01-l14-07",
-      "type": "mc",
-      "question": "Warum brachten Baa-Unternehmensanleihen von 1980 bis 2020 im Schnitt mehr als T-Bonds?",
-      "options": [
-        "Weil sie höhere Steuervorteile haben",
-        "Weil Anleger für ihr Ausfallrisiko eine Risikoprämie verlangen",
-        "Weil sie von der Fed garantiert werden",
-        "Weil ihre Kurse nicht auf Zinsänderungen reagieren"
-      ],
-      "answer": 1,
-      "explanation": "Baa-Anleihen sind nicht frei von Ausfallrisiko. Als Ausgleich verlangen Anleger eine Prämie gegenüber den risikofreien T-Bonds.",
-      "source": {
-        "chapter": "12 Historical Performance of US Markets",
-        "section": "12.3 Historical Picture of Returns to Bonds",
-        "bookPage": 367,
-        "pdfPage": 382
-      }
-    },
-    {
-      "id": "m01-l14-08",
-      "type": "info",
-      "title": "Dow Jones und S&P 500",
-      "text": "Die meistzitierten Aktienindizes sind der Dow Jones Industrial Average (Dow 30) und der [[S&P 500|sp-500]]. Beide bilden große Unternehmen ab und bewegen sich sehr ähnlich.\n\nEnde 2020 machten die S&P-500-Firmen rund 66 % der Marktkapitalisierung des US-Aktienmarkts aus. Der S&P 500 gilt daher als gutes Abbild des breiten Markts, vor allem großer Firmen.",
-      "source": {
-        "chapter": "12 Historical Performance of US Markets",
-        "section": "12.4 Historical Picture of Returns to Stocks",
-        "bookPage": 370,
-        "pdfPage": 385
-      }
-    },
-    {
-      "id": "m01-l14-09",
-      "type": "info",
-      "title": "Risiko messen mit der Standardabweichung",
-      "text": "Die jährlichen Renditen des S&P 500 seit 1928 verteilen sich ungefähr wie eine Glockenkurve, also eine [[Normalverteilung|normal-distribution]].\n\nDeshalb lässt sich das Risiko mit der [[Standardabweichung|standard-deviation]] messen: Je kleiner sie ist, desto weniger unsicher sind die Renditen – und desto geringer ist das Risiko.",
-      "source": {
-        "chapter": "12 Historical Performance of US Markets",
-        "section": "12.4 Historical Picture of Returns to Stocks",
-        "bookPage": 370,
-        "pdfPage": 385
-      }
-    },
-    {
-      "id": "m01-l14-10",
-      "type": "info",
-      "title": "Die Anlageklassen im Vergleich",
-      "text": "Durchschnittliche Jahresrendite und Standardabweichung 1981–2020:\n\n- Große Aktien: 12,64 % / 16,06 %\n- Baa-Anleihen: 10,34 % / 7,67 %\n- 10-jährige T-Bonds: 8,21 % / 9,92 %\n- T-Bills: 3,94 % / 3,39 %\n- Inflation: 2,93 % / 1,76 %\n\nAktien schlugen also Anleihen, Bills und Inflation – bei höherer Schwankung.",
-      "source": {
-        "chapter": "12 Historical Performance of US Markets",
-        "section": "12.4 Historical Picture of Returns to Stocks",
-        "bookPage": 372,
-        "pdfPage": 387
-      }
-    },
-    {
-      "id": "m01-l14-11",
-      "type": "match",
-      "question": "Ordne jeder Anlageklasse ihre durchschnittliche Jahresrendite 1981–2020 zu.",
-      "pairs": [
+      "id": "m01-l14-s1",
+      "title": "Risiko heißt: Das Ergebnis ist unsicher",
+      "blocks": [
         {
-          "left": "Große Aktien",
-          "right": "12,64 %"
+          "type": "text",
+          "text": "Wer Geld anlegt, hofft auf eine [[rendite]]. Doch **keine Anlage ist eine sichere Sache.** Das Ergebnis kann anders ausfallen, als du erwartest. Genau diese Unsicherheit nennt man in der Finanzwelt [[risiko]] (Risk).\n\nRisiko entsteht, weil niemand die Zukunft vorhersagen kann. Kaufst du ein Brot, zahlst du und bekommst sofort das Brot. Kaufst du dagegen eine [[anleihe]], gibst du heute Geld und bekommst dafür nur ein Versprechen auf spätere Zahlungen. Ob dieses Versprechen gehalten wird, weiß heute niemand sicher.\n\nWichtig: Risiko heißt nicht nur „Verlust“. Es bedeutet, dass das **tatsächliche Ergebnis vom erwarteten abweichen kann**, nach unten, aber auch nach oben. Ein Verlust ist dabei immer möglich.\n\nDas OpenStax-Buch zeigt das an der [[aktie]] einer US-Fluggesellschaft. Von 2011 bis 2020 lag ihre [[durchschnittliche Rendite|durchschnittsrendite]] bei 22,4 % pro Jahr. Aber in keinem einzigen Jahr gab es genau 22,4 %. 2013 waren es +132,61 %, 2011 dagegen −35,79 %. **Je stärker die Ergebnisse von Jahr zu Jahr schwanken, desto größer ist das Risiko.**"
         },
         {
-          "left": "Baa-Anleihen",
-          "right": "10,34 %"
+          "type": "box",
+          "kind": "rueckblick",
+          "text": "Wie man eine durchschnittliche Rendite über mehrere Jahre berechnet, hast du in Lektion 13 gelernt.",
+          "link": "m01-l13-s3"
         },
         {
-          "left": "10-jährige T-Bonds",
-          "right": "8,21 %"
+          "type": "box",
+          "kind": "merke",
+          "text": "**Risiko = Unsicherheit über das Ergebnis.** Ein Durchschnitt sagt wenig darüber, was in einem einzelnen Jahr passiert."
         },
         {
-          "left": "T-Bills",
-          "right": "3,94 %"
+          "type": "box",
+          "kind": "ausblick",
+          "text": "Wie man die Schwankung von Ergebnissen in einer einzigen Zahl misst, lernst du später. Mehr dazu in Modul 6."
         }
       ],
-      "explanation": "Je mehr Risiko eine Anlageklasse trägt, desto höher war im Schnitt ihre Rendite (Tabelle 12.4).",
-      "source": {
-        "chapter": "12 Historical Performance of US Markets",
-        "section": "12.4 Historical Picture of Returns to Stocks",
-        "bookPage": 372,
-        "pdfPage": 387
-      }
-    },
-    {
-      "id": "m01-l14-12",
-      "type": "info",
-      "title": "Erst die Aufteilung, dann die Auswahl",
-      "text": "Viele Berater betonen deshalb zuerst die [[Asset Allocation|asset-allocation]] – die Aufteilung auf Anlageklassen – und erst danach die Auswahl einzelner Wertpapiere.\n\nEin Beleg: 100 $, Anfang 1928 in große US-Aktien angelegt, waren bis 2020 mehr als 50-mal so viel wert wie derselbe Betrag in langfristigen US-Staatsanleihen.",
-      "source": {
-        "chapter": "12 Historical Performance of US Markets",
-        "section": "12.4 Historical Picture of Returns to Stocks",
-        "bookPage": 371,
-        "pdfPage": 386
-      }
-    },
-    {
-      "id": "m01-l14-13",
-      "type": "info",
-      "title": "Kleine gegen große Firmen",
-      "text": "Aktien kleiner Firmen ([[Small Caps|small-cap]]) brachten historisch im Schnitt mehr Rendite, schwankten aber auch stärker als große Firmen. Die Spanne reichte von +142,9 % (1933) bis −58,0 % (1937).\n\nZuletzt war der Vorsprung klein: 1980–2020 brachten Small Caps 12,13 % pro Jahr, Large Caps 11,82 %.",
-      "source": {
-        "chapter": "12 Historical Performance of US Markets",
-        "section": "12.4 Historical Picture of Returns to Stocks",
-        "bookPage": 371,
-        "pdfPage": 386
-      }
-    },
-    {
-      "id": "m01-l14-14",
-      "type": "mc",
-      "question": "Was zeigt die Kapitalmarktgeschichte laut Buch über Aktien kleiner Unternehmen im Vergleich zu großen?",
-      "options": [
-        "Geringere Rendite bei geringerer Schwankung",
-        "Gleiche Rendite bei gleicher Schwankung",
-        "Höhere Durchschnittsrendite, aber auch stärkere Schwankung"
+      "sources": [
+        {
+          "q": "openstax",
+          "chapter": "15 How to Think about Investing",
+          "section": "15.1 Risk and Return to an Individual Asset",
+          "bookPage": 450,
+          "pdfPage": 465
+        },
+        {
+          "q": "openstax",
+          "chapter": "15 How to Think about Investing",
+          "section": "15.1 Risk and Return to an Individual Asset",
+          "bookPage": 455,
+          "pdfPage": 470
+        },
+        {
+          "q": "openstax",
+          "chapter": "20 Risk Management and the Financial Manager",
+          "section": "20.1 The Importance of Risk Management",
+          "bookPage": 600,
+          "pdfPage": 615
+        },
+        {
+          "q": "libretexts",
+          "chapter": "13 Risk, Return, and Asset Allocation",
+          "section": "13.1 The Relationship Between Risk and Return in Personal Finance",
+          "pdfPage": 128
+        }
       ],
-      "answer": 2,
-      "explanation": "Small Caps brachten im Schnitt mehr, schwankten aber auch stärker – von +142,9 % bis −58,0 % in einzelnen Jahren.",
-      "source": {
-        "chapter": "12 Historical Performance of US Markets",
-        "section": "12.4 Historical Picture of Returns to Stocks",
-        "bookPage": 371,
-        "pdfPage": 386
-      }
+      "tasks": [
+        {
+          "id": "m01-l14-s1-a1",
+          "type": "mc",
+          "question": "Was bedeutet Risiko in der Finanzwelt?",
+          "options": [
+            "Dass man mit Sicherheit Geld verliert",
+            "Dass eine Anlage keine Zinsen zahlt",
+            "Dass das Ergebnis einer Anlage unsicher ist",
+            "Dass eine Anlage besonders teuer ist"
+          ],
+          "answer": 2,
+          "explanation": "Beide Bücher beschreiben Risiko als Unsicherheit: Das tatsächliche Ergebnis kann vom erwarteten abweichen. Ein Verlust ist möglich, aber nicht sicher.",
+          "sources": [
+            {
+              "q": "openstax",
+              "chapter": "15 How to Think about Investing",
+              "section": "15.1 Risk and Return to an Individual Asset",
+              "bookPage": 450,
+              "pdfPage": 465
+            },
+            {
+              "q": "libretexts",
+              "chapter": "13 Risk, Return, and Asset Allocation",
+              "section": "13.1 The Relationship Between Risk and Return in Personal Finance",
+              "pdfPage": 128
+            }
+          ]
+        },
+        {
+          "id": "m01-l14-s1-a2",
+          "type": "tf",
+          "statement": "Risiko bedeutet nur, dass eine Anlage weniger bringen kann als erwartet.",
+          "answer": false,
+          "explanation": "Risiko heißt, dass das Ergebnis vom erwarteten abweicht, und das in beide Richtungen. Die Aktie der US-Fluggesellschaft brachte 2013 weit mehr als ihren Durchschnitt, 2011 dagegen ein dickes Minus.",
+          "sources": [
+            {
+              "q": "libretexts",
+              "chapter": "13 Risk, Return, and Asset Allocation",
+              "section": "13.1 The Relationship Between Risk and Return in Personal Finance",
+              "pdfPage": 128
+            },
+            {
+              "q": "openstax",
+              "chapter": "15 How to Think about Investing",
+              "section": "15.1 Risk and Return to an Individual Asset",
+              "bookPage": 455,
+              "pdfPage": 470
+            }
+          ]
+        },
+        {
+          "id": "m01-l14-s1-a3",
+          "type": "read",
+          "question": "Welche Aussage passt zur Tabelle?",
+          "table": {
+            "head": [
+              "Jahr",
+              "Aktie A (US-Fluggesellschaft)",
+              "Aktie B (US-Gesundheitsunternehmen)"
+            ],
+            "rows": [
+              [
+                "2011",
+                "−35,79 %",
+                "+18,94 %"
+              ],
+              [
+                "2013",
+                "+132,61 %",
+                "+50,38 %"
+              ],
+              [
+                "2016",
+                "−1,35 %",
+                "−17,83 %"
+              ],
+              [
+                "2020",
+                "−30,77 %",
+                "−5,14 %"
+              ],
+              [
+                "Durchschnitt 2011–2020",
+                "22,40 %",
+                "11,11 %"
+              ]
+            ]
+          },
+          "options": [
+            "Aktie B hat in jedem Jahr mehr gebracht als Aktie A.",
+            "Aktie A hat die höhere durchschnittliche Rendite, schwankt aber viel stärker.",
+            "Beide Aktien hatten in keinem Jahr ein Minus.",
+            "Aktie A hat jedes Jahr genau 22,40 % gebracht."
+          ],
+          "answer": 1,
+          "explanation": "Aktie A liegt im Durchschnitt vorn, springt aber zwischen −35,79 % und +132,61 %. Ihre Ergebnisse sind viel unsicherer, also ist ihr Risiko größer (Zahlen aus OpenStax, Tabelle 15.6).",
+          "sources": [
+            {
+              "q": "openstax",
+              "chapter": "15 How to Think about Investing",
+              "section": "15.1 Risk and Return to an Individual Asset",
+              "bookPage": 456,
+              "pdfPage": 471
+            },
+            {
+              "q": "openstax",
+              "chapter": "15 How to Think about Investing",
+              "section": "15.1 Risk and Return to an Individual Asset",
+              "bookPage": 457,
+              "pdfPage": 472
+            }
+          ]
+        },
+        {
+          "id": "m01-l14-s1-a4",
+          "type": "calc",
+          "question": "Im besten Jahr brachte die Aktie der US-Fluggesellschaft +132,61 %, im schlechtesten −35,79 %. Wie viele Prozentpunkte liegen zwischen dem besten und dem schlechtesten Jahr?",
+          "answer": 168.4,
+          "unit": "Prozentpunkte",
+          "tolerance": 0.1,
+          "explanation": "132,61 − (−35,79) = 132,61 + 35,79 = 168,4 Prozentpunkte. So groß ist die Spanne, obwohl der Durchschnitt bei 22,4 % lag.",
+          "sources": [
+            {
+              "q": "openstax",
+              "chapter": "15 How to Think about Investing",
+              "section": "15.1 Risk and Return to an Individual Asset",
+              "bookPage": 455,
+              "pdfPage": 470
+            }
+          ]
+        },
+        {
+          "id": "m01-l14-s1-a5",
+          "type": "gap",
+          "text": "Bei einer {0} gibst du heute Geld und bekommst dafür ein {1} auf spätere Zahlungen. Weil niemand die Zukunft kennt, ist das Ergebnis {2}.",
+          "gaps": [
+            {
+              "options": [
+                "Brotkauf",
+                "Anleihe",
+                "Spardose"
+              ],
+              "answer": 1
+            },
+            {
+              "options": [
+                "Versprechen",
+                "Geschenk",
+                "Pfand"
+              ],
+              "answer": 0
+            },
+            {
+              "options": [
+                "garantiert",
+                "festgelegt",
+                "unsicher"
+              ],
+              "answer": 2
+            }
+          ],
+          "explanation": "OpenStax vergleicht einen Brotkauf, bei dem sofort alles erledigt ist, mit einer Anleihe: Dort zahlst du heute und vertraust auf ein Versprechen. Darum steckt in solchen Geschäften Risiko.",
+          "sources": [
+            {
+              "q": "openstax",
+              "chapter": "20 Risk Management and the Financial Manager",
+              "section": "20.1 The Importance of Risk Management",
+              "bookPage": 600,
+              "pdfPage": 615
+            }
+          ]
+        }
+      ]
     },
     {
-      "id": "m01-l14-15",
-      "type": "info",
-      "title": "Lohnt sich Market Timing?",
-      "text": "Das Buch nennt ein Beispiel: 10.000 $ in einem S&P-500-Indexfonds wuchsen von 1980 bis Mitte 2020 auf **697.421 $**.\n\nWer in dieser Zeit nur die 5 besten Börsentage verpasste, kam auf lediglich **432.411 $**. Ein paar wenige starke Tage machen also einen großen Teil der Rendite aus.",
-      "source": {
-        "chapter": "12 Historical Performance of US Markets",
-        "section": "12.4 Historical Picture of Returns to Stocks",
-        "bookPage": 372,
-        "pdfPage": 387
-      }
+      "id": "m01-l14-s2",
+      "title": "Risikoarten: Markt, Inflation, Zinsänderung, Ausfall, Liquidität",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Risiko hat verschiedene Ursachen. Diese fünf Arten nennen die Bücher besonders oft:\n\n- [[marktrisiko]] (Market Risk): Der Wert einer Anlage ändert sich, weil sich die Wirtschaft oder der ganze Markt bewegt. OpenStax nennt Ereignisse, die fast alle Unternehmen treffen, etwa Zinsentscheidungen der US-Notenbank, große Unwetter oder Pandemien.\n- [[inflationsrisiko]] (Inflation Risk): Die [[kaufkraft]] deines Geldes sinkt mit der Zeit. Bringt eine Anlage weniger als die [[inflation]], verlierst du real an Wert.\n- [[zinsaenderungsrisiko]] (Interest Rate Risk): **Steigen die Zinsen, fällt der Wert bereits ausgegebener Anleihen.** Laut OpenStax wächst dieses Risiko meist, je länger man eine Anleihe hält.\n- [[ausfallrisiko]] (Default Risk / Credit Risk): Ein Schuldner zahlt zu spät oder gar nicht. US-Staatsanleihen gelten laut OpenStax als praktisch frei davon, die meisten Unternehmensanleihen nicht.\n- [[liquiditaetsrisiko]] (Liquidity Risk): Du kannst eine Anlage nur schwer oder nicht schnell zu Geld machen. Es geht also um fehlende [[liquiditaet]]. Für dieses Risiko verlangen Anleger einen höheren Ertrag.\n\n**Keine Anlage ist frei von jedem Risiko.** Eine Anlage kann sehr sicher vor Ausfall sein und trotzdem durch steigende Zinsen oder Inflation an Wert verlieren.\n\nHinweis: Im Anleihe-Kapitel nennt OpenStax das Zinsänderungsrisiko auch „market risk“. In dieser App meint Marktrisiko die Schwankungen des ganzen Marktes."
+        },
+        {
+          "type": "box",
+          "kind": "rueckblick",
+          "text": "Wenn die Inflation höher ist als der Zins, schrumpft dein Geld real. Das hast du in Lektion 7 gesehen.",
+          "link": "m01-l07-s2"
+        }
+      ],
+      "sources": [
+        {
+          "q": "libretexts",
+          "chapter": "12 Investment Basics - Stocks, Bonds, Mutual Funds, and Money Markets",
+          "section": "12.2 Basics of Risk and Return: Diversification and Portfolio Building",
+          "pdfPage": 119
+        },
+        {
+          "q": "libretexts",
+          "chapter": "13 Risk, Return, and Asset Allocation",
+          "section": "13.1 The Relationship Between Risk and Return in Personal Finance",
+          "pdfPage": 128
+        },
+        {
+          "q": "openstax",
+          "chapter": "10 Bonds and Bond Valuation",
+          "section": "10.4 Risks of Interest Rates and Default",
+          "bookPage": 301,
+          "pdfPage": 316
+        },
+        {
+          "q": "openstax",
+          "chapter": "10 Bonds and Bond Valuation",
+          "section": "10.4 Risks of Interest Rates and Default",
+          "bookPage": 302,
+          "pdfPage": 317
+        },
+        {
+          "q": "openstax",
+          "chapter": "15 How to Think about Investing",
+          "section": "15.2 Risk and Return to Multiple Assets",
+          "bookPage": 460,
+          "pdfPage": 475
+        },
+        {
+          "q": "openstax",
+          "chapter": "15 How to Think about Investing",
+          "section": "15.2 Risk and Return to Multiple Assets",
+          "bookPage": 461,
+          "pdfPage": 476
+        }
+      ],
+      "tasks": [
+        {
+          "id": "m01-l14-s2-a1",
+          "type": "match",
+          "question": "Ordne jeder Risikoart das passende Beispiel zu.",
+          "pairs": [
+            {
+              "left": "Marktrisiko",
+              "right": "Eine Pandemie lässt fast alle Aktien gleichzeitig fallen."
+            },
+            {
+              "left": "Zinsänderungsrisiko",
+              "right": "Die Zinsen steigen, deine ältere Anleihe verliert an Wert."
+            },
+            {
+              "left": "Ausfallrisiko",
+              "right": "Ein Unternehmen kann seine Schulden nicht mehr zurückzahlen."
+            },
+            {
+              "left": "Liquiditätsrisiko",
+              "right": "Du findest für deine Anlage nicht schnell einen Käufer."
+            }
+          ],
+          "explanation": "Marktrisiko trifft den ganzen Markt, Zinsänderungsrisiko den Wert von Anleihen, Ausfallrisiko die Zahlungsfähigkeit des Schuldners und Liquiditätsrisiko die Frage, wie schnell du verkaufen kannst.",
+          "sources": [
+            {
+              "q": "libretexts",
+              "chapter": "12 Investment Basics - Stocks, Bonds, Mutual Funds, and Money Markets",
+              "section": "12.2 Basics of Risk and Return: Diversification and Portfolio Building",
+              "pdfPage": 119
+            },
+            {
+              "q": "openstax",
+              "chapter": "10 Bonds and Bond Valuation",
+              "section": "10.4 Risks of Interest Rates and Default",
+              "bookPage": 302,
+              "pdfPage": 317
+            },
+            {
+              "q": "openstax",
+              "chapter": "15 How to Think about Investing",
+              "section": "15.2 Risk and Return to Multiple Assets",
+              "bookPage": 461,
+              "pdfPage": 476
+            }
+          ]
+        },
+        {
+          "id": "m01-l14-s2-a2",
+          "type": "mc",
+          "question": "Eine Anlage bringt 1 % im Jahr, die Inflation liegt bei 3 %. Welches Risiko zeigt sich hier?",
+          "options": [
+            "Ausfallrisiko",
+            "Liquiditätsrisiko",
+            "Zinsänderungsrisiko",
+            "Inflationsrisiko"
+          ],
+          "answer": 3,
+          "explanation": "Die Preise steigen schneller, als die Anlage wächst. Die Kaufkraft sinkt, genau das beschreibt das Inflationsrisiko.",
+          "sources": [
+            {
+              "q": "libretexts",
+              "chapter": "12 Investment Basics - Stocks, Bonds, Mutual Funds, and Money Markets",
+              "section": "12.2 Basics of Risk and Return: Diversification and Portfolio Building",
+              "pdfPage": 119
+            },
+            {
+              "q": "libretexts",
+              "chapter": "13 Risk, Return, and Asset Allocation",
+              "section": "13.1 The Relationship Between Risk and Return in Personal Finance",
+              "pdfPage": 128
+            }
+          ]
+        },
+        {
+          "id": "m01-l14-s2-a3",
+          "type": "tf",
+          "statement": "US-Staatsanleihen gelten laut OpenStax als praktisch frei von Ausfallrisiko. Ihr Wert kann trotzdem schwanken, wenn sich die Zinsen ändern.",
+          "answer": true,
+          "explanation": "OpenStax sieht bei US-Staatsanleihen kaum Ausfallrisiko. Trotzdem ändern sie ihren Wert, wenn sich die Zinsen ändern: Das ist das Zinsänderungsrisiko.",
+          "sources": [
+            {
+              "q": "openstax",
+              "chapter": "10 Bonds and Bond Valuation",
+              "section": "10.4 Risks of Interest Rates and Default",
+              "bookPage": 302,
+              "pdfPage": 317
+            },
+            {
+              "q": "openstax",
+              "chapter": "12 Historical Performance of US Markets",
+              "section": "12.3 Historical Picture of Returns to Bonds",
+              "bookPage": 366,
+              "pdfPage": 381
+            }
+          ]
+        },
+        {
+          "id": "m01-l14-s2-a4",
+          "type": "error",
+          "question": "Welche Aussage stimmt nicht?",
+          "options": [
+            "Steigen die Zinsen, fällt der Wert bereits ausgegebener Anleihen.",
+            "Ausfallrisiko heißt, dass ein Schuldner zu spät oder gar nicht zahlt.",
+            "Wer nur sehr sichere Anlagen wählt, hat überhaupt kein Risiko.",
+            "Liquiditätsrisiko heißt, dass sich eine Anlage nur schwer schnell verkaufen lässt."
+          ],
+          "answer": 2,
+          "explanation": "Laut LibreTexts trägt jede Anlage ein gewisses Risiko. Auch sehr sichere Anlagen können zum Beispiel durch Inflation an Kaufkraft verlieren.",
+          "sources": [
+            {
+              "q": "libretexts",
+              "chapter": "12 Investment Basics - Stocks, Bonds, Mutual Funds, and Money Markets",
+              "section": "12.2 Basics of Risk and Return: Diversification and Portfolio Building",
+              "pdfPage": 119
+            },
+            {
+              "q": "openstax",
+              "chapter": "10 Bonds and Bond Valuation",
+              "section": "10.4 Risks of Interest Rates and Default",
+              "bookPage": 301,
+              "pdfPage": 316
+            }
+          ]
+        },
+        {
+          "id": "m01-l14-s2-a5",
+          "type": "multi",
+          "question": "Welche Ereignisse treffen laut OpenStax fast alle Unternehmen gleichzeitig, gehören also zum Marktrisiko?",
+          "options": [
+            "Eine Pandemie",
+            "Zinsentscheidungen der US-Notenbank",
+            "Ein Rechtsstreit um ein fehlerhaftes Produkt einer einzelnen Firma",
+            "Große Unwetter",
+            "Eine neue Erfindung einer einzelnen Firma"
+          ],
+          "answers": [
+            0,
+            1,
+            3
+          ],
+          "explanation": "Pandemien, große Unwetter und Zinsentscheidungen wirken auf den ganzen Markt. Ein Rechtsstreit oder eine Erfindung betrifft dagegen nur eine einzelne Firma.",
+          "sources": [
+            {
+              "q": "openstax",
+              "chapter": "15 How to Think about Investing",
+              "section": "15.2 Risk and Return to Multiple Assets",
+              "bookPage": 460,
+              "pdfPage": 475
+            },
+            {
+              "q": "openstax",
+              "chapter": "15 How to Think about Investing",
+              "section": "15.2 Risk and Return to Multiple Assets",
+              "bookPage": 461,
+              "pdfPage": 476
+            }
+          ]
+        }
+      ]
     },
     {
-      "id": "m01-l14-16",
-      "type": "calc",
-      "question": "Wie viele Dollar weniger hatte laut Buchbeispiel ein Anleger am Ende, der die 5 besten Börsentage verpasste (697.421 $ gegenüber 432.411 $)?",
-      "answer": 265010,
-      "tolerance": 1,
-      "unit": "$",
-      "explanation": "Rechenweg: 697.421 $ − 432.411 $ = 265.010 $.",
-      "source": {
-        "chapter": "12 Historical Performance of US Markets",
-        "section": "12.4 Historical Picture of Returns to Stocks",
-        "bookPage": 372,
-        "pdfPage": 387
-      }
-    },
-    {
-      "id": "m01-l14-17",
-      "type": "info",
-      "title": "Internationale Märkte",
-      "text": "US-Aktien gehörten seit 1900 zu den renditestärksten der Welt; über 121 Jahre lag nur Australien vorn.\n\nAndere etablierte Märkte brachten meist nicht mehr, bieten aber Vorteile der [[Diversifikation|diversification]]. Das größte Renditepotenzial – und das größte Verlustrisiko – liegt womöglich in Schwellen- und Entwicklungsländern.",
-      "source": {
-        "chapter": "12 Historical Performance of US Markets",
-        "section": "12.4 Historical Picture of Returns to Stocks",
-        "bookPage": 374,
-        "pdfPage": 389
-      }
-    },
-    {
-      "id": "m01-l14-18",
-      "type": "info",
-      "title": "Mehr Rendite, mehr Risiko",
-      "text": "Aktien brachten die höchsten Durchschnittsrenditen der behandelten Anlagen. Dafür tragen Aktionäre mehr Risiko als Anleihe- oder Geldmarktanleger.\n\nTrotz hoher Durchschnittsrendite hatten Aktienmärkte in rund 25 % der Jahre negative Renditen – deutlich häufiger als Geldmarkt- oder Anleihepapiere.",
-      "source": {
-        "chapter": "12 Historical Performance of US Markets",
-        "section": "12.4 Historical Picture of Returns to Stocks",
-        "bookPage": 376,
-        "pdfPage": 391
-      }
+      "id": "m01-l14-s3",
+      "title": "Zeithorizont und Risikotoleranz",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Wie viel Risiko passt zu dir? Das beschreibt deine [[risikotoleranz]] (Risk Tolerance): **wie gut du Wertschwankungen und mögliche Verluste aushalten kannst und willst**, um dafür auf mehr Ertrag zu hoffen. Sie ist bei jedem Menschen anders.\n\nZwei Seiten spielen zusammen:\n- **Fähigkeit:** Kannst du einen Verlust verkraften, ohne dass Miete oder Essen in Gefahr sind? Ein [[notgroschen]], ein festes Einkommen und wenig Schulden helfen.\n- **Bereitschaft:** Bleibst du ruhig, wenn deine Anlage fällt? Wer mehr Risiko eingeht, als er aushält, verkauft oft in Panik zum falschen Zeitpunkt. Dann wird der Verlust endgültig.\n\nSehr wichtig ist dein [[zeithorizont]]. Brauchst du das Geld bald, etwa in ein bis drei Jahren, passt eher eine sichere Anlage. Bei Zielen in zehn Jahren und mehr bleibt Zeit, einen Einbruch wieder aufzuholen. OpenStax zeigt dasselbe: Geld für ein festes Ziel in wenigen Jahren soll sicher bleiben. Geld für ferne Ziele darf mehr riskieren.\n\nEine hilfreiche Frage aus dem LibreTexts-Buch: Wie würde ich reagieren, wenn meine Anlagen in einem Jahr 15 % verlieren?"
+        },
+        {
+          "type": "box",
+          "kind": "lena",
+          "text": "Lena macht ein Gedankenspiel: Was wäre, wenn ihre 5.000 € zeitweise nur noch 4.000 € wert wären? Das wären 1.000 € oder **20 % weniger**. Ihren Notgroschen von 3.600 € hätte sie trotzdem, und die 5.000 € braucht sie frühestens in 10 Jahren. Ob sie bei so einem Minus ruhig bliebe, muss sie ehrlich für sich beantworten. Die Zahl ist ein Beispiel zum Nachdenken, keine Prognose. Lena investiert noch nichts."
+        }
+      ],
+      "sources": [
+        {
+          "q": "libretexts",
+          "chapter": "13 Risk, Return, and Asset Allocation",
+          "section": "13.3 Evaluating Your Personal Risk Tolerance in Investing",
+          "pdfPage": 134
+        },
+        {
+          "q": "libretexts",
+          "chapter": "13 Risk, Return, and Asset Allocation",
+          "section": "13.3 Evaluating Your Personal Risk Tolerance in Investing",
+          "pdfPage": 135
+        },
+        {
+          "q": "libretexts",
+          "chapter": "13 Risk, Return, and Asset Allocation",
+          "section": "13.1 The Relationship Between Risk and Return in Personal Finance",
+          "pdfPage": 129
+        },
+        {
+          "q": "openstax",
+          "chapter": "15 How to Think about Investing",
+          "section": "15.3 The Capital Asset Pricing Model (CAPM)",
+          "bookPage": 462,
+          "pdfPage": 477
+        }
+      ],
+      "tasks": [
+        {
+          "id": "m01-l14-s3-a1",
+          "type": "calc",
+          "question": "Lena stellt sich vor, ihre 5.000 € wären zeitweise nur noch 4.000 € wert. Um wie viel Prozent wäre der Wert gefallen?",
+          "answer": 20,
+          "unit": "%",
+          "tolerance": 0.1,
+          "explanation": "Verlust: 5.000 € − 4.000 € = 1.000 €. Bezogen auf den Startwert: 1.000 € ÷ 5.000 € = 0,20 = 20 %.",
+          "sources": [
+            {
+              "q": "libretexts",
+              "chapter": "13 Risk, Return, and Asset Allocation",
+              "section": "13.3 Evaluating Your Personal Risk Tolerance in Investing",
+              "pdfPage": 135
+            }
+          ],
+          "lena": true
+        },
+        {
+          "id": "m01-l14-s3-a2",
+          "type": "calc",
+          "question": "Eine Anlage fällt von 100 € auf 80 €, also um 20 %. Um wie viel Prozent muss sie danach steigen, damit sie wieder 100 € wert ist?",
+          "answer": 25,
+          "unit": "%",
+          "tolerance": 0.1,
+          "explanation": "Es fehlen 20 €, aber der Anstieg rechnet sich vom kleineren Betrag 80 €: 20 € ÷ 80 € = 0,25 = 25 %. Wie bei OpenStax (+50 % und −50 % ergeben am Ende ein Minus) gleichen sich gleich große Prozente nicht aus.",
+          "sources": [
+            {
+              "q": "openstax",
+              "chapter": "15 How to Think about Investing",
+              "section": "15.1 Risk and Return to an Individual Asset",
+              "bookPage": 453,
+              "pdfPage": 468
+            }
+          ]
+        },
+        {
+          "id": "m01-l14-s3-a3",
+          "type": "case",
+          "lena": true,
+          "question": "Welche Umstände sprechen dafür, dass Lena ein zeitweises Minus von 20 % eher verkraften könnte?",
+          "options": [
+            "Sie hat 3.600 € Notgroschen extra und einen Zeithorizont von 10 Jahren und mehr.",
+            "Sie braucht die 5.000 € schon im nächsten Monat.",
+            "Sie hat keinerlei Ersparnisse außerhalb der 5.000 €.",
+            "Sie will das Geld nächstes Jahr für einen Urlaub ausgeben."
+          ],
+          "answer": 0,
+          "explanation": "Ein Notgroschen außerhalb der Anlage und ein langer Zeithorizont erhöhen die Fähigkeit, Verluste auszuhalten. Die anderen Optionen beschreiben einen kurzen Zeithorizont oder fehlende Reserven.",
+          "sources": [
+            {
+              "q": "libretexts",
+              "chapter": "13 Risk, Return, and Asset Allocation",
+              "section": "13.3 Evaluating Your Personal Risk Tolerance in Investing",
+              "pdfPage": 134
+            },
+            {
+              "q": "libretexts",
+              "chapter": "13 Risk, Return, and Asset Allocation",
+              "section": "13.3 Evaluating Your Personal Risk Tolerance in Investing",
+              "pdfPage": 135
+            }
+          ]
+        },
+        {
+          "id": "m01-l14-s3-a4",
+          "type": "order",
+          "question": "Ordne die Sparziele vom kürzesten zum längsten Zeithorizont.",
+          "items": [
+            "Urlaub im nächsten Jahr",
+            "Anzahlung für eine Wohnung in zwei Jahren",
+            "Vermögensaufbau über 10 Jahre",
+            "Ruhestand in 30 Jahren"
+          ],
+          "explanation": "Je weiter ein Ziel entfernt ist, desto mehr Zeit bleibt, einen Einbruch aufzuholen. Für nahe Ziele empfehlen die Bücher sichere Anlagen.",
+          "sources": [
+            {
+              "q": "libretexts",
+              "chapter": "13 Risk, Return, and Asset Allocation",
+              "section": "13.1 The Relationship Between Risk and Return in Personal Finance",
+              "pdfPage": 129
+            },
+            {
+              "q": "libretexts",
+              "chapter": "13 Risk, Return, and Asset Allocation",
+              "section": "13.3 Evaluating Your Personal Risk Tolerance in Investing",
+              "pdfPage": 134
+            }
+          ]
+        },
+        {
+          "id": "m01-l14-s3-a5",
+          "type": "gap",
+          "text": "Deine Risikotoleranz hängt von deiner {0} ab, Verluste zu verkraften, und von deiner {1}, Schwankungen auszuhalten. Bei einem {2} Zeithorizont bleibt mehr Zeit, Verluste aufzuholen.",
+          "gaps": [
+            {
+              "options": [
+                "Fähigkeit",
+                "Pflicht",
+                "Bank"
+              ],
+              "answer": 0
+            },
+            {
+              "options": [
+                "Steuer",
+                "Bereitschaft",
+                "Rendite"
+              ],
+              "answer": 1
+            },
+            {
+              "options": [
+                "kurzen",
+                "festen",
+                "langen"
+              ],
+              "answer": 2
+            }
+          ],
+          "explanation": "Laut LibreTexts beschreibt Risikotoleranz die Fähigkeit und die Bereitschaft, Wertschwankungen und Verluste zu tragen. Ein langer Zeithorizont gibt Zeit, sich von Einbrüchen zu erholen.",
+          "sources": [
+            {
+              "q": "libretexts",
+              "chapter": "13 Risk, Return, and Asset Allocation",
+              "section": "13.3 Evaluating Your Personal Risk Tolerance in Investing",
+              "pdfPage": 134
+            }
+          ]
+        },
+        {
+          "id": "m01-l14-s3-a6",
+          "type": "case",
+          "lena": true,
+          "question": "Angenommen, Lena würde bei −20 % sehr nervös. Was wäre laut LibreTexts die größte Gefahr, wenn sie trotzdem viel Risiko eingeht?",
+          "options": [
+            "Sie bekäme automatisch höhere Zinsen.",
+            "Ihr Notgroschen würde von selbst wachsen.",
+            "Sie könnte im Einbruch in Panik verkaufen und den Verlust endgültig machen.",
+            "Die Inflation würde sinken."
+          ],
+          "answer": 2,
+          "explanation": "Wer mehr Risiko eingeht, als er aushält, verkauft oft zum falschen Zeitpunkt. Dann wird aus einem vorübergehenden Minus ein echter Verlust.",
+          "sources": [
+            {
+              "q": "libretexts",
+              "chapter": "13 Risk, Return, and Asset Allocation",
+              "section": "13.3 Evaluating Your Personal Risk Tolerance in Investing",
+              "pdfPage": 134
+            }
+          ]
+        }
+      ]
     }
   ]
 }

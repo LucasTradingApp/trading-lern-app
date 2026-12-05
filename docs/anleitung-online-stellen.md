@@ -54,6 +54,21 @@ Danach liegt das türkise App-Symbol auf deinem Startbildschirm. Nach dem ersten
 3. Auf GitHub im Repository **Add file** → **Upload files** wählen und die geänderte Datei bzw. den Ordner erneut hineinziehen. Gleichnamige Dateien werden ersetzt. Danach auf **Commit changes** klicken.
 4. Nach 1–3 Minuten ist die neue Version online. Das Handy lädt sie beim nächsten Öffnen mit Internet automatisch.
 
+## Teil G: Von 0.1.0 auf 0.2.0 aktualisieren
+Wenn die alte Version schon online ist:
+1. Öffne dein Repository `trading-lern-app` auf github.com.
+2. Klicke auf **Add file** → **Upload files**.
+3. Ziehe aus dem Ordner `C - Daten Basis` diese Dateien und Ordner hinein:
+   - `index.html`, `manifest.json`, `sw.js`, `README.md`, `CHANGELOG.md`
+   - Ordner `css`, `js`, `content`, `docs`, `tools`
+
+   Gleichnamige Dateien werden dabei ersetzt. Den Ordner `quellen` lädst du wieder **nicht** hoch.
+4. Unten auf **Commit changes** klicken und 1–3 Minuten warten.
+5. Öffne die App auf dem Handy **mit Internet**. Beim ersten Öffnen lädt sie die neue Version.
+   - Falls noch die alte Ansicht mit wischbaren Karten erscheint: App ganz schließen (aus der Liste der offenen Apps wegwischen) und neu öffnen.
+   - Die App meldet dann einmal „Neu in Version 0.2.0“. Dein alter Fortschritt wird dabei zurückgesetzt, weil die Lektionen komplett neu sind.
+6. Neu installieren musst du die App nicht. Das Symbol auf dem Startbildschirm bleibt.
+
 ## Gut zu wissen
 - Dein **Lernfortschritt** liegt nur auf dem jeweiligen Gerät. Handy und Computer haben jeweils ihren eigenen Stand.
 - Das Repository ist **öffentlich**, jeder mit dem Link kann die App sehen. Das ist mit der Lizenz CC BY 4.0 erlaubt, weil die Quellenangabe in der App steht (ⓘ → Über & Quellen).

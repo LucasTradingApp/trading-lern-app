@@ -1,287 +1,516 @@
 {
   "id": "m01-l01",
-  "title": "Was ist Finanzwesen? Märkte und Teilnehmer",
-  "summary": "Finanzwesen dreht sich um Geld, Risiko und Rendite, und an den Finanzmärkten sorgen Broker, Dealer und Finanzintermediäre dafür, dass neue und gebrauchte Wertpapiere effizient gehandelt werden.",
-  "cards": [
+  "title": "Was sind Finanzen?",
+  "summary": "Finanzen beschreiben, wie Geld verwaltet, bewegt und beschafft wird, und mit klaren SMART-Zielen und einem passenden Zeithorizont wird aus einem Wunsch wie Lenas ein Plan.",
+  "sections": [
     {
-      "id": "m01-l01-01",
-      "type": "info",
-      "title": "Was ist Finanzwesen?",
-      "text": "[[Finance|finance]] (Finanzwesen) ist die Lehre davon, wie Geld verwaltet, bewegt und beschafft wird. Im Kern geht es darum, woher Geld kommt, wofür es verwendet wird – und um den Abtausch zwischen Risiko und Ertrag.\n\nDas Buch teilt das Gebiet in drei Bereiche: Unternehmensfinanzierung (Business Finance), **Investments** sowie Finanzmärkte und -institutionen.",
-      "source": {
-        "chapter": "1 Introduction to Finance",
-        "section": "1.1 What Is Finance?",
-        "bookPage": 8,
-        "pdfPage": 23
-      }
-    },
-    {
-      "id": "m01-l01-02",
-      "type": "info",
-      "title": "Investments: Womit man Vermögen aufbaut",
-      "text": "[[Investments|investments]] sind Produkte und Prozesse, mit denen Vermögen geschaffen und vermehrt wird.\n\nDazu gehören [[Aktien|stock]], [[Bonds|bond]] und Derivate wie Futures und Optionen, außerdem Investmentfonds (Mutual Funds) und ETFs. Auch reale Vermögenswerte wie Gold, Immobilien und Rohstoffe zählen dazu.",
-      "source": {
-        "chapter": "1 Introduction to Finance",
-        "section": "1.1 What Is Finance?",
-        "bookPage": 9,
-        "pdfPage": 24
-      }
-    },
-    {
-      "id": "m01-l01-03",
-      "type": "info",
-      "title": "Aufsicht und Anlegerschutz",
-      "text": "Kauft man eine Aktie oder einen Fonds, wickelt das meist ein staatlich beaufsichtigtes Finanzinstitut ab. In den USA entstand die [[SEC|sec]] nach dem Börsencrash von 1929.\n\nDie [[FINRA|finra]] schreibt die Regeln für registrierte Broker und setzt sie durch. Die [[SIPC|sipc]] schützt Kunden einer insolventen Brokerfirma mit bis zu 500.000 $ für Bargeld und Wertpapiere.",
-      "source": {
-        "chapter": "1 Introduction to Finance",
-        "section": "1.1 What Is Finance?",
-        "bookPage": 10,
-        "pdfPage": 25
-      }
-    },
-    {
-      "id": "m01-l01-04",
-      "type": "tf",
-      "statement": "Die SIPC schützt Kunden einer Brokerfirma, die Insolvenz anmeldet, mit bis zu 500.000 $ für Bargeld und Wertpapiere.",
-      "answer": true,
-      "explanation": "Richtig. Die SIPC ist eine Art Versicherung für Kunden insolventer Brokerfirmen, mit bis zu 500.000 $ Deckung.",
-      "source": {
-        "chapter": "1 Introduction to Finance",
-        "section": "1.1 What Is Finance?",
-        "bookPage": 10,
-        "pdfPage": 25
-      }
-    },
-    {
-      "id": "m01-l01-05",
-      "type": "info",
-      "title": "Risiko und erwartete Rendite",
-      "text": "Ein Grundsatz der Finanzlehre: Mehr [[Risiko|risk]] führt zu einer höheren **erwarteten** Rendite. Historisch haben riskantere Anlagen über die Zeit tatsächlich meist mehr gebracht.\n\nDas gilt aber nicht immer und nicht unter allen Bedingungen – sonst wäre es ja kein Risiko. Im Kern bedeutet Risiko schlicht: Unsicherheit.",
-      "source": {
-        "chapter": "1 Introduction to Finance",
-        "section": "1.1 What Is Finance?",
-        "bookPage": 12,
-        "pdfPage": 27
-      }
-    },
-    {
-      "id": "m01-l01-06",
-      "type": "info",
-      "title": "Was ist Rendite?",
-      "text": "[[Rendite|return]] ist der Ausgleich dafür, dass man Geld investiert und auf den Nutzen wartet – etwa Zinsen aus einem Bond oder eine Dividende aus einer Aktie.\n\nMenschen sind meist [[risikoscheu|risk-averse]]: Für mehr Risiko verlangen sie mehr erwartete Rendite. Aktien und Bonds sind riskanter als ein Sparkonto, deshalb erwarten Anleger von ihnen im Schnitt mehr.",
-      "source": {
-        "chapter": "1 Introduction to Finance",
-        "section": "1.1 What Is Finance?",
-        "bookPage": 12,
-        "pdfPage": 27
-      }
-    },
-    {
-      "id": "m01-l01-07",
-      "type": "mc",
-      "question": "Warum erwarten Anleger von Aktien und Bonds im Durchschnitt mehr Rendite als von einem Sparkonto?",
-      "options": [
-        "Weil Aktien und Bonds staatlich garantiert sind",
-        "Weil Aktien und Bonds ein höheres Risiko haben und Anleger risikoscheu sind",
-        "Weil Sparkonten gar keine Zinsen zahlen",
-        "Weil Aktien und Bonds immer mehr Rendite bringen"
-      ],
-      "answer": 1,
-      "explanation": "Anleger sind risikoscheu: Sie nehmen höheres Risiko nur in Kauf, wenn sie dafür eine höhere Rendite erwarten. Eine Garantie für mehr Rendite gibt es nicht.",
-      "source": {
-        "chapter": "1 Introduction to Finance",
-        "section": "1.1 What Is Finance?",
-        "bookPage": 13,
-        "pdfPage": 28
-      }
-    },
-    {
-      "id": "m01-l01-08",
-      "type": "info",
-      "title": "Risikoarten: Ausfall, Inflation, Politik",
-      "text": "Die Unsicherheit einer Anlage hat mehrere Teile:\n\n- [[Ausfallrisiko|default-risk]]: Der Emittent zahlt nicht, z. B. fällige Bond-Zinsen.\n- [[Inflationsrisiko|inflation-risk]]: Steigende Preise senken die Kaufkraft der Rückflüsse.\n- [[Politisches Risiko|political-risk]]: Regierungen ändern die Regeln, etwa bei Steuern, Bebauungsplänen oder bis hin zur Verstaatlichung.",
-      "source": {
-        "chapter": "1 Introduction to Finance",
-        "section": "1.1 What Is Finance?",
-        "bookPage": 13,
-        "pdfPage": 28
-      }
-    },
-    {
-      "id": "m01-l01-09",
-      "type": "info",
-      "title": "Diversifizierbares und nicht diversifizierbares Risiko",
-      "text": "[[Diversifizierbares Risiko|diversifiable-risk]] (unsystematisch) trägt, wer nur einzelne Wertpapiere oder kleine Portfolios hält. Ein breiteres Portfolio könnte es beseitigen – man trägt also Risiko ohne zusätzlichen Ausgleich.\n\n[[Nicht diversifizierbares Risiko|non-diversifiable-risk]] (systematisch) bleibt auch nach der Streuung übrig. Gemessen wird es mit der Kennzahl [[Beta|beta]].",
-      "source": {
-        "chapter": "1 Introduction to Finance",
-        "section": "1.1 What Is Finance?",
-        "bookPage": 13,
-        "pdfPage": 28
-      }
-    },
-    {
-      "id": "m01-l01-10",
-      "type": "match",
-      "question": "Ordne jede Risikoart ihrer Beschreibung zu.",
-      "pairs": [
+      "id": "m01-l01-s1",
+      "title": "Finanzen im Alltag und in Unternehmen",
+      "blocks": [
         {
-          "left": "Ausfallrisiko",
-          "right": "Der Emittent leistet eine fällige Zahlung nicht"
+          "type": "text",
+          "text": "Geld begleitet dich jeden Tag: Du bekommst Lohn, zahlst Miete, kaufst ein und legst vielleicht etwas für später zurück. Genau darum geht es bei [[finanzen]] (Finance). Das Lehrbuch von OpenStax beschreibt Finanzen als **die Lehre davon, wie Geld verwaltet, bewegt und beschafft wird**. Im Kern fragt man: Woher kommt das Geld, und wofür wird es verwendet?\n\nFinanzen gibt es auf zwei Ebenen:\n- **Im Alltag** entscheidest du über Einnahmen, Ausgaben, Rücklagen und Schulden.\n- **In Unternehmen** planen Fachleute, wie viel Geld die Firma kurzfristig braucht, in welche großen Projekte sie es steckt und wie sie sich langfristig Geld beschafft. OpenStax erzählt dazu von einem Familienbetrieb für Werbeschilder, der nur wachsen konnte, weil er rechtzeitig einen Finanzierungsplan hatte.\n\nFür dich als Privatperson zählt vor allem die [[finanzplanung]] (Personal Financial Planning). Das zweite Lehrbuch (LibreTexts) versteht darunter einen **fortlaufenden Prozess**: Du ordnest dein Geld, planst damit und überprüfst regelmäßig, ob du deinen Zielen näherkommst. Ein solcher Plan ist nie ganz fertig. Er ändert sich, wenn sich dein Leben ändert, etwa durch einen neuen Job, eine Ausbildung oder eine Familie.\n\nWarum lohnt sich das? Ohne Plan bestimmen oft kurzfristiger Druck, Werbung oder fehlendes Wissen, was mit deinem Geld passiert. Mit Plan triffst du **bewusste Entscheidungen statt spontaner Reaktionen**. Laut LibreTexts hilft Planung außerdem, Notfälle besser zu überstehen, Geldsorgen zu verringern und zu hohe Schulden zu vermeiden."
         },
         {
-          "left": "Inflationsrisiko",
-          "right": "Steigende Preise verringern die Kaufkraft der Erträge"
-        },
-        {
-          "left": "Diversifizierbares Risiko",
-          "right": "Lässt sich durch ein breiteres Portfolio beseitigen"
-        },
-        {
-          "left": "Nicht diversifizierbares Risiko",
-          "right": "Bleibt nach der Streuung übrig und wird mit Beta gemessen"
+          "type": "box",
+          "kind": "merke",
+          "text": "**Finanzen** = wie Geld verwaltet, bewegt und beschafft wird. **Persönliche Finanzplanung** ist kein einmaliges Projekt, sondern ein Prozess, der dich dein Leben lang begleitet."
         }
       ],
-      "explanation": "Alle vier Risikoarten sind Teile der Gesamtunsicherheit von Renditen.",
-      "source": {
-        "chapter": "1 Introduction to Finance",
-        "section": "1.1 What Is Finance?",
-        "bookPage": 13,
-        "pdfPage": 28
-      }
-    },
-    {
-      "id": "m01-l01-11",
-      "type": "info",
-      "title": "Primärmarkt und Sekundärmarkt",
-      "text": "Am [[Primärmarkt|primary-market]] werden „neue“ Wertpapiere verkauft, am [[Sekundärmarkt|secondary-market]] „gebrauchte“. Das Buch vergleicht es mit Neuwagen und Gebrauchtwagen.\n\nDer meiste tägliche Aktienhandel ist Sekundärmarkt: Private und institutionelle Anleger handeln untereinander Aktien von börsennotierten Unternehmen.",
-      "source": {
-        "chapter": "1 Introduction to Finance",
-        "section": "1.5 Markets and Participants",
-        "bookPage": 21,
-        "pdfPage": 36
-      }
-    },
-    {
-      "id": "m01-l01-12",
-      "type": "info",
-      "title": "Was der Börsenhandel dem Unternehmen bringt",
-      "text": "Wird eine bereits ausgegebene Aktie gehandelt, fließt **kein Geld direkt** an das Unternehmen.\n\nWertvoll ist trotzdem die Information: Jeder Kauf und Verkauf ist eine öffentliche Echtzeit-Aussage der Anleger darüber, was sie das Unternehmen wert finden – ein Spiegel ihrer Zufriedenheit und Erwartungen.",
-      "source": {
-        "chapter": "1 Introduction to Finance",
-        "section": "1.5 Markets and Participants",
-        "bookPage": 21,
-        "pdfPage": 36
-      }
-    },
-    {
-      "id": "m01-l01-13",
-      "type": "info",
-      "title": "IPO und SEO",
-      "text": "Neue Aktien kommen auf zwei Wegen an den Markt: Beim [[IPO|ipo]] (Initial Public Offering) geht ein Unternehmen erstmals an die Börse. Beim [[SEO|seo]] (Seasoned Equity Offering) gibt ein bereits etabliertes Unternehmen neue Aktien aus.\n\nNur dieser erste Verkauf ist Primärmarkt – hier fließt Geld ans Unternehmen. Jeder Weiterverkauf ist Sekundärmarkt.",
-      "source": {
-        "chapter": "1 Introduction to Finance",
-        "section": "1.5 Markets and Participants",
-        "bookPage": 21,
-        "pdfPage": 36
-      }
-    },
-    {
-      "id": "m01-l01-14",
-      "type": "tf",
-      "statement": "Wenn du an der Börse eine Aktie kaufst, die schon länger gehandelt wird, fließt dein Geld direkt an das Unternehmen.",
-      "answer": false,
-      "explanation": "Falsch. Das ist ein Sekundärmarktgeschäft zwischen Anlegern; das Unternehmen erhält dabei keinen direkten Zahlungsstrom. Geld fließt nur beim Erstverkauf (IPO/SEO) ans Unternehmen.",
-      "source": {
-        "chapter": "1 Introduction to Finance",
-        "section": "1.5 Markets and Participants",
-        "bookPage": 21,
-        "pdfPage": 36
-      }
-    },
-    {
-      "id": "m01-l01-15",
-      "type": "info",
-      "title": "Dealer: Handel aus dem eigenen Bestand",
-      "text": "Ein [[Dealer|dealer]] besitzt die Wertpapiere, die er kauft und verkauft – er handelt aus dem eigenen Portfolio. Dealer „stellen Märkte“: Sie sind jederzeit bereit, zum aktuellen Geldkurs (**Bid**) zu kaufen und zum Briefkurs (**Ask**) zu verkaufen.\n\nIhr Geld verdienen sie mit dem Handelsvolumen und dem [[Spread|spread]] zwischen beiden Kursen. So erhöhen sie die Liquidität des Marktes.",
-      "source": {
-        "chapter": "1 Introduction to Finance",
-        "section": "1.5 Markets and Participants",
-        "bookPage": 22,
-        "pdfPage": 37
-      }
-    },
-    {
-      "id": "m01-l01-16",
-      "type": "mc",
-      "question": "Womit verdient ein Dealer laut Buch vor allem sein Geld?",
-      "options": [
-        "Mit der Kursentwicklung der Wertpapiere, die er hält",
-        "Mit Kommissionen für die Vermittlung zwischen Käufer und Verkäufer",
-        "Mit Einlagen von Sparern, die er als Kredite vergibt",
-        "Mit dem Handelsvolumen und dem Spread zwischen Bid und Ask"
-      ],
-      "answer": 3,
-      "explanation": "Dealer setzen nicht auf die Kursentwicklung, sondern verdienen am Volumen und an der Differenz zwischen Ankaufs- (Bid) und Verkaufskurs (Ask). Kommissionen sind typisch für Broker.",
-      "source": {
-        "chapter": "1 Introduction to Finance",
-        "section": "1.5 Markets and Participants",
-        "bookPage": 22,
-        "pdfPage": 37
-      }
-    },
-    {
-      "id": "m01-l01-17",
-      "type": "info",
-      "title": "Broker: Vermittler zwischen Käufer und Verkäufer",
-      "text": "Ein [[Broker|broker]] bringt Käufer und Verkäufer zusammen und erhält traditionell eine Kommission. Anders als ein Dealer handelt er nicht aus eigenem Bestand. Anleger brauchen Broker, weil Börsen nur Aufträge von Mitgliedern annehmen.\n\n[[Discount-Broker|discount-broker]] führen nur Aufträge aus, günstig und ohne Beratung. [[Full-Service-Broker|full-service-broker]] bieten zusätzlich Beratung, Ruhestandsplanung und Depotverwaltung – gegen höhere Gebühren.",
-      "source": {
-        "chapter": "1 Introduction to Finance",
-        "section": "1.5 Markets and Participants",
-        "bookPage": 22,
-        "pdfPage": 37
-      }
-    },
-    {
-      "id": "m01-l01-18",
-      "type": "info",
-      "title": "Finanzintermediäre",
-      "text": "Ein [[Finanzintermediär|financial-intermediary]] – etwa eine Geschäftsbank oder eine Fondsgesellschaft – nimmt Geld von Anlegern an und kann daraus ein ganz anderes Produkt schaffen. Die Bank nimmt Einlagen an und vergibt Kredite; die Fondsgesellschaft bündelt Anlegergeld zu Aktien- und Bond-Portfolios.\n\nVorteile: geringere Transaktionskosten, Schutz vor Missbrauch und Betrug, Größenvorteile und Fachwissen.",
-      "source": {
-        "chapter": "1 Introduction to Finance",
-        "section": "1.5 Markets and Participants",
-        "bookPage": 22,
-        "pdfPage": 37
-      }
-    },
-    {
-      "id": "m01-l01-19",
-      "type": "match",
-      "question": "Ordne die Marktteilnehmer ihrer Rolle zu.",
-      "pairs": [
+      "sources": [
         {
-          "left": "Dealer",
-          "right": "Handelt aus dem eigenen Bestand zu Bid- und Ask-Kursen"
+          "q": "openstax",
+          "chapter": "1 Introduction to Finance",
+          "section": "1.1 What Is Finance?",
+          "bookPage": 8,
+          "pdfPage": 23
         },
         {
-          "left": "Broker",
-          "right": "Bringt Käufer und Verkäufer zusammen und erhält eine Kommission"
+          "q": "openstax",
+          "chapter": "1 Introduction to Finance",
+          "section": "1.1 What Is Finance?",
+          "bookPage": 9,
+          "pdfPage": 24
         },
         {
-          "left": "Finanzintermediär",
-          "right": "Nimmt Geld an und schafft daraus ein neues Finanzprodukt"
-        },
-        {
-          "left": "Full-Service-Broker",
-          "right": "Führt Aufträge aus und bietet zusätzlich Beratung"
+          "q": "libretexts",
+          "chapter": "1 Introduction to Personal Financial Planning",
+          "section": "1.1 Personal Financial Planning: Definition and Importance",
+          "pdfPage": 9
         }
       ],
-      "explanation": "Broker vermitteln, Dealer handeln selbst, Finanzintermediäre verwandeln Geld von Anlegern in andere Produkte.",
-      "source": {
-        "chapter": "1 Introduction to Finance",
-        "section": "1.5 Markets and Participants",
-        "bookPage": 22,
-        "pdfPage": 37
-      }
+      "tasks": [
+        {
+          "id": "m01-l01-s1-a1",
+          "type": "mc",
+          "question": "Wie beschreibt OpenStax den Begriff „Finanzen“?",
+          "options": [
+            "Als die Kunst, möglichst schnell reich zu werden",
+            "Als die Lehre davon, wie Geld verwaltet, bewegt und beschafft wird",
+            "Als ein anderes Wort für Buchhaltung",
+            "Als die Lehre vom Münzen- und Scheinedrucken"
+          ],
+          "answer": 1,
+          "explanation": "OpenStax definiert Finanzen über drei Tätigkeiten: Geld verwalten, bewegen und beschaffen. Reich werden oder Geld drucken gehören nicht zur Definition.",
+          "sources": [
+            {
+              "q": "openstax",
+              "chapter": "1 Introduction to Finance",
+              "section": "1.1 What Is Finance?",
+              "bookPage": 8,
+              "pdfPage": 23
+            }
+          ]
+        },
+        {
+          "id": "m01-l01-s1-a2",
+          "type": "tf",
+          "statement": "Persönliche Finanzplanung macht man einmal, danach ist der Plan für immer fertig.",
+          "answer": false,
+          "explanation": "LibreTexts beschreibt die Finanzplanung als fortlaufenden Prozess. Ändert sich dein Leben, etwa durch einen neuen Job, muss auch der Plan angepasst werden.",
+          "sources": [
+            {
+              "q": "libretexts",
+              "chapter": "1 Introduction to Personal Financial Planning",
+              "section": "1.1 Personal Financial Planning: Definition and Importance",
+              "pdfPage": 9
+            }
+          ]
+        },
+        {
+          "id": "m01-l01-s1-a3",
+          "type": "multi",
+          "question": "Wobei hilft persönliche Finanzplanung laut LibreTexts? Wähle alle passenden Antworten.",
+          "options": [
+            "Notfälle besser zu überstehen",
+            "Sicher reich zu werden",
+            "Geldsorgen zu verringern",
+            "Zu hohe Schulden zu vermeiden",
+            "Nie wieder Ausgaben zu haben"
+          ],
+          "answers": [
+            0,
+            2,
+            3
+          ],
+          "explanation": "Das Buch nennt unter anderem Vorbereitung auf Notfälle, weniger finanziellen Stress und das Vermeiden zu hoher Schulden. Ein Plan garantiert aber keinen Reichtum und schafft Ausgaben nicht ab.",
+          "sources": [
+            {
+              "q": "libretexts",
+              "chapter": "1 Introduction to Personal Financial Planning",
+              "section": "1.1 Personal Financial Planning: Definition and Importance",
+              "pdfPage": 9
+            }
+          ]
+        },
+        {
+          "id": "m01-l01-s1-a4",
+          "type": "gap",
+          "text": "Finanzplanung ist ein {0} Prozess. Ohne Plan bestimmen oft {1} Druck und Werbung, was mit deinem Geld passiert.",
+          "gaps": [
+            {
+              "options": [
+                "einmaliger",
+                "fortlaufender",
+                "zufälliger"
+              ],
+              "answer": 1
+            },
+            {
+              "options": [
+                "kurzfristiger",
+                "langfristiger",
+                "staatlicher"
+              ],
+              "answer": 0
+            }
+          ],
+          "explanation": "Planung begleitet dich dauerhaft. Fehlt ein Plan, entscheiden laut LibreTexts oft kurzfristiger Druck, Werbung oder fehlendes Wissen.",
+          "sources": [
+            {
+              "q": "libretexts",
+              "chapter": "1 Introduction to Personal Financial Planning",
+              "section": "1.1 Personal Financial Planning: Definition and Importance",
+              "pdfPage": 9
+            }
+          ]
+        },
+        {
+          "id": "m01-l01-s1-a5",
+          "type": "match",
+          "question": "Ordne jedem Beispiel die passende Ebene oder den passenden Begriff zu.",
+          "pairs": [
+            {
+              "left": "Du vergleichst deine Einnahmen und Ausgaben im Monat",
+              "right": "Finanzen im Alltag"
+            },
+            {
+              "left": "Eine Firma überlegt, wie sie eine neue Werkhalle bezahlt",
+              "right": "Finanzen im Unternehmen"
+            },
+            {
+              "left": "Du ordnest, planst und überprüfst dein Geld immer wieder",
+              "right": "Persönliche Finanzplanung"
+            }
+          ],
+          "explanation": "Finanzen gibt es im privaten Alltag und in Unternehmen. Das regelmäßige Ordnen, Planen und Überprüfen des eigenen Geldes nennt LibreTexts persönliche Finanzplanung.",
+          "sources": [
+            {
+              "q": "openstax",
+              "chapter": "1 Introduction to Finance",
+              "section": "1.1 What Is Finance?",
+              "bookPage": 9,
+              "pdfPage": 24
+            },
+            {
+              "q": "libretexts",
+              "chapter": "1 Introduction to Personal Financial Planning",
+              "section": "1.1 Personal Financial Planning: Definition and Importance",
+              "pdfPage": 9
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "m01-l01-s2",
+      "title": "Finanzielle Ziele: kurz-, mittel- und langfristig, SMART",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Ein [[finanzziel]] (Financial Goal) ist **ein konkretes Ergebnis, das du mit deinem Geld erreichen willst**. Ziele geben dir eine Richtung: Sie helfen dir zu entscheiden, wofür du dein Einkommen verwendest.\n\nWichtig ist dabei der [[zeithorizont]] (Time Horizon): **die Zeitspanne, bis du das Geld brauchst**. LibreTexts teilt Ziele so ein:\n- kurzfristig: innerhalb eines Jahres (z. B. eine Reserve für Notfälle aufbauen)\n- mittelfristig: in einem bis fünf Jahren (z. B. ein Auto kaufen)\n- langfristig: in mehr als fünf Jahren (z. B. Altersvorsorge oder eine eigene Wohnung)\n\nDie Grenzen sind nicht fest. An anderer Stelle nennt dasselbe Buch 1 bis 3 Jahre für kurzfristig und mehr als 10 Jahre für langfristig. OpenStax nennt keine Jahreszahlen, betont aber: **Bei kurzfristigen Zielen ist es besonders wichtig, dass das eingesetzte Geld erhalten bleibt.** Bei langfristigen Zielen bleibt mehr Zeit, um Rückschläge auszugleichen.\n\nDamit ein Ziel wirklich hilft, empfiehlt LibreTexts die SMART-Regel. Ein [[smart-ziel]] (SMART Goal) ist:\n- **S**pecific (spezifisch): klar und genau beschrieben\n- **M**easurable (messbar): der Fortschritt lässt sich verfolgen\n- **A**chievable (erreichbar): realistisch mit deinen Mitteln\n- **R**elevant (bedeutsam): passt zu deinen Werten und Prioritäten\n- **T**ime-bound (terminiert): hat eine Frist\n\nSo wird aus einem vagen Vorsatz wie „mehr Geld zurücklegen“ ein Plan, mit dem du arbeiten kannst."
+        },
+        {
+          "type": "box",
+          "kind": "beispiel",
+          "title": "Vom Wunsch zum SMART-Ziel",
+          "text": "Vage: „Ich will mehr Geld zurücklegen.“\nSMART (Beispiel aus LibreTexts, in Euro): „Ich lege in drei Monaten 500 € zurück.“\nPro Monat sind das 500 € ÷ 3 ≈ 166,67 €. So wird aus dem Ziel ein konkreter Monatsschritt."
+        }
+      ],
+      "sources": [
+        {
+          "q": "libretexts",
+          "chapter": "1 Introduction to Personal Financial Planning",
+          "section": "1.2 Financial Decision-Making and Goal Setting",
+          "pdfPage": 10
+        },
+        {
+          "q": "openstax",
+          "chapter": "1 Introduction to Finance",
+          "section": "1.8 Concepts of Time and Value",
+          "bookPage": 29,
+          "pdfPage": 44
+        },
+        {
+          "q": "libretexts",
+          "chapter": "12 Investment Basics — Stocks, Bonds, Mutual Funds, and Money Markets",
+          "section": "12.1 Introduction to Investment Vehicles and Asset Classes",
+          "pdfPage": 117
+        },
+        {
+          "q": "libretexts",
+          "chapter": "12 Investment Basics — Stocks, Bonds, Mutual Funds, and Money Markets",
+          "section": "12.4 Chapter 12 Summary",
+          "pdfPage": 125
+        }
+      ],
+      "tasks": [
+        {
+          "id": "m01-l01-s2-a1",
+          "type": "order",
+          "question": "Bringe diese Ziele nach ihrem Zeithorizont in die richtige Reihenfolge: vom kürzesten zum längsten.",
+          "items": [
+            "Reserve für Notfälle in 6 Monaten aufbauen",
+            "In 3 Jahren ein Auto kaufen",
+            "In 30 Jahren für das Alter vorgesorgt haben"
+          ],
+          "explanation": "6 Monate sind kurzfristig, 3 Jahre mittelfristig und 30 Jahre langfristig. Diese Einteilung gilt nach beiden Varianten, die LibreTexts nennt.",
+          "sources": [
+            {
+              "q": "libretexts",
+              "chapter": "1 Introduction to Personal Financial Planning",
+              "section": "1.2 Financial Decision-Making and Goal Setting",
+              "pdfPage": 10
+            }
+          ]
+        },
+        {
+          "id": "m01-l01-s2-a2",
+          "type": "match",
+          "question": "Ordne jedem Buchstaben der SMART-Regel seine Bedeutung zu.",
+          "pairs": [
+            {
+              "left": "S – Specific",
+              "right": "klar und genau beschrieben"
+            },
+            {
+              "left": "M – Measurable",
+              "right": "der Fortschritt lässt sich verfolgen"
+            },
+            {
+              "left": "A – Achievable",
+              "right": "realistisch mit den eigenen Mitteln"
+            },
+            {
+              "left": "T – Time-bound",
+              "right": "hat eine Frist"
+            }
+          ],
+          "explanation": "Die SMART-Regel macht aus vagen Wünschen überprüfbare Ziele. Jeder Buchstabe steht für eine Eigenschaft, die ein gutes Ziel haben soll.",
+          "sources": [
+            {
+              "q": "libretexts",
+              "chapter": "1 Introduction to Personal Financial Planning",
+              "section": "1.2 Financial Decision-Making and Goal Setting",
+              "pdfPage": 10
+            }
+          ]
+        },
+        {
+          "id": "m01-l01-s2-a3",
+          "type": "calc",
+          "question": "Dein Ziel: In 3 Monaten willst du 500 € zurücklegen. Wie viel musst du pro Monat zurücklegen, wenn jeder Monat gleich viel bekommt? (Auf Cent runden)",
+          "answer": 166.67,
+          "unit": "€",
+          "tolerance": 0.01,
+          "explanation": "500 € ÷ 3 = 166,666… € ≈ 166,67 €. Ein messbares Ziel lässt sich so in kleine, überprüfbare Schritte zerlegen.",
+          "sources": [
+            {
+              "q": "libretexts",
+              "chapter": "1 Introduction to Personal Financial Planning",
+              "section": "1.2 Financial Decision-Making and Goal Setting",
+              "pdfPage": 10
+            }
+          ]
+        },
+        {
+          "id": "m01-l01-s2-a4",
+          "type": "error",
+          "question": "Welche Aussage stimmt NICHT?",
+          "options": [
+            "Ein SMART-Ziel hat eine Frist.",
+            "„Mehr Geld zurücklegen“ ist bereits ein SMART-Ziel.",
+            "Der Zeithorizont ist die Zeitspanne, bis du das Geld brauchst.",
+            "Bei kurzfristigen Zielen ist der Erhalt des eingesetzten Geldes besonders wichtig."
+          ],
+          "answer": 1,
+          "explanation": "„Mehr Geld zurücklegen“ nennt LibreTexts als Beispiel für einen vagen Vorsatz: Es fehlen Betrag und Frist. Die anderen Aussagen stimmen.",
+          "sources": [
+            {
+              "q": "libretexts",
+              "chapter": "1 Introduction to Personal Financial Planning",
+              "section": "1.2 Financial Decision-Making and Goal Setting",
+              "pdfPage": 10
+            },
+            {
+              "q": "openstax",
+              "chapter": "1 Introduction to Finance",
+              "section": "1.8 Concepts of Time and Value",
+              "bookPage": 29,
+              "pdfPage": 44
+            }
+          ]
+        },
+        {
+          "id": "m01-l01-s2-a5",
+          "type": "read",
+          "question": "Welches Ziel ist nach der Einteilung in LibreTexts (Kapitel 1.2) mittelfristig?",
+          "table": {
+            "head": [
+              "Ziel",
+              "Geld wird gebraucht in"
+            ],
+            "rows": [
+              [
+                "Urlaub",
+                "8 Monaten"
+              ],
+              [
+                "Wohnung kaufen",
+                "12 Jahren"
+              ],
+              [
+                "Neues Auto",
+                "4 Jahren"
+              ]
+            ]
+          },
+          "options": [
+            "Urlaub",
+            "Wohnung kaufen",
+            "Neues Auto"
+          ],
+          "answer": 2,
+          "explanation": "Mittelfristig heißt in Kapitel 1.2: in einem bis fünf Jahren. 4 Jahre liegen in diesem Bereich, 8 Monate sind kurzfristig, 12 Jahre langfristig.",
+          "sources": [
+            {
+              "q": "libretexts",
+              "chapter": "1 Introduction to Personal Financial Planning",
+              "section": "1.2 Financial Decision-Making and Goal Setting",
+              "pdfPage": 10
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "m01-l01-s3",
+      "title": "Lena stellt sich vor: 5.000 € und ihre Ziele",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Ab jetzt begleitet dich Lena durch die App. Sie ist erfunden, ihre Zahlen bleiben aber in allen Modulen gleich. So kannst du jeden neuen Begriff an einem festen Beispiel ausprobieren.\n\nLena ist 28 Jahre alt, angestellt und hat ein festes Einkommen. Sie hat **5.000 €** zurückgelegt, die sie **mehrere Jahre nicht braucht**. Getrennt davon hat sie **3.600 €** als Reserve für Notfälle auf einem eigenen Konto. Das entspricht drei Monaten ihrer Grundausgaben von je 1.200 €. Die 5.000 € sind also zusätzliches Geld.\n\nLena geht so vor, wie LibreTexts es empfiehlt: erst die Ziele, dann die Entscheidungen.\n- Kurzfristig: kein Ziel, denn für Notfälle ist schon gesorgt.\n- Mittelfristig: kein Ziel.\n- Langfristig: **Vermögen aufbauen, mit einem Zeithorizont von 10 Jahren und mehr.**\n\nNach beiden Einteilungen aus Abschnitt 2 ist das eindeutig ein langfristiges Ziel. Laut LibreTexts profitieren gerade langfristige Pläne davon, früh anzufangen und dranzubleiben.\n\nDamit aus dem Wunsch ein Plan wird, formuliert Lena ein SMART-Ziel. Dabei denkt sie auch an ihre echten Umstände. LibreTexts erinnert daran, dass Einkommen, Lebenshaltungskosten oder Familie jede Planung begrenzen. **Ein guter Plan ist realistisch und anpassbar, nicht perfekt.**",
+          "lena": true
+        },
+        {
+          "type": "box",
+          "kind": "lena",
+          "title": "Lenas SMART-Ziel",
+          "text": "„Ich lasse meine 5.000 € mindestens 10 Jahre lang unangetastet, also bis ich 38 bin. Am Ende soll daraus mehr geworden sein als 5.000 €. Bevor ich etwas damit mache, lerne ich in Modul 1 die Grundlagen.“\n\nIn Modul 1 legt Lena noch nichts an. Alle Prozentsätze, mit denen sie später rechnet, sind **Beispielzahlen**, keine Prognose."
+        },
+        {
+          "type": "box",
+          "kind": "rueckblick",
+          "text": "Zeithorizont und SMART-Regel hast du in Abschnitt 2 kennengelernt.",
+          "link": "m01-l01-s2"
+        }
+      ],
+      "sources": [
+        {
+          "q": "libretexts",
+          "chapter": "1 Introduction to Personal Financial Planning",
+          "section": "1.2 Financial Decision-Making and Goal Setting",
+          "pdfPage": 10
+        },
+        {
+          "q": "libretexts",
+          "chapter": "1 Introduction to Personal Financial Planning",
+          "section": "1.3 Key Components of a Personal Financial Plan",
+          "pdfPage": 12
+        },
+        {
+          "q": "libretexts",
+          "chapter": "1 Introduction to Personal Financial Planning",
+          "section": "1.3 Key Components of a Personal Financial Plan",
+          "pdfPage": 13
+        },
+        {
+          "q": "openstax",
+          "chapter": "1 Introduction to Finance",
+          "section": "1.8 Concepts of Time and Value",
+          "bookPage": 29,
+          "pdfPage": 44
+        }
+      ],
+      "tasks": [
+        {
+          "id": "m01-l01-s3-a1",
+          "type": "case",
+          "lena": true,
+          "question": "Welcher Zeithorizont passt zu Lenas Ziel, mit ihren 5.000 € Vermögen aufzubauen?",
+          "options": [
+            "Langfristig",
+            "Kurzfristig",
+            "Mittelfristig"
+          ],
+          "answer": 0,
+          "explanation": "Lena plant mit 10 Jahren und mehr. Das ist sowohl nach der Grenze „mehr als fünf Jahre“ als auch nach „mehr als 10 Jahre“ in LibreTexts langfristig.",
+          "sources": [
+            {
+              "q": "libretexts",
+              "chapter": "1 Introduction to Personal Financial Planning",
+              "section": "1.2 Financial Decision-Making and Goal Setting",
+              "pdfPage": 10
+            },
+            {
+              "q": "libretexts",
+              "chapter": "12 Investment Basics — Stocks, Bonds, Mutual Funds, and Money Markets",
+              "section": "12.1 Introduction to Investment Vehicles and Asset Classes",
+              "pdfPage": 117
+            }
+          ]
+        },
+        {
+          "id": "m01-l01-s3-a2",
+          "type": "calc",
+          "question": "Lena ist heute 28. Wie alt ist sie, wenn ihr Zeitraum von 10 Jahren endet?",
+          "answer": 38,
+          "unit": "Jahre",
+          "tolerance": 0,
+          "explanation": "28 + 10 = 38. Die Frist macht Lenas Ziel terminiert, also zum T in SMART.",
+          "sources": [
+            {
+              "q": "libretexts",
+              "chapter": "1 Introduction to Personal Financial Planning",
+              "section": "1.2 Financial Decision-Making and Goal Setting",
+              "pdfPage": 10
+            }
+          ],
+          "lena": true
+        },
+        {
+          "id": "m01-l01-s3-a3",
+          "type": "calc",
+          "question": "Lenas Reserve für Notfälle deckt 3 Monate ihrer Grundausgaben von je 1.200 €. Wie groß ist die Reserve?",
+          "answer": 3600,
+          "unit": "€",
+          "tolerance": 0.01,
+          "explanation": "3 × 1.200 € = 3.600 €. Dieses Geld liegt getrennt von ihren 5.000 €.",
+          "sources": [
+            {
+              "q": "libretexts",
+              "chapter": "1 Introduction to Personal Financial Planning",
+              "section": "1.3 Key Components of a Personal Financial Plan",
+              "pdfPage": 12
+            }
+          ],
+          "lena": true
+        },
+        {
+          "id": "m01-l01-s3-a4",
+          "type": "multi",
+          "question": "Welche Teile von Lenas Ziel machen es zu einem SMART-Ziel? Wähle alle passenden Antworten.",
+          "options": [
+            "Die Frist: mindestens 10 Jahre, also bis 38",
+            "„Irgendwann reich werden“",
+            "Das prüfbare Ergebnis: mehr als 5.000 €",
+            "Es passt zu ihrem Wunsch, Vermögen aufzubauen",
+            "Sie legt das Geld sofort irgendwo an"
+          ],
+          "answers": [
+            0,
+            2,
+            3
+          ],
+          "explanation": "Frist (T), Messbarkeit (M) und Bedeutung für Lena (R) machen das Ziel SMART. „Irgendwann reich werden“ steht nicht in ihrem Ziel, und anlegen will Lena in Modul 1 noch nichts.",
+          "sources": [
+            {
+              "q": "libretexts",
+              "chapter": "1 Introduction to Personal Financial Planning",
+              "section": "1.2 Financial Decision-Making and Goal Setting",
+              "pdfPage": 10
+            }
+          ],
+          "lena": true
+        },
+        {
+          "id": "m01-l01-s3-a5",
+          "type": "tf",
+          "statement": "Lenas 5.000 € und ihre 3.600 € Reserve für Notfälle sind dasselbe Geld.",
+          "answer": false,
+          "explanation": "Die 3.600 € liegen getrennt auf einem eigenen Konto. Die 5.000 € kommen zusätzlich dazu und werden mehrere Jahre nicht gebraucht.",
+          "sources": [
+            {
+              "q": "libretexts",
+              "chapter": "1 Introduction to Personal Financial Planning",
+              "section": "1.3 Key Components of a Personal Financial Plan",
+              "pdfPage": 12
+            }
+          ],
+          "lena": true
+        }
+      ],
+      "lena": true
     }
   ]
 }

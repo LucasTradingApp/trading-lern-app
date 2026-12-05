@@ -1,270 +1,320 @@
 {
   "id": "m01-l05",
-  "title": "Wechselkurse",
-  "summary": "Ein Wechselkurs ist der Preis einer Währung, der sich durch Angebot und Nachfrage verändert und Unternehmen verschiedenen Wechselkursrisiken aussetzt.",
-  "cards": [
+  "title": "Was ist ein Zins?",
+  "summary": "Der Zins ist der Preis für geliehenes Geld: Sparer bekommen ihn, Kreditnehmer zahlen ihn, und seine Höhe hängt von Angebot und Nachfrage, vom Schuldner und in den USA auch von der Notenbank ab.",
+  "sections": [
     {
-      "id": "m01-l05-01",
-      "type": "info",
-      "title": "Ein Wechselkurs ist ein Preis",
-      "text": "Ein [[Wechselkurs|exchange-rate]] ist einfach der Preis einer Währung. Wer in den USA lebt und nach Mexiko reist, braucht Pesos für Essen und Hotel – und muss diese Pesos mit Dollar **kaufen**.\n\nDer Wechselkurs sagt, zu welchem Preis man eine Währung gegen eine andere tauschen kann.",
-      "source": {
-        "chapter": "3 Economic Foundations: Money and Rates",
-        "section": "3.5 Foreign Exchange Rates",
-        "bookPage": 89,
-        "pdfPage": 104
-      }
-    },
-    {
-      "id": "m01-l05-02",
-      "type": "info",
-      "title": "Beispiel: Pesos kaufen",
-      "text": "Angenommen, die Bank verlangt 0,0625 $ für einen mexikanischen Peso. Ein Peso kostet also sechseinviertel Cent.\n\nWer 10.000 Pesos mit auf die Reise nehmen will, zahlt dafür 10.000 × 0,0625 $ = **625 $**.",
-      "source": {
-        "chapter": "3 Economic Foundations: Money and Rates",
-        "section": "3.5 Foreign Exchange Rates",
-        "bookPage": 89,
-        "pdfPage": 104
-      }
-    },
-    {
-      "id": "m01-l05-03",
-      "type": "info",
-      "title": "Der Spot-Kurs",
-      "text": "Den Preis, den du **jetzt sofort** für eine Währung zahlen würdest, nennt man [[Spot-Kurs|spot-exchange-rate]] (Spot Exchange Rate).\n\nIm Buch werden Kürzel verwendet: **MXN** steht für den mexikanischen Peso, **USD** für den US-Dollar.",
-      "source": {
-        "chapter": "3 Economic Foundations: Money and Rates",
-        "section": "3.5 Foreign Exchange Rates",
-        "bookPage": 89,
-        "pdfPage": 104
-      }
-    },
-    {
-      "id": "m01-l05-04",
-      "type": "calc",
-      "question": "Ein Peso kostet 0,0625 $. Wie viele Dollar kosten 8.000 Pesos?",
-      "answer": 500.0,
-      "tolerance": 0.5,
-      "unit": "$",
-      "explanation": "Rechenweg: 8.000 × 0,0625 $ = 500 $",
-      "source": {
-        "chapter": "3 Economic Foundations: Money and Rates",
-        "section": "3.5 Foreign Exchange Rates",
-        "bookPage": 89,
-        "pdfPage": 104
-      }
-    },
-    {
-      "id": "m01-l05-05",
-      "type": "info",
-      "title": "Den Kurs umdrehen",
-      "text": "Kennst du den Preis eines Pesos in Dollar, findest du leicht den Preis eines Dollars in Pesos: Teile 1 durch den Peso-Preis.\n\n1 ÷ 0,0625 = **16**. Wer Pesos besitzt und Dollar kaufen will, zahlt also 16 Pesos (MXN 16) pro Dollar.",
-      "source": {
-        "chapter": "3 Economic Foundations: Money and Rates",
-        "section": "3.5 Foreign Exchange Rates",
-        "bookPage": 89,
-        "pdfPage": 104
-      }
-    },
-    {
-      "id": "m01-l05-06",
-      "type": "calc",
-      "question": "Ein Peso kostet 0,05 $. Wie viele Pesos kostet dann ein US-Dollar?",
-      "answer": 20.0,
-      "tolerance": 0.01,
-      "unit": "MXN",
-      "explanation": "Rechenweg: 1 ÷ 0,05 = 20 Pesos pro Dollar.",
-      "source": {
-        "chapter": "3 Economic Foundations: Money and Rates",
-        "section": "3.5 Foreign Exchange Rates",
-        "bookPage": 90,
-        "pdfPage": 105
-      }
-    },
-    {
-      "id": "m01-l05-07",
-      "type": "info",
-      "title": "Aufwertung einer Währung",
-      "text": "Auch Währungspreise ändern sich – ähnlich wie der Benzinpreis. Eine [[Aufwertung|currency-appreciation]] liegt vor, wenn eine Währung **mehr kostet** als vorher.\n\nBeispiel: Kostet ein Peso jetzt 0,08 $ statt 0,0625 $, ist sein Preis gestiegen – der Peso hat aufgewertet.",
-      "source": {
-        "chapter": "3 Economic Foundations: Money and Rates",
-        "section": "3.5 Foreign Exchange Rates",
-        "bookPage": 89,
-        "pdfPage": 104
-      }
-    },
-    {
-      "id": "m01-l05-08",
-      "type": "info",
-      "title": "Angebot und Nachfrage bestimmen den Kurs",
-      "text": "Währungspreise entstehen am Markt durch Angebot und Nachfrage.\n\nDer Peso wertet auf, wenn entweder die **Nachfrage** nach Pesos **steigt** oder das **Angebot** an Pesos **sinkt**.",
-      "source": {
-        "chapter": "3 Economic Foundations: Money and Rates",
-        "section": "3.5 Foreign Exchange Rates",
-        "bookPage": 90,
-        "pdfPage": 105
-      }
-    },
-    {
-      "id": "m01-l05-09",
-      "type": "info",
-      "title": "Abwertung einer Währung",
-      "text": "Eine Währung kann auch [[abwerten|currency-depreciation]]: Kostet ein Peso nur noch 0,05 $, braucht man weniger Dollar für einen Peso – der Peso hat abgewertet.\n\nUrsache ist entweder eine **sinkende Nachfrage** nach Pesos oder ein **steigendes Angebot** an Pesos.",
-      "source": {
-        "chapter": "3 Economic Foundations: Money and Rates",
-        "section": "3.5 Foreign Exchange Rates",
-        "bookPage": 90,
-        "pdfPage": 105
-      }
-    },
-    {
-      "id": "m01-l05-10",
-      "type": "info",
-      "title": "Zwei Seiten derselben Medaille",
-      "text": "Ein Wechselkurs ist der Preis einer Währung, ausgedrückt in einer anderen. Wertet eine der beiden Währungen ab, muss die andere deshalb automatisch **aufwerten**.\n\nKostet ein Peso 0,05 $, kostet ein Dollar 1 ÷ 0,05 = 20 Pesos.",
-      "source": {
-        "chapter": "3 Economic Foundations: Money and Rates",
-        "section": "3.5 Foreign Exchange Rates",
-        "bookPage": 90,
-        "pdfPage": 105
-      }
-    },
-    {
-      "id": "m01-l05-11",
-      "type": "tf",
-      "statement": "Wenn der Peso gegenüber dem Dollar abwertet, wertet der Dollar gegenüber dem Peso gleichzeitig auf.",
-      "answer": true,
-      "explanation": "Richtig. Ein Wechselkurs verbindet immer zwei Währungen – wertet eine ab, wertet die andere per Definition auf.",
-      "source": {
-        "chapter": "3 Economic Foundations: Money and Rates",
-        "section": "3.5 Foreign Exchange Rates",
-        "bookPage": 90,
-        "pdfPage": 105
-      }
-    },
-    {
-      "id": "m01-l05-12",
-      "type": "mc",
-      "question": "Was kann laut Buch dazu führen, dass der Peso aufwertet?",
-      "options": [
-        "Das Angebot an Pesos steigt",
-        "Die Nachfrage nach Pesos sinkt",
-        "Die Nachfrage nach Pesos steigt",
-        "Der Dollar wertet gegenüber dem Peso auf"
-      ],
-      "answer": 2,
-      "explanation": "Eine steigende Nachfrage (oder ein sinkendes Angebot) macht den Peso teurer – er wertet auf.",
-      "source": {
-        "chapter": "3 Economic Foundations: Money and Rates",
-        "section": "3.5 Foreign Exchange Rates",
-        "bookPage": 90,
-        "pdfPage": 105
-      }
-    },
-    {
-      "id": "m01-l05-13",
-      "type": "info",
-      "title": "Wechselkursrisiko",
-      "text": "Unternehmen mit internationalen Geschäften tragen ein [[Wechselkursrisiko|exchange-rate-risk]]: Ändern sich Kurse, kann das die Firma auf verschiedene Weise treffen.\n\nEine Form ist das [[Transaction Exposure|transaction-exposure]]: Der Wert erwarteter Einnahmen oder Ausgaben ändert sich durch Kursbewegungen.",
-      "source": {
-        "chapter": "3 Economic Foundations: Money and Rates",
-        "section": "3.5 Foreign Exchange Rates",
-        "bookPage": 90,
-        "pdfPage": 105
-      }
-    },
-    {
-      "id": "m01-l05-14",
-      "type": "info",
-      "title": "Beispiel: die Töpferei",
-      "text": "Eine mexikanische Töpferei verkauft Ware für 20.000 $ in die USA. Löhne und Kosten zahlt sie in Pesos, also muss sie die Dollar umtauschen.\n\nBei 16 Pesos je Dollar erhält sie 320.000 Pesos, bei 20 Pesos je Dollar 400.000 Pesos. Wertet der Peso ab, bringen dieselben Dollar **mehr** Pesos.",
-      "source": {
-        "chapter": "3 Economic Foundations: Money and Rates",
-        "section": "3.5 Foreign Exchange Rates",
-        "bookPage": 90,
-        "pdfPage": 105
-      }
-    },
-    {
-      "id": "m01-l05-15",
-      "type": "calc",
-      "question": "Eine Firma erhält 15.000 $ und tauscht sie zu einem Kurs von 20 Pesos je Dollar. Wie viele Pesos bekommt sie?",
-      "answer": 300000.0,
-      "tolerance": 1,
-      "unit": "MXN",
-      "explanation": "Rechenweg: 15.000 × 20 = 300.000 Pesos.",
-      "source": {
-        "chapter": "3 Economic Foundations: Money and Rates",
-        "section": "3.5 Foreign Exchange Rates",
-        "bookPage": 90,
-        "pdfPage": 105
-      }
-    },
-    {
-      "id": "m01-l05-16",
-      "type": "info",
-      "title": "Translation Exposure",
-      "text": "Firmen, die Vermögen im Ausland halten, tragen auch ein [[Translation Exposure|translation-exposure]].\n\nIn der Bilanz wird alles in **einer** Währung ausgewiesen. Ändern sich die Wechselkurse, ändert sich der ausgewiesene Wert dieser Posten. Es ist ein **Buchhaltungsrisiko**.",
-      "source": {
-        "chapter": "3 Economic Foundations: Money and Rates",
-        "section": "3.5 Foreign Exchange Rates",
-        "bookPage": 90,
-        "pdfPage": 105
-      }
-    },
-    {
-      "id": "m01-l05-17",
-      "type": "info",
-      "title": "Economic Exposure",
-      "text": "[[Economic Exposure|economic-exposure]] ist das Risiko, dass Wechselkurse die Zahl der Kunden und die Umsätze verändern.\n\nBeispiel: Wertet der Dollar auf, bekommen US-Bürger mehr Pesos – Urlaub in Mexiko wird für sie günstiger. Mexikaner brauchen dagegen mehr Pesos für ein Hotel in den USA.",
-      "source": {
-        "chapter": "3 Economic Foundations: Money and Rates",
-        "section": "3.5 Foreign Exchange Rates",
-        "bookPage": 90,
-        "pdfPage": 105
-      }
-    },
-    {
-      "id": "m01-l05-18",
-      "type": "info",
-      "title": "Auch reine Inlandsfirmen sind betroffen",
-      "text": "Selbst Firmen, die sich nicht als international sehen, tragen Economic Exposure.\n\nEine Skihütte in Colorado verliert mexikanische Gäste, wenn der Dollar aufwertet. Und manche US-Gäste reisen dann lieber nach Mexiko, wo ihre Kaufkraft hoch ist.",
-      "source": {
-        "chapter": "3 Economic Foundations: Money and Rates",
-        "section": "3.5 Foreign Exchange Rates",
-        "bookPage": 90,
-        "pdfPage": 105
-      }
-    },
-    {
-      "id": "m01-l05-19",
-      "type": "match",
-      "question": "Ordne die Begriffe zu.",
-      "pairs": [
+      "id": "m01-l05-s1",
+      "title": "Zins als Preis für geliehenes Geld",
+      "blocks": [
         {
-          "left": "Spot-Kurs",
-          "right": "Preis, den man jetzt sofort für eine Währung zahlt"
+          "type": "text",
+          "text": "Manche Menschen haben gerade mehr Geld, als sie ausgeben wollen. Andere wollen mehr ausgeben, als sie im Moment haben. Zum Beispiel eine Supermarktkette, die neue Filialen bauen möchte: Grundstücke und Gebäude kosten mehr, als sie gerade einnimmt.\n\nDie einen können den anderen ihr Geld leihen. Das Lehrbuch von OpenStax sagt es so: Wer Geld verleiht, **vermietet es auf Zeit**. Der Mietpreis dafür ist der **[[zins]]** (Interest). Geliehenes Geld nennt man **[[kredit]]** (Loan / Credit). Wer Geld verleiht, heißt Kreditgeber. Wer es sich leiht, heißt Kreditnehmer.\n\nDer Zins wird meist als Prozentsatz pro Jahr angegeben. Diesen Prozentsatz nennt man **[[zinssatz]]** (Interest Rate). Der Zins ist dann der Betrag in Euro, der sich daraus ergibt.\n\nDas zweite Buch (LibreTexts) beschreibt den Zinssatz von zwei Seiten: Er ist **die Kosten fürs Leihen** und zugleich **die Belohnung fürs Sparen**. Beide Sichtweisen meinen dasselbe Geschäft, nur aus verschiedenen Blickwinkeln."
         },
         {
-          "left": "Transaction Exposure",
-          "right": "Wert erwarteter Einnahmen oder Ausgaben ändert sich"
+          "type": "box",
+          "kind": "merke",
+          "text": "**Zinssatz = Preis fürs Geldleihen in Prozent pro Jahr.** Wer leiht, zahlt ihn. Wer verleiht, bekommt ihn."
         },
         {
-          "left": "Translation Exposure",
-          "right": "Buchhaltungsrisiko bei Auslandsvermögen in der Bilanz"
-        },
-        {
-          "left": "Economic Exposure",
-          "right": "Kundenzahl und Umsätze ändern sich durch den Kurs"
+          "type": "box",
+          "kind": "rueckblick",
+          "text": "Du kennst schon den Weg des Geldes von Sparern zu Unternehmen. Der Zins ist der Preis, der auf diesem Weg gezahlt wird.",
+          "link": "m01-l02-s3"
         }
       ],
-      "explanation": "Das Buch unterscheidet drei Arten des Wechselkursrisikos; der Spot-Kurs ist der aktuelle Tauschpreis.",
-      "source": {
-        "chapter": "3 Economic Foundations: Money and Rates",
-        "section": "3.5 Foreign Exchange Rates",
-        "bookPage": 90,
-        "pdfPage": 105
-      }
+      "sources": [
+        { "q": "openstax", "chapter": "3 Economic Foundations: Money and Rates", "section": "3.4 Interest Rates", "bookPage": 86, "pdfPage": 101 },
+        { "q": "libretexts", "chapter": "8 Banking, Interest Rates, and Financial Services", "section": "8.2 Interest Rates and Their Impact on Loans, Savings, and Credit", "pdfPage": 72 }
+      ],
+      "tasks": [
+        {
+          "id": "m01-l05-s1-a1",
+          "type": "mc",
+          "question": "Womit vergleicht das OpenStax-Buch den Zinssatz?",
+          "options": [
+            "Mit einer Steuer, die der Staat erhebt",
+            "Mit einem Mietpreis für Geld",
+            "Mit einer Gebühr für das Girokonto",
+            "Mit einem Geschenk der Bank"
+          ],
+          "answer": 1,
+          "explanation": "Wer Geld verleiht, überlässt es jemand anderem auf Zeit, ähnlich wie bei einer Miete. Der Zinssatz ist der Preis für diese Überlassung.",
+          "sources": [
+            { "q": "openstax", "chapter": "3 Economic Foundations: Money and Rates", "section": "3.4 Interest Rates", "bookPage": 86, "pdfPage": 101 }
+          ]
+        },
+        {
+          "id": "m01-l05-s1-a2",
+          "type": "match",
+          "question": "Ordne die Begriffe richtig zu.",
+          "pairs": [
+            { "left": "Kreditgeber", "right": "verleiht Geld und bekommt Zinsen" },
+            { "left": "Kreditnehmer", "right": "leiht sich Geld und zahlt Zinsen" },
+            { "left": "Zinssatz", "right": "Preis fürs Leihen in Prozent pro Jahr" },
+            { "left": "Zins", "right": "der Betrag in Euro, der sich daraus ergibt" }
+          ],
+          "explanation": "Kreditgeber und Kreditnehmer sind die zwei Seiten eines Kredits. Der Zinssatz ist der Prozentsatz, der Zins der daraus berechnete Betrag.",
+          "sources": [
+            { "q": "openstax", "chapter": "3 Economic Foundations: Money and Rates", "section": "3.4 Interest Rates", "bookPage": 86, "pdfPage": 101 },
+            { "q": "openstax", "chapter": "3 Economic Foundations: Money and Rates", "section": "3.4 Interest Rates", "bookPage": 87, "pdfPage": 102 }
+          ]
+        },
+        {
+          "id": "m01-l05-s1-a3",
+          "type": "tf",
+          "statement": "Laut LibreTexts ist der Zinssatz gleichzeitig die Kosten fürs Leihen und die Belohnung fürs Sparen.",
+          "answer": true,
+          "explanation": "Der Kreditnehmer zahlt den Zins, der Sparer bekommt ihn. Es ist dasselbe Geschäft, nur aus zwei Blickwinkeln.",
+          "sources": [
+            { "q": "libretexts", "chapter": "8 Banking, Interest Rates, and Financial Services", "section": "8.2 Interest Rates and Their Impact on Loans, Savings, and Credit", "pdfPage": 72 }
+          ]
+        },
+        {
+          "id": "m01-l05-s1-a4",
+          "type": "gap",
+          "text": "Eine Supermarktkette will neue Filialen bauen, hat aber zu wenig Geld. Sie ist deshalb {0}. Wer ihr Geld leiht, erwartet dafür einen {1}.",
+          "gaps": [
+            { "options": ["Kreditgeber", "Kreditnehmer", "Sparer"], "answer": 1 },
+            { "options": ["Rabatt", "Zins", "Notgroschen"], "answer": 1 }
+          ],
+          "explanation": "Wer mehr ausgeben will, als er hat, leiht sich Geld und ist damit Kreditnehmer. Der Kreditgeber verlangt dafür einen Zins als Preis.",
+          "sources": [
+            { "q": "openstax", "chapter": "3 Economic Foundations: Money and Rates", "section": "3.4 Interest Rates", "bookPage": 86, "pdfPage": 101 }
+          ]
+        },
+        {
+          "id": "m01-l05-s1-a5",
+          "type": "error",
+          "question": "Welche Aussage stimmt NICHT?",
+          "options": [
+            "Ein Kredit ist geliehenes Geld, das zurückgezahlt werden muss.",
+            "Der Zinssatz wird meist in Prozent pro Jahr angegeben.",
+            "Der Zins ist ein Geschenk, für das der Kreditnehmer nichts zurückgeben muss.",
+            "Wer gerade Geld übrig hat, kann es anderen leihen."
+          ],
+          "answer": 2,
+          "explanation": "Der Zins ist kein Geschenk, sondern ein Preis: Der Kreditnehmer zahlt ihn zusätzlich zum geliehenen Betrag. Die anderen drei Aussagen stimmen.",
+          "sources": [
+            { "q": "openstax", "chapter": "3 Economic Foundations: Money and Rates", "section": "3.4 Interest Rates", "bookPage": 86, "pdfPage": 101 },
+            { "q": "libretexts", "chapter": "8 Banking, Interest Rates, and Financial Services", "section": "8.2 Interest Rates and Their Impact on Loans, Savings, and Credit", "pdfPage": 72 }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "m01-l05-s2",
+      "title": "Zinsen beim Sparen und beim Leihen",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "**Beim Sparen bekommst du Zinsen.** Legst du Geld auf ein Sparkonto, zahlt dir die [[bank]] Zinsen dafür, dass das Geld dort bleibt. So wächst dein Guthaben.\n\n**Beim Leihen zahlst du Zinsen.** Wer einen [[kredit]] aufnimmt, muss später den geliehenen Betrag **plus Zinsen** zurückzahlen. Je höher der [[zinssatz]], desto teurer wird das Leihen. Deshalb lohnt es sich, Zinssätze zu vergleichen.\n\nBesonders teuer sind laut beiden Büchern **Kreditkarten**. Wer die Rechnung nicht jeden Monat voll bezahlt, zahlt oft sehr hohe Zinsen. Beide Bücher beschreiben dabei US-Kreditkarten."
+        },
+        {
+          "type": "box",
+          "kind": "beispiel",
+          "title": "So rechnest du den Zins für ein Jahr",
+          "text": "Zins = Betrag × Zinssatz\n\nBeispiel aus dem OpenStax-Buch: 1.000 $ zu 6 % für ein Jahr.\n- Zins: 1.000 $ × 0,06 = 60 $\n- Kontostand nach einem Jahr: 1.000 $ + 60 $ = 1.060 $"
+        },
+        {
+          "type": "box",
+          "kind": "lena",
+          "title": "Lena rechnet",
+          "text": "Lena stellt sich vor, ihre 5.000 € liegen ein Jahr auf einem Sparkonto mit 3 % Zins. Rechnung: 5.000 € × 0,03 = **150 €** Zinsen im ersten Jahr. Die 3 % sind eine Beispielzahl zum Rechnen, keine Prognose und keine Empfehlung."
+        }
+      ],
+      "sources": [
+        { "q": "libretexts", "chapter": "8 Banking, Interest Rates, and Financial Services", "section": "8.2 Interest Rates and Their Impact on Loans, Savings, and Credit", "pdfPage": 72 },
+        { "q": "openstax", "chapter": "3 Economic Foundations: Money and Rates", "section": "3.4 Interest Rates", "bookPage": 87, "pdfPage": 102 },
+        { "q": "openstax", "chapter": "3 Economic Foundations: Money and Rates", "section": "3.4 Interest Rates", "bookPage": 88, "pdfPage": 103 }
+      ],
+      "tasks": [
+        {
+          "id": "m01-l05-s2-a1",
+          "type": "calc",
+          "question": "Du legst 1.000 € für ein Jahr zu 3 % Zins auf ein Sparkonto. Wie hoch ist dein Kontostand nach einem Jahr?",
+          "answer": 1030,
+          "unit": "€",
+          "tolerance": 0.01,
+          "explanation": "Zins: 1.000 € × 0,03 = 30 €. Kontostand: 1.000 € + 30 € = 1.030 €. Das LibreTexts-Buch rechnet dasselbe Beispiel in Dollar.",
+          "sources": [
+            { "q": "libretexts", "chapter": "8 Banking, Interest Rates, and Financial Services", "section": "8.2 Interest Rates and Their Impact on Loans, Savings, and Credit", "pdfPage": 72 }
+          ]
+        },
+        {
+          "id": "m01-l05-s2-a2",
+          "type": "case",
+          "lena": true,
+          "question": "Lena rechnet mit ihren 5.000 € und einem Beispielzins von 3 % pro Jahr. Wie viel Zinsen bekäme sie im ersten Jahr?",
+          "options": ["15 €", "300 €", "150 €", "5.150 €"],
+          "answer": 2,
+          "explanation": "5.000 € × 0,03 = 150 €. 5.150 € wäre der Kontostand nach einem Jahr, nicht der Zins.",
+          "sources": [
+            { "q": "libretexts", "chapter": "8 Banking, Interest Rates, and Financial Services", "section": "8.2 Interest Rates and Their Impact on Loans, Savings, and Credit", "pdfPage": 72 },
+            { "q": "openstax", "chapter": "3 Economic Foundations: Money and Rates", "section": "3.4 Interest Rates", "bookPage": 87, "pdfPage": 102 }
+          ]
+        },
+        {
+          "id": "m01-l05-s2-a3",
+          "type": "calc",
+          "question": "Jemand leiht sich 5.000 € zu 8 % Zins pro Jahr. Wie viel Zinsen fallen für das erste Jahr an?",
+          "answer": 400,
+          "unit": "€",
+          "tolerance": 0.01,
+          "explanation": "5.000 € × 0,08 = 400 €. Diesen Betrag muss der Kreditnehmer zusätzlich zum geliehenen Geld zahlen.",
+          "sources": [
+            { "q": "libretexts", "chapter": "8 Banking, Interest Rates, and Financial Services", "section": "8.2 Interest Rates and Their Impact on Loans, Savings, and Credit", "pdfPage": 72 }
+          ]
+        },
+        {
+          "id": "m01-l05-s2-a4",
+          "type": "multi",
+          "question": "Welche Aussagen stimmen? (mehrere richtig)",
+          "options": [
+            "Auf einem Sparkonto bekommst du Zinsen.",
+            "Bei einem Kredit zahlst du den geliehenen Betrag plus Zinsen zurück.",
+            "Ein höherer Zinssatz macht einen Kredit billiger.",
+            "Kreditkarten gehören laut beiden Büchern zu den teuersten Arten, Geld zu leihen."
+          ],
+          "answers": [0, 1, 3],
+          "explanation": "Sparer bekommen Zinsen, Kreditnehmer zahlen sie. Ein höherer Zinssatz macht das Leihen teurer, nicht billiger. Kreditkarten haben besonders hohe Zinssätze.",
+          "sources": [
+            { "q": "libretexts", "chapter": "8 Banking, Interest Rates, and Financial Services", "section": "8.2 Interest Rates and Their Impact on Loans, Savings, and Credit", "pdfPage": 72 },
+            { "q": "openstax", "chapter": "3 Economic Foundations: Money and Rates", "section": "3.4 Interest Rates", "bookPage": 88, "pdfPage": 103 }
+          ]
+        },
+        {
+          "id": "m01-l05-s2-a5",
+          "type": "order",
+          "question": "Bring die Schritte in die richtige Reihenfolge, um den Kontostand nach einem Jahr zu berechnen.",
+          "items": [
+            "Betrag und Zinssatz notieren (z. B. 1.000 € und 6 %)",
+            "Zinssatz als Dezimalzahl schreiben (6 % = 0,06)",
+            "Zins berechnen: 1.000 € × 0,06 = 60 €",
+            "Zins zum Betrag addieren: 1.000 € + 60 € = 1.060 €"
+          ],
+          "explanation": "Erst braucht man Betrag und Zinssatz, dann den Zinssatz als Dezimalzahl. Daraus folgt der Zins, und zum Schluss kommt der Zins zum Betrag dazu.",
+          "sources": [
+            { "q": "openstax", "chapter": "3 Economic Foundations: Money and Rates", "section": "3.4 Interest Rates", "bookPage": 87, "pdfPage": 102 }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "m01-l05-s3",
+      "title": "Was die Höhe des Zinses beeinflusst",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "**Angebot und Nachfrage:** Wie bei anderen Preisen treffen sich beim Zins Angebot und Nachfrage. Ein höherer [[zinssatz]] lockt mehr Sparer an, die Geld verleihen. Gleichzeitig wollen dann weniger Leute Geld leihen. Wo sich beides trifft, entsteht der Zins.\n\n**Wer sich das Geld leiht:** Kreditgeber wollen mehr Zins, wenn die Gefahr größer ist, dass ihr Geld nicht pünktlich zurückkommt. In den USA gilt der Staat als sehr sicherer Schuldner und zahlt wenig. Unternehmen zahlen mehr, Privatpersonen meist noch mehr. Bei Kreditkarten gibt es kein Pfand, das der Kreditgeber zurückholen kann. Deshalb sind dort die Zinsen besonders hoch. LibreTexts nennt außerdem die Kreditwürdigkeit (in den USA den „Credit Score“) und die Dauer des [[Kredits|kredit]].\n\n**Die Notenbank:** Eine **[[zentralbank]]** (Central Bank) ist die oberste Bank eines Landes, sozusagen die Bank der Banken. Beide Bücher nennen als Beispiel die **US-Notenbank**, das Federal Reserve System („Fed“). Sie verleiht Geld an Geschäftsbanken und bestimmt den Zins dafür. Laut OpenStax will die Fed stabile Preise und gemäßigte Zinsen. Sie senkt Zinsen, um eine schwache Wirtschaft anzukurbeln, und hebt sie, wenn die Preise schneller steigen. Dieses Beispiel gilt für die USA.\n\nWie stark steigende Preise den Zins beeinflussen, lernst du in den Lektionen 6 und 7."
+        },
+        {
+          "type": "box",
+          "kind": "merke",
+          "text": "**Je unsicherer die Rückzahlung, desto höher der Zins.** Dazu kommen Angebot und Nachfrage und die Zinspolitik der Zentralbank."
+        }
+      ],
+      "sources": [
+        { "q": "openstax", "chapter": "3 Economic Foundations: Money and Rates", "section": "3.4 Interest Rates", "bookPage": 86, "pdfPage": 101 },
+        { "q": "openstax", "chapter": "3 Economic Foundations: Money and Rates", "section": "3.4 Interest Rates", "bookPage": 87, "pdfPage": 102 },
+        { "q": "openstax", "chapter": "3 Economic Foundations: Money and Rates", "section": "3.4 Interest Rates", "bookPage": 88, "pdfPage": 103 },
+        { "q": "openstax", "chapter": "10 Bonds and Bond Valuation", "section": "10.3 Using the Yield Curve", "bookPage": 298, "pdfPage": 313 },
+        { "q": "openstax", "chapter": "10 Bonds and Bond Valuation", "section": "10.3 Using the Yield Curve", "bookPage": 299, "pdfPage": 314 },
+        { "q": "openstax", "chapter": "10 Bonds and Bond Valuation", "section": "Key Terms (cash rate)", "bookPage": 313, "pdfPage": 328 },
+        { "q": "openstax", "chapter": "12 Historical Performance of US Markets", "section": "12.2 Historical Picture of Inflation", "bookPage": 362, "pdfPage": 377 },
+        { "q": "libretexts", "chapter": "8 Banking, Interest Rates, and Financial Services", "section": "8.2 Interest Rates and Their Impact on Loans, Savings, and Credit", "pdfPage": 72 },
+        { "q": "libretexts", "chapter": "8 Banking, Interest Rates, and Financial Services", "section": "8.2 Interest Rates and Their Impact on Loans, Savings, and Credit", "pdfPage": 73 }
+      ],
+      "tasks": [
+        {
+          "id": "m01-l05-s3-a1",
+          "type": "mc",
+          "question": "Wer zahlt laut OpenStax in den USA üblicherweise den niedrigsten Zins?",
+          "options": [
+            "Der US-Staat",
+            "Große Unternehmen",
+            "Privatpersonen mit Kreditkarte",
+            "Privatpersonen mit Autokredit"
+          ],
+          "answer": 0,
+          "explanation": "Der US-Staat gilt als sehr sicherer Schuldner, deshalb verlangen Kreditgeber von ihm am wenigsten Zins. Unternehmen und Privatpersonen zahlen mehr.",
+          "sources": [
+            { "q": "openstax", "chapter": "3 Economic Foundations: Money and Rates", "section": "3.4 Interest Rates", "bookPage": 87, "pdfPage": 102 },
+            { "q": "openstax", "chapter": "3 Economic Foundations: Money and Rates", "section": "3.4 Interest Rates", "bookPage": 88, "pdfPage": 103 }
+          ]
+        },
+        {
+          "id": "m01-l05-s3-a2",
+          "type": "order",
+          "question": "Ordne die Kreditnehmer nach der Höhe des Zinses, den sie laut OpenStax typischerweise zahlen (niedrigster zuerst).",
+          "items": [
+            "US-Staat (kurzfristige Kredite)",
+            "Sehr solide große Unternehmen",
+            "Privatpersonen mit Kreditkartenschulden"
+          ],
+          "explanation": "Je größer die Gefahr, dass das Geld nicht zurückkommt, desto höher der Zins. Der US-Staat gilt als am sichersten, Kreditkarten ohne Pfand als am unsichersten.",
+          "sources": [
+            { "q": "openstax", "chapter": "3 Economic Foundations: Money and Rates", "section": "3.4 Interest Rates", "bookPage": 88, "pdfPage": 103 }
+          ]
+        },
+        {
+          "id": "m01-l05-s3-a3",
+          "type": "tf",
+          "statement": "Wenn der Zinssatz steigt, wollen laut OpenStax mehr Leute Geld leihen.",
+          "answer": false,
+          "explanation": "Ein höherer Zinssatz macht das Leihen teurer, deshalb wollen weniger Leute Geld leihen. Mehr Sparer sind dagegen bereit, Geld zu verleihen.",
+          "sources": [
+            { "q": "openstax", "chapter": "3 Economic Foundations: Money and Rates", "section": "3.4 Interest Rates", "bookPage": 86, "pdfPage": 101 }
+          ]
+        },
+        {
+          "id": "m01-l05-s3-a4",
+          "type": "gap",
+          "text": "Die US-Notenbank Fed ist ein Beispiel für eine {0}. Um eine schwache Wirtschaft anzukurbeln, {1} sie laut OpenStax die Zinsen.",
+          "gaps": [
+            { "options": ["Geschäftsbank", "Zentralbank", "Börse"], "answer": 1 },
+            { "options": ["senkt", "verdoppelt", "streicht"], "answer": 0 }
+          ],
+          "explanation": "Die Fed ist das Zentralbanksystem der USA. Niedrigere Zinsen machen Kredite billiger und sollen so die Wirtschaft beleben.",
+          "sources": [
+            { "q": "openstax", "chapter": "10 Bonds and Bond Valuation", "section": "10.3 Using the Yield Curve", "bookPage": 299, "pdfPage": 314 },
+            { "q": "openstax", "chapter": "12 Historical Performance of US Markets", "section": "12.2 Historical Picture of Inflation", "bookPage": 365, "pdfPage": 380 }
+          ]
+        },
+        {
+          "id": "m01-l05-s3-a5",
+          "type": "multi",
+          "question": "Welche Einflüsse auf den Zinssatz nennt LibreTexts? (mehrere richtig)",
+          "options": [
+            "Die Zinspolitik der US-Notenbank",
+            "Die Kreditwürdigkeit des Kreditnehmers",
+            "Die Dauer des Kredits",
+            "Die Lieblingsfarbe des Bankberaters"
+          ],
+          "answers": [0, 1, 2],
+          "explanation": "LibreTexts nennt unter anderem die Politik der Fed, die Kreditwürdigkeit (Credit Score) und die Dauer und Rückzahlungsbedingungen des Kredits. Persönliche Vorlieben des Beraters spielen keine Rolle.",
+          "sources": [
+            { "q": "libretexts", "chapter": "8 Banking, Interest Rates, and Financial Services", "section": "8.2 Interest Rates and Their Impact on Loans, Savings, and Credit", "pdfPage": 72 },
+            { "q": "libretexts", "chapter": "8 Banking, Interest Rates, and Financial Services", "section": "8.2 Interest Rates and Their Impact on Loans, Savings, and Credit", "pdfPage": 73 }
+          ]
+        },
+        {
+          "id": "m01-l05-s3-a6",
+          "type": "error",
+          "question": "Welche Aussage über Kreditkarten stimmt laut OpenStax NICHT?",
+          "options": [
+            "Kreditkartenzinsen sind deutlich höher als Zinsen für große Unternehmen.",
+            "Bei einem Autokredit kann der Kreditgeber notfalls das Auto zurückholen.",
+            "Bei Kreditkarten gibt es kein Pfand, das der Kreditgeber zurückholen kann.",
+            "Kreditkarten haben niedrige Zinsen, weil sie für den Kreditgeber besonders sicher sind."
+          ],
+          "answer": 3,
+          "explanation": "Kreditkarten sind für den Kreditgeber gerade nicht sicher, weil es kein Pfand gibt. Deshalb sind die Zinsen dort besonders hoch.",
+          "sources": [
+            { "q": "openstax", "chapter": "3 Economic Foundations: Money and Rates", "section": "3.4 Interest Rates", "bookPage": 88, "pdfPage": 103 }
+          ]
+        }
+      ]
     }
   ]
 }

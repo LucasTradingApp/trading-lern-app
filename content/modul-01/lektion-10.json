@@ -1,280 +1,555 @@
 {
-  "id": "m01-l10",
-  "title": "Risiken von Anleihen",
-  "summary": "Anleihen unterliegen vor allem dem Zinsänderungs- und dem Ausfallrisiko, das Rating-Agenturen bewerten, und Anleger verdienen über Zinsen und Kursgewinne, wobei Laddering das Risiko streuen kann.",
-  "cards": [
+ "id": "m01-l10",
+ "title": "Zinseszins in der Praxis",
+ "summary": "Wer früh anfängt, gibt dem Zinseszins mehr Zeit, die 72er-Regel schätzt schnell die Verdopplungszeit, und bei Schulden arbeitet der Zinseszins gegen dich.",
+ "sections": [
+  {
+   "title": "Früh anfangen lohnt sich",
+   "blocks": [
     {
-      "id": "m01-l10-01",
-      "type": "info",
-      "title": "Anleihen haben Risiken",
-      "text": "Anleihen sind festverzinsliche Anlagen (Fixed Income). Deshalb unterliegen sie Risiken, die ihren Marktwert drücken können.\n\nDie häufigsten und bekanntesten sind das [[Zinsänderungsrisiko|interest-rate-risk]] und das [[Ausfallrisiko|default-risk]]. Daneben gibt es weitere Risiken, die man kennen sollte.",
-      "source": {
-        "chapter": "10 Bonds and Bond Valuation",
-        "section": "10.4 Risks of Interest Rates and Default",
-        "bookPage": 301,
-        "pdfPage": 316
-      }
+     "type": "text",
+     "text": "Beim [[zinseszins]] ist Zeit der wichtigste Helfer. Wer früher anfängt, gibt dem Geld mehr Jahre zum Wachsen.\n\nLibreTexts rechnet ein Beispiel: Jemand legt mit 25 Jahren einmalig 2.000 $ zu 7 % pro Jahr an und lässt das Geld 40 Jahre liegen. Daraus werden fast 30.000 $, ohne dass noch etwas dazukommt.\n\nOpenStax vergleicht zwei Personen, die jedes Jahr 5.000 $ anlegen und mit durchschnittlich 10 % Zuwachs pro Jahr rechnen (US-Beispiel aus dem Buch):\n- Person 1 zahlt von 26 bis 60 ein, zusammen 175.000 $. Mit 60 hat sie rund 1,49 Millionen $.\n- Person 2 zahlt nur von 19 bis 25 ein, zusammen 35.000 $, und lässt das Geld dann bis 60 liegen. Sie hat am Ende rund 1,47 Millionen $.\n\n**Person 2 zahlt nur ein Fünftel ein und hat am Ende fast genauso viel.** Der Grund ist ihr Vorsprung an Zeit: Ihr Geld hatte viel mehr Jahre für Zinsen auf Zinsen.\n\nAber Vorsicht: Solche Zinssätze sind im Buch nur Annahmen. OpenStax betont, dass Anlagen meist keinen bestimmten Zuwachs garantieren."
     },
     {
-      "id": "m01-l10-02",
-      "type": "info",
-      "title": "Credit Risk",
-      "text": "Beim [[Credit Risk|credit-risk]] (Kreditrisiko) zweifeln Anleger daran, dass der Emittent seine Zahlungen leisten kann. Dann verlangen sie schon beim Kauf eine höhere Rendite.\n\nStaatsanleihen gelten wegen der relativen Stabilität von Staaten im Vergleich zu Unternehmen als Anleihen mit geringem Kreditrisiko.",
-      "source": {
-        "chapter": "10 Bonds and Bond Valuation",
-        "section": "10.4 Risks of Interest Rates and Default",
-        "bookPage": 301,
-        "pdfPage": 316
-      }
+     "type": "box",
+     "kind": "merke",
+     "text": "**Je früher du anfängst, desto mehr Zeit hat der Zinseszins.** Zeit kann wichtiger sein als die Höhe der Einzahlungen."
     },
     {
-      "id": "m01-l10-03",
-      "type": "info",
-      "title": "Liquidity Risk",
-      "text": "Beim [[Liquidity Risk|liquidity-risk]] (Liquiditätsrisiko) befürchten Anleger, dass sich eine Anleihe schwer verkaufen lässt. Sie hat dann meist eine höhere Rendite als Ausgleich.\n\nStaatsanleihen sind in der Regel sehr liquide und haben die niedrigsten Renditen. Nennenswertes Liquiditätsrisiko haben sie nur in schweren Wirtschaftskrisen.",
-      "source": {
-        "chapter": "10 Bonds and Bond Valuation",
-        "section": "10.4 Risks of Interest Rates and Default",
-        "bookPage": 301,
-        "pdfPage": 316
-      }
-    },
-    {
-      "id": "m01-l10-04",
-      "type": "info",
-      "title": "Duration Risk",
-      "text": "Das [[Duration Risk|duration-risk]] beschreibt, wie empfindlich der Kurs einer Anleihe auf eine Zinsänderung um 1 % reagiert.\n\nDie Duration wird als Zahl ausgedrückt: **Je höher die Duration, desto stärker reagiert die Anleihe auf Zinsänderungen.**",
-      "source": {
-        "chapter": "10 Bonds and Bond Valuation",
-        "section": "10.4 Risks of Interest Rates and Default",
-        "bookPage": 301,
-        "pdfPage": 316
-      }
-    },
-    {
-      "id": "m01-l10-05",
-      "type": "match",
-      "question": "Ordne das Risiko der passenden Beschreibung zu.",
-      "pairs": [
-        {
-          "left": "Credit Risk",
-          "right": "Der Emittent kann seine Zahlungen vielleicht nicht leisten"
-        },
-        {
-          "left": "Liquidity Risk",
-          "right": "Die Anleihe lässt sich womöglich schwer verkaufen"
-        },
-        {
-          "left": "Duration Risk",
-          "right": "Empfindlichkeit des Kurses gegenüber einer Zinsänderung um 1 %"
-        }
-      ],
-      "explanation": "Alle drei Risiken werden im Buch als weitere Anleiherisiken neben Zins- und Ausfallrisiko genannt.",
-      "source": {
-        "chapter": "10 Bonds and Bond Valuation",
-        "section": "10.4 Risks of Interest Rates and Default",
-        "bookPage": 301,
-        "pdfPage": 316
-      }
-    },
-    {
-      "id": "m01-l10-06",
-      "type": "info",
-      "title": "Call Risk und Reinvestment Risk",
-      "text": "[[Call Risk|call-risk]]: Hat eine Anleihe eine Kündigungsoption, kann der Emittent sie vor Fälligkeit zurückzahlen – meist wenn die Zinsen gefallen sind und er sich günstiger neu verschulden kann.\n\nDaraus folgt das [[Reinvestment Risk|reinvestment-risk]]: Der Anleger findet für das zurückgezahlte Geld nur schlechter verzinste Anlagen.",
-      "source": {
-        "chapter": "10 Bonds and Bond Valuation",
-        "section": "10.4 Risks of Interest Rates and Default",
-        "bookPage": 302,
-        "pdfPage": 317
-      }
-    },
-    {
-      "id": "m01-l10-07",
-      "type": "info",
-      "title": "Das Zinsänderungsrisiko",
-      "text": "Steigen die Zinsen, fallen die Anleihekurse. Das ist der Kern des [[Zinsänderungsrisikos|interest-rate-risk]].\n\nJeder Anleger in festverzinsliche Wertpapiere muss irgendwann damit umgehen. Es wird auch **Marktrisiko** genannt und steigt in der Regel, je länger man eine Anleihe hält.",
-      "source": {
-        "chapter": "10 Bonds and Bond Valuation",
-        "section": "10.4 Risks of Interest Rates and Default",
-        "bookPage": 302,
-        "pdfPage": 317
-      }
-    },
-    {
-      "id": "m01-l10-08",
-      "type": "tf",
-      "statement": "Das Zinsänderungsrisiko sinkt in der Regel, je länger ein Anleger eine Anleihe hält.",
-      "answer": false,
-      "explanation": "Falsch. Laut Buch steigt das Zinsänderungsrisiko (Marktrisiko) in der Regel, je länger man eine Anleihe hält.",
-      "source": {
-        "chapter": "10 Bonds and Bond Valuation",
-        "section": "10.4 Risks of Interest Rates and Default",
-        "bookPage": 302,
-        "pdfPage": 317
-      }
-    },
-    {
-      "id": "m01-l10-09",
-      "type": "info",
-      "title": "Das Ausfallrisiko",
-      "text": "Beim [[Ausfallrisiko|default-risk]] geht es darum, dass der Emittent Zahlungen verspätet leistet oder im schlimmsten Fall gar nicht mehr zahlen kann.\n\nUS-Staatsanleihen (Treasuries) gelten als frei von Ausfallrisiko, weil der Staat voll dahintersteht. Bei den meisten Unternehmensanleihen besteht dagegen eine gewisse Ausfallgefahr.",
-      "source": {
-        "chapter": "10 Bonds and Bond Valuation",
-        "section": "10.4 Risks of Interest Rates and Default",
-        "bookPage": 302,
-        "pdfPage": 317
-      }
-    },
-    {
-      "id": "m01-l10-10",
-      "type": "info",
-      "title": "Ratings und Rating-Agenturen",
-      "text": "[[Rating-Agenturen|rating-agency]] bewerten, wie wahrscheinlich ein Ausfall ist. Die drei größten sind Fitch, Moody's und S&P.\n\nDie beste Note ist **AAA** (Moody's: Aaa), dann **AA** (Aa) usw. Alles ab **BBB** (Moody's: Baa) aufwärts heißt [[Investment Grade|investment-grade]] und gilt als stark und stabil.",
-      "source": {
-        "chapter": "10 Bonds and Bond Valuation",
-        "section": "10.4 Risks of Interest Rates and Default",
-        "bookPage": 302,
-        "pdfPage": 317
-      }
-    },
-    {
-      "id": "m01-l10-11",
-      "type": "mc",
-      "question": "Welches ist bei S&P und Fitch die niedrigste Note, die noch als Investment Grade gilt?",
-      "options": [
-        "A",
-        "BB",
-        "AA",
-        "BBB"
-      ],
-      "answer": 3,
-      "explanation": "BBB (bei Moody's Baa) ist die Untergrenze für Investment Grade; darunter beginnt der spekulative Bereich.",
-      "source": {
-        "chapter": "10 Bonds and Bond Valuation",
-        "section": "10.4 Risks of Interest Rates and Default",
-        "bookPage": 302,
-        "pdfPage": 317
-      }
-    },
-    {
-      "id": "m01-l10-12",
-      "type": "info",
-      "title": "Junk Bonds",
-      "text": "Investment-Grade-Anleihen sind beliebt, auch weil viele Banken und einige Pensionsfonds nur solche Anleihen handeln dürfen.\n\nAnleihen mit einem Rating unter BBB (Moody's: Baa) heißen High-Yield Bonds oder [[Junk Bonds|junk-bond]]. Laut Ratingtabelle gelten sie als spekulativ; ab CCC droht wahrscheinlich die Insolvenz.",
-      "source": {
-        "chapter": "10 Bonds and Bond Valuation",
-        "section": "10.4 Risks of Interest Rates and Default",
-        "bookPage": 303,
-        "pdfPage": 318
-      }
-    },
-    {
-      "id": "m01-l10-13",
-      "type": "info",
-      "title": "Ratings sind nur Einschätzungen",
-      "text": "Ratings sind nur Urteile über die künftige Fähigkeit eines Unternehmens, seine Schulden zu bedienen. Es gibt keine feste Berechnungsmethode.\n\nAnalysten können ein Rating aber oft anhand von Kennzahlen des Emittenten abschätzen, etwa Verschuldungsgrad, Verhältnis von Gewinn zu Zinsen und Gesamtkapitalrendite.",
-      "source": {
-        "chapter": "10 Bonds and Bond Valuation",
-        "section": "10.4 Risks of Interest Rates and Default",
-        "bookPage": 303,
-        "pdfPage": 318
-      }
-    },
-    {
-      "id": "m01-l10-14",
-      "type": "info",
-      "title": "Beispiel Enron",
-      "text": "Das Ratingsystem ist nicht unfehlbar. Der Energiekonzern Enron brach 2001 zusammen.\n\nNur zwei Monate vor dem Zusammenbruch waren seine Anleihen noch als **Investment Grade** eingestuft und galten als relativ sicher mit geringem Risiko für Anleger.",
-      "source": {
-        "chapter": "10 Bonds and Bond Valuation",
-        "section": "10.4 Risks of Interest Rates and Default",
-        "bookPage": 303,
-        "pdfPage": 318
-      }
-    },
-    {
-      "id": "m01-l10-15",
-      "type": "tf",
-      "statement": "Die Anleihen von Enron galten zwei Monate vor dem Zusammenbruch noch als Investment Grade.",
-      "answer": true,
-      "explanation": "Richtig. Das Beispiel zeigt laut Buch, dass das Ratingsystem nicht unfehlbar ist.",
-      "source": {
-        "chapter": "10 Bonds and Bond Valuation",
-        "section": "10.4 Risks of Interest Rates and Default",
-        "bookPage": 303,
-        "pdfPage": 318
-      }
-    },
-    {
-      "id": "m01-l10-16",
-      "type": "info",
-      "title": "Zwei Ertragsquellen",
-      "text": "Anleger verdienen mit Anleihen auf zwei Wegen: durch **Zinserträge** (Kupons) und durch **[[Kursgewinne|capital-gain]]**.\n\nBeispiel aus dem Buch: Eine 5-%-Anleihe mit 1.000 $ Nennwert, 20 Jahren Laufzeit und jährlichem Kupon bringt 20 Kupons, zusammen 1.000 $.",
-      "source": {
-        "chapter": "10 Bonds and Bond Valuation",
-        "section": "10.4 Risks of Interest Rates and Default",
-        "bookPage": 305,
-        "pdfPage": 320
-      }
-    },
-    {
-      "id": "m01-l10-17",
-      "type": "calc",
-      "question": "Eine Anleihe hat 1.000 $ Nennwert, einen Kuponzins von 4 %, jährliche Kupons und 10 Jahre Laufzeit. Wie viel Zinsen erhält der Anleger insgesamt über die ganze Laufzeit?",
-      "answer": 400,
-      "tolerance": 0.5,
-      "unit": "$",
-      "explanation": "Rechenweg: Kupon pro Jahr = 1.000 $ × 0,04 = 40 $; über 10 Jahre: 10 × 40 $ = 400 $.",
-      "source": {
-        "chapter": "10 Bonds and Bond Valuation",
-        "section": "10.4 Risks of Interest Rates and Default",
-        "bookPage": 305,
-        "pdfPage": 320
-      }
-    },
-    {
-      "id": "m01-l10-18",
-      "type": "info",
-      "title": "Kursgewinne und -verluste",
-      "text": "Wer eine Anleihe vor Fälligkeit über einen Broker verkauft, macht Gewinn oder Verlust – je nachdem, ob sie über oder unter dem Nennwert verkauft wird.\n\nBeispiel: Bringt eine Anleihe 7 % und vergleichbare Anleihen rentieren plötzlich 10 %, muss der Verkäufer seinen Preis senken. Fallen die Marktzinsen, kann er dagegen teurer verkaufen.",
-      "source": {
-        "chapter": "10 Bonds and Bond Valuation",
-        "section": "10.4 Risks of Interest Rates and Default",
-        "bookPage": 305,
-        "pdfPage": 320
-      }
-    },
-    {
-      "id": "m01-l10-19",
-      "type": "info",
-      "title": "Bond Laddering",
-      "text": "Beim [[Bond Laddering|bond-laddering]] verteilt man das Geld auf Anleihen, die in regelmäßigen Abständen fällig werden – z. B. 10 Anleihen mit 1 bis 10 Jahren Laufzeit. Wird die erste fällig, kauft man eine neue 10-jährige.\n\nKurze Laufzeiten bringen Stabilität, lange höhere Erträge. Die Leiter ist weniger riskant als nur lange Anleihen.",
-      "source": {
-        "chapter": "10 Bonds and Bond Valuation",
-        "section": "10.4 Risks of Interest Rates and Default",
-        "bookPage": 305,
-        "pdfPage": 320
-      }
-    },
-    {
-      "id": "m01-l10-20",
-      "type": "mc",
-      "question": "Was ist laut Buch ein Vorteil einer Bond-Leiter (Bond Ladder)?",
-      "options": [
-        "Sie schließt jedes Zinsänderungsrisiko vollständig aus",
-        "Sie ist weniger riskant als eine Anlage nur in langfristige Anleihen",
-        "Sie enthält ausschließlich Anleihen mit gleicher Laufzeit",
-        "Sie garantiert immer die höchste Rendite am Markt"
-      ],
-      "answer": 1,
-      "explanation": "Der kurzfristige Teil der Leiter senkt das Gesamtrisiko im Vergleich zu einer reinen Langfrist-Anlage.",
-      "source": {
-        "chapter": "10 Bonds and Bond Valuation",
-        "section": "10.4 Risks of Interest Rates and Default",
-        "bookPage": 305,
-        "pdfPage": 320
-      }
+     "type": "box",
+     "kind": "ausblick",
+     "text": "Wie man langfristig anlegt, lernst du in Modul 4."
     }
-  ]
+   ],
+   "sources": [
+    {
+     "q": "libretexts",
+     "chapter": "6 Applying Time Value of Money Concepts",
+     "section": "6.3 Practical Applications of TVM in Saving, Investing, and Debt Management",
+     "pdfPage": 54
+    },
+    {
+     "q": "libretexts",
+     "chapter": "6 Applying Time Value of Money Concepts",
+     "section": "6.3 Practical Applications of TVM in Saving, Investing, and Debt Management",
+     "pdfPage": 55
+    },
+    {
+     "q": "openstax",
+     "chapter": "1 Introduction to Finance",
+     "section": "1.8 Concepts of Time and Value",
+     "bookPage": 29,
+     "pdfPage": 44
+    },
+    {
+     "q": "openstax",
+     "chapter": "7 Time Value of Money I: Single Payment Value",
+     "section": "7.2 Time Value of Money (TVM) Basics",
+     "bookPage": 196,
+     "pdfPage": 211
+    },
+    {
+     "q": "openstax",
+     "chapter": "7 Time Value of Money I: Single Payment Value",
+     "section": "7.4 Applications of TVM in Finance",
+     "bookPage": 220,
+     "pdfPage": 235
+    }
+   ],
+   "tasks": [
+    {
+     "id": "m01-l10-s1-a1",
+     "type": "calc",
+     "question": "Jemand legt einmalig 2.000 € zu 7 % pro Jahr für 40 Jahre an (Zinseszins). Wie viel ist es am Ende? (Auf ganze Euro runden)",
+     "answer": 29949,
+     "unit": "€",
+     "tolerance": 1,
+     "explanation": "FV = 2.000 € × 1,07⁴⁰ ≈ 2.000 € × 14,974 ≈ 29.949 €. Das passt zu den „fast 30.000 $“ bei LibreTexts.",
+     "sources": [
+      {
+       "q": "libretexts",
+       "chapter": "6 Applying Time Value of Money Concepts",
+       "section": "6.3 Practical Applications of TVM in Saving, Investing, and Debt Management",
+       "pdfPage": 54
+      }
+     ]
+    },
+    {
+     "id": "m01-l10-s1-a2",
+     "type": "mc",
+     "question": "Warum hat Person 2 im OpenStax-Beispiel trotz viel kleinerer Einzahlungen fast so viel wie Person 1?",
+     "options": [
+      "Weil sie einen viel höheren Zinssatz bekommt",
+      "Weil ihr Geld viel mehr Jahre Zeit für den Zinseszins hat",
+      "Weil sie zum Schluss noch einen großen Betrag einzahlt",
+      "Weil ihr Geld keine Inflation kennt"
+     ],
+     "answer": 1,
+     "explanation": "Beide rechnen mit denselben 10 %. Der Unterschied ist der zeitliche Vorsprung, der dem Zinseszins mehr Jahre gibt.",
+     "sources": [
+      {
+       "q": "openstax",
+       "chapter": "1 Introduction to Finance",
+       "section": "1.8 Concepts of Time and Value",
+       "bookPage": 29,
+       "pdfPage": 44
+      }
+     ]
+    },
+    {
+     "id": "m01-l10-s1-a3",
+     "type": "read",
+     "question": "1.000 € wachsen mit 5 % Zinseszins. Nach wie vielen Jahren hat sich der Betrag zum ersten Mal mehr als vervierfacht?",
+     "table": {
+      "head": [
+       "Jahre",
+       "Betrag"
+      ],
+      "rows": [
+       [
+        "10",
+        "1.628,89 €"
+       ],
+       [
+        "20",
+        "2.653,30 €"
+       ],
+       [
+        "30",
+        "4.321,94 €"
+       ],
+       [
+        "40",
+        "7.039,99 €"
+       ]
+      ]
+     },
+     "options": [
+      "Nach 10 Jahren",
+      "Nach 20 Jahren",
+      "Nach 30 Jahren",
+      "Nach 40 Jahren"
+     ],
+     "answer": 2,
+     "explanation": "Erst nach 30 Jahren liegt der Betrag mit 4.321,94 € über 4.000 €. Auffällig: Von Jahr 30 bis 40 kommt mehr dazu als in den ersten 20 Jahren zusammen.",
+     "sources": [
+      {
+       "q": "libretexts",
+       "chapter": "6 Applying Time Value of Money Concepts",
+       "section": "6.2 The Role of Compounding and Discounting in Financial Decisions",
+       "pdfPage": 51
+      },
+      {
+       "q": "libretexts",
+       "chapter": "6 Applying Time Value of Money Concepts",
+       "section": "6.3 Practical Applications of TVM in Saving, Investing, and Debt Management",
+       "pdfPage": 54
+      }
+     ]
+    },
+    {
+     "id": "m01-l10-s1-a4",
+     "type": "tf",
+     "statement": "Laut OpenStax garantieren Anlagen meist einen festen Zuwachs von 10 % pro Jahr.",
+     "answer": false,
+     "explanation": "Die 10 % sind im Beispiel nur eine Annahme. OpenStax betont, dass Anlagen meist keinen bestimmten Zuwachs garantieren.",
+     "sources": [
+      {
+       "q": "openstax",
+       "chapter": "7 Time Value of Money I: Single Payment Value",
+       "section": "7.2 Time Value of Money (TVM) Basics",
+       "bookPage": 196,
+       "pdfPage": 211
+      },
+      {
+       "q": "openstax",
+       "chapter": "1 Introduction to Finance",
+       "section": "1.8 Concepts of Time and Value",
+       "bookPage": 29,
+       "pdfPage": 44
+      }
+     ]
+    },
+    {
+     "id": "m01-l10-s1-a5",
+     "type": "multi",
+     "question": "Welche Aussagen passen zum Thema „Früh anfangen“? (Mehrere richtig)",
+     "options": [
+      "Mehr Jahre bedeuten mehr Zinsen auf Zinsen.",
+      "Ein früher Start kann kleinere Einzahlungen ausgleichen.",
+      "Der Zeitpunkt des Starts spielt beim Zinseszins keine Rolle.",
+      "Wer früh anfängt, braucht später keinen Zinssatz mehr.",
+      "LibreTexts sieht frühes Sparen als großen Vorteil."
+     ],
+     "answers": [
+      0,
+      1,
+      4
+     ],
+     "explanation": "Zeit verstärkt den Zinseszins, deshalb lohnt sich ein früher Start. Der Zeitpunkt spielt also sehr wohl eine Rolle.",
+     "sources": [
+      {
+       "q": "libretexts",
+       "chapter": "6 Applying Time Value of Money Concepts",
+       "section": "6.3 Practical Applications of TVM in Saving, Investing, and Debt Management",
+       "pdfPage": 55
+      },
+      {
+       "q": "openstax",
+       "chapter": "1 Introduction to Finance",
+       "section": "1.8 Concepts of Time and Value",
+       "bookPage": 29,
+       "pdfPage": 44
+      }
+     ]
+    }
+   ],
+   "id": "m01-l10-s1"
+  },
+  {
+   "title": "Die 72er-Regel (Rule of 72)",
+   "blocks": [
+    {
+     "type": "text",
+     "text": "Wie lange dauert es, bis sich Geld verdoppelt? Dafür gibt es eine Faustformel, die du im Kopf rechnen kannst: die [[regel-72]] (Rule of 72).\n\n**Jahre bis zur Verdopplung ≈ 72 ÷ Zinssatz**\n\nWichtig: Den Zinssatz setzt du als ganze Zahl ein, nicht als Dezimalzahl. Bei 9 % rechnest du also 72 ÷ 9 = 8 Jahre, nicht 72 ÷ 0,09.\n\nOpenStax nennt einige Beispiele:\n- 6 % → 72 ÷ 6 = 12 Jahre\n- 9 % → 72 ÷ 9 = 8 Jahre\n- Soll sich Geld in 5 Jahren verdoppeln, braucht man etwa 72 ÷ 5 = 14,4 % pro Jahr.\n\nDie Regel klappt auch bei der [[inflation]]: Bei 3 % Inflation verliert Geld in etwa 24 Jahren die Hälfte seiner [[kaufkraft]], bei 2 % erst nach etwa 36 Jahren. **Schon ein Prozentpunkt Unterschied verändert die Dauer deutlich.**\n\nDie 72er-Regel ist eine Schätzung, kein genaues Ergebnis. Für einen schnellen Vergleich reicht sie aber gut. Sie passt auf alles, was mit einem festen Satz pro Jahr wächst."
+    },
+    {
+     "type": "box",
+     "kind": "rueckblick",
+     "text": "Die genaue Rechnung kennst du aus Lektion 9: FV = PV × (1 + r)ⁿ.",
+     "link": "m01-l09-s3"
+    },
+    {
+     "type": "box",
+     "kind": "lena",
+     "text": "Lena vergleicht zwei Beispielzahlen (keine Prognose): Bei 3 % Sparzins verdoppeln sich ihre 5.000 € in etwa 72 ÷ 3 = **24 Jahren**. Bei 6 % wären es etwa 72 ÷ 6 = **12 Jahre**."
+    }
+   ],
+   "sources": [
+    {
+     "q": "openstax",
+     "chapter": "7 Time Value of Money I: Single Payment Value",
+     "section": "7.4 Applications of TVM in Finance",
+     "bookPage": 219,
+     "pdfPage": 234
+    },
+    {
+     "q": "openstax",
+     "chapter": "7 Time Value of Money I: Single Payment Value",
+     "section": "7.4 Applications of TVM in Finance",
+     "bookPage": 220,
+     "pdfPage": 235
+    }
+   ],
+   "tasks": [
+    {
+     "id": "m01-l10-s2-a1",
+     "type": "calc",
+     "question": "Nach der 72er-Regel: Wie viele Jahre dauert es ungefähr, bis sich Geld bei 8 % pro Jahr verdoppelt?",
+     "answer": 9,
+     "unit": "Jahre",
+     "tolerance": 0.5,
+     "explanation": "72 ÷ 8 = 9 Jahre. Der Zinssatz wird als ganze Zahl eingesetzt.",
+     "sources": [
+      {
+       "q": "openstax",
+       "chapter": "7 Time Value of Money I: Single Payment Value",
+       "section": "7.4 Applications of TVM in Finance",
+       "bookPage": 219,
+       "pdfPage": 234
+      }
+     ]
+    },
+    {
+     "id": "m01-l10-s2-a2",
+     "type": "calc",
+     "question": "Geld soll sich in 6 Jahren verdoppeln. Welchen Zinssatz braucht man ungefähr nach der 72er-Regel?",
+     "answer": 12,
+     "unit": "%",
+     "tolerance": 0.1,
+     "explanation": "Die Regel funktioniert auch umgekehrt: 72 ÷ 6 = 12 %.",
+     "sources": [
+      {
+       "q": "openstax",
+       "chapter": "7 Time Value of Money I: Single Payment Value",
+       "section": "7.4 Applications of TVM in Finance",
+       "bookPage": 219,
+       "pdfPage": 234
+      }
+     ]
+    },
+    {
+     "id": "m01-l10-s2-a3",
+     "type": "case",
+     "lena": true,
+     "question": "Lena rechnet mit 3 % Sparzins (Beispielzahl). Wie lange dauert es ungefähr, bis aus ihren 5.000 € 10.000 € werden?",
+     "options": [
+      "Etwa 12 Jahre",
+      "Etwa 24 Jahre",
+      "Etwa 3 Jahre",
+      "Etwa 36 Jahre"
+     ],
+     "answer": 1,
+     "explanation": "72 ÷ 3 = 24 Jahre. Die 12 Jahre gelten für 6 %.",
+     "sources": [
+      {
+       "q": "openstax",
+       "chapter": "7 Time Value of Money I: Single Payment Value",
+       "section": "7.4 Applications of TVM in Finance",
+       "bookPage": 219,
+       "pdfPage": 234
+      }
+     ]
+    },
+    {
+     "id": "m01-l10-s2-a4",
+     "type": "tf",
+     "statement": "Bei der 72er-Regel setzt man 6 % als 0,06 ein.",
+     "answer": false,
+     "explanation": "OpenStax betont: Der Zinssatz wird als ganze Zahl eingesetzt, also 72 ÷ 6 = 12. Mit 0,06 käme ein unsinniger Wert heraus.",
+     "sources": [
+      {
+       "q": "openstax",
+       "chapter": "7 Time Value of Money I: Single Payment Value",
+       "section": "7.4 Applications of TVM in Finance",
+       "bookPage": 219,
+       "pdfPage": 234
+      }
+     ]
+    },
+    {
+     "id": "m01-l10-s2-a5",
+     "type": "error",
+     "question": "Welche Aussage über die 72er-Regel stimmt NICHT?",
+     "options": [
+      "Sie ist eine Faustformel zum Kopfrechnen.",
+      "Sie liefert eine Schätzung der Verdopplungszeit.",
+      "Sie funktioniert nur bei Sparkonten, nicht bei Preisen.",
+      "Sie lässt sich auch umgekehrt nutzen, um einen Zinssatz zu schätzen."
+     ],
+     "answer": 2,
+     "explanation": "Die Regel passt auf alles, was mit festem Satz wächst, auch auf Preise bei Inflation oder auf Schulden.",
+     "sources": [
+      {
+       "q": "openstax",
+       "chapter": "7 Time Value of Money I: Single Payment Value",
+       "section": "7.4 Applications of TVM in Finance",
+       "bookPage": 219,
+       "pdfPage": 234
+      },
+      {
+       "q": "openstax",
+       "chapter": "7 Time Value of Money I: Single Payment Value",
+       "section": "7.4 Applications of TVM in Finance",
+       "bookPage": 220,
+       "pdfPage": 235
+      }
+     ]
+    },
+    {
+     "id": "m01-l10-s2-a6",
+     "type": "mc",
+     "question": "Bei 2 % Inflation verliert Geld in etwa 36 Jahren die Hälfte seiner Kaufkraft. Wie lange dauert es ungefähr bei 3 %?",
+     "options": [
+      "24 Jahre",
+      "36 Jahre",
+      "48 Jahre",
+      "72 Jahre"
+     ],
+     "answer": 0,
+     "explanation": "72 ÷ 3 = 24 Jahre. Ein Prozentpunkt mehr Inflation verkürzt die Zeit um 12 Jahre.",
+     "sources": [
+      {
+       "q": "openstax",
+       "chapter": "7 Time Value of Money I: Single Payment Value",
+       "section": "7.4 Applications of TVM in Finance",
+       "bookPage": 220,
+       "pdfPage": 235
+      }
+     ]
+    }
+   ],
+   "id": "m01-l10-s2"
+  },
+  {
+   "title": "Zinseszins bei Schulden",
+   "blocks": [
+    {
+     "type": "text",
+     "text": "Der Zinseszins arbeitet nicht nur für Sparer. **Bei Schulden arbeitet er gegen dich.** Wer Geld leiht und nicht zurückzahlt, zahlt bald auch Zinsen auf die aufgelaufenen Zinsen.\n\nBeide Bücher nennen Kreditkarten als besonders teures Beispiel (Beispiele aus den USA). Zahlt man den offenen Betrag nicht jeden Monat vollständig zurück, fallen oft sehr hohe Zinsen an. Diese Zinsen kommen zur Schuld dazu und werden beim nächsten Mal mitverzinst.\n\nOpenStax rechnet mit der [[regel-72]]: Bei 24 % Zinsen pro Jahr und ohne Rückzahlung verdoppelt sich die Schuld in nur etwa 72 ÷ 24 = 3 Jahren.\n\nLibreTexts betont: Auch mit monatlichen Raten zahlt man bei einem [[kredit]] oft deutlich mehr zurück, als man geliehen hat. Je höher der [[zinssatz]] und je länger man zurückzahlt, desto teurer wird es.\n\nDaraus leitet LibreTexts einfache Grundsätze ab:\n- Teure Schulden möglichst früh zurückzahlen.\n- Kreditkarten-Beträge möglichst vollständig begleichen.\n- Einen [[notgroschen]] aufbauen, damit für unerwartete Ausgaben keine neuen Schulden nötig sind."
+    },
+    {
+     "type": "box",
+     "kind": "rueckblick",
+     "text": "In Lektion 8 hast du gesehen: Teure Schulden abzubauen kann mehr bringen, als Geld anzulegen.",
+     "link": "m01-l08-s2"
+    },
+    {
+     "type": "box",
+     "kind": "merke",
+     "text": "**Beim Sparen hilft dir der Zinseszins, bei Schulden schadet er dir.** Je höher der Zinssatz, desto schneller wächst die Schuld."
+    }
+   ],
+   "sources": [
+    {
+     "q": "libretexts",
+     "chapter": "6 Applying Time Value of Money Concepts",
+     "section": "6.3 Practical Applications of TVM in Saving, Investing, and Debt Management",
+     "pdfPage": 55
+    },
+    {
+     "q": "libretexts",
+     "chapter": "8 Banking, Interest Rates, and Financial Services",
+     "section": "8.2 Interest Rates and Their Impact on Loans, Savings, and Credit",
+     "pdfPage": 72
+    },
+    {
+     "q": "libretexts",
+     "chapter": "9 Short-Term Money Management and Credit Markets",
+     "section": "9.3 Debt Management Strategies and the Impact of Credit on Financial Decisions",
+     "pdfPage": 88
+    },
+    {
+     "q": "openstax",
+     "chapter": "7 Time Value of Money I: Single Payment Value",
+     "section": "7.4 Applications of TVM in Finance",
+     "bookPage": 220,
+     "pdfPage": 235
+    },
+    {
+     "q": "openstax",
+     "chapter": "7 Time Value of Money I: Single Payment Value",
+     "section": "7.4 Applications of TVM in Finance",
+     "bookPage": 221,
+     "pdfPage": 236
+    }
+   ],
+   "tasks": [
+    {
+     "id": "m01-l10-s3-a1",
+     "type": "calc",
+     "question": "Eine Schuld von 1.000 € wächst 3 Jahre lang mit 24 % Zinseszins pro Jahr, ohne Rückzahlung. Wie hoch ist sie dann? (Auf Cent runden)",
+     "answer": 1906.62,
+     "unit": "€",
+     "tolerance": 0.01,
+     "explanation": "1.000 € × 1,24³ = 1.000 € × 1,906624 ≈ 1.906,62 €. Die 72er-Regel schätzt eine Verdopplung auf 2.000 €, die genaue Rechnung liegt etwas darunter.",
+     "sources": [
+      {
+       "q": "openstax",
+       "chapter": "7 Time Value of Money I: Single Payment Value",
+       "section": "7.4 Applications of TVM in Finance",
+       "bookPage": 220,
+       "pdfPage": 235
+      },
+      {
+       "q": "libretexts",
+       "chapter": "6 Applying Time Value of Money Concepts",
+       "section": "6.3 Practical Applications of TVM in Saving, Investing, and Debt Management",
+       "pdfPage": 55
+      }
+     ]
+    },
+    {
+     "id": "m01-l10-s3-a2",
+     "type": "mc",
+     "question": "Was passiert mit unbezahlten Zinsen auf einer Kreditkarte?",
+     "options": [
+      "Sie verfallen am Monatsende.",
+      "Sie werden zur Schuld addiert und dann mitverzinst.",
+      "Sie werden automatisch aufs Sparkonto überwiesen.",
+      "Sie werden nur einmal im Leben berechnet."
+     ],
+     "answer": 1,
+     "explanation": "Unbezahlte Zinsen erhöhen die Schuld. Beim nächsten Mal werden sie mitverzinst, das ist der Zinseszins gegen dich.",
+     "sources": [
+      {
+       "q": "libretexts",
+       "chapter": "8 Banking, Interest Rates, and Financial Services",
+       "section": "8.2 Interest Rates and Their Impact on Loans, Savings, and Credit",
+       "pdfPage": 72
+      },
+      {
+       "q": "libretexts",
+       "chapter": "9 Short-Term Money Management and Credit Markets",
+       "section": "9.3 Debt Management Strategies and the Impact of Credit on Financial Decisions",
+       "pdfPage": 88
+      }
+     ]
+    },
+    {
+     "id": "m01-l10-s3-a3",
+     "type": "tf",
+     "statement": "Bei 24 % Zinsen pro Jahr verdoppelt sich eine Schuld ohne Rückzahlung nach der 72er-Regel in etwa 3 Jahren.",
+     "answer": true,
+     "explanation": "72 ÷ 24 = 3 Jahre. OpenStax nennt genau dieses Kreditkarten-Beispiel aus den USA.",
+     "sources": [
+      {
+       "q": "openstax",
+       "chapter": "7 Time Value of Money I: Single Payment Value",
+       "section": "7.4 Applications of TVM in Finance",
+       "bookPage": 220,
+       "pdfPage": 235
+      }
+     ]
+    },
+    {
+     "id": "m01-l10-s3-a4",
+     "type": "multi",
+     "question": "Welche Grundsätze nennt LibreTexts zum Umgang mit Schulden? (Mehrere richtig)",
+     "options": [
+      "Teure Schulden möglichst früh zurückzahlen",
+      "Kreditkarten-Beträge möglichst vollständig begleichen",
+      "Einen Notgroschen aufbauen",
+      "Möglichst viele Kreditkarten gleichzeitig nutzen",
+      "Nur die Zinsen zahlen, nie die Schuld selbst"
+     ],
+     "answers": [
+      0,
+      1,
+      2
+     ],
+     "explanation": "Früh zurückzahlen, vollständig begleichen und einen Notgroschen aufbauen verhindern, dass Zinseszins die Schuld wachsen lässt.",
+     "sources": [
+      {
+       "q": "libretexts",
+       "chapter": "9 Short-Term Money Management and Credit Markets",
+       "section": "9.3 Debt Management Strategies and the Impact of Credit on Financial Decisions",
+       "pdfPage": 88
+      }
+     ]
+    },
+    {
+     "id": "m01-l10-s3-a5",
+     "type": "gap",
+     "text": "Je {0} der Zinssatz und je {1} man zurückzahlt, desto teurer wird ein Kredit.",
+     "gaps": [
+      {
+       "options": [
+        "höher",
+        "niedriger"
+       ],
+       "answer": 0
+      },
+      {
+       "options": [
+        "kürzer",
+        "länger"
+       ],
+       "answer": 1
+      }
+     ],
+     "explanation": "Ein hoher Zinssatz und eine lange Rückzahlung lassen mehr Zinsen auflaufen. Deshalb steigen die Gesamtkosten.",
+     "sources": [
+      {
+       "q": "libretexts",
+       "chapter": "6 Applying Time Value of Money Concepts",
+       "section": "6.3 Practical Applications of TVM in Saving, Investing, and Debt Management",
+       "pdfPage": 55
+      }
+     ]
+    }
+   ],
+   "id": "m01-l10-s3"
+  }
+ ]
 }

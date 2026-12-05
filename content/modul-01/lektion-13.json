@@ -1,265 +1,637 @@
 {
-  "id": "m01-l13",
-  "title": "Überblick über die US-Finanzmärkte",
-  "summary": "Die US-Finanzmärkte bestehen aus dem Geldmarkt für kurzfristige Papiere, den Anleihemärkten mit Staats-, Kommunal- und Unternehmensanleihen samt Ratings sowie dem Aktienmarkt mit Börsen, Börsengängen und Orderarten.",
-  "cards": [
+ "id": "m01-l13",
+ "title": "Was ist Rendite?",
+ "summary": "Die Rendite setzt sich aus Kursgewinn und laufendem Ertrag zusammen, wird in Prozent des eingesetzten Betrags angegeben und lässt sich über mehrere Jahre als einfacher oder als geometrischer Durchschnitt beschreiben.",
+ "sections": [
+  {
+   "id": "m01-l13-s1",
+   "title": "Rendite: Kursgewinn und laufender Ertrag",
+   "blocks": [
     {
-      "id": "m01-l13-01",
-      "type": "info",
-      "title": "Der Geldmarkt",
-      "text": "Am [[Geldmarkt|money-market]] werden kurzfristige Wertpapiere gehandelt: Laufzeit unter einem Jahr, sehr geringes Risiko und hohe [[Liquidität|liquidity]] – sie lassen sich also leicht handeln, ohne an Wert zu verlieren.\n\nDie Beträge sind meist groß (10.000 $ bis über 1 Mio. $). Kleinanleger kommen über Geldmarktfonds (MMMFs) oder bestimmte [[ETFs|etf]] an diesen Markt.",
-      "source": {
-        "chapter": "12 Historical Performance of US Markets",
-        "section": "12.1 Overview of US Financial Markets",
-        "bookPage": 354,
-        "pdfPage": 369
-      }
+     "type": "text",
+     "text": "Wenn du Geld anlegst, willst du dafür etwas bekommen. Dieses Ergebnis heißt [[rendite]] (Return). OpenStax nennt sie den Nutzen oder Gewinn, den du von einer Geldanlage erwartest. **Sie ist die Belohnung fürs [[investieren]] und der Grund, warum man überhaupt investiert.** LibreTexts betont: Eine Rendite kann ein Gewinn sein, aber auch ein Verlust.\n\nDie Rendite hat zwei Quellen:\n\n- [[kursgewinn]] (Capital Gain): Der Preis deiner Anlage steigt. Du kaufst etwa eine [[aktie]] für 100 € und sie ist später 120 € wert. Fällt der Preis, entsteht ein Kursverlust (Capital Loss).\n- [[laufender-ertrag]] (Income): Zahlungen, die du erhältst, während dir die Anlage gehört. Bei Aktien ist das die [[dividende]], eine Zahlung aus dem Gewinn des Unternehmens an die Aktionäre. Bei einer [[anleihe]] sind es Zinsen.\n\nZusammen ergeben beide den Gesamtertrag in Euro:\n\n**Gesamtertrag = Kursgewinn + laufender Ertrag**\n\nOpenStax zeigt ein Beispiel, in dem der Preis einer Aktie im Jahr leicht gesunken ist. Weil die Dividende höher war als der Kursverlust, blieb der Gesamtertrag trotzdem positiv."
     },
     {
-      "id": "m01-l13-02",
-      "type": "info",
-      "title": "T-Bills: kurzfristige Schulden des Staates",
-      "text": "[[T-Bills|treasury-bill]] sind kurzfristige Schuldtitel der US-Bundesregierung mit Laufzeiten von 4 bis 52 Wochen. Sie werden wöchentlich versteigert und haben einen breiten Zweitmarkt.\n\nT-Bills gelten als frei von Ausfallrisiko. Deshalb tragen sie einige der niedrigsten Zinsen aller börsengehandelten Schuldpapiere.",
-      "source": {
-        "chapter": "12 Historical Performance of US Markets",
-        "section": "12.1 Overview of US Financial Markets",
-        "bookPage": 354,
-        "pdfPage": 369
-      }
-    },
-    {
-      "id": "m01-l13-03",
-      "type": "info",
-      "title": "Commercial Paper und NCDs",
-      "text": "[[Commercial Paper|commercial-paper]] sind kurzfristige, unbesicherte Schuldpapiere von Unternehmen und Finanzinstituten, meist mit rund 30 bis höchstens 270 Tagen Laufzeit. Nur Firmen mit gutem Rating können sie ausgeben.\n\n**Negotiable CDs** (NCDs) sind sehr große Einlagenzertifikate von Banken ab 100.000 $. Sie werden erst bei Fälligkeit zurückgezahlt, lassen sich aber vorher am Zweitmarkt verkaufen.",
-      "source": {
-        "chapter": "12 Historical Performance of US Markets",
-        "section": "12.1 Overview of US Financial Markets",
-        "bookPage": 354,
-        "pdfPage": 369
-      }
-    },
-    {
-      "id": "m01-l13-04",
-      "type": "info",
-      "title": "Federal Funds: Kredite über Nacht",
-      "text": "Am Markt für [[Federal Funds|federal-funds]] leihen sich Banken gegenseitig kurzfristig Geld, oft nur über Nacht – etwa wenn ihnen Pflichtreserven fehlen.\n\nDen Zins handeln die Teilnehmer aus. Die US-Notenbank (Fed) steuert aber die Zielspanne dieses Zinses über das Angebot an Geld. Das ist eines ihrer wichtigsten geldpolitischen Werkzeuge.",
-      "source": {
-        "chapter": "12 Historical Performance of US Markets",
-        "section": "12.1 Overview of US Financial Markets",
-        "bookPage": 355,
-        "pdfPage": 370
-      }
-    },
-    {
-      "id": "m01-l13-05",
-      "type": "match",
-      "question": "Ordne die Geldmarktpapiere ihrem Merkmal zu.",
-      "pairs": [
-        {
-          "left": "T-Bill",
-          "right": "Schuldtitel der US-Bundesregierung"
-        },
-        {
-          "left": "Commercial Paper",
-          "right": "unbesichertes Kurzfrist-Papier von Unternehmen"
-        },
-        {
-          "left": "Negotiable CD",
-          "right": "großes, handelbares Einlagenzertifikat einer Bank"
-        },
-        {
-          "left": "Federal Funds",
-          "right": "Übernacht-Kredite zwischen Banken"
-        }
-      ],
-      "explanation": "Alle vier sind Geldmarktinstrumente, unterscheiden sich aber im Herausgeber und in der Laufzeit (Tabelle 12.1 im Buch).",
-      "source": {
-        "chapter": "12 Historical Performance of US Markets",
-        "section": "12.1 Overview of US Financial Markets",
-        "bookPage": 355,
-        "pdfPage": 370
-      }
-    },
-    {
-      "id": "m01-l13-06",
-      "type": "info",
-      "title": "T-Notes: mittlere Laufzeiten",
-      "text": "[[T-Notes|treasury-note]] sind US-Staatsanleihen mit 2, 3, 5, 7 oder 10 Jahren Laufzeit. Anders als T-Bills zahlen sie halbjährlich Zinsen ([[Kupons|coupon]]) und am Ende den Nennwert zurück.\n\nIhre Preise ändern sich am Zweitmarkt, wenn sich die Zinsen ändern. Die 10-jährige T-Note gilt als verlässlicher Indikator für das Vertrauen der Anleger.",
-      "source": {
-        "chapter": "12 Historical Performance of US Markets",
-        "section": "12.1 Overview of US Financial Markets",
-        "bookPage": 356,
-        "pdfPage": 371
-      }
-    },
-    {
-      "id": "m01-l13-07",
-      "type": "info",
-      "title": "T-Bonds und TIPS",
-      "text": "**T-Bonds** laufen 20 oder 30 Jahre, zahlen halbjährlich Zinsen und haben meist höhere Kuponsätze als T-Notes.\n\n[[TIPS|tips]] sind inflationsgeschützte Staatsanleihen. Ihr Kuponsatz ist fest, aber der Nennwert wird monatlich an den Verbraucherpreisindex (CPI) angepasst. Steigt die Inflation, wächst der Nennwert – und damit auch die Zinszahlung.",
-      "source": {
-        "chapter": "12 Historical Performance of US Markets",
-        "section": "12.1 Overview of US Financial Markets",
-        "bookPage": 357,
-        "pdfPage": 372
-      }
-    },
-    {
-      "id": "m01-l13-08",
-      "type": "tf",
-      "statement": "Bei TIPS bleibt der Nennwert immer gleich, nur der Kuponsatz wird an die Inflation angepasst.",
-      "answer": false,
-      "explanation": "Umgekehrt: Der Kuponsatz ist fest, der Nennwert passt sich monatlich an den Verbraucherpreisindex an.",
-      "source": {
-        "chapter": "12 Historical Performance of US Markets",
-        "section": "12.1 Overview of US Financial Markets",
-        "bookPage": 357,
-        "pdfPage": 372
-      }
-    },
-    {
-      "id": "m01-l13-09",
-      "type": "info",
-      "title": "Municipal Bonds",
-      "text": "Bundesstaaten und Gemeinden leihen sich Geld über [[Municipal Bonds|municipal-bond]] (Munis). Sie sind riskanter als Treasuries und erhalten deshalb ein Rating.\n\nIhr Hauptmerkmal: Die Zinsen sind immer von der US-Bundessteuer befreit, teils auch von Landes- und Gemeindesteuern. Das macht sie für Anleger mit hohem Einkommen attraktiv.",
-      "source": {
-        "chapter": "12 Historical Performance of US Markets",
-        "section": "12.1 Overview of US Financial Markets",
-        "bookPage": 357,
-        "pdfPage": 372
-      }
-    },
-    {
-      "id": "m01-l13-10",
-      "type": "info",
-      "title": "Unternehmensanleihen und Ratings",
-      "text": "Unternehmen leihen sich langfristig Geld über Anleihen; der Vertrag heißt [[Indenture|indenture]]. Häufig sind sie unbesichert ([[Debenture|debenture]]).\n\nIhr Risiko schätzen Ratingagenturen wie Moody's, Standard and Poor's und Fitch ein. Je besser das [[Rating|credit-rating]], desto geringer das erwartete Ausfallrisiko und desto günstiger kann sich die Firma Geld leihen.",
-      "source": {
-        "chapter": "12 Historical Performance of US Markets",
-        "section": "12.1 Overview of US Financial Markets",
-        "bookPage": 358,
-        "pdfPage": 373
-      }
-    },
-    {
-      "id": "m01-l13-11",
-      "type": "info",
-      "title": "Investment Grade und Junk",
-      "text": "Die Ratingskala reicht von AAA (Moody's: Aaa) abwärts. AAA, AA und A gelten als Investment Grade mit geringem Risiko, BBB (Baa) als Investment Grade mit mittlerem Risiko.\n\nAb BB (Ba) abwärts spricht man von [[Junk Bonds|junk-bond]] mit hohem Risiko; CCC (Caa) steht für das höchste Risiko.",
-      "source": {
-        "chapter": "12 Historical Performance of US Markets",
-        "section": "12.1 Overview of US Financial Markets",
-        "bookPage": 359,
-        "pdfPage": 374
-      }
-    },
-    {
-      "id": "m01-l13-12",
-      "type": "mc",
-      "question": "Welches S&P-Rating ist laut Buch die unterste Stufe, die noch als Investment Grade gilt?",
-      "options": [
-        "A",
-        "BB",
-        "BBB",
-        "CCC"
-      ],
-      "answer": 2,
-      "explanation": "BBB (bei Moody's Baa) ist Investment Grade mit mittlerem Risiko. Ab BB beginnt der Junk-Bereich.",
-      "source": {
-        "chapter": "12 Historical Performance of US Markets",
-        "section": "12.1 Overview of US Financial Markets",
-        "bookPage": 359,
-        "pdfPage": 374
-      }
-    },
-    {
-      "id": "m01-l13-13",
-      "type": "info",
-      "title": "Vorzugs- und Stammaktien",
-      "text": "Aktien verbriefen Eigentum an einem Unternehmen. Ihre Zahlungen sind unsicherer als bei Anleihen, denn kein Vertrag garantiert Dividenden oder Verkaufspreis.\n\n**Vorzugsaktien** sind ein Zwitter: feste Zahlungen, Vorrang vor Stammaktionären, aber nach den Anleihegläubigern, meist kaum Stimmrecht. **Stammaktionäre** bekommen, was am Ende übrig bleibt, und wählen mit einer Stimme pro Aktie den Vorstand.",
-      "source": {
-        "chapter": "12 Historical Performance of US Markets",
-        "section": "12.1 Overview of US Financial Markets",
-        "bookPage": 359,
-        "pdfPage": 374
-      }
-    },
-    {
-      "id": "m01-l13-14",
-      "type": "info",
-      "title": "Marktkapitalisierung",
-      "text": "Eine beliebte Art, Unternehmen nach Größe zu ordnen, ist die [[Marktkapitalisierung|market-capitalization]] (Market Cap):\n\n**Market Cap = aktueller Aktienkurs × Anzahl der ausgegebenen Aktien**\n\nLaut Weltbank waren alle US-Firmen Ende 2020 zusammen 50,8 Billionen $ wert – über die Hälfte des weltweiten Aktienwerts.",
-      "source": {
-        "chapter": "12 Historical Performance of US Markets",
-        "section": "12.1 Overview of US Financial Markets",
-        "bookPage": 359,
-        "pdfPage": 374
-      }
-    },
-    {
-      "id": "m01-l13-15",
-      "type": "calc",
-      "question": "Eine Aktie kostet 40 $, das Unternehmen hat 5 Mio. Aktien ausgegeben. Wie hoch ist die Marktkapitalisierung in Mio. $?",
-      "answer": 200,
-      "tolerance": 0.5,
-      "unit": "Mio. $",
-      "explanation": "Rechenweg: 40 $ × 5 Mio. Aktien = 200 Mio. $.",
-      "source": {
-        "chapter": "12 Historical Performance of US Markets",
-        "section": "12.1 Overview of US Financial Markets",
-        "bookPage": 359,
-        "pdfPage": 374
-      }
-    },
-    {
-      "id": "m01-l13-16",
-      "type": "info",
-      "title": "Börse oder OTC-Markt?",
-      "text": "Eine **Börse** hat einen zentralen Handelsplatz, Käufer und Verkäufer werden über einen [[Broker|broker]] zusammengebracht, und sie sorgt für ein Grundmaß an Liquidität.\n\nEin [[OTC-Markt|otc-market]] ist ein elektronischer Markt mit direkten Geschäften zwischen Käufern und Verkäufern. Ohne formale Börse kann es schwierig sein, einen Handelspartner zu finden.",
-      "source": {
-        "chapter": "12 Historical Performance of US Markets",
-        "section": "12.1 Overview of US Financial Markets",
-        "bookPage": 359,
-        "pdfPage": 374
-      }
-    },
-    {
-      "id": "m01-l13-17",
-      "type": "info",
-      "title": "Primärmarkt, IPO und SEO",
-      "text": "Am [[Primärmarkt|primary-market]] werden neue Wertpapiere ausgegeben – hier fließt das Geld an die Firma. Der meiste Handel findet aber am [[Sekundärmarkt|secondary-market]] mit bereits ausgegebenen Papieren statt.\n\nBeim [[IPO|ipo]] bietet eine Firma erstmals Aktien öffentlich an; das kostet sie 5 bis 8 % oder mehr des Volumens. Gibt eine börsennotierte Firma weitere Aktien aus, heißt das **SEO**.",
-      "source": {
-        "chapter": "12 Historical Performance of US Markets",
-        "section": "12.1 Overview of US Financial Markets",
-        "bookPage": 360,
-        "pdfPage": 375
-      }
-    },
-    {
-      "id": "m01-l13-18",
-      "type": "info",
-      "title": "Market Order und Limit Order",
-      "text": "Wer Aktien kaufen oder verkaufen will, handelt über einen Broker. Viele Online-Broker führen Aufträge heute günstig oder kostenlos aus.\n\nÜblich sind zwei Orderarten: Eine [[Market Order|market-order]] wird sofort zum aktuellen Kurs ausgeführt. Bei einer [[Limit Order|limit-order]] legst du den Preis fest, zu dem du kaufen oder verkaufen willst.",
-      "source": {
-        "chapter": "12 Historical Performance of US Markets",
-        "section": "12.1 Overview of US Financial Markets",
-        "bookPage": 362,
-        "pdfPage": 377
-      }
-    },
-    {
-      "id": "m01-l13-19",
-      "type": "tf",
-      "statement": "Eine Limit Order wird immer sofort zum aktuellen Kurs ausgeführt.",
-      "answer": false,
-      "explanation": "Das beschreibt die Market Order. Bei der Limit Order bestimmt der Anleger den Preis, zu dem er handeln will.",
-      "source": {
-        "chapter": "12 Historical Performance of US Markets",
-        "section": "12.1 Overview of US Financial Markets",
-        "bookPage": 362,
-        "pdfPage": 377
-      }
+     "type": "box",
+     "kind": "ausblick",
+     "text": "Mehr zu Aktien, Dividenden und Anleihen als Geldanlage in Modul 4."
     }
-  ]
+   ],
+   "sources": [
+    {
+     "q": "openstax",
+     "chapter": "15 How to Think about Investing",
+     "section": "15.1 Risk and Return to an Individual Asset",
+     "bookPage": 450,
+     "pdfPage": 465
+    },
+    {
+     "q": "openstax",
+     "chapter": "15 How to Think about Investing",
+     "section": "15.1 Risk and Return to an Individual Asset",
+     "bookPage": 451,
+     "pdfPage": 466
+    },
+    {
+     "q": "libretexts",
+     "chapter": "13 Risk, Return, and Asset Allocation",
+     "section": "13.1 The Relationship Between Risk and Return in Personal Finance",
+     "pdfPage": 128
+    },
+    {
+     "q": "libretexts",
+     "chapter": "12 Investment Basics — Stocks, Bonds, Mutual Funds, and Money Markets",
+     "section": "12.2 Basics of Risk and Return: Diversification and Portfolio Building",
+     "pdfPage": 119
+    },
+    {
+     "q": "libretexts",
+     "chapter": "12 Investment Basics — Stocks, Bonds, Mutual Funds, and Money Markets",
+     "section": "Key Terms (Chapter 12)",
+     "pdfPage": 125
+    }
+   ],
+   "tasks": [
+    {
+     "id": "m01-l13-s1-a1",
+     "type": "match",
+     "question": "Ordne jedem Begriff die passende Beschreibung zu.",
+     "pairs": [
+      {
+       "left": "Kursgewinn",
+       "right": "Der Preis der Anlage steigt"
+      },
+      {
+       "left": "Laufender Ertrag",
+       "right": "Zahlungen, solange dir die Anlage gehört"
+      },
+      {
+       "left": "Dividende",
+       "right": "Zahlung aus dem Unternehmensgewinn an Aktionäre"
+      },
+      {
+       "left": "Rendite",
+       "right": "Gesamtes Ergebnis einer Geldanlage"
+      }
+     ],
+     "explanation": "Die Rendite ist das Gesamtergebnis. Sie setzt sich aus Kursgewinn und laufendem Ertrag zusammen, und die Dividende ist ein laufender Ertrag bei Aktien.",
+     "sources": [
+      {
+       "q": "openstax",
+       "chapter": "15 How to Think about Investing",
+       "section": "15.1 Risk and Return to an Individual Asset",
+       "bookPage": 450,
+       "pdfPage": 465
+      },
+      {
+       "q": "libretexts",
+       "chapter": "13 Risk, Return, and Asset Allocation",
+       "section": "13.1 The Relationship Between Risk and Return in Personal Finance",
+       "pdfPage": 128
+      },
+      {
+       "q": "libretexts",
+       "chapter": "12 Investment Basics — Stocks, Bonds, Mutual Funds, and Money Markets",
+       "section": "Key Terms (Chapter 12)",
+       "pdfPage": 125
+      }
+     ]
+    },
+    {
+     "id": "m01-l13-s1-a2",
+     "type": "multi",
+     "question": "Was zählt zum laufenden Ertrag? (mehrere Antworten)",
+     "options": [
+      "Dividende einer Aktie",
+      "Zinsen einer Anleihe",
+      "Steigender Preis einer Aktie",
+      "Der Betrag, den du beim Kauf bezahlst"
+     ],
+     "answers": [
+      0,
+      1
+     ],
+     "explanation": "Laufende Erträge sind Zahlungen während der Besitzzeit, also Dividenden und Zinsen. Ein steigender Preis ist ein Kursgewinn.",
+     "sources": [
+      {
+       "q": "libretexts",
+       "chapter": "13 Risk, Return, and Asset Allocation",
+       "section": "13.1 The Relationship Between Risk and Return in Personal Finance",
+       "pdfPage": 128
+      },
+      {
+       "q": "libretexts",
+       "chapter": "12 Investment Basics — Stocks, Bonds, Mutual Funds, and Money Markets",
+       "section": "12.2 Basics of Risk and Return: Diversification and Portfolio Building",
+       "pdfPage": 119
+      }
+     ]
+    },
+    {
+     "id": "m01-l13-s1-a3",
+     "type": "tf",
+     "statement": "Eine Rendite kann auch negativ sein.",
+     "answer": true,
+     "explanation": "Fällt der Preis stärker, als laufende Erträge ausgleichen, ist das Ergebnis ein Verlust. LibreTexts beschreibt Rendite ausdrücklich als Gewinn oder Verlust.",
+     "sources": [
+      {
+       "q": "libretexts",
+       "chapter": "13 Risk, Return, and Asset Allocation",
+       "section": "13.1 The Relationship Between Risk and Return in Personal Finance",
+       "pdfPage": 128
+      },
+      {
+       "q": "openstax",
+       "chapter": "15 How to Think about Investing",
+       "section": "15.1 Risk and Return to an Individual Asset",
+       "bookPage": 451,
+       "pdfPage": 466
+      }
+     ]
+    },
+    {
+     "id": "m01-l13-s1-a4",
+     "type": "mc",
+     "question": "Eine Aktie ist am Jahresende 3 € weniger wert als beim Kauf. Du hast aber 5 € Dividende bekommen. Wie hoch ist dein Gesamtertrag?",
+     "options": [
+      "−3 €",
+      "+8 €",
+      "−8 €",
+      "+2 €"
+     ],
+     "answer": 3,
+     "explanation": "Gesamtertrag = Kursgewinn + laufender Ertrag = −3 € + 5 € = +2 €. Trotz Kursverlust ist das Ergebnis positiv.",
+     "sources": [
+      {
+       "q": "openstax",
+       "chapter": "15 How to Think about Investing",
+       "section": "15.1 Risk and Return to an Individual Asset",
+       "bookPage": 450,
+       "pdfPage": 465
+      },
+      {
+       "q": "openstax",
+       "chapter": "15 How to Think about Investing",
+       "section": "15.1 Risk and Return to an Individual Asset",
+       "bookPage": 451,
+       "pdfPage": 466
+      }
+     ]
+    },
+    {
+     "id": "m01-l13-s1-a5",
+     "type": "gap",
+     "text": "Die Rendite hat zwei Quellen: den {0}, wenn der Preis steigt, und den {1}, zum Beispiel Dividenden oder Zinsen.",
+     "gaps": [
+      {
+       "options": [
+        "Kursgewinn",
+        "Barwert",
+        "Effektivzins"
+       ],
+       "answer": 0
+      },
+      {
+       "options": [
+        "Endwert",
+        "laufenden Ertrag",
+        "Diskontierungszins"
+       ],
+       "answer": 1
+      }
+     ],
+     "explanation": "Kursgewinn (Capital Gain) und laufender Ertrag (Income) zusammen ergeben den Gesamtertrag einer Anlage.",
+     "sources": [
+      {
+       "q": "libretexts",
+       "chapter": "13 Risk, Return, and Asset Allocation",
+       "section": "13.1 The Relationship Between Risk and Return in Personal Finance",
+       "pdfPage": 128
+      },
+      {
+       "q": "openstax",
+       "chapter": "15 How to Think about Investing",
+       "section": "15.1 Risk and Return to an Individual Asset",
+       "bookPage": 450,
+       "pdfPage": 465
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "m01-l13-s2",
+   "title": "Rendite in Prozent berechnen",
+   "blocks": [
+    {
+     "type": "text",
+     "text": "Ein Ertrag in Euro allein sagt wenig: 20 € Gewinn sind bei 100 € Einsatz viel, bei 10.000 € wenig. Deshalb gibt man die [[rendite]] meist **in Prozent des eingesetzten Betrags** an. So beantwortest du die Frage: **Wie viel bekomme ich für jeden angelegten Euro?** Und du kannst Anlagen unterschiedlicher Größe vergleichen.\n\n**Rendite in % = (Endpreis − Kaufpreis + laufender Ertrag) / Kaufpreis**\n\nDie Rendite lässt sich in zwei Teile zerlegen:\n\n- Dividendenrendite (Dividend Yield) = [[laufender-ertrag]] / Kaufpreis\n- Kursgewinn-Anteil (Capital Gain Yield) = Preisänderung / Kaufpreis\n\nLibreTexts rechnet ein einfaches Beispiel: Kauf für 100 $, Verkauf für 120 $, ergibt 20 $ oder 20 %.\n\nWichtig ist auch der Zeitraum. OpenStax rechnet Renditen, die über einige Monate oder mehrere Jahre entstanden sind, auf ein Jahr um, damit man sie vergleichen kann."
+    },
+    {
+     "type": "box",
+     "kind": "lena",
+     "text": "Lena rechnet ein Beispiel durch, ohne selbst etwas zu kaufen: Eine Anlage kostet 100 €, ist nach einem Jahr 110 € wert und hat 2 € laufenden Ertrag gezahlt.\n\nRendite = (110 € − 100 € + 2 €) / 100 € = 12 € / 100 € = **12 %**\n\nDavon stammen 10 % aus dem [[kursgewinn]] und 2 % aus dem laufenden Ertrag. Alle Zahlen sind Beispielzahlen, keine Prognose."
+    }
+   ],
+   "sources": [
+    {
+     "q": "openstax",
+     "chapter": "15 How to Think about Investing",
+     "section": "15.1 Risk and Return to an Individual Asset",
+     "bookPage": 450,
+     "pdfPage": 465
+    },
+    {
+     "q": "openstax",
+     "chapter": "15 How to Think about Investing",
+     "section": "15.1 Risk and Return to an Individual Asset",
+     "bookPage": 451,
+     "pdfPage": 466
+    },
+    {
+     "q": "libretexts",
+     "chapter": "13 Risk, Return, and Asset Allocation",
+     "section": "13.1 The Relationship Between Risk and Return in Personal Finance",
+     "pdfPage": 128
+    },
+    {
+     "q": "libretexts",
+     "chapter": "12 Investment Basics — Stocks, Bonds, Mutual Funds, and Money Markets",
+     "section": "12.2 Basics of Risk and Return: Diversification and Portfolio Building",
+     "pdfPage": 119
+    }
+   ],
+   "tasks": [
+    {
+     "id": "m01-l13-s2-a1",
+     "type": "case",
+     "lena": true,
+     "question": "In Lenas Beispiel (Kauf 100 €, Wert 110 €, Ertrag 2 €) beträgt die Rendite 12 %. Wie viele Prozentpunkte davon stammen aus dem laufenden Ertrag?",
+     "options": [
+      "10 %",
+      "12 %",
+      "2 %",
+      "1,2 %"
+     ],
+     "answer": 2,
+     "explanation": "Dividendenrendite = 2 € / 100 € = 2 %. Die übrigen 10 % stammen aus dem Kursgewinn (10 € / 100 €).",
+     "sources": [
+      {
+       "q": "openstax",
+       "chapter": "15 How to Think about Investing",
+       "section": "15.1 Risk and Return to an Individual Asset",
+       "bookPage": 450,
+       "pdfPage": 465
+      }
+     ]
+    },
+    {
+     "id": "m01-l13-s2-a2",
+     "type": "calc",
+     "question": "Du kaufst eine Anlage für 50 €. Nach einem Jahr ist sie 60 € wert, und du hast 1 € laufenden Ertrag bekommen. Wie hoch ist die Rendite in Prozent?",
+     "answer": 22,
+     "unit": "%",
+     "tolerance": 0.1,
+     "explanation": "(60 € − 50 € + 1 €) / 50 € = 11 € / 50 € = 0,22 = 22 %.",
+     "sources": [
+      {
+       "q": "openstax",
+       "chapter": "15 How to Think about Investing",
+       "section": "15.1 Risk and Return to an Individual Asset",
+       "bookPage": 450,
+       "pdfPage": 465
+      },
+      {
+       "q": "libretexts",
+       "chapter": "13 Risk, Return, and Asset Allocation",
+       "section": "13.1 The Relationship Between Risk and Return in Personal Finance",
+       "pdfPage": 128
+      }
+     ]
+    },
+    {
+     "id": "m01-l13-s2-a3",
+     "type": "calc",
+     "question": "Eine Anlage kostet 100 €, ist nach einem Jahr nur noch 95 € wert und hat 3 € laufenden Ertrag gezahlt. Wie hoch ist die Rendite in Prozent?",
+     "answer": -2,
+     "unit": "%",
+     "tolerance": 0.1,
+     "explanation": "(95 € − 100 € + 3 €) / 100 € = −2 € / 100 € = −2 %. Der laufende Ertrag gleicht den Kursverlust nur teilweise aus.",
+     "sources": [
+      {
+       "q": "openstax",
+       "chapter": "15 How to Think about Investing",
+       "section": "15.1 Risk and Return to an Individual Asset",
+       "bookPage": 451,
+       "pdfPage": 466
+      },
+      {
+       "q": "libretexts",
+       "chapter": "13 Risk, Return, and Asset Allocation",
+       "section": "13.1 The Relationship Between Risk and Return in Personal Finance",
+       "pdfPage": 128
+      }
+     ]
+    },
+    {
+     "id": "m01-l13-s2-a4",
+     "type": "read",
+     "question": "Zwei Beispiel-Anlagen nach einem Jahr. Welche hatte die höhere Rendite in Prozent?",
+     "table": {
+      "head": [
+       "Anlage",
+       "Kaufpreis",
+       "Wert nach 1 Jahr",
+       "Laufender Ertrag"
+      ],
+      "rows": [
+       [
+        "A",
+        "200 €",
+        "230 €",
+        "6 €"
+       ],
+       [
+        "B",
+        "1.000 €",
+        "1.100 €",
+        "0 €"
+       ]
+      ]
+     },
+     "options": [
+      "B, weil sie 100 € Gewinn gebracht hat",
+      "A, weil sie 18 % Rendite hatte, B nur 10 %",
+      "Beide gleich, weil beide gestiegen sind",
+      "B, weil sie mehr gekostet hat"
+     ],
+     "answer": 1,
+     "explanation": "A: (230 − 200 + 6) / 200 = 36 / 200 = 18 %. B: (1.100 − 1.000) / 1.000 = 10 %. In Euro bringt B mehr, pro angelegtem Euro aber A.",
+     "sources": [
+      {
+       "q": "openstax",
+       "chapter": "15 How to Think about Investing",
+       "section": "15.1 Risk and Return to an Individual Asset",
+       "bookPage": 450,
+       "pdfPage": 465
+      }
+     ]
+    },
+    {
+     "id": "m01-l13-s2-a5",
+     "type": "error",
+     "question": "Welche Aussage stimmt nicht?",
+     "options": [
+      "Mit Prozent-Renditen kann man Anlagen unterschiedlicher Größe vergleichen.",
+      "Die Rendite in Prozent teilt den Gesamtertrag durch den Endpreis.",
+      "Die Dividendenrendite ist der laufende Ertrag geteilt durch den Kaufpreis.",
+      "Zur Rendite gehört auch die Angabe, über welchen Zeitraum sie entstanden ist."
+     ],
+     "answer": 1,
+     "explanation": "Man teilt durch den Kaufpreis, also den eingesetzten Betrag, nicht durch den Endpreis.",
+     "sources": [
+      {
+       "q": "openstax",
+       "chapter": "15 How to Think about Investing",
+       "section": "15.1 Risk and Return to an Individual Asset",
+       "bookPage": 450,
+       "pdfPage": 465
+      },
+      {
+       "q": "openstax",
+       "chapter": "15 How to Think about Investing",
+       "section": "15.1 Risk and Return to an Individual Asset",
+       "bookPage": 451,
+       "pdfPage": 466
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "m01-l13-s3",
+   "title": "Durchschnittliche Rendite über mehrere Jahre",
+   "blocks": [
+    {
+     "type": "text",
+     "text": "Hältst du eine Anlage mehrere Jahre, ist die [[rendite]] in jedem Jahr anders. In einem Jahr kann sie hoch sein, im nächsten negativ. Um das zusammenzufassen, gibt es zwei Arten von [[durchschnittsrendite]]:\n\n- **Einfacher (arithmetischer) Durchschnitt** (Arithmetic Average Return): Du addierst die Jahresrenditen und teilst durch die Anzahl der Jahre. Er zeigt, was du in einem **typischen Jahr** bekommen hast.\n- **Geometrischer Durchschnitt** (Geometric Average Return): Er zeigt, was du **tatsächlich pro Jahr mit [[zinseszins]]** verdient hast.\n\nGeometrischer Durchschnitt = ((1 + R₁) × (1 + R₂) × … × (1 + Rₙ))^(1/n) − 1"
+    },
+    {
+     "type": "table",
+     "head": [
+      "Jahr",
+      "Rendite",
+      "Wert am Jahresende"
+     ],
+     "rows": [
+      [
+       "Start",
+       "",
+       "100 €"
+      ],
+      [
+       "1",
+       "+50 %",
+       "150 €"
+      ],
+      [
+       "2",
+       "−50 %",
+       "75 €"
+      ]
+     ],
+     "caption": "Beispiel nach OpenStax: 100 € über zwei Jahre"
+    },
+    {
+     "type": "text",
+     "text": "Der einfache Durchschnitt ist (50 % − 50 %) / 2 = 0 %. Trotzdem sind von 100 € nur 75 € übrig! Der geometrische Durchschnitt zeigt das ehrlich: √(1,5 × 0,5) − 1 ≈ −13,4 % pro Jahr.\n\n**Der geometrische Durchschnitt ist kleiner als der einfache**, außer alle Jahresrenditen sind gleich. Die Reihenfolge spielt dabei keine Rolle: Erst −50 %, dann +50 % ergibt ebenfalls 75 €. Beide Durchschnitte sind richtig, sie beantworten nur verschiedene Fragen."
+    },
+    {
+     "type": "box",
+     "kind": "merke",
+     "text": "**Wie viel dein Geld wirklich gewachsen ist, zeigt der geometrische Durchschnitt.** Der einfache Durchschnitt beschreibt ein typisches Jahr."
+    }
+   ],
+   "sources": [
+    {
+     "q": "openstax",
+     "chapter": "15 How to Think about Investing",
+     "section": "15.1 Risk and Return to an Individual Asset",
+     "bookPage": 452,
+     "pdfPage": 467
+    },
+    {
+     "q": "openstax",
+     "chapter": "15 How to Think about Investing",
+     "section": "15.1 Risk and Return to an Individual Asset",
+     "bookPage": 453,
+     "pdfPage": 468
+    },
+    {
+     "q": "openstax",
+     "chapter": "15 How to Think about Investing",
+     "section": "15.1 Risk and Return to an Individual Asset",
+     "bookPage": 455,
+     "pdfPage": 470
+    }
+   ],
+   "tasks": [
+    {
+     "id": "m01-l13-s3-a1",
+     "type": "calc",
+     "question": "Eine Anlage bringt in drei Jahren +10 %, +20 % und −6 %. Wie hoch ist der einfache (arithmetische) Durchschnitt in Prozent?",
+     "answer": 8,
+     "unit": "%",
+     "tolerance": 0.1,
+     "explanation": "(10 % + 20 % − 6 %) / 3 = 24 % / 3 = 8 %.",
+     "sources": [
+      {
+       "q": "openstax",
+       "chapter": "15 How to Think about Investing",
+       "section": "15.1 Risk and Return to an Individual Asset",
+       "bookPage": 453,
+       "pdfPage": 468
+      }
+     ]
+    },
+    {
+     "id": "m01-l13-s3-a2",
+     "type": "calc",
+     "question": "Eine Anlage bringt erst +10 %, dann −10 %. Wie hoch ist der geometrische Durchschnitt pro Jahr in Prozent? (eine Nachkommastelle)",
+     "answer": -0.5,
+     "unit": "%",
+     "tolerance": 0.1,
+     "explanation": "√(1,10 × 0,90) − 1 = √0,99 − 1 ≈ −0,005 = −0,5 %. Aus 100 € werden 110 € und dann 99 €, obwohl der einfache Durchschnitt 0 % ist.",
+     "sources": [
+      {
+       "q": "openstax",
+       "chapter": "15 How to Think about Investing",
+       "section": "15.1 Risk and Return to an Individual Asset",
+       "bookPage": 452,
+       "pdfPage": 467
+      },
+      {
+       "q": "openstax",
+       "chapter": "15 How to Think about Investing",
+       "section": "15.1 Risk and Return to an Individual Asset",
+       "bookPage": 453,
+       "pdfPage": 468
+      }
+     ]
+    },
+    {
+     "id": "m01-l13-s3-a3",
+     "type": "mc",
+     "question": "Welche Frage beantwortet der geometrische Durchschnitt?",
+     "options": [
+      "Was habe ich in einem typischen Jahr bekommen?",
+      "Welches war mein bestes Jahr?",
+      "Wie viel habe ich tatsächlich pro Jahr mit Zinseszins verdient?",
+      "Wie hoch war der laufende Ertrag im letzten Jahr?"
+     ],
+     "answer": 2,
+     "explanation": "Der geometrische Durchschnitt zeigt das tatsächliche Wachstum pro Jahr mit Zinseszins. Ein typisches Jahr beschreibt der einfache Durchschnitt.",
+     "sources": [
+      {
+       "q": "openstax",
+       "chapter": "15 How to Think about Investing",
+       "section": "15.1 Risk and Return to an Individual Asset",
+       "bookPage": 455,
+       "pdfPage": 470
+      }
+     ]
+    },
+    {
+     "id": "m01-l13-s3-a4",
+     "type": "tf",
+     "statement": "Ob zuerst +50 % und dann −50 % oder umgekehrt kommen, ändert das Endergebnis.",
+     "answer": false,
+     "explanation": "In beiden Fällen werden aus 100 € am Ende 75 €. Die Reihenfolge der Renditen spielt für das Ergebnis keine Rolle.",
+     "sources": [
+      {
+       "q": "openstax",
+       "chapter": "15 How to Think about Investing",
+       "section": "15.1 Risk and Return to an Individual Asset",
+       "bookPage": 453,
+       "pdfPage": 468
+      }
+     ]
+    },
+    {
+     "id": "m01-l13-s3-a5",
+     "type": "read",
+     "question": "Die Tabelle zeigt eine Anlage über zwei Jahre. Welche Aussage stimmt?",
+     "table": {
+      "head": [
+       "Jahr",
+       "Rendite",
+       "Wert am Jahresende"
+      ],
+      "rows": [
+       [
+        "Start",
+        "",
+        "100 €"
+       ],
+       [
+        "1",
+        "+20 %",
+        "120 €"
+       ],
+       [
+        "2",
+        "−20 %",
+        "96 €"
+       ]
+      ]
+     },
+     "options": [
+      "Der einfache Durchschnitt ist 0 %, aber am Ende sind nur 96 € übrig.",
+      "Am Ende sind wieder genau 100 € da.",
+      "Der geometrische Durchschnitt ist höher als 0 %.",
+      "Der einfache Durchschnitt ist −4 %."
+     ],
+     "answer": 0,
+     "explanation": "(20 % − 20 %) / 2 = 0 %, doch 100 € × 1,2 × 0,8 = 96 €. Der geometrische Durchschnitt liegt deshalb unter 0 %, bei rund −2,0 %.",
+     "sources": [
+      {
+       "q": "openstax",
+       "chapter": "15 How to Think about Investing",
+       "section": "15.1 Risk and Return to an Individual Asset",
+       "bookPage": 453,
+       "pdfPage": 468
+      }
+     ]
+    },
+    {
+     "id": "m01-l13-s3-a6",
+     "type": "order",
+     "question": "Bringe die Schritte für den geometrischen Durchschnitt in die richtige Reihenfolge.",
+     "items": [
+      "Zu jeder Jahresrendite 1 addieren (z. B. +10 % → 1,10)",
+      "Alle diese Werte miteinander multiplizieren",
+      "Aus dem Produkt die n-te Wurzel ziehen (n = Zahl der Jahre)",
+      "Davon 1 abziehen und als Prozent schreiben"
+     ],
+     "explanation": "So rechnet OpenStax: Produkt aller (1 + Rendite), hoch 1/n, minus 1. Das Ergebnis ist das durchschnittliche Wachstum pro Jahr.",
+     "sources": [
+      {
+       "q": "openstax",
+       "chapter": "15 How to Think about Investing",
+       "section": "15.1 Risk and Return to an Individual Asset",
+       "bookPage": 452,
+       "pdfPage": 467
+      },
+      {
+       "q": "openstax",
+       "chapter": "15 How to Think about Investing",
+       "section": "15.1 Risk and Return to an Individual Asset",
+       "bookPage": 453,
+       "pdfPage": 468
+      }
+     ]
+    }
+   ]
+  }
+ ]
 }

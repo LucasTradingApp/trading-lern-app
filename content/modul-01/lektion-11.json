@@ -1,268 +1,638 @@
 {
-  "id": "m01-l11",
-  "title": "Aktien bewerten mit Kennzahlen",
-  "summary": "Mit Kennzahlen wie Gewinn je Aktie, P/E Ratio und P/B Ratio vergleichen Anleger den Börsenpreis einer Aktie mit Gewinn und Buchwert des Unternehmens, sollten aber nie nur auf eine Kennzahl vertrauen.",
-  "cards": [
+ "id": "m01-l11",
+ "title": "Abzinsen: der Barwert",
+ "summary": "Beim Abzinsen rechnest du einen späteren Betrag mit Barwert = Endwert / (1 + r)ⁿ in seinen heutigen Wert um und kannst so Geld heute und Geld später fair vergleichen.",
+ "sections": [
+  {
+   "id": "m01-l11-s1",
+   "title": "Abzinsen (Discounting)",
+   "blocks": [
     {
-      "id": "m01-l11-01",
-      "type": "info",
-      "title": "Gewinn je Aktie (EPS)",
-      "text": "[[Market Value Ratios|market-value-ratios]] helfen, den Marktpreis eines Unternehmens einzuschätzen.\n\nDie wichtigste Grundgröße ist der [[Gewinn je Aktie|earnings-per-share]] (EPS): der Anteil am Gewinn, der auf jede ausstehende Stammaktie entfällt. Steigende EPS können den Aktienkurs antreiben, fallende EPS ihn senken.",
-      "source": {
-        "chapter": "6 Measures of Financial Health",
-        "section": "6.5 Market Value Ratios",
-        "bookPage": 176,
-        "pdfPage": 191
-      }
+     "type": "box",
+     "kind": "rueckblick",
+     "text": "Mit dem [[zinseszins]] rechnest du vorwärts: Aus einem Betrag heute wird mit FV = PV × (1 + r)ⁿ ein [[endwert]] in der Zukunft.",
+     "link": "m01-l09-s3"
     },
     {
-      "id": "m01-l11-02",
-      "type": "info",
-      "title": "So berechnet man EPS",
-      "text": "**EPS = (Jahresüberschuss − Vorzugsdividenden) ÷ durchschnittliche Zahl der Stammaktien**\n\nVorzugsdividenden werden abgezogen, weil dieser Gewinnteil den Stammaktionären nicht zusteht. Im Nenner nimmt man einen gewichteten Durchschnitt, weil sich die Aktienzahl im Jahr durch Ausgabe oder Rückkauf von Aktien ändern kann.",
-      "source": {
-        "chapter": "6 Measures of Financial Health",
-        "section": "6.5 Market Value Ratios",
-        "bookPage": 177,
-        "pdfPage": 192
-      }
+     "type": "text",
+     "text": "Oft brauchst du die umgekehrte Frage: **Was ist ein Betrag, den du erst später bekommst, heute wert?** Diesen Rückwärts-Schritt nennt man [[abzinsen]] (Discounting).\n\nAufzinsen und Abzinsen sind genaue Gegenstücke. Beim Aufzinsen wächst Geld von heute in die Zukunft. Beim Abzinsen holst du einen künftigen Betrag in die Gegenwart zurück und machst ihn dabei kleiner. Das Ergebnis ist der [[barwert]].\n\nDer Zinssatz, mit dem du abzinst, heißt [[diskontierungszins]] (Discount Rate). Er bringt das Geld sozusagen zurück in der Zeit. OpenStax beschreibt ihn als jährliche Verringerung eines künftigen Werts, also als Umkehrung der Wachstumsrate.\n\nEin Beispiel aus OpenStax (dort in Dollar): Du willst in einem Jahr 20.000 € für ein Auto haben und bekommst 5 % Zins. Dann musst du heute nur rund 19.047,62 € zurücklegen. Denn 19.047,62 € wachsen in einem Jahr mit 5 % auf 20.000 €.\n\nAbzinsen hilft dir zum Beispiel bei diesen Fragen: Wie viel muss ich heute anlegen, um ein späteres Ziel zu erreichen? Ist eine Zahlung in einigen Jahren mehr wert als ein Betrag heute?"
     },
     {
-      "id": "m01-l11-03",
-      "type": "calc",
-      "question": "Ein Unternehmen erzielt 50.000 $ Jahresüberschuss und zahlt 10.000 $ Dividende auf Vorzugsaktien. Das ganze Jahr über sind 16.000 Stammaktien im Umlauf. Wie hoch ist der Gewinn je Aktie (EPS)?",
-      "answer": 2.5,
-      "tolerance": 0.01,
-      "unit": "$",
-      "explanation": "Rechenweg: (50.000 $ − 10.000 $) ÷ 16.000 = 2,50 $ je Aktie.",
-      "source": {
-        "chapter": "6 Measures of Financial Health",
-        "section": "6.5 Market Value Ratios",
-        "bookPage": 178,
-        "pdfPage": 193
-      }
-    },
-    {
-      "id": "m01-l11-04",
-      "type": "info",
-      "title": "Basic und Diluted EPS",
-      "text": "EPS ist eine zentrale Kennzahl für Aktionäre. Börsennotierte Unternehmen müssen sie nach GAAP direkt in der Gewinn- und Verlustrechnung zeigen – als einzige Kennzahl.\n\nSie melden zwei Werte: **basic** und **diluted** EPS. Diluted EPS berücksichtigt alle Wertpapiere, die den Gewinn je Aktie verwässern, also verringern, könnten.",
-      "source": {
-        "chapter": "6 Measures of Financial Health",
-        "section": "6.5 Market Value Ratios",
-        "bookPage": 178,
-        "pdfPage": 193
-      }
-    },
-    {
-      "id": "m01-l11-05",
-      "type": "info",
-      "title": "Aktienrückkäufe erhöhen EPS",
-      "text": "EPS kann auch steigen, wenn ein Unternehmen eigene Aktien zurückkauft ([[Treasury Stock|treasury-stock]]): Der Gewinn verteilt sich dann auf weniger Aktien.\n\nBeispiel aus dem Buch: Durch einen Rückkauf stieg der EPS von 2,56 $ auf 3,75 $, obwohl der Gewinn nur um 5.000 $ zunahm.",
-      "source": {
-        "chapter": "6 Measures of Financial Health",
-        "section": "6.5 Market Value Ratios",
-        "bookPage": 179,
-        "pdfPage": 194
-      }
-    },
-    {
-      "id": "m01-l11-06",
-      "type": "tf",
-      "statement": "Ein steigender Gewinn je Aktie zeigt immer an, dass sich das Geschäft des Unternehmens verbessert hat.",
-      "answer": false,
-      "explanation": "Falsch. EPS kann auch durch Aktienrückkäufe steigen, ohne dass der Gewinn entsprechend wächst.",
-      "source": {
-        "chapter": "6 Measures of Financial Health",
-        "section": "6.5 Market Value Ratios",
-        "bookPage": 178,
-        "pdfPage": 193
-      }
-    },
-    {
-      "id": "m01-l11-07",
-      "type": "info",
-      "title": "Die P/E Ratio (KGV)",
-      "text": "Die [[P/E Ratio|pe-ratio]] (Kurs-Gewinn-Verhältnis) setzt den aktuellen Aktienkurs ins Verhältnis zum EPS:\n\n**P/E = Aktienkurs ÷ EPS**\n\nBeispiel: Kurs 24 $, EPS 4 $ → P/E = 6. Anleger zahlen also 6 $ für jeden 1 $ Gewinn; die Aktie handelt „zum Sechsfachen“.",
-      "source": {
-        "chapter": "11 Stocks and Stock Valuation",
-        "section": "11.1 Multiple Approaches to Stock Valuation",
-        "bookPage": 321,
-        "pdfPage": 336
-      }
-    },
-    {
-      "id": "m01-l11-08",
-      "type": "calc",
-      "question": "Eine Aktie kostet 36 $. Der Gewinn je Aktie (EPS) beträgt 4 $. Wie hoch ist die P/E Ratio?",
-      "answer": 9,
-      "tolerance": 0.01,
-      "unit": "",
-      "explanation": "Rechenweg: 36 $ ÷ 4 $ = 9. Anleger zahlen 9 $ für jeden 1 $ Gewinn.",
-      "source": {
-        "chapter": "11 Stocks and Stock Valuation",
-        "section": "11.1 Multiple Approaches to Stock Valuation",
-        "bookPage": 321,
-        "pdfPage": 336
-      }
-    },
-    {
-      "id": "m01-l11-09",
-      "type": "info",
-      "title": "Trailing und Forward P/E",
-      "text": "Die P/E Ratio gibt es in zwei Formen:\n\n• [[Trailing P/E|trailing-pe]] – oft als **P/E (ttm)** angegeben: nutzt die Gewinne der letzten 12 Monate.\n• [[Forward P/E|forward-pe]] (leading P/E): nutzt geschätzte künftige Gewinne.\n\nMit aktuellem EPS gerechnet ist es also ein Trailing P/E.",
-      "source": {
-        "chapter": "11 Stocks and Stock Valuation",
-        "section": "11.1 Multiple Approaches to Stock Valuation",
-        "bookPage": 321,
-        "pdfPage": 336
-      }
-    },
-    {
-      "id": "m01-l11-10",
-      "type": "info",
-      "title": "P/E nur im Vergleich sinnvoll",
-      "text": "Allein sagt eine P/E Ratio wenig. Nützlich wird sie erst im Vergleich mit früheren Werten oder mit Firmen derselben Branche.\n\nEine häufige Deutung: Eine **hohe** P/E passt zu Wachstumsfirmen oder deutet auf Überbewertung hin. Eine **niedrige** P/E passt zu stabileren, reifen Firmen oder zu einer möglichen Chance auf Kursanstieg.",
-      "source": {
-        "chapter": "11 Stocks and Stock Valuation",
-        "section": "11.1 Multiple Approaches to Stock Valuation",
-        "bookPage": 321,
-        "pdfPage": 336
-      }
-    },
-    {
-      "id": "m01-l11-11",
-      "type": "mc",
-      "question": "Wie wird eine hohe P/E Ratio laut Buch häufig gedeutet?",
-      "options": [
-        "Die Aktie ist möglicherweise überbewertet oder es ist eine Wachstumsfirma",
-        "Das Unternehmen ist sicher kurz vor der Pleite",
-        "Die Aktie ist garantiert unterbewertet",
-        "Das Unternehmen zahlt keine Dividende"
-      ],
-      "answer": 0,
-      "explanation": "Hohe P/E: oft Wachstumsfirma oder Kurs hoch im Verhältnis zum Gewinn, also möglicherweise überbewertet. Das Buch rät, immer mehrere Methoden zu nutzen.",
-      "source": {
-        "chapter": "11 Stocks and Stock Valuation",
-        "section": "11.1 Multiple Approaches to Stock Valuation",
-        "bookPage": 321,
-        "pdfPage": 336
-      }
-    },
-    {
-      "id": "m01-l11-12",
-      "type": "info",
-      "title": "Buchwert vs. Marktwert",
-      "text": "Der [[Buchwert je Aktie|book-value-per-share]] zeigt den Wert laut Buchhaltung: (Eigenkapital − Vorzugskapital) ÷ Zahl der Aktien. Theoretisch ist das, was Stammaktionäre bei einer Auflösung erhielten.\n\nDer Marktwert entsteht durch Angebot und Nachfrage. Liegt er über dem Buchwert, gilt die Aktie als überbewertet, darunter als unterbewertet.",
-      "source": {
-        "chapter": "6 Measures of Financial Health",
-        "section": "6.5 Market Value Ratios",
-        "bookPage": 181,
-        "pdfPage": 196
-      }
-    },
-    {
-      "id": "m01-l11-13",
-      "type": "info",
-      "title": "Die P/B Ratio",
-      "text": "Die [[P/B Ratio|pb-ratio]] (auch M/B Ratio) vergleicht den Marktwert mit dem Buchwert: **Aktienkurs ÷ Buchwert je Aktie**.\n\nDer Marktwert ([[Marktkapitalisierung|market-capitalization]]) ist der aktuelle Preis aller ausstehenden Stammaktien. Der Buchwert ist, was nach Verkauf aller Vermögenswerte und Begleichen aller Schulden übrig bliebe.",
-      "source": {
-        "chapter": "11 Stocks and Stock Valuation",
-        "section": "11.1 Multiple Approaches to Stock Valuation",
-        "bookPage": 322,
-        "pdfPage": 337
-      }
-    },
-    {
-      "id": "m01-l11-14",
-      "type": "info",
-      "title": "P/B richtig einordnen",
-      "text": "Viele Analysten sehen eine P/B **unter 1** als Zeichen für Unterbewertung, **über 1** als Überbewertung. Andere Experten argumentieren genau umgekehrt.\n\nSchwäche: Die P/B Ratio erfasst Firmen mit vielen immateriellen Werten wie Patenten oder Marken schlecht. Beliebt ist sie etwa bei Finanzdienstleistern und Versicherungen.",
-      "source": {
-        "chapter": "11 Stocks and Stock Valuation",
-        "section": "11.1 Multiple Approaches to Stock Valuation",
-        "bookPage": 322,
-        "pdfPage": 337
-      }
-    },
-    {
-      "id": "m01-l11-15",
-      "type": "tf",
-      "statement": "Laut Buch sind sich Experten einig, dass eine P/B Ratio unter 1 immer eine Unterbewertung anzeigt.",
-      "answer": false,
-      "explanation": "Falsch. Viele deuten P/B unter 1 als Unterbewertung, doch viele Marktexperten argumentieren genau umgekehrt.",
-      "source": {
-        "chapter": "11 Stocks and Stock Valuation",
-        "section": "11.1 Multiple Approaches to Stock Valuation",
-        "bookPage": 322,
-        "pdfPage": 337
-      }
-    },
-    {
-      "id": "m01-l11-16",
-      "type": "info",
-      "title": "Weitere Equity Multiples",
-      "text": "Neben P/E und P/B gibt es weitere Kennzahlen:\n\n• [[Dividendenrendite|dividend-yield]]: Dividende je Aktie ÷ Aktienkurs.\n• [[P/S Ratio|ps-ratio]]: Aktienkurs ÷ Umsatz je Aktie – auch für Firmen mit Verlusten.\n• [[P/CF Ratio|pcf-ratio]]: Aktienkurs ÷ operativer Cashflow je Aktie – sinnvoll bei hohen nicht zahlungswirksamen Kosten wie Abschreibungen.",
-      "source": {
-        "chapter": "11 Stocks and Stock Valuation",
-        "section": "11.1 Multiple Approaches to Stock Valuation",
-        "bookPage": 323,
-        "pdfPage": 338
-      }
-    },
-    {
-      "id": "m01-l11-17",
-      "type": "match",
-      "question": "Ordne die Kennzahl ihrer Berechnung zu.",
-      "pairs": [
-        {
-          "left": "P/E Ratio",
-          "right": "Aktienkurs ÷ Gewinn je Aktie"
-        },
-        {
-          "left": "P/B Ratio",
-          "right": "Aktienkurs ÷ Buchwert je Aktie"
-        },
-        {
-          "left": "P/S Ratio",
-          "right": "Aktienkurs ÷ Umsatz je Aktie"
-        },
-        {
-          "left": "Dividendenrendite",
-          "right": "Dividende je Aktie ÷ Aktienkurs"
-        }
-      ],
-      "explanation": "Alle vier sind Equity Multiples, die im Buch zur Aktienbewertung genannt werden.",
-      "source": {
-        "chapter": "11 Stocks and Stock Valuation",
-        "section": "11.1 Multiple Approaches to Stock Valuation",
-        "bookPage": 323,
-        "pdfPage": 338
-      }
-    },
-    {
-      "id": "m01-l11-18",
-      "type": "info",
-      "title": "Grenzen von Multiples",
-      "text": "Multiples sind einfach zu nutzen und zu deuten. Aber: Werden komplexe Informationen auf eine Zahl reduziert, kann man sie leicht missverstehen, und wichtige Faktoren gehen unter.\n\nAußerdem ist jede Kennzahl nur eine Momentaufnahme. Das Buch rät, immer mehrere Kennzahlen und Methoden zu kombinieren.",
-      "source": {
-        "chapter": "11 Stocks and Stock Valuation",
-        "section": "11.1 Multiple Approaches to Stock Valuation",
-        "bookPage": 323,
-        "pdfPage": 338
-      }
-    },
-    {
-      "id": "m01-l11-19",
-      "type": "info",
-      "title": "Historische P/E des S&P 500",
-      "text": "Das Buch verweist auf die durchschnittliche P/E des S&P 500 über 90 Jahre.\n\nDer allgemeine Trend der historischen P/E-Werte zeigt nach oben. Im Mai 2009 erreichte die P/E den höchsten Wert der US-Geschichte – vor allem, weil die Gewinne in der Großen Rezession stark eingebrochen waren.",
-      "source": {
-        "chapter": "11 Stocks and Stock Valuation",
-        "section": "11.1 Multiple Approaches to Stock Valuation",
-        "bookPage": 325,
-        "pdfPage": 340
-      }
+     "type": "box",
+     "kind": "merke",
+     "text": "**Bei einem positiven Zins ist der Barwert immer kleiner als der Endwert.** Ist dein Barwert größer, hast du dich verrechnet."
     }
-  ]
+   ],
+   "sources": [
+    {
+     "q": "openstax",
+     "chapter": "7 Time Value of Money I: Single Payment Value",
+     "section": "7.4 Applications of TVM in Finance",
+     "bookPage": 214,
+     "pdfPage": 229
+    },
+    {
+     "q": "openstax",
+     "chapter": "7 Time Value of Money I: Single Payment Value",
+     "section": "7.4 Applications of TVM in Finance",
+     "bookPage": 215,
+     "pdfPage": 230
+    },
+    {
+     "q": "openstax",
+     "chapter": "7 Time Value of Money I: Single Payment Value",
+     "section": "7.3 Methods for Solving Time Value of Money Problems",
+     "bookPage": 199,
+     "pdfPage": 214
+    },
+    {
+     "q": "libretexts",
+     "chapter": "6 Applying Time Value of Money Concepts",
+     "section": "6.2 The Role of Compounding and Discounting in Financial Decisions",
+     "pdfPage": 52
+    },
+    {
+     "q": "libretexts",
+     "chapter": "6 Applying Time Value of Money Concepts",
+     "section": "6.2 The Role of Compounding and Discounting in Financial Decisions",
+     "pdfPage": 51
+    }
+   ],
+   "tasks": [
+    {
+     "id": "m01-l11-s1-a1",
+     "type": "mc",
+     "question": "Was bedeutet Abzinsen?",
+     "options": [
+      "Einen heutigen Betrag in die Zukunft hochrechnen",
+      "Einen künftigen Betrag in seinen heutigen Wert umrechnen",
+      "Die Zinsen eines Jahres vom Kontostand abziehen",
+      "Den Zinssatz eines Kredits senken"
+     ],
+     "answer": 1,
+     "explanation": "Abzinsen holt einen späteren Betrag in die Gegenwart zurück. Das Hochrechnen in die Zukunft ist das Gegenstück, das Aufzinsen.",
+     "sources": [
+      {
+       "q": "libretexts",
+       "chapter": "6 Applying Time Value of Money Concepts",
+       "section": "6.2 The Role of Compounding and Discounting in Financial Decisions",
+       "pdfPage": 52
+      },
+      {
+       "q": "openstax",
+       "chapter": "7 Time Value of Money I: Single Payment Value",
+       "section": "7.4 Applications of TVM in Finance",
+       "bookPage": 215,
+       "pdfPage": 230
+      }
+     ]
+    },
+    {
+     "id": "m01-l11-s1-a2",
+     "type": "tf",
+     "statement": "Bei einem Zinssatz von 4 % ist der Barwert eines Betrags immer kleiner als dieser Betrag in der Zukunft.",
+     "answer": true,
+     "explanation": "Solange der Zins positiv ist, schrumpft ein Betrag beim Abzinsen. Nur bei einem negativen Zins wäre der Barwert größer.",
+     "sources": [
+      {
+       "q": "openstax",
+       "chapter": "7 Time Value of Money I: Single Payment Value",
+       "section": "7.3 Methods for Solving Time Value of Money Problems",
+       "bookPage": 199,
+       "pdfPage": 214
+      }
+     ]
+    },
+    {
+     "id": "m01-l11-s1-a3",
+     "type": "match",
+     "question": "Ordne jedem Begriff die passende Beschreibung zu.",
+     "pairs": [
+      {
+       "left": "Aufzinsen",
+       "right": "Rechnet einen Betrag von heute in die Zukunft"
+      },
+      {
+       "left": "Abzinsen",
+       "right": "Rechnet einen künftigen Betrag auf heute zurück"
+      },
+      {
+       "left": "Diskontierungszins",
+       "right": "Zinssatz, mit dem man abzinst"
+      },
+      {
+       "left": "Barwert",
+       "right": "Wert eines künftigen Betrags in heutigem Geld"
+      }
+     ],
+     "explanation": "Aufzinsen und Abzinsen sind Gegenstücke. Der Diskontierungszins ist das Werkzeug, der Barwert das Ergebnis des Abzinsens.",
+     "sources": [
+      {
+       "q": "openstax",
+       "chapter": "7 Time Value of Money I: Single Payment Value",
+       "section": "7.4 Applications of TVM in Finance",
+       "bookPage": 214,
+       "pdfPage": 229
+      },
+      {
+       "q": "libretexts",
+       "chapter": "6 Applying Time Value of Money Concepts",
+       "section": "6.2 The Role of Compounding and Discounting in Financial Decisions",
+       "pdfPage": 52
+      }
+     ]
+    },
+    {
+     "id": "m01-l11-s1-a4",
+     "type": "gap",
+     "text": "Um in einem Jahr 20.000 € zu haben, legst du bei 5 % Zins heute rund {0} zurück. Dieser Betrag ist der {1}.",
+     "gaps": [
+      {
+       "options": [
+        "21.000,00 €",
+        "19.047,62 €",
+        "19.000,00 €"
+       ],
+       "answer": 1
+      },
+      {
+       "options": [
+        "Endwert",
+        "Barwert",
+        "Zinssatz"
+       ],
+       "answer": 1
+      }
+     ],
+     "explanation": "20.000 € ÷ 1,05 = 19.047,62 €. Das ist der heutige Wert, also der Barwert. 19.000 € wäre zu wenig, weil der Zins auf 19.047,62 € berechnet wird, nicht auf 20.000 €.",
+     "sources": [
+      {
+       "q": "openstax",
+       "chapter": "7 Time Value of Money I: Single Payment Value",
+       "section": "7.4 Applications of TVM in Finance",
+       "bookPage": 214,
+       "pdfPage": 229
+      }
+     ]
+    },
+    {
+     "id": "m01-l11-s1-a5",
+     "type": "error",
+     "question": "Welche Aussage stimmt nicht?",
+     "options": [
+      "Abzinsen ist das Gegenstück zum Aufzinsen.",
+      "Der Diskontierungszins bringt einen Betrag gedanklich zurück in der Zeit.",
+      "Beim Abzinsen wird ein Betrag bei positivem Zins größer.",
+      "Mit Abzinsen kannst du ausrechnen, wie viel du heute für ein späteres Ziel brauchst."
+     ],
+     "answer": 2,
+     "explanation": "Beim Abzinsen wird ein Betrag bei positivem Zins kleiner, nicht größer. Größer wird er nur beim Aufzinsen.",
+     "sources": [
+      {
+       "q": "openstax",
+       "chapter": "7 Time Value of Money I: Single Payment Value",
+       "section": "7.4 Applications of TVM in Finance",
+       "bookPage": 214,
+       "pdfPage": 229
+      },
+      {
+       "q": "openstax",
+       "chapter": "7 Time Value of Money I: Single Payment Value",
+       "section": "7.3 Methods for Solving Time Value of Money Problems",
+       "bookPage": 199,
+       "pdfPage": 214
+      },
+      {
+       "q": "libretexts",
+       "chapter": "6 Applying Time Value of Money Concepts",
+       "section": "6.2 The Role of Compounding and Discounting in Financial Decisions",
+       "pdfPage": 52
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "m01-l11-s2",
+   "title": "Die Barwert-Formel",
+   "blocks": [
+    {
+     "type": "text",
+     "text": "Die Barwert-Formel entsteht, wenn du die Endwert-Formel nach PV umstellst:\n\n**PV = FV / (1 + r)ⁿ**\n\n- PV: [[barwert]] (Present Value), der Wert heute\n- FV: [[endwert]] (Future Value), der Betrag in der Zukunft\n- r: [[diskontierungszins]] pro [[zinsperiode]], als Dezimalzahl (3 % = 0,03)\n- n: Anzahl der Zinsperioden\n\nDu teilst den künftigen Betrag also so oft durch (1 + r), wie Perioden bis zur Zahlung vergehen. Zwei Dinge machen den Barwert kleiner: **ein höherer Zinssatz und eine längere Wartezeit.**"
+    },
+    {
+     "type": "box",
+     "kind": "beispiel",
+     "title": "Rechenweg",
+     "text": "Du bekommst in 5 Jahren 8.000 €. Der Diskontierungszins ist 5 %.\n\nPV = 8.000 € / 1,05⁵ = 8.000 € / 1,27628 ≈ **6.268,21 €**\n\nProbe: 6.268,21 € × 1,05⁵ ≈ 8.000 €."
+    },
+    {
+     "type": "box",
+     "kind": "lena",
+     "text": "Lena fragt sich: Was wären 6.000 €, die sie erst in 5 Jahren bekäme, heute wert, wenn sie 3 % Zins bekommen könnte?\n\nPV = 6.000 € / 1,03⁵ = 6.000 € / 1,15927 ≈ **5.175,65 €**\n\nDie 6.000 € in fünf Jahren entsprechen also heute nur rund 5.175,65 €. Die 3 % sind eine Beispielzahl zum Rechnen, keine Prognose."
+    }
+   ],
+   "sources": [
+    {
+     "q": "openstax",
+     "chapter": "7 Time Value of Money I: Single Payment Value",
+     "section": "7.4 Applications of TVM in Finance",
+     "bookPage": 214,
+     "pdfPage": 229
+    },
+    {
+     "q": "openstax",
+     "chapter": "7 Time Value of Money I: Single Payment Value",
+     "section": "7.4 Applications of TVM in Finance",
+     "bookPage": 215,
+     "pdfPage": 230
+    },
+    {
+     "q": "openstax",
+     "chapter": "8 Time Value of Money II: Equal Multiple Payments",
+     "section": "8.2 Annuities",
+     "bookPage": 232,
+     "pdfPage": 247
+    },
+    {
+     "q": "libretexts",
+     "chapter": "6 Applying Time Value of Money Concepts",
+     "section": "6.2 The Role of Compounding and Discounting in Financial Decisions",
+     "pdfPage": 52
+    },
+    {
+     "q": "libretexts",
+     "chapter": "6 Applying Time Value of Money Concepts",
+     "section": "6.1 Time Value of Money (TVM): Present and Future Value Concepts",
+     "pdfPage": 48
+    }
+   ],
+   "tasks": [
+    {
+     "id": "m01-l11-s2-a1",
+     "type": "case",
+     "lena": true,
+     "question": "Lena rechnet den Barwert von 6.000 €, die sie in 5 Jahren bekäme, bei 3 % Zins. Welches Ergebnis stimmt?",
+     "options": [
+      "6.955,64 €",
+      "5.100,00 €",
+      "5.175,65 €",
+      "5.825,24 €"
+     ],
+     "answer": 2,
+     "explanation": "6.000 € / 1,03⁵ = 6.000 € / 1,15927 ≈ 5.175,65 €. 6.955,64 € wäre aufgezinst statt abgezinst, 5.825,24 € wäre nur ein Jahr abgezinst.",
+     "sources": [
+      {
+       "q": "openstax",
+       "chapter": "7 Time Value of Money I: Single Payment Value",
+       "section": "7.4 Applications of TVM in Finance",
+       "bookPage": 214,
+       "pdfPage": 229
+      },
+      {
+       "q": "libretexts",
+       "chapter": "6 Applying Time Value of Money Concepts",
+       "section": "6.2 The Role of Compounding and Discounting in Financial Decisions",
+       "pdfPage": 52
+      }
+     ]
+    },
+    {
+     "id": "m01-l11-s2-a2",
+     "type": "calc",
+     "question": "Du bekommst in 2 Jahren 1.000 €. Wie hoch ist der Barwert bei einem Diskontierungszins von 5 %? (auf Cent runden)",
+     "answer": 907.03,
+     "unit": "€",
+     "tolerance": 0.01,
+     "explanation": "PV = 1.000 € / 1,05² = 1.000 € / 1,1025 ≈ 907,03 €. Du teilst zweimal durch 1,05, weil zwei Jahre vergehen.",
+     "sources": [
+      {
+       "q": "openstax",
+       "chapter": "7 Time Value of Money I: Single Payment Value",
+       "section": "7.4 Applications of TVM in Finance",
+       "bookPage": 214,
+       "pdfPage": 229
+      },
+      {
+       "q": "libretexts",
+       "chapter": "6 Applying Time Value of Money Concepts",
+       "section": "6.2 The Role of Compounding and Discounting in Financial Decisions",
+       "pdfPage": 52
+      }
+     ]
+    },
+    {
+     "id": "m01-l11-s2-a3",
+     "type": "calc",
+     "question": "Für ein Ziel brauchst du in 3 Jahren 10.000 €. Dein Konto bringt 4 % Zins pro Jahr. Wie viel musst du heute einzahlen? (auf Cent runden)",
+     "answer": 8889.96,
+     "unit": "€",
+     "tolerance": 0.01,
+     "explanation": "PV = 10.000 € / 1,04³ = 10.000 € / 1,124864 ≈ 8.889,96 €. Die Zinsen über drei Jahre erledigen den Rest.",
+     "sources": [
+      {
+       "q": "libretexts",
+       "chapter": "6 Applying Time Value of Money Concepts",
+       "section": "6.3 Practical Applications of TVM in Saving, Investing, and Debt Management",
+       "pdfPage": 54
+      },
+      {
+       "q": "openstax",
+       "chapter": "7 Time Value of Money I: Single Payment Value",
+       "section": "7.4 Applications of TVM in Finance",
+       "bookPage": 214,
+       "pdfPage": 229
+      }
+     ]
+    },
+    {
+     "id": "m01-l11-s2-a4",
+     "type": "multi",
+     "question": "Was macht den Barwert eines festen künftigen Betrags kleiner? (mehrere Antworten)",
+     "options": [
+      "Ein höherer Diskontierungszins",
+      "Eine längere Wartezeit bis zur Zahlung",
+      "Ein niedrigerer Diskontierungszins",
+      "Eine kürzere Wartezeit bis zur Zahlung"
+     ],
+     "answers": [
+      0,
+      1
+     ],
+     "explanation": "In PV = FV / (1 + r)ⁿ wird der Nenner größer, wenn r oder n steigt. Ein größerer Nenner ergibt einen kleineren Barwert.",
+     "sources": [
+      {
+       "q": "openstax",
+       "chapter": "7 Time Value of Money I: Single Payment Value",
+       "section": "7.4 Applications of TVM in Finance",
+       "bookPage": 214,
+       "pdfPage": 229
+      },
+      {
+       "q": "libretexts",
+       "chapter": "6 Applying Time Value of Money Concepts",
+       "section": "6.2 The Role of Compounding and Discounting in Financial Decisions",
+       "pdfPage": 52
+      }
+     ]
+    },
+    {
+     "id": "m01-l11-s2-a5",
+     "type": "read",
+     "question": "Die Tabelle zeigt den Barwert von 1.000 €, die du in 5 Jahren bekommst. Welche Aussage passt zur Tabelle?",
+     "table": {
+      "head": [
+       "Diskontierungszins",
+       "Barwert heute"
+      ],
+      "rows": [
+       [
+        "2 %",
+        "905,73 €"
+       ],
+       [
+        "4 %",
+        "821,93 €"
+       ],
+       [
+        "6 %",
+        "747,26 €"
+       ]
+      ]
+     },
+     "options": [
+      "Je höher der Zins, desto höher der Barwert.",
+      "Bei 4 % sind die 1.000 € heute rund 822 € wert.",
+      "Der Barwert ist bei allen Zinssätzen gleich.",
+      "Bei 6 % ist der Barwert größer als 1.000 €."
+     ],
+     "answer": 1,
+     "explanation": "In der Zeile für 4 % steht 821,93 €, also rund 822 €. Die Tabelle zeigt auch: Je höher der Zins, desto kleiner der Barwert.",
+     "sources": [
+      {
+       "q": "openstax",
+       "chapter": "7 Time Value of Money I: Single Payment Value",
+       "section": "7.4 Applications of TVM in Finance",
+       "bookPage": 214,
+       "pdfPage": 229
+      },
+      {
+       "q": "libretexts",
+       "chapter": "6 Applying Time Value of Money Concepts",
+       "section": "6.2 The Role of Compounding and Discounting in Financial Decisions",
+       "pdfPage": 52
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "m01-l11-s3",
+   "title": "Geld heute oder später? Eine Entscheidung rechnen",
+   "blocks": [
+    {
+     "type": "text",
+     "text": "Angenommen, dir werden zwei Möglichkeiten angeboten: **1.000 € heute oder 1.100 € in 3 Jahren.** Welche ist mehr wert? Die Beträge kannst du nicht direkt vergleichen, weil sie zu verschiedenen Zeitpunkten fließen. Die Lösung: **Rechne beide auf heute um und vergleiche die Barwerte.**\n\nDie 1.000 € heute sind schon ein Barwert. Für die 1.100 € brauchst du einen [[diskontierungszins]]. Wähle dafür den Zinssatz, den du in der Zwischenzeit sonst bekommen könntest. Das sind deine [[opportunitaetskosten]]: Wer wartet, verzichtet auf diese Zinsen."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Diskontierungszins",
+      "Barwert der 1.100 €",
+      "Besser ist …"
+     ],
+     "rows": [
+      [
+       "3 %",
+       "1.006,66 €",
+       "später (1.006,66 € > 1.000 €)"
+      ],
+      [
+       "5 %",
+       "950,22 €",
+       "heute (950,22 € < 1.000 €)"
+      ]
+     ],
+     "caption": "Eigene Beispielrechnung: Barwert = 1.100 € / (1 + r)³"
+    },
+    {
+     "type": "text",
+     "text": "Die Antwort hängt also vom Zinssatz ab. Bei 3 % lohnt sich das Warten knapp, bei 5 % nicht mehr.\n\nSo vergleicht man auch größere Entscheidungen, etwa eine einmalige Summe heute gegen spätere Zahlungen. OpenStax zeigt das an einer Entschädigung, die entweder auf einmal oder in Raten gezahlt wird: Ein Angebot auf einmal sollte man nur annehmen, wenn es mindestens so hoch ist wie der Barwert der Raten."
+    },
+    {
+     "type": "box",
+     "kind": "merke",
+     "text": "**Vergleiche Zahlungen zu verschiedenen Zeitpunkten immer über ihren Barwert.** Der höhere Barwert ist bei diesem Zinssatz die bessere Wahl."
+    }
+   ],
+   "sources": [
+    {
+     "q": "openstax",
+     "chapter": "8 Time Value of Money II: Equal Multiple Payments",
+     "section": "8.2 Annuities",
+     "bookPage": 235,
+     "pdfPage": 250
+    },
+    {
+     "q": "openstax",
+     "chapter": "7 Time Value of Money I: Single Payment Value",
+     "section": "7.4 Applications of TVM in Finance",
+     "bookPage": 214,
+     "pdfPage": 229
+    },
+    {
+     "q": "openstax",
+     "chapter": "7 Time Value of Money I: Single Payment Value",
+     "section": "7.4 Applications of TVM in Finance",
+     "bookPage": 221,
+     "pdfPage": 236
+    },
+    {
+     "q": "libretexts",
+     "chapter": "6 Applying Time Value of Money Concepts",
+     "section": "6.3 Practical Applications of TVM in Saving, Investing, and Debt Management",
+     "pdfPage": 55
+    },
+    {
+     "q": "libretexts",
+     "chapter": "6 Applying Time Value of Money Concepts",
+     "section": "6.2 The Role of Compounding and Discounting in Financial Decisions",
+     "pdfPage": 52
+    }
+   ],
+   "tasks": [
+    {
+     "id": "m01-l11-s3-a1",
+     "type": "mc",
+     "question": "Wie vergleichst du 1.000 € heute mit 1.100 € in 3 Jahren am besten?",
+     "options": [
+      "Die größere Zahl gewinnt immer.",
+      "Ich ziehe einfach 3 % pro Jahr von 1.100 € ab.",
+      "Ich frage, welcher Betrag schneller auf dem Konto ist.",
+      "Ich rechne die 1.100 € mit einem Diskontierungszins auf heute um und vergleiche die Barwerte."
+     ],
+     "answer": 3,
+     "explanation": "Beträge zu verschiedenen Zeitpunkten sind erst vergleichbar, wenn beide in heutigem Geld ausgedrückt sind. Dafür zinst du den späteren Betrag ab.",
+     "sources": [
+      {
+       "q": "libretexts",
+       "chapter": "6 Applying Time Value of Money Concepts",
+       "section": "6.3 Practical Applications of TVM in Saving, Investing, and Debt Management",
+       "pdfPage": 55
+      },
+      {
+       "q": "openstax",
+       "chapter": "8 Time Value of Money II: Equal Multiple Payments",
+       "section": "8.2 Annuities",
+       "bookPage": 235,
+       "pdfPage": 250
+      }
+     ]
+    },
+    {
+     "id": "m01-l11-s3-a2",
+     "type": "calc",
+     "question": "Wie hoch ist der Barwert von 1.100 € in 3 Jahren bei einem Diskontierungszins von 5 %? (auf Cent runden)",
+     "answer": 950.22,
+     "unit": "€",
+     "tolerance": 0.01,
+     "explanation": "1.100 € / 1,05³ = 1.100 € / 1,157625 ≈ 950,22 €. Das ist weniger als 1.000 €, also wären bei 5 % die 1.000 € heute besser.",
+     "sources": [
+      {
+       "q": "openstax",
+       "chapter": "7 Time Value of Money I: Single Payment Value",
+       "section": "7.4 Applications of TVM in Finance",
+       "bookPage": 214,
+       "pdfPage": 229
+      }
+     ]
+    },
+    {
+     "id": "m01-l11-s3-a3",
+     "type": "case",
+     "lena": true,
+     "question": "Rechenbeispiel: Angenommen, Lena könnte wählen zwischen 5.000 € heute und 6.000 € in 5 Jahren. Der Diskontierungszins ist 3 %, der Barwert der 6.000 € beträgt 5.175,65 €. Was zeigt der Vergleich?",
+     "options": [
+      "Die 5.000 € heute sind mehr wert, weil Geld heute immer besser ist.",
+      "Bei 3 % sind die 6.000 € in 5 Jahren mehr wert, weil ihr Barwert über 5.000 € liegt.",
+      "Beide sind gleich viel wert.",
+      "Man kann es nicht vergleichen, weil die Zeitpunkte verschieden sind."
+     ],
+     "answer": 1,
+     "explanation": "5.175,65 € ist größer als 5.000 €. Bei 3 % wäre der spätere Betrag also mehr wert. Bei einem höheren Zinssatz könnte das Ergebnis kippen.",
+     "sources": [
+      {
+       "q": "openstax",
+       "chapter": "7 Time Value of Money I: Single Payment Value",
+       "section": "7.4 Applications of TVM in Finance",
+       "bookPage": 214,
+       "pdfPage": 229
+      },
+      {
+       "q": "libretexts",
+       "chapter": "6 Applying Time Value of Money Concepts",
+       "section": "6.3 Practical Applications of TVM in Saving, Investing, and Debt Management",
+       "pdfPage": 55
+      }
+     ]
+    },
+    {
+     "id": "m01-l11-s3-a4",
+     "type": "tf",
+     "statement": "Ob ein Betrag heute oder ein höherer Betrag später besser ist, kann vom gewählten Diskontierungszins abhängen.",
+     "answer": true,
+     "explanation": "Im Beispiel lohnt sich das Warten bei 3 %, bei 5 % aber nicht mehr. Der Zinssatz entscheidet mit.",
+     "sources": [
+      {
+       "q": "openstax",
+       "chapter": "8 Time Value of Money II: Equal Multiple Payments",
+       "section": "8.2 Annuities",
+       "bookPage": 235,
+       "pdfPage": 250
+      },
+      {
+       "q": "libretexts",
+       "chapter": "6 Applying Time Value of Money Concepts",
+       "section": "6.3 Practical Applications of TVM in Saving, Investing, and Debt Management",
+       "pdfPage": 55
+      }
+     ]
+    },
+    {
+     "id": "m01-l11-s3-a5",
+     "type": "order",
+     "question": "Bringe die Schritte für die Entscheidung „heute oder später?“ in die richtige Reihenfolge.",
+     "items": [
+      "Zinssatz wählen, den du in der Zwischenzeit sonst bekommen könntest",
+      "Späteren Betrag mit diesem Zinssatz auf heute abzinsen",
+      "Barwert mit dem Betrag von heute vergleichen",
+      "Die Möglichkeit mit dem höheren Barwert wählen"
+     ],
+     "explanation": "Erst brauchst du den Diskontierungszins, dann den Barwert. Erst danach sind beide Beträge vergleichbar.",
+     "sources": [
+      {
+       "q": "openstax",
+       "chapter": "8 Time Value of Money II: Equal Multiple Payments",
+       "section": "8.2 Annuities",
+       "bookPage": 235,
+       "pdfPage": 250
+      },
+      {
+       "q": "openstax",
+       "chapter": "7 Time Value of Money I: Single Payment Value",
+       "section": "7.4 Applications of TVM in Finance",
+       "bookPage": 221,
+       "pdfPage": 236
+      },
+      {
+       "q": "libretexts",
+       "chapter": "6 Applying Time Value of Money Concepts",
+       "section": "6.3 Practical Applications of TVM in Saving, Investing, and Debt Management",
+       "pdfPage": 55
+      }
+     ]
+    }
+   ]
+  }
+ ]
 }

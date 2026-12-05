@@ -1,270 +1,548 @@
 {
   "id": "m01-l07",
-  "title": "Heute oder später? Zinseszins",
-  "summary": "Weil angelegtes Geld Zinsen und Zinseszinsen verdient, wächst ein heutiger Betrag nach der Formel FV = PV × (1 + r)ⁿ umso stärker, je länger die Laufzeit und je höher der Zinssatz ist.",
-  "cards": [
+  "title": "Nominalzins und Realzins",
+  "summary": "Der Realzins ist der Nominalzins minus Inflation und zeigt, ob dein Geld nach Abzug der Preissteigerung wirklich mehr kaufen kann.",
+  "sections": [
     {
-      "id": "m01-l07-01",
-      "type": "info",
-      "title": "Zeit verändert den Wert von Geld",
-      "text": "Der [[Zeitwert des Geldes|time-value-of-money]] (Time Value of Money, TVM) beruht darauf, dass man auf angelegtes Geld **Zinsen** verdienen kann.\n\nAuf den angelegten Betrag ([[Present Value|present-value]]) fallen mit der Zeit Zinsen an. So fügt die Zeit deinem Ersparten Wert hinzu ([[Future Value|future-value]]).",
-      "source": {
-        "chapter": "7 Time Value of Money I: Single Payment Value",
-        "section": "7.1 Now versus Later Concepts",
-        "bookPage": 192,
-        "pdfPage": 207
-      }
-    },
-    {
-      "id": "m01-l07-02",
-      "type": "info",
-      "title": "Länger und höher = mehr",
-      "text": "Je **länger** dein Geld angelegt ist, desto mehr Zinsen sammeln sich an.\n\nUnd je **höher** der Zinssatz deines Kontos oder deiner Anlage, desto stärker wächst dein Geld ebenfalls.",
-      "source": {
-        "chapter": "7 Time Value of Money I: Single Payment Value",
-        "section": "7.1 Now versus Later Concepts",
-        "bookPage": 192,
-        "pdfPage": 207
-      }
-    },
-    {
-      "id": "m01-l07-03",
-      "type": "info",
-      "title": "Die Einmalzahlung (Lump Sum)",
-      "text": "Die einfachste Finanztransaktion ist ein einmaliger Geldbetrag – eine Einnahme oder eine Ausgabe. Man nennt sie [[Lump Sum|lump-sum]].\n\nKomplexere Zahlungsströme lassen sich immer in eine Reihe von Lump Sums zerlegen. Deshalb ist die Lump Sum die **Basis** für alle anderen Zahlungsströme.",
-      "source": {
-        "chapter": "7 Time Value of Money I: Single Payment Value",
-        "section": "7.1 Now versus Later Concepts",
-        "bookPage": 192,
-        "pdfPage": 207
-      }
-    },
-    {
-      "id": "m01-l07-04",
-      "type": "tf",
-      "statement": "Laut Buch lässt sich jeder Zahlungsstrom in eine Reihe von Einmalzahlungen (Lump Sums) zerlegen.",
-      "answer": true,
-      "explanation": "Richtig. Darum ist die Rechnung mit Lump Sums die Grundlage für alle komplizierteren Zahlungsströme.",
-      "source": {
-        "chapter": "7 Time Value of Money I: Single Payment Value",
-        "section": "7.1 Now versus Later Concepts",
-        "bookPage": 192,
-        "pdfPage": 207
-      }
-    },
-    {
-      "id": "m01-l07-05",
-      "type": "info",
-      "title": "Was ist der Future Value?",
-      "text": "Weil man Geld verzinst anlegen kann, kann sein Wert mit der Zeit wachsen.\n\nDieses Konzept heißt [[Future Value|future-value]] (FV), also Zukunftswert: Ein bestimmter Geldbetrag heute kann **morgen mehr wert** sein.",
-      "source": {
-        "chapter": "7 Time Value of Money I: Single Payment Value",
-        "section": "7.2 Time Value of Money (TVM) Basics",
-        "bookPage": 193,
-        "pdfPage": 208
-      }
-    },
-    {
-      "id": "m01-l07-06",
-      "type": "info",
-      "title": "Eine Periode: das Grundbeispiel",
-      "text": "Dein Freund legt 1.000 $ zu 4 % pro Jahr an. Den Anfangsbetrag nennt man [[Principal|principal]].\n\nZinsen: 1.000 $ × 4 % = 40 $. Nach einem Jahr hat er 1.000 $ + 40 $ = **1.040 $**. Bei 4 % sind 1.040 $ in einem Jahr also gleich viel wert wie 1.000 $ heute.",
-      "source": {
-        "chapter": "7 Time Value of Money I: Single Payment Value",
-        "section": "7.2 Time Value of Money (TVM) Basics",
-        "bookPage": 193,
-        "pdfPage": 208
-      }
-    },
-    {
-      "id": "m01-l07-07",
-      "type": "calc",
-      "question": "Du legst 2.500 $ für ein Jahr zu 3 % Zinsen an. Wie viel hast du am Ende des Jahres?",
-      "answer": 2575.0,
-      "tolerance": 0.5,
-      "unit": "$",
-      "explanation": "Rechenweg: 2.500 × 0,03 = 75 $ Zinsen; 2.500 + 75 = 2.575 $ (oder 2.500 × 1,03).",
-      "source": {
-        "chapter": "7 Time Value of Money I: Single Payment Value",
-        "section": "7.2 Time Value of Money (TVM) Basics",
-        "bookPage": 193,
-        "pdfPage": 208
-      }
-    },
-    {
-      "id": "m01-l07-08",
-      "type": "info",
-      "title": "Zinsen auf Zinsen",
-      "text": "Lässt dein Freund die 1.040 $ ein zweites Jahr liegen, verdienen sowohl die 1.000 $ als auch die 40 $ Zinsen je 4 %: Im zweiten Jahr gibt es 41,60 $.\n\nDie zusätzlichen 1,60 $ sind Zinsen auf die Zinsen des ersten Jahres – das ist der [[Zinseszins|compound-interest]]. Endstand: **1.081,60 $**.",
-      "source": {
-        "chapter": "7 Time Value of Money I: Single Payment Value",
-        "section": "7.2 Time Value of Money (TVM) Basics",
-        "bookPage": 194,
-        "pdfPage": 209
-      }
-    },
-    {
-      "id": "m01-l07-09",
-      "type": "mc",
-      "question": "Was bezeichnet das Buch als Zinseszins (Compound Interest)?",
-      "options": [
-        "Zinsen, die nur auf den ursprünglichen Betrag gezahlt werden",
-        "Eine Gebühr für vorzeitiges Abheben",
-        "Den Anstieg der Preise über die Zeit",
-        "Zinsen, die auf bereits verdiente Zinsen anfallen"
-      ],
-      "answer": 3,
-      "explanation": "Zinseszins ist „Zinsen auf Zinsen“, z. B. die 1,60 $ im zweiten Jahr auf die 40 $ Zinsen des ersten Jahres.",
-      "source": {
-        "chapter": "7 Time Value of Money I: Single Payment Value",
-        "section": "7.2 Time Value of Money (TVM) Basics",
-        "bookPage": 194,
-        "pdfPage": 209
-      }
-    },
-    {
-      "id": "m01-l07-10",
-      "type": "info",
-      "title": "Die Future-Value-Formel",
-      "text": "Um einen Zukunftswert zu bestimmen, multipliziert man den Anfangsbetrag für **jedes Jahr** mit (1 + Zinssatz).\n\nKurz: **FV = PV × (1 + r)ⁿ**\n\nPV = heutiger Betrag, r = Zinssatz pro Jahr, n = Anzahl der Jahre.",
-      "source": {
-        "chapter": "7 Time Value of Money I: Single Payment Value",
-        "section": "7.2 Time Value of Money (TVM) Basics",
-        "bookPage": 194,
-        "pdfPage": 209
-      }
-    },
-    {
-      "id": "m01-l07-11",
-      "type": "info",
-      "title": "Warum 50 Jahre so viel bringen",
-      "text": "1.000 $ zu 4 % wachsen nach der Formel auf etwa 1.124,86 $ nach 3 Jahren, 1.480,24 $ nach 10 Jahren und 7.106,68 $ nach 50 Jahren.\n\nDer Grund: Jedes Jahr verdienen auch die früheren Zinsen Zinsen. Das Geld wächst in **immer größeren Schritten**.",
-      "source": {
-        "chapter": "7 Time Value of Money I: Single Payment Value",
-        "section": "7.2 Time Value of Money (TVM) Basics",
-        "bookPage": 194,
-        "pdfPage": 209
-      }
-    },
-    {
-      "id": "m01-l07-12",
-      "type": "calc",
-      "question": "Du legst 2.000 $ zu 5 % pro Jahr für 3 Jahre an, ohne etwas abzuheben. Wie hoch ist der Future Value? (auf Cent runden)",
-      "answer": 2315.25,
-      "tolerance": 0.5,
-      "unit": "$",
-      "explanation": "Rechenweg: FV = 2.000 × 1,05³ = 2.000 × 1,157625 = 2.315,25 $",
-      "source": {
-        "chapter": "7 Time Value of Money I: Single Payment Value",
-        "section": "7.2 Time Value of Money (TVM) Basics",
-        "bookPage": 194,
-        "pdfPage": 209
-      }
-    },
-    {
-      "id": "m01-l07-13",
-      "type": "info",
-      "title": "Drei Zutaten für den Future Value",
-      "text": "Für jeden FV brauchst du: (1) den Anfangsbetrag bzw. Present Value (PV), (2) den Zinssatz r, meist pro Jahr, (3) die Anzahl der Perioden n.\n\nDer Ausdruck (1 + r)ⁿ heißt [[Future Value Interest Factor|future-value-interest-factor]] (FVIF). Er steigt, wenn n oder r steigen.",
-      "source": {
-        "chapter": "7 Time Value of Money I: Single Payment Value",
-        "section": "7.2 Time Value of Money (TVM) Basics",
-        "bookPage": 195,
-        "pdfPage": 210
-      }
-    },
-    {
-      "id": "m01-l07-14",
-      "type": "match",
-      "question": "Ordne die Größen der Formel FV = PV × (1 + r)ⁿ zu.",
-      "pairs": [
+      "id": "m01-l07-s1",
+      "title": "Nominalzins und Realzins",
+      "blocks": [
         {
-          "left": "PV",
-          "right": "Anfangsbetrag heute"
+          "type": "text",
+          "text": "Der **[[nominalzins]]** (Nominal Interest Rate) ist der Zinssatz, den die [[bank]] dir nennt. Bietet sie 6 % aufs Sparkonto, sind diese 6 % der Nominalzins.\n\nDas OpenStax-Buch erklärt den Unterschied mit einem Fernseher. Du hast 1.000 $ und überlegst: Fernseher jetzt kaufen oder das Geld ein Jahr zu 6 % sparen?\n\n- Sparst du, hast du nach einem Jahr 1.060 $.\n- Bei 2 % [[inflation]] kostet der Fernseher dann aber 1.020 $.\n- Du kaufst ihn und hast **40 $ übrig**.\n\nVon den 60 $ Zinsen haben 20 $ nur die Preissteigerung ausgeglichen. **Die 40 $ sind deine echte Belohnung fürs Warten.** Diese Belohnung in Prozent heißt **[[realzins]]** (Real Interest Rate)."
         },
         {
-          "left": "r",
-          "right": "Zinssatz pro Periode"
+          "type": "box",
+          "kind": "beispiel",
+          "title": "Die Formel aus dem Buch",
+          "text": "**Realzins = Nominalzins − Inflationsrate**\n\nFernseher-Beispiel: 6 % − 2 % = 4 % (40 $ von 1.000 $).\nUS-Beispiel aus dem Jahr 1980: Ein Unternehmen zahlte 15 % Zinsen bei 12 % Inflation. Real kostete der Kredit nur 15 % − 12 % = 3 %."
         },
         {
-          "left": "n",
-          "right": "Anzahl der Perioden"
+          "type": "text",
+          "text": "Laut OpenStax zeigt der Realzins, **was Leihen wirklich kostet und was Verleihen wirklich bringt**. Auch LibreTexts nennt die Höhe der Inflation als wichtigen Einfluss auf Zinssätze."
         },
         {
-          "left": "FV",
-          "right": "Wert am Ende der Laufzeit"
+          "type": "box",
+          "kind": "rueckblick",
+          "text": "Inflation senkt die Kaufkraft deines Geldes. Der Realzins zeigt, ob die Zinsen diesen Verlust ausgleichen.",
+          "link": "m01-l06-s2"
         }
       ],
-      "explanation": "Mit PV, r und n lässt sich der Future Value immer berechnen.",
-      "source": {
-        "chapter": "7 Time Value of Money I: Single Payment Value",
-        "section": "7.2 Time Value of Money (TVM) Basics",
-        "bookPage": 195,
-        "pdfPage": 210
-      }
+      "sources": [
+        {
+          "q": "openstax",
+          "chapter": "3 Economic Foundations: Money and Rates",
+          "section": "3.4 Interest Rates",
+          "bookPage": 87,
+          "pdfPage": 102
+        },
+        {
+          "q": "libretexts",
+          "chapter": "8 Banking, Interest Rates, and Financial Services",
+          "section": "8.2 Interest Rates and Their Impact on Loans, Savings, and Credit",
+          "pdfPage": 72
+        },
+        {
+          "q": "libretexts",
+          "chapter": "6 Applying Time Value of Money Concepts",
+          "section": "6.1 Time Value of Money (TVM): Present and Future Value Concepts",
+          "pdfPage": 48
+        }
+      ],
+      "tasks": [
+        {
+          "id": "m01-l07-s1-a1",
+          "type": "mc",
+          "question": "Eine Bank bietet 4 % Zinsen aufs Sparkonto an. Wie nennt man diese 4 %?",
+          "options": [
+            "Realzins",
+            "Inflationsrate",
+            "Nominalzins",
+            "Kaufkraft"
+          ],
+          "answer": 2,
+          "explanation": "Der Nominalzins ist der angegebene Zinssatz. Der Realzins entsteht erst, wenn man die Inflation abzieht.",
+          "sources": [
+            {
+              "q": "openstax",
+              "chapter": "3 Economic Foundations: Money and Rates",
+              "section": "3.4 Interest Rates",
+              "bookPage": 87,
+              "pdfPage": 102
+            }
+          ]
+        },
+        {
+          "id": "m01-l07-s1-a2",
+          "type": "calc",
+          "question": "1980 zahlte ein US-Unternehmen laut OpenStax 15 % Zinsen. Die Inflation lag bei 12 %. Wie hoch war der Realzins?",
+          "answer": 3,
+          "unit": "%",
+          "tolerance": 0.1,
+          "explanation": "Realzins = Nominalzins − Inflationsrate = 15 % − 12 % = 3 %. Von 15 $ Zinsen pro 100 $ Kredit glichen 12 $ nur die Inflation aus.",
+          "sources": [
+            {
+              "q": "openstax",
+              "chapter": "3 Economic Foundations: Money and Rates",
+              "section": "3.4 Interest Rates",
+              "bookPage": 87,
+              "pdfPage": 102
+            }
+          ]
+        },
+        {
+          "id": "m01-l07-s1-a3",
+          "type": "calc",
+          "question": "Ein Unternehmen zahlt 6 % Zinsen, die Inflation liegt bei 1 %. Wie hoch ist der Realzins?",
+          "answer": 5,
+          "unit": "%",
+          "tolerance": 0.1,
+          "explanation": "6 % − 1 % = 5 %. Pro 100 $ Kredit gleicht 1 $ die Inflation aus, 5 $ sind die echten Kosten des Leihens.",
+          "sources": [
+            {
+              "q": "openstax",
+              "chapter": "3 Economic Foundations: Money and Rates",
+              "section": "3.4 Interest Rates",
+              "bookPage": 87,
+              "pdfPage": 102
+            }
+          ]
+        },
+        {
+          "id": "m01-l07-s1-a4",
+          "type": "gap",
+          "text": "Im Fernseher-Beispiel hast du nach einem Jahr 1.060 $. Der Fernseher kostet dann 1.020 $. Übrig bleiben {0}. Diese Belohnung fürs Warten heißt {1}.",
+          "gaps": [
+            {
+              "options": [
+                "20 $",
+                "40 $",
+                "60 $"
+              ],
+              "answer": 1
+            },
+            {
+              "options": [
+                "Realzins",
+                "Nominalzins",
+                "Kerninflation"
+              ],
+              "answer": 0
+            }
+          ],
+          "explanation": "1.060 $ − 1.020 $ = 40 $. Diese 40 $ sind das, was nach Ausgleich der Preissteigerung wirklich übrig bleibt, also der Realzins (4 % von 1.000 $).",
+          "sources": [
+            {
+              "q": "openstax",
+              "chapter": "3 Economic Foundations: Money and Rates",
+              "section": "3.4 Interest Rates",
+              "bookPage": 87,
+              "pdfPage": 102
+            }
+          ]
+        },
+        {
+          "id": "m01-l07-s1-a5",
+          "type": "match",
+          "question": "Ordne zu.",
+          "pairs": [
+            {
+              "left": "Nominalzins",
+              "right": "der Zinssatz, den die Bank nennt"
+            },
+            {
+              "left": "Inflationsrate",
+              "right": "wie stark die Preise allgemein steigen"
+            },
+            {
+              "left": "Realzins",
+              "right": "Nominalzins minus Inflationsrate"
+            }
+          ],
+          "explanation": "Der Nominalzins ist der genannte Satz, die Inflationsrate misst den Preisanstieg. Zieht man sie ab, erhält man den Realzins.",
+          "sources": [
+            {
+              "q": "openstax",
+              "chapter": "3 Economic Foundations: Money and Rates",
+              "section": "3.4 Interest Rates",
+              "bookPage": 87,
+              "pdfPage": 102
+            }
+          ]
+        }
+      ]
     },
     {
-      "id": "m01-l07-15",
-      "type": "info",
-      "title": "Beispiel: das Traumhaus",
-      "text": "Ein Haus kostet heute 400.000 $. Du kannst es frühestens in 6 Jahren kaufen, und Hauspreise steigen um 4 % pro Jahr.\n\nFV = 400.000 × 1,04⁶ ≈ **506.127,60 $**. So viel wird ein vergleichbares Haus dann kosten. Die Formel funktioniert also auch für Preissteigerungen.",
-      "source": {
-        "chapter": "7 Time Value of Money I: Single Payment Value",
-        "section": "7.2 Time Value of Money (TVM) Basics",
-        "bookPage": 195,
-        "pdfPage": 210
-      }
+      "id": "m01-l07-s2",
+      "title": "Wenn die Inflation höher ist als der Zins",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Was passiert, wenn die [[inflation]] höher ist als der [[nominalzins]]? Dann wird der **[[realzins]] negativ**. Beispiel: 2 % Zinsen bei 5 % Inflation ergeben 2 % − 5 % = −3 %.\n\nDein Kontostand wächst zwar. Aber die Preise wachsen schneller. **Du hast mehr Geld und kannst trotzdem weniger kaufen.** Das OpenStax-Buch warnt genau davor: Wenn das Ersparte nicht mit den Preisen mithält, sinkt die [[kaufkraft]]. Auch LibreTexts beschreibt, dass Inflation die Kaufkraft mit der Zeit verringert.\n\n**Erwartete und überraschende Inflation:** Laut OpenStax steckt die erwartete Inflation schon im Zinssatz, zum Beispiel bei einem [[kredit]] mit festem Zins. Steigen die Preise dann stärker als erwartet, gibt es Gewinner und Verlierer:\n\n- **Kreditnehmer gewinnen.** Sie zahlen mit Geld zurück, das weniger wert ist.\n- **Kreditgeber verlieren.** Sie bekommen Geld zurück, das weniger kaufen kann.\n- **Arbeitnehmer verlieren**, wenn ihre Löhne langsamer steigen als die Preise.\n- **Menschen mit festem Einkommen** spüren höhere Preise besonders stark."
+        },
+        {
+          "type": "box",
+          "kind": "merke",
+          "text": "**Ist die Inflation höher als der Zins, verliert Erspartes an Kaufkraft**, auch wenn der Kontostand steigt."
+        },
+        {
+          "type": "box",
+          "kind": "ausblick",
+          "text": "Wie man Geld langfristig anlegt und wie das im Vergleich zu steigenden Preisen abschneiden kann: Mehr dazu in Modul 4."
+        }
+      ],
+      "sources": [
+        {
+          "q": "openstax",
+          "chapter": "3 Economic Foundations: Money and Rates",
+          "section": "3.4 Interest Rates",
+          "bookPage": 87,
+          "pdfPage": 102
+        },
+        {
+          "q": "openstax",
+          "chapter": "12 Historical Performance of US Markets",
+          "section": "12.2 Historical Picture of Inflation",
+          "bookPage": 362,
+          "pdfPage": 377
+        },
+        {
+          "q": "openstax",
+          "chapter": "12 Historical Performance of US Markets",
+          "section": "12.2 Historical Picture of Inflation",
+          "bookPage": 363,
+          "pdfPage": 378
+        },
+        {
+          "q": "libretexts",
+          "chapter": "12 Investment Basics- Stocks, Bonds, Mutual Funds, and Money Markets",
+          "section": "12.2 Basics of Risk and Return: Diversification and Portfolio Building",
+          "pdfPage": 119
+        },
+        {
+          "q": "libretexts",
+          "chapter": "6 Applying Time Value of Money Concepts",
+          "section": "6.1 Time Value of Money (TVM): Present and Future Value Concepts",
+          "pdfPage": 48
+        }
+      ],
+      "tasks": [
+        {
+          "id": "m01-l07-s2-a1",
+          "type": "calc",
+          "question": "Ein Sparkonto bringt 2 % Zinsen, die Inflation liegt bei 5 %. Wie hoch ist der Realzins? (Vorzeichen beachten)",
+          "answer": -3,
+          "unit": "%",
+          "tolerance": 0.1,
+          "explanation": "Realzins = 2 % − 5 % = −3 %. Der Wert ist negativ, weil die Preise schneller steigen als das Guthaben.",
+          "sources": [
+            {
+              "q": "openstax",
+              "chapter": "3 Economic Foundations: Money and Rates",
+              "section": "3.4 Interest Rates",
+              "bookPage": 87,
+              "pdfPage": 102
+            }
+          ]
+        },
+        {
+          "id": "m01-l07-s2-a2",
+          "type": "tf",
+          "statement": "Wenn dein Kontostand durch Zinsen steigt, kannst du dir auf jeden Fall mehr kaufen als vorher.",
+          "answer": false,
+          "explanation": "Steigen die Preise schneller als dein Guthaben, kannst du trotz höherem Kontostand weniger kaufen. Entscheidend ist der Realzins.",
+          "sources": [
+            {
+              "q": "openstax",
+              "chapter": "12 Historical Performance of US Markets",
+              "section": "12.2 Historical Picture of Inflation",
+              "bookPage": 362,
+              "pdfPage": 377
+            },
+            {
+              "q": "libretexts",
+              "chapter": "12 Investment Basics- Stocks, Bonds, Mutual Funds, and Money Markets",
+              "section": "12.2 Basics of Risk and Return: Diversification and Portfolio Building",
+              "pdfPage": 119
+            }
+          ]
+        },
+        {
+          "id": "m01-l07-s2-a3",
+          "type": "mc",
+          "question": "Die Preise steigen stärker als erwartet. Wer profitiert laut OpenStax bei einem Kredit mit festem Zins?",
+          "options": [
+            "Der Kreditgeber",
+            "Niemand, beide verlieren gleich viel",
+            "Menschen mit festem Einkommen",
+            "Der Kreditnehmer"
+          ],
+          "answer": 3,
+          "explanation": "Der Kreditnehmer zahlt mit Geld zurück, das weniger wert ist. Der Kreditgeber bekommt dieses weniger wertvolle Geld und verliert dadurch Kaufkraft.",
+          "sources": [
+            {
+              "q": "openstax",
+              "chapter": "12 Historical Performance of US Markets",
+              "section": "12.2 Historical Picture of Inflation",
+              "bookPage": 362,
+              "pdfPage": 377
+            }
+          ]
+        },
+        {
+          "id": "m01-l07-s2-a4",
+          "type": "multi",
+          "question": "Wer leidet laut OpenStax unter einer unerwartet hohen Inflation? (mehrere richtig)",
+          "options": [
+            "Kreditgeber mit festem Zins",
+            "Arbeitnehmer, deren Löhne langsamer steigen als die Preise",
+            "Menschen mit festem Einkommen",
+            "Kreditnehmer mit festem Zins"
+          ],
+          "answers": [
+            0,
+            1,
+            2
+          ],
+          "explanation": "Kreditgeber, Arbeitnehmer mit nachhinkenden Löhnen und Menschen mit festem Einkommen verlieren Kaufkraft. Kreditnehmer mit festem Zins profitieren dagegen.",
+          "sources": [
+            {
+              "q": "openstax",
+              "chapter": "12 Historical Performance of US Markets",
+              "section": "12.2 Historical Picture of Inflation",
+              "bookPage": 363,
+              "pdfPage": 378
+            }
+          ]
+        },
+        {
+          "id": "m01-l07-s2-a5",
+          "type": "error",
+          "question": "Welche Aussage stimmt NICHT?",
+          "options": [
+            "Ein negativer Realzins bedeutet, dass Erspartes an Kaufkraft verliert.",
+            "Ist die Inflation höher als der Nominalzins, ist der Realzins positiv.",
+            "Die erwartete Inflation steckt laut OpenStax schon im Zinssatz.",
+            "Inflation verringert die Kaufkraft mit der Zeit."
+          ],
+          "answer": 1,
+          "explanation": "Ist die Inflation höher als der Nominalzins, ergibt Nominalzins minus Inflation eine negative Zahl. Der Realzins ist dann negativ, nicht positiv.",
+          "sources": [
+            {
+              "q": "openstax",
+              "chapter": "3 Economic Foundations: Money and Rates",
+              "section": "3.4 Interest Rates",
+              "bookPage": 87,
+              "pdfPage": 102
+            },
+            {
+              "q": "openstax",
+              "chapter": "12 Historical Performance of US Markets",
+              "section": "12.2 Historical Picture of Inflation",
+              "bookPage": 362,
+              "pdfPage": 377
+            }
+          ]
+        }
+      ]
     },
     {
-      "id": "m01-l07-16",
-      "type": "info",
-      "title": "Wie die Zeit wirkt",
-      "text": "Melvin legt 100 $ zu 5 % an. Ohne weitere Einzahlungen hat er nach der Formel:\n\nJahr 1: 105,00 $ · Jahr 2: 110,25 $ · Jahr 3: 115,76 $ · Jahr 4: 121,55 $ · Jahr 5: 127,63 $\n\nSolange der Zins positiv ist, gilt: Je länger die Zeit, desto größer der Future Value.",
-      "source": {
-        "chapter": "7 Time Value of Money I: Single Payment Value",
-        "section": "7.2 Time Value of Money (TVM) Basics",
-        "bookPage": 195,
-        "pdfPage": 210
-      }
-    },
-    {
-      "id": "m01-l07-17",
-      "type": "info",
-      "title": "Wie der Zinssatz wirkt",
-      "text": "Melvin legt seine 100 $ für 5 Jahre an und vergleicht Zinssätze. Nach der Formel ergibt sich:\n\n6 %: 133,82 $ · 7 %: 140,26 $ · 10 %: 161,05 $ · 12 %: 176,23 $\n\nJe höher der Zinssatz, desto höher der Future Value.",
-      "source": {
-        "chapter": "7 Time Value of Money I: Single Payment Value",
-        "section": "7.2 Time Value of Money (TVM) Basics",
-        "bookPage": 196,
-        "pdfPage": 211
-      }
-    },
-    {
-      "id": "m01-l07-18",
-      "type": "calc",
-      "question": "Du legst 500 $ für 2 Jahre zu 6 % pro Jahr an. Wie hoch ist der Future Value? (auf Cent runden)",
-      "answer": 561.8,
-      "tolerance": 0.5,
-      "unit": "$",
-      "explanation": "Rechenweg: FV = 500 × 1,06² = 500 × 1,1236 = 561,80 $",
-      "source": {
-        "chapter": "7 Time Value of Money I: Single Payment Value",
-        "section": "7.2 Time Value of Money (TVM) Basics",
-        "bookPage": 196,
-        "pdfPage": 211
-      }
-    },
-    {
-      "id": "m01-l07-19",
-      "type": "info",
-      "title": "Höhere Rendite, höheres Risiko",
-      "text": "Anlagen garantieren meist keinen bestimmten Zinssatz. Fast alle Anlagen außer Treasury-Anlagen wie Treasury Bonds tragen ein finanzielles Risiko.\n\nJe höher die Rendite, desto wahrscheinlicher ist auch das Risiko höher. Die FV-Rechnung ändert das nicht – bedenken sollte man es trotzdem.",
-      "source": {
-        "chapter": "7 Time Value of Money I: Single Payment Value",
-        "section": "7.2 Time Value of Money (TVM) Basics",
-        "bookPage": 196,
-        "pdfPage": 211
-      }
+      "id": "m01-l07-s3",
+      "title": "Lenas Sparkonto nach Inflation",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Jetzt rechnet Lena das Fernseher-Beispiel mit ihren eigenen 5.000 € nach. Sie stellt sich ein Sparkonto mit 3 % [[nominalzins]] vor. Die [[inflation]] liegt in ihrem Beispiel bei 2 %.\n\nSo geht sie vor, genau wie im Buch:\n\n- **Guthaben nach einem Jahr:** 5.000 € × 1,03 = 5.150 €.\n- **Was heute 5.000 € kostet, kostet dann:** 5.000 € × 1,02 = 5.100 €.\n- **Echter Zuwachs:** 5.150 € − 5.100 € = **50 €**.\n\nVon 150 € Zinsen gleichen 100 € nur die Preissteigerung aus. 50 € sind echter Zuwachs an [[kaufkraft]]. Das passt zur Formel: 3 % − 2 % = **rund 1 % [[realzins]]**, und 1 % von 5.000 € sind 50 €.\n\n**Gegenbeispiel:** Was wäre bei nur 1 % Zins und 3 % Inflation? Dann hätte Lena 5.050 €, aber die Waren kosteten 5.150 €. Ihr fehlen 100 € Kaufkraft. Der Realzins beträgt 1 % − 3 % = **rund −2 %**.",
+          "lena": true
+        },
+        {
+          "type": "table",
+          "head": [
+            "Lenas Beispiel (1 Jahr)",
+            "Zins 3 %, Inflation 2 %",
+            "Zins 1 %, Inflation 3 %"
+          ],
+          "rows": [
+            [
+              "Guthaben nach 1 Jahr",
+              "5.150 €",
+              "5.050 €"
+            ],
+            [
+              "Preis der Waren für heute 5.000 €",
+              "5.100 €",
+              "5.150 €"
+            ],
+            [
+              "Unterschied",
+              "+50 €",
+              "−100 €"
+            ],
+            [
+              "Realzins",
+              "rund 1 %",
+              "rund −2 %"
+            ]
+          ],
+          "caption": "Eigene Beispielrechnung mit Lenas Zahlen.",
+          "lena": true
+        },
+        {
+          "type": "box",
+          "kind": "lena",
+          "title": "Lenas Erkenntnis",
+          "text": "Lena merkt sich: **Nicht der Zinssatz allein zählt, sondern was nach der Inflation übrig bleibt.** Alle Zahlen sind Beispielzahlen zum Rechnen, keine Prognose und keine Empfehlung."
+        }
+      ],
+      "sources": [
+        {
+          "q": "openstax",
+          "chapter": "3 Economic Foundations: Money and Rates",
+          "section": "3.4 Interest Rates",
+          "bookPage": 87,
+          "pdfPage": 102
+        },
+        {
+          "q": "libretexts",
+          "chapter": "6 Applying Time Value of Money Concepts",
+          "section": "6.1 Time Value of Money (TVM): Present and Future Value Concepts",
+          "pdfPage": 48
+        },
+        {
+          "q": "libretexts",
+          "chapter": "8 Banking, Interest Rates, and Financial Services",
+          "section": "8.2 Interest Rates and Their Impact on Loans, Savings, and Credit",
+          "pdfPage": 72
+        }
+      ],
+      "tasks": [
+        {
+          "id": "m01-l07-s3-a1",
+          "type": "case",
+          "lena": true,
+          "question": "Lena rechnet mit 3 % Sparzins und 2 % Inflation (Beispielzahlen). Wie hoch ist ihr Realzins ungefähr?",
+          "options": [
+            "5 %",
+            "1 %",
+            "3 %",
+            "−1 %"
+          ],
+          "answer": 1,
+          "explanation": "Realzins = Nominalzins − Inflationsrate = 3 % − 2 % = rund 1 %. 5 % entstünde, wenn man fälschlich addiert.",
+          "sources": [
+            {
+              "q": "openstax",
+              "chapter": "3 Economic Foundations: Money and Rates",
+              "section": "3.4 Interest Rates",
+              "bookPage": 87,
+              "pdfPage": 102
+            }
+          ]
+        },
+        {
+          "id": "m01-l07-s3-a2",
+          "type": "calc",
+          "question": "Lena hat nach einem Jahr 5.150 €. Waren, die heute 5.000 € kosten, kosten dann 5.100 €. Wie viel Euro beträgt ihr echter Zuwachs an Kaufkraft?",
+          "answer": 50,
+          "unit": "€",
+          "tolerance": 0.01,
+          "explanation": "5.150 € − 5.100 € = 50 €. Von den 150 € Zinsen gleichen 100 € nur die Preissteigerung aus.",
+          "sources": [
+            {
+              "q": "openstax",
+              "chapter": "3 Economic Foundations: Money and Rates",
+              "section": "3.4 Interest Rates",
+              "bookPage": 87,
+              "pdfPage": 102
+            }
+          ],
+          "lena": true
+        },
+        {
+          "id": "m01-l07-s3-a3",
+          "type": "calc",
+          "question": "Gegenbeispiel: 1 % Zins und 3 % Inflation. Wie hoch ist der Realzins? (Vorzeichen beachten)",
+          "answer": -2,
+          "unit": "%",
+          "tolerance": 0.1,
+          "explanation": "1 % − 3 % = −2 %. Der Realzins ist negativ, Lenas Geld würde an Kaufkraft verlieren.",
+          "sources": [
+            {
+              "q": "openstax",
+              "chapter": "3 Economic Foundations: Money and Rates",
+              "section": "3.4 Interest Rates",
+              "bookPage": 87,
+              "pdfPage": 102
+            }
+          ],
+          "lena": true
+        },
+        {
+          "id": "m01-l07-s3-a4",
+          "type": "read",
+          "question": "Lies die Tabelle. Um wie viel Euro liegt Lenas Guthaben im Gegenbeispiel unter dem Preis der Waren?",
+          "table": {
+            "head": [
+              "Lenas Beispiel (1 Jahr)",
+              "Zins 3 %, Inflation 2 %",
+              "Zins 1 %, Inflation 3 %"
+            ],
+            "rows": [
+              [
+                "Guthaben nach 1 Jahr",
+                "5.150 €",
+                "5.050 €"
+              ],
+              [
+                "Preis der Waren für heute 5.000 €",
+                "5.100 €",
+                "5.150 €"
+              ]
+            ]
+          },
+          "options": [
+            "50 €",
+            "150 €",
+            "100 €",
+            "0 €"
+          ],
+          "answer": 2,
+          "explanation": "In der rechten Spalte steht 5.050 € Guthaben gegen 5.150 € Preis. Die Differenz ist 100 €, so viel Kaufkraft fehlt.",
+          "sources": [
+            {
+              "q": "openstax",
+              "chapter": "3 Economic Foundations: Money and Rates",
+              "section": "3.4 Interest Rates",
+              "bookPage": 87,
+              "pdfPage": 102
+            }
+          ],
+          "lena": true
+        },
+        {
+          "id": "m01-l07-s3-a5",
+          "type": "order",
+          "question": "Bring Lenas Rechenschritte in die richtige Reihenfolge.",
+          "items": [
+            "Guthaben nach einem Jahr berechnen: 5.000 € × 1,03 = 5.150 €",
+            "Preis der Waren nach einem Jahr berechnen: 5.000 € × 1,02 = 5.100 €",
+            "Differenz bilden: 5.150 € − 5.100 € = 50 €",
+            "Mit der Formel prüfen: 3 % − 2 % = rund 1 %, also 50 € von 5.000 €"
+          ],
+          "explanation": "Erst berechnet Lena ihr Guthaben und die neuen Preise, dann den Unterschied. Zum Schluss bestätigt die Formel Realzins = Nominalzins − Inflationsrate das Ergebnis.",
+          "sources": [
+            {
+              "q": "openstax",
+              "chapter": "3 Economic Foundations: Money and Rates",
+              "section": "3.4 Interest Rates",
+              "bookPage": 87,
+              "pdfPage": 102
+            }
+          ],
+          "lena": true
+        }
+      ],
+      "lena": true
     }
   ]
 }

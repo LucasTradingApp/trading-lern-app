@@ -1,262 +1,527 @@
 {
   "id": "m01-l04",
-  "title": "Zinsen",
-  "summary": "Der Zins ist der Mietpreis des Geldes, der sich aus Angebot und Nachfrage ergibt, real um die Inflation bereinigt wird und mit dem Risiko des Kreditnehmers steigt.",
-  "cards": [
+  "title": "Liquidität und Notgroschen",
+  "summary": "Ein Notgroschen von drei bis sechs Monatsausgaben muss liquide sein und getrennt vom übrigen Geld liegen, und Lenas 3.600 € erfüllen genau die Mindestempfehlung.",
+  "sections": [
     {
-      "id": "m01-l04-01",
-      "type": "info",
-      "title": "Der Zins als Mietpreis des Geldes",
-      "text": "Ein [[Zinssatz|interest-rate]] ist der Mietpreis des Geldes.\n\nWie auf anderen Märkten gelten auch hier Angebot, Nachfrage und Gleichgewicht. Diesen Markt nennt man den [[Markt für leihbare Mittel|loanable-funds-market]] (Market for Loanable Funds).",
-      "source": {
-        "chapter": "3 Economic Foundations: Money and Rates",
-        "section": "3.4 Interest Rates",
-        "bookPage": 86,
-        "pdfPage": 101
-      }
-    },
-    {
-      "id": "m01-l04-02",
-      "type": "info",
-      "title": "Die Anbieter: Kreditgeber",
-      "text": "Anbieter von Geld sind Akteure mit einem Überschuss im Budget: Sie haben mehr Einkommen, als sie gerade ausgeben wollen.\n\nStatt das Ersparte in eine Kiste zu legen, „vermieten“ sie es an andere und erhalten dafür den Zins. Je höher der Zins, desto mehr Geld bieten diese Kreditgeber an – ihre Angebotskurve steigt.",
-      "source": {
-        "chapter": "3 Economic Foundations: Money and Rates",
-        "section": "3.4 Interest Rates",
-        "bookPage": 86,
-        "pdfPage": 101
-      }
-    },
-    {
-      "id": "m01-l04-03",
-      "type": "info",
-      "title": "Die Nachfrager: Kreditnehmer",
-      "text": "Nachfrager haben ein Defizit: Sie wollen mehr ausgeben, als sie gerade einnehmen. Beispiel aus dem Buch: Eine Supermarktkette will in neue Städte expandieren und braucht Geld für Grundstücke und Gebäude.\n\nJe höher der Zins, desto weniger Geld fragen Kreditnehmer nach. Bei niedrigen Zinsen leihen sich mehr Kreditnehmer größere Beträge, weil das „Mieten“ billiger ist.",
-      "source": {
-        "chapter": "3 Economic Foundations: Money and Rates",
-        "section": "3.4 Interest Rates",
-        "bookPage": 86,
-        "pdfPage": 101
-      }
-    },
-    {
-      "id": "m01-l04-04",
-      "type": "info",
-      "title": "Der Gleichgewichtszins",
-      "text": "Der [[Gleichgewichtszins|equilibrium-interest-rate]] liegt dort, wo sich Angebots- und Nachfragekurve schneiden.\n\nBei diesem Zins entspricht die angebotene Menge an leihbaren Mitteln genau der nachgefragten Menge. Es gibt weder einen Mangel noch einen Überschuss an Geld.",
-      "source": {
-        "chapter": "3 Economic Foundations: Money and Rates",
-        "section": "3.4 Interest Rates",
-        "bookPage": 86,
-        "pdfPage": 101
-      }
-    },
-    {
-      "id": "m01-l04-05",
-      "type": "mc",
-      "question": "Was passiert laut Buch, wenn der Zins am Markt für leihbare Mittel steigt?",
-      "options": [
-        "Kreditgeber bieten mehr Geld an, Kreditnehmer fragen weniger nach",
-        "Kreditgeber bieten weniger Geld an, Kreditnehmer fragen mehr nach",
-        "Beide Seiten bieten bzw. fragen mehr Geld nach",
-        "Angebot und Nachfrage bleiben unverändert"
-      ],
-      "answer": 0,
-      "explanation": "Ein höherer Zins macht das Verleihen attraktiver (Angebot steigt) und das Leihen teurer (Nachfrage sinkt).",
-      "source": {
-        "chapter": "3 Economic Foundations: Money and Rates",
-        "section": "3.4 Interest Rates",
-        "bookPage": 86,
-        "pdfPage": 101
-      }
-    },
-    {
-      "id": "m01-l04-06",
-      "type": "info",
-      "title": "Der Nominalzins",
-      "text": "Der [[Nominalzins|nominal-interest-rate]] ist der genannte oder angebotene Zinssatz.\n\nBeispiel: Die Bank bietet 6 % auf dem Sparkonto. Legst du 1.000 $ für ein Jahr an, bekommst du 60 $ Zinsen und hast am Jahresende 1.060 $ – deine 1.000 $ plus 60 $ Zinsen.",
-      "source": {
-        "chapter": "3 Economic Foundations: Money and Rates",
-        "section": "3.4 Interest Rates",
-        "bookPage": 87,
-        "pdfPage": 102
-      }
-    },
-    {
-      "id": "m01-l04-07",
-      "type": "calc",
-      "question": "Du legst 2.500 $ für ein Jahr zu einem Nominalzins von 4 % auf ein Sparkonto. Wie hoch ist dein Kontostand nach einem Jahr?",
-      "answer": 2600,
-      "tolerance": 0.5,
-      "unit": "$",
-      "explanation": "Rechenweg: Zinsen = 2.500 $ × 0,04 = 100 $. Kontostand = 2.500 $ + 100 $ = 2.600 $.",
-      "source": {
-        "chapter": "3 Economic Foundations: Money and Rates",
-        "section": "3.4 Interest Rates",
-        "bookPage": 87,
-        "pdfPage": 102
-      }
-    },
-    {
-      "id": "m01-l04-08",
-      "type": "info",
-      "title": "Was Sparen wirklich bringt",
-      "text": "Beispiel aus dem Buch: Du sparst 1.000 $ zu 6 % statt sofort einen Fernseher für 1.000 $ zu kaufen. Bei 2 % Inflation kostet der Fernseher nach einem Jahr 1.020 $.\n\nDu hast dann 1.060 $, kaufst den Fernseher und behältst 40 $ – deine echte Belohnung fürs Warten. Die übrigen 20 $ Zinsen gleichen nur die Inflation aus.",
-      "source": {
-        "chapter": "3 Economic Foundations: Money and Rates",
-        "section": "3.4 Interest Rates",
-        "bookPage": 87,
-        "pdfPage": 102
-      }
-    },
-    {
-      "id": "m01-l04-09",
-      "type": "info",
-      "title": "Der Realzins",
-      "text": "Diese Belohnung für aufgeschobenen Konsum heißt [[Realzins|real-interest-rate]]. Das Buch berechnet ihn so:\n\n**Realzins = Nominalzins − Inflationsrate**\n\nNicht der Nominalzins, sondern der Realzins bestimmt die wahren Kosten eines Kredits und die wahre Belohnung fürs Verleihen.",
-      "source": {
-        "chapter": "3 Economic Foundations: Money and Rates",
-        "section": "3.4 Interest Rates",
-        "bookPage": 87,
-        "pdfPage": 102
-      }
-    },
-    {
-      "id": "m01-l04-10",
-      "type": "calc",
-      "question": "Ein Unternehmen zahlt 7 % Nominalzins für einen Kredit, die Inflationsrate beträgt 3 %. Wie hoch ist der Realzins?",
-      "answer": 4,
-      "tolerance": 0.01,
-      "unit": "%",
-      "explanation": "Rechenweg: Realzins = Nominalzins − Inflationsrate = 7 % − 3 % = 4 %.",
-      "source": {
-        "chapter": "3 Economic Foundations: Money and Rates",
-        "section": "3.4 Interest Rates",
-        "bookPage": 87,
-        "pdfPage": 102
-      }
-    },
-    {
-      "id": "m01-l04-11",
-      "type": "info",
-      "title": "Hoher Zins ist nicht gleich teuer",
-      "text": "1980 zahlte ein Unternehmen z. B. 15 % Zinsen bei 12 % Inflation: real nur 3 %. Von je 15 $ Zinsen pro 100 $ glichen 12 $ nur die Inflation aus.\n\nIn jüngerer Zeit: 6 % Zinsen bei 1 % Inflation ergeben real 5 %. Der Nominalzins ist nur halb so hoch – der reale Kredit aber teurer.",
-      "source": {
-        "chapter": "3 Economic Foundations: Money and Rates",
-        "section": "3.4 Interest Rates",
-        "bookPage": 87,
-        "pdfPage": 102
-      }
-    },
-    {
-      "id": "m01-l04-12",
-      "type": "tf",
-      "statement": "Ein Kredit mit 15 % Nominalzins bei 12 % Inflation ist real teurer als ein Kredit mit 6 % Nominalzins bei 1 % Inflation.",
-      "answer": false,
-      "explanation": "Falsch. Real kostet der erste Kredit 15 % − 12 % = 3 %, der zweite 6 % − 1 % = 5 %. Der zweite ist real teurer.",
-      "source": {
-        "chapter": "3 Economic Foundations: Money and Rates",
-        "section": "3.4 Interest Rates",
-        "bookPage": 87,
-        "pdfPage": 102
-      }
-    },
-    {
-      "id": "m01-l04-13",
-      "type": "info",
-      "title": "Der risikofreie Zins",
-      "text": "Der Zins aus Angebot und Nachfrage ist nur der Grundzins der Wirtschaft – tatsächlich gibt es gleichzeitig viele verschiedene Zinssätze.\n\nDen Zins, den die US-Regierung für drei Monate Laufzeit zahlt, nennt man oft den [[risikofreien Zins|risk-free-rate]]. Ein Zahlungsausfall der US-Regierung wäre theoretisch möglich, ist aber extrem unwahrscheinlich.",
-      "source": {
-        "chapter": "3 Economic Foundations: Money and Rates",
-        "section": "3.4 Interest Rates",
-        "bookPage": 87,
-        "pdfPage": 102
-      }
-    },
-    {
-      "id": "m01-l04-14",
-      "type": "info",
-      "title": "Kreditrisiko und Risikoprämie",
-      "text": "[[Kreditrisiko|credit-risk]] ist die Gefahr, dass ein Kreditgeber nicht das ganze geschuldete Geld zum vereinbarten Zeitpunkt zurückbekommt – etwa, weil das Unternehmen pleitegeht.\n\nFür dieses Risiko wollen Kreditgeber belohnt werden: Sie verlangen von riskanteren Kreditnehmern eine [[Prämie|risk-premium]], also einen höheren Zins.",
-      "source": {
-        "chapter": "3 Economic Foundations: Money and Rates",
-        "section": "3.4 Interest Rates",
-        "bookPage": 88,
-        "pdfPage": 103
-      }
-    },
-    {
-      "id": "m01-l04-15",
-      "type": "info",
-      "title": "Unternehmen und die Prime Rate",
-      "text": "Unternehmen gehen eher pleite als die US-Regierung, deshalb zahlen sie höhere Zinsen. Bekommt ein Kreditgeber vom Staat 1 %, leiht er einem Unternehmen nur für mehr als 1 %.\n\nDie [[Prime Rate|prime-rate]] ist der Zins, den Banken ihren besten Kunden berechnen: großen, finanziell sehr starken Unternehmen mit sehr geringem Ausfallrisiko.",
-      "source": {
-        "chapter": "3 Economic Foundations: Money and Rates",
-        "section": "3.4 Interest Rates",
-        "bookPage": 88,
-        "pdfPage": 103
-      }
-    },
-    {
-      "id": "m01-l04-16",
-      "type": "info",
-      "title": "Warum Kreditkarten so teuer sind",
-      "text": "Kredite an Privatpersonen sind meist riskanter: Sie können krank werden oder ihren Job verlieren.\n\nBeim Autokredit hat der Kreditgeber eine [[Sicherheit|collateral]] – er kann das Auto zurückholen und verkaufen. Bei der Kreditkarte nicht: Bezahlte Lebensmittel kann niemand zurückholen. Deshalb sind Kreditkartenzinsen bekanntermaßen hoch.",
-      "source": {
-        "chapter": "3 Economic Foundations: Money and Rates",
-        "section": "3.4 Interest Rates",
-        "bookPage": 88,
-        "pdfPage": 103
-      }
-    },
-    {
-      "id": "m01-l04-17",
-      "type": "match",
-      "question": "Ordne die Zinsbegriffe zu.",
-      "pairs": [
+      "id": "m01-l04-s1",
+      "title": "Liquidität: wie schnell wird etwas zu Geld?",
+      "blocks": [
         {
-          "left": "Risikofreier Zins",
-          "right": "Zins, den die US-Regierung für drei Monate zahlt"
+          "type": "text",
+          "text": "Stell dir vor, deine Waschmaschine geht kaputt und du brauchst heute 500 €. Dann zählt nicht nur, wie viel du besitzt, sondern **wie schnell du an dein Geld kommst**. Genau das beschreibt die [[liquiditaet]] (Liquidity).\n\nLibreTexts definiert Liquidität als **wie schnell und einfach sich etwas in Bargeld umwandeln lässt, ohne deutlich an Wert zu verlieren**. OpenStax sagt bei kurzfristigen Finanzinstrumenten dasselbe: Sie lassen sich sehr schnell und nahe am aktuellen Marktwert verkaufen.\n\nBeide Teile sind wichtig: **schnell** und **ohne großen Verlust**. Ein Haus kannst du vielleicht in einer Woche verkaufen, aber nur mit großem Preisnachlass. Dann ist es nicht wirklich liquide.\n\nBeispiele aus LibreTexts:\n- sehr liquide: Bargeld, Girokonto, Sparkonto\n- weniger liquide: Immobilien, wertvolle Gegenstände, deren Verkauf Zeit braucht, und Konten für die Altersvorsorge, bei denen eine frühe Auszahlung Strafgebühren kostet (das Buch denkt dabei an US-Konten)\n\nAuch Unternehmen achten auf Liquidität. OpenStax beschreibt eine Rangfolge: Bargeld ist am liquidesten. Danach kommen offene Rechnungen von Kunden, die meist in 30 bis 45 Tagen bezahlt werden. Dann folgen Waren im Lager, denn sie müssen erst verkauft werden. Grundstücke und Gebäude sind am schwersten zu Geld zu machen.\n\n**Warum ist das wichtig?** Notfälle verlangen oft sofort Geld. Wer genug liquide Mittel hat, kann schnell reagieren."
         },
         {
-          "left": "Prime Rate",
-          "right": "Zins für die besten Firmenkunden einer Bank"
-        },
-        {
-          "left": "Kreditkartenzins",
-          "right": "Besonders hoch, weil es keine Sicherheit gibt"
-        },
-        {
-          "left": "Kreditrisiko",
-          "right": "Gefahr, das geschuldete Geld nicht rechtzeitig zurückzubekommen"
+          "type": "box",
+          "kind": "merke",
+          "text": "**Liquidität** = wie schnell und ohne großen Wertverlust etwas zu Bargeld wird. Bargeld und Konten sind sehr liquide, Immobilien wenig."
         }
       ],
-      "explanation": "Je höher das Risiko des Kreditnehmers, desto höher die Prämie: Staat < große Unternehmen < Privatpersonen mit Kreditkarte.",
-      "source": {
-        "chapter": "3 Economic Foundations: Money and Rates",
-        "section": "3.4 Interest Rates",
-        "bookPage": 88,
-        "pdfPage": 103
-      }
+      "sources": [
+        {
+          "q": "libretexts",
+          "chapter": "9 Short-Term Money Management and Credit Markets",
+          "section": "9.1 Managing Day-to-Day Finances: Cash Flow, Emergency Funds, and Liquidity",
+          "pdfPage": 82
+        },
+        {
+          "q": "openstax",
+          "chapter": "1 Introduction to Finance",
+          "section": "1.7 Financial Instruments",
+          "bookPage": 25,
+          "pdfPage": 40
+        },
+        {
+          "q": "openstax",
+          "chapter": "6 Measures of Financial Health",
+          "section": "6.3 Liquidity Ratios",
+          "bookPage": 172,
+          "pdfPage": 187
+        }
+      ],
+      "tasks": [
+        {
+          "id": "m01-l04-s1-a1",
+          "type": "order",
+          "question": "Bringe diese Vermögenswerte eines Unternehmens nach OpenStax in die richtige Reihenfolge: vom liquidesten zum am wenigsten liquiden.",
+          "items": [
+            "Bargeld",
+            "Offene Rechnungen von Kunden",
+            "Waren im Lager",
+            "Grundstücke und Gebäude"
+          ],
+          "explanation": "Bargeld ist schon Geld. Kundenrechnungen werden meist in 30 bis 45 Tagen bezahlt, Waren müssen erst verkauft werden, und für Grundstücke oder Gebäude einen Käufer zu finden dauert am längsten.",
+          "sources": [
+            {
+              "q": "openstax",
+              "chapter": "6 Measures of Financial Health",
+              "section": "6.3 Liquidity Ratios",
+              "bookPage": 172,
+              "pdfPage": 187
+            }
+          ]
+        },
+        {
+          "id": "m01-l04-s1-a2",
+          "type": "multi",
+          "question": "Was zählt LibreTexts zu den sehr liquiden Mitteln? Wähle alle passenden Antworten.",
+          "options": [
+            "Eine Immobilie",
+            "Bargeld",
+            "Guthaben auf dem Sparkonto",
+            "Ein wertvolles Gemälde",
+            "Guthaben auf dem Girokonto"
+          ],
+          "answers": [
+            1,
+            2,
+            4
+          ],
+          "explanation": "Bargeld, Girokonto und Sparkonto sind sofort verfügbar. Immobilien und wertvolle Gegenstände brauchen Zeit, bis sie verkauft sind.",
+          "sources": [
+            {
+              "q": "libretexts",
+              "chapter": "9 Short-Term Money Management and Credit Markets",
+              "section": "9.1 Managing Day-to-Day Finances: Cash Flow, Emergency Funds, and Liquidity",
+              "pdfPage": 82
+            }
+          ]
+        },
+        {
+          "id": "m01-l04-s1-a3",
+          "type": "tf",
+          "statement": "Etwas ist liquide, sobald man es überhaupt verkaufen kann, egal zu welchem Preis.",
+          "answer": false,
+          "explanation": "Zur Liquidität gehören zwei Dinge: schnell und ohne deutlichen Wertverlust. Ein Notverkauf mit großem Preisnachlass ist nicht liquide.",
+          "sources": [
+            {
+              "q": "libretexts",
+              "chapter": "9 Short-Term Money Management and Credit Markets",
+              "section": "9.1 Managing Day-to-Day Finances: Cash Flow, Emergency Funds, and Liquidity",
+              "pdfPage": 82
+            },
+            {
+              "q": "openstax",
+              "chapter": "1 Introduction to Finance",
+              "section": "1.7 Financial Instruments",
+              "bookPage": 25,
+              "pdfPage": 40
+            }
+          ]
+        },
+        {
+          "id": "m01-l04-s1-a4",
+          "type": "calc",
+          "question": "Ein Haus ist 300.000 € wert. Wer es innerhalb einer Woche verkaufen muss, bekommt nur 255.000 €. Wie viel Prozent des Werts gehen dabei verloren?",
+          "answer": 15,
+          "unit": "%",
+          "tolerance": 0.1,
+          "explanation": "Verlust: 300.000 € − 255.000 € = 45.000 €. 45.000 € ÷ 300.000 € = 0,15 = 15 %. Schnell geht es nur mit hohem Abschlag, deshalb gilt das Haus als wenig liquide.",
+          "sources": [
+            {
+              "q": "libretexts",
+              "chapter": "9 Short-Term Money Management and Credit Markets",
+              "section": "9.1 Managing Day-to-Day Finances: Cash Flow, Emergency Funds, and Liquidity",
+              "pdfPage": 82
+            }
+          ]
+        },
+        {
+          "id": "m01-l04-s1-a5",
+          "type": "mc",
+          "question": "Warum sind Waren im Lager laut OpenStax weniger liquide als offene Rechnungen von Kunden?",
+          "options": [
+            "Weil Waren im Lager nichts wert sind",
+            "Weil die Waren erst noch verkauft werden müssen, bevor Geld fließt",
+            "Weil Kunden ihre Rechnungen nie bezahlen",
+            "Weil Waren immer teurer werden"
+          ],
+          "answer": 1,
+          "explanation": "Bei offenen Rechnungen ist schon verkauft, das Geld kommt meist in 30 bis 45 Tagen. Waren im Lager müssen dagegen erst einen Käufer finden.",
+          "sources": [
+            {
+              "q": "openstax",
+              "chapter": "6 Measures of Financial Health",
+              "section": "6.3 Liquidity Ratios",
+              "bookPage": 172,
+              "pdfPage": 187
+            }
+          ]
+        }
+      ]
     },
     {
-      "id": "m01-l04-18",
-      "type": "mc",
-      "question": "Warum verlangt ein Kreditgeber für einen Kreditkartenkredit höhere Zinsen als für einen Autokredit?",
-      "options": [
-        "Weil Kreditkartenkredite länger laufen",
-        "Weil der Staat die Zinsen für Autokredite festlegt",
-        "Weil Kreditkartenkredite meist nur an Unternehmen vergeben werden",
-        "Weil es bei der Kreditkarte keine Sicherheit gibt, die er verwerten kann"
+      "id": "m01-l04-s2",
+      "title": "Der Notgroschen",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Ein [[notgroschen]] (Emergency Fund) ist **Geld, das du nur für unerwartete Ausgaben zurücklegst**. LibreTexts nennt als Beispiele Arztrechnungen, Autoreparaturen, Jobverlust oder weniger Arbeitsstunden und dringende Reparaturen an der Wohnung. Der Notgroschen schützt dich davor, in so einer Lage **teure Schulden machen** zu müssen.\n\nWie groß sollte er sein? Viele Fachleute empfehlen laut LibreTexts **drei bis sechs Monate der notwendigen Lebenshaltungskosten**. Wer wenig Einkommen hat, etwa im Studium, kann mit einem kleineren Betrag anfangen. Auch im Beispiel von OpenStax will eine junge Berufstätige als erstes Ziel einen Notgroschen aufbauen. Er soll ihre Ausgaben für **sechs Monate** decken, falls sie krank wird. Das liegt innerhalb der Spanne von LibreTexts.\n\nUm die Größe zu planen, musst du deinen [[cashflow]] (Cash Flow) kennen: **die Bewegung von Geld zu dir hin und von dir weg in einem Zeitraum**, meist in einem Monat. Einnahmen sind zum Beispiel Lohn oder Nebenjob. Ausgaben sind Miete, Strom, Essen, Fahrten und Raten für Schulden.\n- Sind die Einnahmen größer als die Ausgaben, ist der Cashflow **positiv**.\n- Gibst du mehr aus, als du einnimmst, ist er **negativ**. Auf Dauer führt das zu Schulden.\n\nZwei Regeln gehören dazu: Der Notgroschen muss **liquide** sein, denn im Notfall brauchst du das Geld sofort. Und er gehört laut LibreTexts **getrennt von dem Geld, das du investierst**."
+        },
+        {
+          "type": "box",
+          "kind": "beispiel",
+          "title": "So rechnest du deinen Notgroschen aus",
+          "text": "Notwendige Ausgaben: 1.000 € pro Monat.\nUntergrenze: 3 × 1.000 € = 3.000 €\nObergrenze: 6 × 1.000 € = 6.000 €\nZielbereich für den Notgroschen: 3.000 € bis 6.000 €."
+        }
       ],
-      "answer": 3,
-      "explanation": "Beim Autokredit kann das Auto zurückgeholt und verkauft werden; gekaufte Lebensmittel nicht. Das höhere Risiko wird mit höheren Zinsen ausgeglichen.",
-      "source": {
-        "chapter": "3 Economic Foundations: Money and Rates",
-        "section": "3.4 Interest Rates",
-        "bookPage": 88,
-        "pdfPage": 103
-      }
+      "sources": [
+        {
+          "q": "libretexts",
+          "chapter": "9 Short-Term Money Management and Credit Markets",
+          "section": "9.1 Managing Day-to-Day Finances: Cash Flow, Emergency Funds, and Liquidity",
+          "pdfPage": 81
+        },
+        {
+          "q": "libretexts",
+          "chapter": "9 Short-Term Money Management and Credit Markets",
+          "section": "9.1 Managing Day-to-Day Finances: Cash Flow, Emergency Funds, and Liquidity",
+          "pdfPage": 82
+        },
+        {
+          "q": "openstax",
+          "chapter": "15 How to Think about Investing",
+          "section": "Why It Matters",
+          "bookPage": 449,
+          "pdfPage": 464
+        },
+        {
+          "q": "libretexts",
+          "chapter": "13 Risk, Return, and Asset Allocation",
+          "section": "13.1 The Relationship Between Risk and Return in Personal Finance",
+          "pdfPage": 129
+        }
+      ],
+      "tasks": [
+        {
+          "id": "m01-l04-s2-a1",
+          "type": "calc",
+          "question": "Jonas hat notwendige Ausgaben von 1.500 € im Monat. Wie groß sollte sein Notgroschen nach der Untergrenze der Empfehlung aus LibreTexts mindestens sein?",
+          "answer": 4500,
+          "unit": "€",
+          "tolerance": 0.01,
+          "explanation": "Die Untergrenze sind drei Monate: 3 × 1.500 € = 4.500 €. Die Obergrenze wären 6 × 1.500 € = 9.000 €.",
+          "sources": [
+            {
+              "q": "libretexts",
+              "chapter": "9 Short-Term Money Management and Credit Markets",
+              "section": "9.1 Managing Day-to-Day Finances: Cash Flow, Emergency Funds, and Liquidity",
+              "pdfPage": 81
+            }
+          ]
+        },
+        {
+          "id": "m01-l04-s2-a2",
+          "type": "calc",
+          "question": "Mia hat im Monat 2.000 € Einnahmen und 2.150 € Ausgaben. Wie hoch ist ihr Cashflow in diesem Monat? (Ein Minus eingeben, wenn er negativ ist.)",
+          "answer": -150,
+          "unit": "€",
+          "tolerance": 0.01,
+          "explanation": "2.000 € − 2.150 € = −150 €. Der Cashflow ist negativ, Mia gibt mehr aus, als sie einnimmt.",
+          "sources": [
+            {
+              "q": "libretexts",
+              "chapter": "9 Short-Term Money Management and Credit Markets",
+              "section": "9.1 Managing Day-to-Day Finances: Cash Flow, Emergency Funds, and Liquidity",
+              "pdfPage": 81
+            }
+          ]
+        },
+        {
+          "id": "m01-l04-s2-a3",
+          "type": "gap",
+          "text": "Viele Fachleute empfehlen einen Notgroschen für {0} Monate der notwendigen Ausgaben. Das Geld sollte {1} sein.",
+          "gaps": [
+            {
+              "options": [
+                "ein bis zwei",
+                "drei bis sechs",
+                "zwölf bis 24"
+              ],
+              "answer": 1
+            },
+            {
+              "options": [
+                "liquide",
+                "in einem Haus angelegt",
+                "schwer verkäuflich"
+              ],
+              "answer": 0
+            }
+          ],
+          "explanation": "LibreTexts nennt drei bis sechs Monate. Weil Notfälle sofort Geld verlangen, muss der Notgroschen liquide sein.",
+          "sources": [
+            {
+              "q": "libretexts",
+              "chapter": "9 Short-Term Money Management and Credit Markets",
+              "section": "9.1 Managing Day-to-Day Finances: Cash Flow, Emergency Funds, and Liquidity",
+              "pdfPage": 81
+            },
+            {
+              "q": "libretexts",
+              "chapter": "9 Short-Term Money Management and Credit Markets",
+              "section": "9.1 Managing Day-to-Day Finances: Cash Flow, Emergency Funds, and Liquidity",
+              "pdfPage": 82
+            }
+          ]
+        },
+        {
+          "id": "m01-l04-s2-a4",
+          "type": "tf",
+          "statement": "Ein Notgroschen ist für geplante Ausgaben gedacht, zum Beispiel für den nächsten Urlaub.",
+          "answer": false,
+          "explanation": "Der Notgroschen ist nur für unerwartete Ausgaben da, etwa Reparaturen oder Jobverlust. Für geplante Ausgaben legt man getrennt Geld zurück.",
+          "sources": [
+            {
+              "q": "libretexts",
+              "chapter": "9 Short-Term Money Management and Credit Markets",
+              "section": "9.1 Managing Day-to-Day Finances: Cash Flow, Emergency Funds, and Liquidity",
+              "pdfPage": 81
+            }
+          ]
+        },
+        {
+          "id": "m01-l04-s2-a5",
+          "type": "read",
+          "question": "In welchem Monat ist der Cashflow negativ?",
+          "table": {
+            "head": [
+              "Monat",
+              "Einnahmen",
+              "Ausgaben"
+            ],
+            "rows": [
+              [
+                "Januar",
+                "2.000 €",
+                "1.800 €"
+              ],
+              [
+                "März",
+                "2.000 €",
+                "1.950 €"
+              ],
+              [
+                "Februar",
+                "2.000 €",
+                "2.300 €"
+              ]
+            ]
+          },
+          "options": [
+            "Januar",
+            "März",
+            "Februar"
+          ],
+          "answer": 2,
+          "explanation": "Im Februar sind die Ausgaben (2.300 €) größer als die Einnahmen (2.000 €), der Cashflow beträgt −300 €. In den anderen Monaten ist er positiv.",
+          "sources": [
+            {
+              "q": "libretexts",
+              "chapter": "9 Short-Term Money Management and Credit Markets",
+              "section": "9.1 Managing Day-to-Day Finances: Cash Flow, Emergency Funds, and Liquidity",
+              "pdfPage": 81
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "m01-l04-s3",
+      "title": "Lena prüft ihren Notgroschen",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Zeit für einen Check. In Lektion 1 hast du erfahren, dass Lena neben ihren 5.000 € noch **3.600 €** für Notfälle hat. Jetzt hat dieses Geld einen Namen: Es ist ihr Notgroschen. Lena prüft ihn mit drei Fragen aus dieser Lektion.\n\n**1. Ist er groß genug?** Lenas notwendige Ausgaben liegen bei 1.200 € im Monat. 3.600 € ÷ 1.200 € = 3. Der Notgroschen reicht also für **drei Monate**. Das ist genau die Untergrenze der Empfehlung von drei bis sechs Monaten aus LibreTexts. Für sechs Monate, wie im Beispiel von OpenStax, bräuchte sie 6 × 1.200 € = 7.200 €.\n\n**2. Ist er liquide?** Das Geld liegt auf einem Sparkonto. LibreTexts zählt Sparkonten zu den sehr liquiden Mitteln. Lena käme im Notfall also schnell und ohne Verlust an ihr Geld.\n\n**3. Ist er getrennt?** Ja. Der Notgroschen liegt getrennt von den 5.000 €. Das ist wichtig, denn LibreTexts empfiehlt, die Reserve für Notfälle **außerhalb** des investierten Geldes zu halten. Passiert etwas Unerwartetes, muss Lena ihre 5.000 € nicht anrühren.\n\n**Ergebnis:** Lenas Notgroschen erfüllt die Mindestempfehlung. Ob sie ihn irgendwann auf sechs Monate aufstockt, bleibt ihre Entscheidung. Die Bücher nennen eine Spanne, keinen festen Wert.",
+          "lena": true
+        },
+        {
+          "type": "box",
+          "kind": "lena",
+          "title": "Lenas Zahlen",
+          "text": "Notgroschen: 3.600 € = 3 × 1.200 € Grundausgaben, auf einem Sparkonto. Getrennt davon: 5.000 €, die Lena mehrere Jahre nicht braucht. In Modul 1 legt Lena davon noch nichts an."
+        },
+        {
+          "type": "box",
+          "kind": "rueckblick",
+          "text": "Lenas Steckbrief und ihr SMART-Ziel findest du in Lektion 1.",
+          "link": "m01-l01-s3",
+          "lena": true
+        }
+      ],
+      "sources": [
+        {
+          "q": "libretexts",
+          "chapter": "9 Short-Term Money Management and Credit Markets",
+          "section": "9.1 Managing Day-to-Day Finances: Cash Flow, Emergency Funds, and Liquidity",
+          "pdfPage": 81
+        },
+        {
+          "q": "libretexts",
+          "chapter": "9 Short-Term Money Management and Credit Markets",
+          "section": "9.1 Managing Day-to-Day Finances: Cash Flow, Emergency Funds, and Liquidity",
+          "pdfPage": 82
+        },
+        {
+          "q": "libretexts",
+          "chapter": "13 Risk, Return, and Asset Allocation",
+          "section": "13.1 The Relationship Between Risk and Return in Personal Finance",
+          "pdfPage": 129
+        },
+        {
+          "q": "openstax",
+          "chapter": "15 How to Think about Investing",
+          "section": "Why It Matters",
+          "bookPage": 449,
+          "pdfPage": 464
+        }
+      ],
+      "tasks": [
+        {
+          "id": "m01-l04-s3-a1",
+          "type": "calc",
+          "question": "Für wie viele Monate reicht Lenas Notgroschen von 3.600 €, wenn ihre notwendigen Ausgaben 1.200 € im Monat betragen?",
+          "answer": 3,
+          "unit": "Monate",
+          "tolerance": 0,
+          "explanation": "3.600 € ÷ 1.200 € = 3 Monate. Das ist die Untergrenze der Empfehlung aus LibreTexts.",
+          "sources": [
+            {
+              "q": "libretexts",
+              "chapter": "9 Short-Term Money Management and Credit Markets",
+              "section": "9.1 Managing Day-to-Day Finances: Cash Flow, Emergency Funds, and Liquidity",
+              "pdfPage": 81
+            }
+          ],
+          "lena": true
+        },
+        {
+          "id": "m01-l04-s3-a2",
+          "type": "calc",
+          "question": "Wie groß müsste Lenas Notgroschen sein, damit er wie im Beispiel von OpenStax sechs Monate reicht?",
+          "answer": 7200,
+          "unit": "€",
+          "tolerance": 0.01,
+          "explanation": "6 × 1.200 € = 7.200 €. Das entspricht der Obergrenze der Spanne aus LibreTexts.",
+          "sources": [
+            {
+              "q": "openstax",
+              "chapter": "15 How to Think about Investing",
+              "section": "Why It Matters",
+              "bookPage": 449,
+              "pdfPage": 464
+            },
+            {
+              "q": "libretexts",
+              "chapter": "9 Short-Term Money Management and Credit Markets",
+              "section": "9.1 Managing Day-to-Day Finances: Cash Flow, Emergency Funds, and Liquidity",
+              "pdfPage": 81
+            }
+          ],
+          "lena": true
+        },
+        {
+          "id": "m01-l04-s3-a3",
+          "type": "case",
+          "lena": true,
+          "question": "Wo liegt Lenas Notgroschen innerhalb der Empfehlung aus LibreTexts?",
+          "options": [
+            "Unter der Empfehlung",
+            "Genau an der Untergrenze",
+            "Genau an der Obergrenze",
+            "Weit über der Empfehlung"
+          ],
+          "answer": 1,
+          "explanation": "Drei Monate sind genau die Untergrenze der Spanne von drei bis sechs Monaten. Lena erfüllt die Mindestempfehlung.",
+          "sources": [
+            {
+              "q": "libretexts",
+              "chapter": "9 Short-Term Money Management and Credit Markets",
+              "section": "9.1 Managing Day-to-Day Finances: Cash Flow, Emergency Funds, and Liquidity",
+              "pdfPage": 81
+            }
+          ]
+        },
+        {
+          "id": "m01-l04-s3-a4",
+          "type": "case",
+          "lena": true,
+          "question": "Warum ist es gut, dass Lenas Notgroschen getrennt von ihren 5.000 € liegt?",
+          "options": [
+            "Weil getrenntes Geld automatisch mehr wird",
+            "Weil die Bank es so vorschreibt",
+            "Weil Lena bei einem Notfall ihr Geld für langfristige Ziele nicht anrühren muss",
+            "Weil sie die 5.000 € schon nächsten Monat braucht"
+          ],
+          "answer": 2,
+          "explanation": "LibreTexts empfiehlt, die Reserve für Notfälle außerhalb des investierten Geldes zu halten. So bleibt Lenas langfristiges Ziel ungestört.",
+          "sources": [
+            {
+              "q": "libretexts",
+              "chapter": "13 Risk, Return, and Asset Allocation",
+              "section": "13.1 The Relationship Between Risk and Return in Personal Finance",
+              "pdfPage": 129
+            }
+          ]
+        },
+        {
+          "id": "m01-l04-s3-a5",
+          "type": "tf",
+          "statement": "Ein Sparkonto zählt laut LibreTexts zu den weniger liquiden Mitteln.",
+          "answer": false,
+          "explanation": "LibreTexts nennt Sparkonten ausdrücklich bei den sehr liquiden Mitteln, zusammen mit Bargeld und Girokonto.",
+          "sources": [
+            {
+              "q": "libretexts",
+              "chapter": "9 Short-Term Money Management and Credit Markets",
+              "section": "9.1 Managing Day-to-Day Finances: Cash Flow, Emergency Funds, and Liquidity",
+              "pdfPage": 82
+            }
+          ]
+        },
+        {
+          "id": "m01-l04-s3-a6",
+          "type": "match",
+          "question": "Ordne jeder Prüffrage Lenas Ergebnis zu.",
+          "pairs": [
+            {
+              "left": "Ist der Notgroschen groß genug?",
+              "right": "Ja, er reicht für drei Monate (Untergrenze)."
+            },
+            {
+              "left": "Ist er liquide?",
+              "right": "Ja, er liegt auf einem Sparkonto."
+            },
+            {
+              "left": "Ist er getrennt?",
+              "right": "Ja, er liegt getrennt von den 5.000 €."
+            }
+          ],
+          "explanation": "Lenas Notgroschen besteht alle drei Prüfungen: Größe, Liquidität und Trennung vom Geld für langfristige Ziele.",
+          "sources": [
+            {
+              "q": "libretexts",
+              "chapter": "9 Short-Term Money Management and Credit Markets",
+              "section": "9.1 Managing Day-to-Day Finances: Cash Flow, Emergency Funds, and Liquidity",
+              "pdfPage": 81
+            },
+            {
+              "q": "libretexts",
+              "chapter": "9 Short-Term Money Management and Credit Markets",
+              "section": "9.1 Managing Day-to-Day Finances: Cash Flow, Emergency Funds, and Liquidity",
+              "pdfPage": 82
+            },
+            {
+              "q": "libretexts",
+              "chapter": "13 Risk, Return, and Asset Allocation",
+              "section": "13.1 The Relationship Between Risk and Return in Personal Finance",
+              "pdfPage": 129
+            }
+          ],
+          "lena": true
+        }
+      ],
+      "lena": true
     }
   ]
 }
